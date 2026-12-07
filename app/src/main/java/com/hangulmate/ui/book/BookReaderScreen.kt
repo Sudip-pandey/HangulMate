@@ -4,6 +4,7 @@ import android.graphics.BitmapFactory
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.rememberTransformableState
 import androidx.compose.foundation.gestures.transformable
 import androidx.compose.foundation.horizontalScroll
@@ -42,6 +43,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -340,7 +342,7 @@ private fun decodePage(
     null
 }
 
-/** Full-screen pinch-to-zoom + pan view of one page. */
+/** Full-screen pinch-to-zoom + pan + double-tap-zoom view of one page. */
 @Composable
 private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
     val context = LocalContext.current
@@ -380,7 +382,20 @@ private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
                             translationX = offset.x,
                             translationY = offset.y,
                         )
-                        .transformable(state = transformState),
+                        .transformable(state = transformState)
+                        .pointerInput(Unit) {
+                            detectTapGestures(
+                                onDoubleTap = {
+                                    // Toggle fit <-> 2.5x; pan resets with it.
+                                    if (scale > 1f) {
+                                        scale = 1f
+                                        offset = Offset.Zero
+                                    } else {
+                                        scale = 2.5f
+                                    }
+                                },
+                            )
+                        },
                 )
             }
             IconButton(
