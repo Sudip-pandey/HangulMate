@@ -82,4 +82,6 @@ data class GrammarPoint(
     val mistakes: String,
     val sourcePage: Int,
     val keyPoints: List<GrammarKeyPoint> = emptyList(),
+    /** Short Nepali gloss shown beside the form (grammar_gloss.json). */
+    val glossNe: String = "",
 )

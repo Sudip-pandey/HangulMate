@@ -38,7 +38,16 @@ class GrammarRepositoryImpl @Inject constructor(
             try {
                 val json = context.assets.open(ASSET_PATH)
                     .bufferedReader(Charsets.UTF_8).use { it.readText() }
-                val parsed = GrammarJsonParser.parse(json)
+                // Gloss is optional decoration beside titles: a missing
+                // or malformed gloss file must never fail grammar load.
+                val glossJson = try {
+                    context.assets.open(GLOSS_ASSET_PATH)
+                        .bufferedReader(Charsets.UTF_8).use { it.readText() }
+                } catch (e: Exception) {
+                    Log.i(TAG, "No grammar gloss asset: ${e.message}")
+                    null
+                }
+                val parsed = GrammarJsonParser.parse(json, glossJson)
                 _state.value = GrammarLoadState.Ready(parsed.points, parsed.skipped)
             } catch (e: Exception) {
                 Log.e(TAG, "Failed to load grammar seed", e)
@@ -57,5 +66,6 @@ class GrammarRepositoryImpl @Inject constructor(
     companion object {
         private const val TAG = "GrammarRepository"
         private const val ASSET_PATH = "seed/grammar_seed.json"
+        private const val GLOSS_ASSET_PATH = "seed/grammar_gloss.json"
     }
 }

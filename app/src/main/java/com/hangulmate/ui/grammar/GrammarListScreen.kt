@@ -248,7 +248,11 @@ private fun GrammarRow(
             verticalArrangement = Arrangement.spacedBy(Spacing.xs),
         ) {
             Text(
-                text = point.form,
+                text = if (point.glossNe.isNotBlank()) {
+                    "${point.form} · ${point.glossNe}"
+                } else {
+                    point.form
+                },
                 style = MaterialTheme.typography.titleMedium,
             )
             if (point.meaningNe.isNotBlank()) {

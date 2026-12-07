@@ -12,4 +12,6 @@
     <string name="book_no_results">No chapters match your search.</string>
     <string name="book_loading">Loading chapter…</string>
     <string name="book_not_available">This chapter is not available yet. It will appear here once it is added.</string>
+    <string name="book_page_label">Page %1$d</string>
+    <string name="book_zoom_hint">Tap a page to zoom</string>
 </resources>

@@ -109,4 +109,24 @@ class GrammarParserTest {
         assertEquals(ExampleSource.BOOK, point.examples.single().source)
         assertNull(parsed.points.singleOrNull { it.id == "" })
     }
+
+    @Test
+    fun gloss_mergesById_andMalformedGlossIsIgnored() = runTest {
+        val json = """
+            {"entries": [
+              {"id": "G-TEST-01", "form": "-는 바람에", "book": 1, "unit": 20},
+              {"id": "G-TEST-02", "form": "-고 싶다", "book": 1, "unit": 5}
+            ]}
+        """.trimIndent()
+        val gloss = """{"G-TEST-01": "एको कारणले"}"""
+
+        val parsed = GrammarJsonParser.parse(json, gloss)
+        assertEquals("एको कारणले", parsed.points[0].glossNe)
+        assertEquals("", parsed.points[1].glossNe)
+
+        // A malformed gloss file means no glosses, never a failed load.
+        val noGloss = GrammarJsonParser.parse(json, "not json")
+        assertEquals(2, noGloss.points.size)
+        assertTrue(noGloss.points.all { it.glossNe.isEmpty() })
+    }
 }

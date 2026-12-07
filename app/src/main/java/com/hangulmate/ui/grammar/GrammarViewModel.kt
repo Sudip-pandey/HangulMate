@@ -50,6 +50,7 @@ class GrammarViewModel @Inject constructor(
         } else {
             byBook.filter { point ->
                 point.form.contains(trimmed, ignoreCase = true) ||
+                    point.glossNe.contains(trimmed, ignoreCase = true) ||
                     point.meaningNe.contains(trimmed, ignoreCase = true) ||
                     point.meaningEn.contains(trimmed, ignoreCase = true) ||
                     point.unitTitle.contains(trimmed, ignoreCase = true) ||

@@ -63,6 +63,21 @@ class BookRepositoryImpl @Inject constructor(
         return content
     }
 
+    override suspend fun chapterPages(number: Int): List<String> {
+        val dir = pagesDir(number)
+        return withContext(Dispatchers.IO) {
+            try {
+                context.assets.list(dir).orEmpty()
+                    .filter { PAGE_FILE.matches(it) }
+                    .sorted()
+                    .map { "$dir/$it" }
+            } catch (e: Exception) {
+                Log.i(TAG, "No pages for chapter $number: ${e.message}")
+                emptyList()
+            }
+        }
+    }
+
     companion object {
         private const val TAG = "BookRepository"
         private const val ASSET_DIR = "book"
@@ -70,5 +85,10 @@ class BookRepositoryImpl @Inject constructor(
 
         fun assetPath(number: Int): String =
             "$ASSET_DIR/chapter-%02d.json".format(number)
+
+        private val PAGE_FILE = Regex("""page-\\d{1,2}\\.webp""")
+
+        fun pagesDir(number: Int): String =
+            "$ASSET_DIR/pages/chapter-%02d".format(number)
     }
 }

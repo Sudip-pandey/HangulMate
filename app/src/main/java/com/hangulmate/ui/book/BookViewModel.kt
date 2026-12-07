@@ -19,7 +19,11 @@ import javax.inject.Inject
 /** Load state of one chapter in the reader. */
 sealed interface BookChapterState {
     data object Loading : BookChapterState
-    data class Ready(val content: BookChapterContent) : BookChapterState
+    data class Ready(
+        val content: BookChapterContent,
+        /** Nepali-edition page images; empty = text fallback. */
+        val pages: List<String> = emptyList(),
+    ) : BookChapterState
 
     /** Not bundled yet, or bundled file unusable — shown honestly. */
     data object Unavailable : BookChapterState
@@ -94,7 +98,10 @@ class BookViewModel @Inject constructor(
             state.value = if (content == null) {
                 BookChapterState.Unavailable
             } else {
-                BookChapterState.Ready(content)
+                BookChapterState.Ready(
+                    content = content,
+                    pages = bookRepository.chapterPages(number),
+                )
             }
         }
     }

@@ -12,4 +12,6 @@
     <string name="book_no_results">खोजसँग मिल्ने अध्याय भेटिएन।</string>
     <string name="book_loading">अध्याय लोड हुँदैछ…</string>
     <string name="book_not_available">यो अध्याय अझै उपलब्ध छैन। थपिएपछि यहाँ देखिनेछ।</string>
+    <string name="book_page_label">पृष्ठ %1$d</string>
+    <string name="book_zoom_hint">ठूलो हेर्न पृष्ठ छुनुहोस्</string>
 </resources>

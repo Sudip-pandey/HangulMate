@@ -25,20 +25,39 @@ object GrammarJsonParser {
 
     data class ParsedGrammar(val points: List<GrammarPoint>, val skipped: Int)
 
-    fun parse(json: String): ParsedGrammar {
+    fun parse(json: String, glossJson: String? = null): ParsedGrammar {
+        val gloss = parseGloss(glossJson)
         val root = JSONObject(json)
         val entries = root.optJSONArray("entries") ?: return ParsedGrammar(emptyList(), 0)
         val points = mutableListOf<GrammarPoint>()
         var skipped = 0
         for (i in 0 until entries.length()) {
             val obj = entries.optJSONObject(i)
-            val point = obj?.let { parsePoint(it) }
+            val point = obj?.let { parsePoint(it, gloss) }
             if (point == null) skipped++ else points += point
         }
         return ParsedGrammar(points, skipped)
     }
 
-    private fun parsePoint(obj: JSONObject): GrammarPoint? {
+    /** id -> short Nepali gloss; malformed/absent gloss file = no glosses. */
+    private fun parseGloss(glossJson: String?): Map<String, String> {
+        if (glossJson.isNullOrBlank()) return emptyMap()
+        return try {
+            val root = JSONObject(glossJson)
+            root.keys().asSequence()
+                .mapNotNull { id ->
+                    root.optString(id).trim().takeIf { it.isNotEmpty() }?.let { id to it }
+                }
+                .toMap()
+        } catch (e: Exception) {
+            emptyMap()
+        }
+    }
+
+    private fun parsePoint(
+        obj: JSONObject,
+        gloss: Map<String, String> = emptyMap(),
+    ): GrammarPoint? {
         val id = obj.optString("id").trim()
         val form = obj.optString("form").trim()
         if (id.isEmpty() || form.isEmpty()) return null
@@ -61,6 +80,7 @@ object GrammarJsonParser {
             mistakes = obj.optString("mistakes"),
             sourcePage = obj.optInt("source_page", 0),
             keyPoints = parseKeyPoints(obj.optJSONArray("key_points")),
+            glossNe = gloss[id].orEmpty(),
         )
     }
 

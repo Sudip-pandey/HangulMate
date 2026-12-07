@@ -102,6 +102,13 @@ private fun GrammarDetailContent(point: GrammarPoint) {
         text = point.form,
         style = MaterialTheme.typography.headlineMedium,
     )
+    if (point.glossNe.isNotBlank()) {
+        Text(
+            text = point.glossNe,
+            style = MaterialTheme.typography.titleMedium,
+            color = MaterialTheme.colorScheme.primary,
+        )
+    }
     if (point.structure.isNotBlank()) {
         Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
             Text(

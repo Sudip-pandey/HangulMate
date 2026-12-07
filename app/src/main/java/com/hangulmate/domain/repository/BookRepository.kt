@@ -22,4 +22,12 @@ interface BookRepository {
      * bundled or its file is malformed. Never throws.
      */
     suspend fun loadChapter(number: Int): BookChapterContent?
+
+    /**
+     * Bundled Nepali-edition page images for [number]
+     * (`assets/book/pages/chapter-NN/page-XX.webp`), in page order.
+     * Empty when the chapter's pages are not bundled yet — the reader
+     * then falls back to the text content. Never throws.
+     */
+    suspend fun chapterPages(number: Int): List<String>
 }
