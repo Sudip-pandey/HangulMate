@@ -129,4 +129,19 @@ class GrammarParserTest {
         assertEquals(2, noGloss.points.size)
         assertTrue(noGloss.points.all { it.glossNe.isEmpty() })
     }
+
+    @Test
+    fun realGloss_everySeedPointGetsNonBlankGloss() = runTest {
+        val glossJson = javaClass.classLoader
+            .getResourceAsStream("grammar_gloss.json")!!
+            .bufferedReader().readText()
+        val parsed = GrammarJsonParser.parse(realSeedJson(), glossJson)
+
+        assertEquals(157, parsed.points.size)
+        assertTrue(
+            "points missing gloss: " +
+                parsed.points.filter { it.glossNe.isBlank() }.map { it.id },
+            parsed.points.all { it.glossNe.isNotBlank() },
+        )
+    }
 }

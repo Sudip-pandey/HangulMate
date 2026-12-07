@@ -7,7 +7,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.rememberTransformableState
 import androidx.compose.foundation.gestures.transformable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -19,14 +18,11 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
-import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ZoomIn
 import androidx.compose.material.icons.filled.ZoomOut
-import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -38,7 +34,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -70,14 +65,13 @@ import com.hangulmate.ui.components.LoadingState
 import com.hangulmate.ui.components.SectionHeader
 import com.hangulmate.ui.theme.Spacing
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 /**
  * One textbook chapter, read like the printed Nepali edition: the
- * chapter's actual pages (bundled page images) split into the book's
- * sections — 어휘, 문법, 대화, 문화와 정보, 읽기, 듣기 — with chips to
- * jump between sections; every page pinch/double-tap zooms in place.
+ * chapter's actual pages stacked as one continuous PDF-like scroll —
+ * no section headers, chips, cards, or gaps between pages; every page
+ * pinch/double-tap zooms in place.
  *
  * When a chapter's page images are not bundled yet, the reader falls
  * back to the chapter's text content (Korean + Nepali items) so the
@@ -174,97 +168,35 @@ private fun ChapterHeader(content: BookChapterContent) {
     }
 }
 
-/**
- * The textbook's fixed 10-page chapter layout, verified against the
- * Nepali edition: opener, 어휘, 문법, 대화, 어휘, 문법, 대화,
- * 문화와 정보, 읽기, 듣기. Chapters bundled with any other page count
- * get plain page labels instead of assumed sections.
- */
-private val PAGE_SECTIONS: List<Pair<String, String>> = listOf(
-    "" to "अध्याय परिचय",
-    "어휘" to "शब्दावली",
-    "문법" to "व्याकरण",
-    "대화" to "संवाद",
-    "어휘" to "शब्दावली",
-    "문법" to "व्याकरण",
-    "대화" to "संवाद",
-    "문화와 정보" to "संस्कृति र जानकारी",
-    "읽기" to "पढाइ",
-    "듣기" to "सुनाइ",
-)
-
-private fun pageSectionTitle(pageIndex: Int, pageCount: Int): String? {
-    if (pageCount != PAGE_SECTIONS.size) return null
-    val (ko, ne) = PAGE_SECTIONS[pageIndex]
-    return if (ko.isBlank()) ne else "$ko · $ne"
-}
-
 @Composable
 private fun PageReader(
     content: BookChapterContent,
     pages: List<String>,
     onBack: () -> Unit,
 ) {
-    val listState = rememberLazyListState()
-    val scope = rememberCoroutineScope()
     var zoomPage by remember { mutableStateOf<String?>(null) }
     // While a page is zoomed inline, one-finger drag must pan the page,
     // not scroll the chapter — so the list yields until zoom resets.
     var zoomedPageIndex by remember { mutableStateOf<Int?>(null) }
 
-    // LazyColumn item layout: 0 top bar, 1 header, 2 chips, then for
-    // each page an optional section header item + the page item.
-    // itemIndexOfPage[i] = LazyColumn index of page i's image item.
-    val itemIndexOfPage = remember(pages) {
-        val indices = mutableListOf<Int>()
-        var next = 3
-        pages.indices.forEach { i ->
-            val title = pageSectionTitle(i, pages.size)
-            val prevTitle = if (i == 0) null else pageSectionTitle(i - 1, pages.size)
-            if (title != null && title != prevTitle) next++ // section header
-            indices += next
-            next++
-        }
-        indices
-    }
-    // One chip per distinct section, in book order.
-    val chips = remember(pages) {
-        pages.indices
-            .mapNotNull { i -> pageSectionTitle(i, pages.size)?.let { it to i } }
-            .distinctBy { it.first }
-    }
-
+    // One continuous chapter: title header, then pages stacked
+    // full-width edge-to-edge with no gaps, headers, or cards between
+    // them — the chapter reads as a single PDF scroll.
     LazyColumn(
-        state = listState,
         userScrollEnabled = zoomedPageIndex == null,
-        modifier = Modifier.fillMaxSize().padding(Spacing.lg),
-        verticalArrangement = Arrangement.spacedBy(Spacing.md),
+        modifier = Modifier.fillMaxSize(),
     ) {
-        item(key = "top-bar") { ReaderTopBar(onBack) }
-        item(key = "chapter-header") { ChapterHeader(content) }
-        item(key = "section-chips") {
-            Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                if (chips.isNotEmpty()) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .horizontalScroll(rememberScrollState()),
-                        horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
-                    ) {
-                        chips.forEach { (title, pageIndex) ->
-                            AssistChip(
-                                onClick = {
-                                    scope.launch {
-                                        listState.animateScrollToItem(
-                                            itemIndexOfPage[pageIndex],
-                                        )
-                                    }
-                                },
-                                label = { Text(title) },
-                            )
-                        }
-                    }
-                }
+        item(key = "top-bar") {
+            Box(modifier = Modifier.padding(horizontal = Spacing.lg, vertical = Spacing.sm)) {
+                ReaderTopBar(onBack)
+            }
+        }
+        item(key = "chapter-header") {
+            Column(
+                modifier = Modifier.padding(horizontal = Spacing.lg, vertical = Spacing.sm),
+                verticalArrangement = Arrangement.spacedBy(Spacing.xs),
+            ) {
+                ChapterHeader(content)
                 Text(
                     text = stringResource(R.string.book_zoom_hint),
                     style = MaterialTheme.typography.labelMedium,
@@ -273,20 +205,7 @@ private fun PageReader(
             }
         }
         pages.forEachIndexed { pageIndex, assetPath ->
-            val title = pageSectionTitle(pageIndex, pages.size)
-            val prevTitle =
-                if (pageIndex == 0) null else pageSectionTitle(pageIndex - 1, pages.size)
-            if (title != null && title != prevTitle) {
-                item(key = "page-section-$pageIndex") {
-                    SectionHeader(
-                        title = title,
-                        modifier = Modifier.padding(top = Spacing.sm),
-                    )
-                }
-            }
             item(key = "page-$pageIndex") {
-                // One continuous chapter: pages flow in book order under
-                // their section headers, no per-page navigation.
                 ZoomablePageImage(
                     assetPath = assetPath,
                     onOpenFullscreen = { zoomPage = assetPath },

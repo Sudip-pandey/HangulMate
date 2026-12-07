@@ -27,6 +27,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -248,13 +249,18 @@ private fun GrammarRow(
             verticalArrangement = Arrangement.spacedBy(Spacing.xs),
         ) {
             Text(
-                text = if (point.glossNe.isNotBlank()) {
-                    "${point.form} · ${point.glossNe}"
-                } else {
-                    point.form
-                },
+                text = point.form,
                 style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.Bold,
             )
+            if (point.glossNe.isNotBlank()) {
+                Text(
+                    text = point.glossNe,
+                    style = MaterialTheme.typography.titleSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    color = MaterialTheme.colorScheme.primary,
+                )
+            }
             if (point.meaningNe.isNotBlank()) {
                 Text(
                     text = point.meaningNe,

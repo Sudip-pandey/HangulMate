@@ -18,6 +18,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.hilt.navigation.compose.hiltViewModel
@@ -101,11 +102,13 @@ private fun GrammarDetailContent(point: GrammarPoint) {
     Text(
         text = point.form,
         style = MaterialTheme.typography.headlineMedium,
+        fontWeight = FontWeight.Bold,
     )
     if (point.glossNe.isNotBlank()) {
         Text(
             text = point.glossNe,
-            style = MaterialTheme.typography.titleMedium,
+            style = MaterialTheme.typography.titleLarge,
+            fontWeight = FontWeight.SemiBold,
             color = MaterialTheme.colorScheme.primary,
         )
     }
