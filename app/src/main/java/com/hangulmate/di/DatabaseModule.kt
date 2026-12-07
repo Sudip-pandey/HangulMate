@@ -1,6 +1,7 @@
 package com.hangulmate.di
 
 import android.content.Context
+import android.util.Log
 import android.content.SharedPreferences
 import androidx.room.Room
 import com.hangulmate.data.gemini.GeminiWordSearchClient
@@ -22,6 +23,7 @@ import dagger.Provides
 import dagger.hilt.InstallIn
 import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
+import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -71,7 +73,15 @@ object DatabaseModule {
     @Singleton
     @ApplicationScope
     fun provideApplicationScope(): CoroutineScope =
-        CoroutineScope(SupervisorJob() + Dispatchers.Default)
+        CoroutineScope(
+            SupervisorJob() + Dispatchers.Default +
+                CoroutineExceptionHandler { _, throwable ->
+                    // Background work (seed import) must never surface as
+                    // an uncaught exception: failures are already reported
+                    // through SeedState; anything reaching here is logged.
+                    Log.e("ApplicationScope", "Background failure", throwable)
+                },
+        )
 
     @Provides
     @Singleton

@@ -3,6 +3,7 @@ package com.hangulmate.data.local
 import android.util.Log
 import androidx.room.withTransaction
 import com.hangulmate.domain.model.Topic
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -111,7 +112,13 @@ class SeedImporter(
                     return failure
                 }
             stream.bufferedReader(Charsets.UTF_8).use { it.readText() }
-        } catch (e: Exception) {
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Throwable) {
+            // Throwable, not Exception: an OutOfMemoryError while reading
+            // or parsing the ~10 MB seed must become SeedState.Failed.
+            // Letting it escape the background launch leaks an uncaught
+            // exception (crashed CI run 47825391366 via runTest).
             Log.e(TAG, "Failed to read seed JSON", e)
             val failure = SeedState.Failed("Could not read seed file: ${e.message}")
             _state.value = failure
@@ -128,7 +135,9 @@ class SeedImporter(
             val success = SeedState.Success(report)
             _state.value = success
             success
-        } catch (e: Exception) {
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Throwable) {
             Log.e(TAG, "Seed import failed", e)
             val failure = SeedState.Failed("Seed import failed: ${e.message}")
             _state.value = failure
