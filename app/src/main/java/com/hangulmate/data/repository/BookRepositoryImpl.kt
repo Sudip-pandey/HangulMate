@@ -73,7 +73,7 @@ class BookRepositoryImpl @Inject constructor(
      * 1. bundled assets (`assets/book/pages/chapter-NN/`),
      * 2. the on-device cache from an earlier download,
      * 3. a one-time download of the chapter's page pack
-     *    (`book-pages/chapter-NN.json` in the public HangulMate repo,
+     *    (`book-pages-v2/chapter-NN.json` in the public HangulMate repo,
      *    base64 WebP pages), cached for offline reading afterwards.
      *
      * The page images are binary and cannot ride the text-only push
@@ -96,7 +96,7 @@ class BookRepositoryImpl @Inject constructor(
             }
             if (bundled.isNotEmpty()) return@withContext bundled
 
-            val cacheDir = File(context.filesDir, "book/pages/chapter-%02d".format(number))
+            val cacheDir = File(context.filesDir, "book/pages-v2/chapter-%02d".format(number))
             cachedPages(cacheDir)?.let { return@withContext it }
 
             try {
@@ -163,7 +163,7 @@ class BookRepositoryImpl @Inject constructor(
         private const val PAGES_PER_CHAPTER = 10
 
         private const val PAGE_PACK_BASE_URL =
-            "https://raw.githubusercontent.com/Sudip-pandey/HangulMate/main/book-pages"
+            "https://raw.githubusercontent.com/Sudip-pandey/HangulMate/main/book-pages-v2"
 
         fun pagesDir(number: Int): String =
             "$ASSET_DIR/pages/chapter-%02d".format(number)
