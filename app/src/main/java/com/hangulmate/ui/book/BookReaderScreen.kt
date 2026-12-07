@@ -3,7 +3,6 @@ package com.hangulmate.ui.book
 import android.graphics.BitmapFactory
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.rememberTransformableState
 import androidx.compose.foundation.gestures.transformable
@@ -16,6 +15,7 @@ import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -23,6 +23,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.ZoomIn
+import androidx.compose.material.icons.filled.ZoomOut
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.Icon
@@ -41,10 +43,16 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.zIndex
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.window.Dialog
@@ -68,7 +76,7 @@ import kotlinx.coroutines.withContext
  * One textbook chapter, read like the printed Nepali edition: the
  * chapter's actual pages (bundled page images) split into the book's
  * sections — 어휘, 문법, 대화, 문화와 정보, 읽기, 듣기 — with chips to
- * jump between sections and tap-to-zoom on any page.
+ * jump between sections; every page pinch/double-tap zooms in place.
  *
  * When a chapter's page images are not bundled yet, the reader falls
  * back to the chapter's text content (Korean + Nepali items) so the
@@ -199,6 +207,9 @@ private fun PageReader(
     val listState = rememberLazyListState()
     val scope = rememberCoroutineScope()
     var zoomPage by remember { mutableStateOf<String?>(null) }
+    // While a page is zoomed inline, one-finger drag must pan the page,
+    // not scroll the chapter — so the list yields until zoom resets.
+    var zoomedPageIndex by remember { mutableStateOf<Int?>(null) }
 
     // LazyColumn item layout: 0 top bar, 1 header, 2 chips, then for
     // each page an optional section header item + the page item.
@@ -224,6 +235,7 @@ private fun PageReader(
 
     LazyColumn(
         state = listState,
+        userScrollEnabled = zoomedPageIndex == null,
         modifier = Modifier.fillMaxSize().padding(Spacing.lg),
         verticalArrangement = Arrangement.spacedBy(Spacing.md),
     ) {
@@ -272,19 +284,21 @@ private fun PageReader(
                 }
             }
             item(key = "page-$pageIndex") {
-                Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                    Text(
-                        text = stringResource(R.string.book_page_label, pageIndex + 1),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                    PageImage(
-                        assetPath = assetPath,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable { zoomPage = assetPath },
-                    )
-                }
+                // One continuous chapter: pages flow in book order under
+                // their section headers, no per-page navigation.
+                ZoomablePageImage(
+                    assetPath = assetPath,
+                    onOpenFullscreen = { zoomPage = assetPath },
+                    onZoomChanged = { zoomed ->
+                        zoomedPageIndex = if (zoomed) {
+                            pageIndex
+                        } else if (zoomedPageIndex == pageIndex) {
+                            null
+                        } else {
+                            zoomedPageIndex
+                        }
+                    },
+                )
             }
         }
     }
@@ -294,8 +308,23 @@ private fun PageReader(
     }
 }
 
+/**
+ * One book page inside the continuous chapter scroll, zoomable in
+ * place: pinch to zoom, drag to pan while zoomed, double-tap to
+ * toggle fit <-> 2.5x. A visible zoom button opens the full-screen
+ * viewer. Gesture arbitration: the transformable detector sits on the
+ * page itself (child of the LazyColumn), so it sees two-finger pinch
+ * before the list's scroll detector; once zoomed, the parent list
+ * disables its own scrolling (see PageReader) so one-finger drag pans
+ * the page instead of scrolling the chapter. At fit scale canPan is
+ * false, so normal chapter scrolling is untouched.
+ */
 @Composable
-private fun PageImage(assetPath: String, modifier: Modifier = Modifier) {
+private fun ZoomablePageImage(
+    assetPath: String,
+    onOpenFullscreen: () -> Unit,
+    onZoomChanged: (Boolean) -> Unit,
+) {
     val context = LocalContext.current
     val bitmap by produceState<androidx.compose.ui.graphics.ImageBitmap?>(
         initialValue = null,
@@ -305,24 +334,82 @@ private fun PageImage(assetPath: String, modifier: Modifier = Modifier) {
             decodePage(context, assetPath)
         }
     }
-    val image = bitmap
-    if (image != null) {
-        Image(
-            bitmap = image,
-            contentDescription = null,
-            contentScale = ContentScale.FillWidth,
-            modifier = modifier,
-        )
-    } else {
-        // Keep the page's place while it decodes (A4 ratio).
-        Box(
-            modifier = modifier
-                .aspectRatio(0.707f)
-                .background(MaterialTheme.colorScheme.surfaceVariant),
+    var scale by remember(assetPath) { mutableStateOf(1f) }
+    var offset by remember(assetPath) { mutableStateOf(Offset.Zero) }
+    var frameSize by remember(assetPath) { mutableStateOf(IntSize.Zero) }
+
+    LaunchedEffect(scale) { onZoomChanged(ZoomMath.isZoomed(scale)) }
+
+    val transformState = rememberTransformableState { zoomChange, panChange, _ ->
+        val newScale = ZoomMath.clampScale(scale * zoomChange)
+        scale = newScale
+        offset = ZoomMath.clampOffset(
+            offset = offset + panChange,
+            scale = newScale,
+            frameWidth = frameSize.width.toFloat(),
+            frameHeight = frameSize.height.toFloat(),
         )
     }
-}
 
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .aspectRatio(1075f / 1521f)
+            .zIndex(if (ZoomMath.isZoomed(scale)) 1f else 0f)
+            .onSizeChanged { frameSize = it },
+    ) {
+        val image = bitmap
+        if (image != null) {
+            Image(
+                bitmap = image,
+                contentDescription = null,
+                contentScale = ContentScale.FillWidth,
+                modifier = Modifier
+                    .fillMaxSize()
+                    .graphicsLayer(
+                        scaleX = scale,
+                        scaleY = scale,
+                        translationX = offset.x,
+                        translationY = offset.y,
+                    )
+                    .pointerInput(assetPath) {
+                        detectTapGestures(
+                            onDoubleTap = {
+                                scale = ZoomMath.doubleTapTarget(scale)
+                                if (!ZoomMath.isZoomed(scale)) offset = Offset.Zero
+                            },
+                        )
+                    }
+                    .transformable(
+                        state = transformState,
+                        canPan = { ZoomMath.isZoomed(scale) },
+                    ),
+            )
+        } else {
+            // Keep the page's place while it decodes (A4 ratio).
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .background(MaterialTheme.colorScheme.surfaceVariant),
+            )
+        }
+        IconButton(
+            onClick = onOpenFullscreen,
+            modifier = Modifier
+                .align(Alignment.TopEnd)
+                .padding(Spacing.sm)
+                .size(40.dp)
+                .clip(CircleShape)
+                .background(MaterialTheme.colorScheme.surface.copy(alpha = 0.85f)),
+        ) {
+            Icon(
+                imageVector = Icons.Filled.ZoomIn,
+                contentDescription = stringResource(R.string.book_zoom_hint),
+                tint = MaterialTheme.colorScheme.onSurface,
+            )
+        }
+    }
+}
 
 /**
  * Decodes one page image. [path] is either a bundled asset path or an
@@ -342,7 +429,12 @@ private fun decodePage(
     null
 }
 
-/** Full-screen pinch-to-zoom + pan + double-tap-zoom view of one page. */
+/**
+ * Full-screen page viewer: pinch to zoom, drag to pan, double-tap to
+ * toggle fit <-> 2.5x, plus visible +/- buttons so zoom never depends
+ * on a gesture being recognised. No scrolling parent here, so the
+ * transform detector has no gesture competitor.
+ */
 @Composable
 private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
     val context = LocalContext.current
@@ -356,9 +448,25 @@ private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
     }
     var scale by remember { mutableStateOf(1f) }
     var offset by remember { mutableStateOf(Offset.Zero) }
+    var frameSize by remember { mutableStateOf(IntSize.Zero) }
     val transformState = rememberTransformableState { zoomChange, panChange, _ ->
-        scale = (scale * zoomChange).coerceIn(1f, 5f)
-        offset = if (scale <= 1f) Offset.Zero else offset + panChange
+        val newScale = ZoomMath.clampScale(scale * zoomChange)
+        scale = newScale
+        offset = ZoomMath.clampOffset(
+            offset = offset + panChange,
+            scale = newScale,
+            frameWidth = frameSize.width.toFloat(),
+            frameHeight = frameSize.height.toFloat(),
+        )
+    }
+    fun setScale(newScale: Float) {
+        scale = ZoomMath.clampScale(newScale)
+        offset = ZoomMath.clampOffset(
+            offset = offset,
+            scale = scale,
+            frameWidth = frameSize.width.toFloat(),
+            frameHeight = frameSize.height.toFloat(),
+        )
     }
     Dialog(
         onDismissRequest = onDismiss,
@@ -367,7 +475,8 @@ private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
         Box(
             modifier = Modifier
                 .fillMaxSize()
-                .background(Color.Black),
+                .background(Color.Black)
+                .onSizeChanged { frameSize = it },
         ) {
             bitmap?.let { image ->
                 Image(
@@ -382,22 +491,27 @@ private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
                             translationX = offset.x,
                             translationY = offset.y,
                         )
-                        .transformable(state = transformState)
                         .pointerInput(Unit) {
                             detectTapGestures(
                                 onDoubleTap = {
-                                    // Toggle fit <-> 2.5x; pan resets with it.
-                                    if (scale > 1f) {
-                                        scale = 1f
-                                        offset = Offset.Zero
-                                    } else {
-                                        scale = 2.5f
-                                    }
+                                    setScale(ZoomMath.doubleTapTarget(scale))
                                 },
                             )
-                        },
+                        }
+                        .transformable(
+                            state = transformState,
+                            canPan = { ZoomMath.isZoomed(scale) },
+                        ),
                 )
             }
+            Text(
+                text = stringResource(R.string.book_zoom_hint),
+                style = MaterialTheme.typography.labelMedium,
+                color = Color.White,
+                modifier = Modifier
+                    .align(Alignment.TopStart)
+                    .padding(Spacing.md),
+            )
             IconButton(
                 onClick = onDismiss,
                 modifier = Modifier
@@ -409,6 +523,39 @@ private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
                     contentDescription = stringResource(R.string.quiz_back),
                     tint = Color.White,
                 )
+            }
+            Row(
+                modifier = Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(Spacing.lg),
+                horizontalArrangement = Arrangement.spacedBy(Spacing.md),
+            ) {
+                IconButton(
+                    onClick = { setScale(scale / ZoomMath.BUTTON_STEP) },
+                    modifier = Modifier
+                        .size(52.dp)
+                        .clip(CircleShape)
+                        .background(Color.White.copy(alpha = 0.2f)),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.ZoomOut,
+                        contentDescription = stringResource(R.string.book_zoom_out),
+                        tint = Color.White,
+                    )
+                }
+                IconButton(
+                    onClick = { setScale(scale * ZoomMath.BUTTON_STEP) },
+                    modifier = Modifier
+                        .size(52.dp)
+                        .clip(CircleShape)
+                        .background(Color.White.copy(alpha = 0.2f)),
+                ) {
+                    Icon(
+                        imageVector = Icons.Filled.ZoomIn,
+                        contentDescription = stringResource(R.string.book_zoom_in),
+                        tint = Color.White,
+                    )
+                }
             }
         }
     }
