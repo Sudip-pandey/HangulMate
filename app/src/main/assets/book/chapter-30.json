@@ -1,0 +1,358 @@
+{
+  "chapter": 30,
+  "title_ko": "한국의 대중문화",
+  "title_ne": "कोरियाली लोकप्रिय संस्कृति",
+  "title_en": "Korean Popular Culture",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "프로 스포츠에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about professional sports.",
+          "nepali": "व्यावसायिक खेलकुदको बारेमा प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 340
+        },
+        {
+          "korean": "한류에 대해 말할 수 있다.",
+          "english": "Can talk about the Korean Wave.",
+          "nepali": "कोरियाली लहर (Hallyu) बारे कुरा गर्न सकिन्छ।",
+          "page": 340
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "경기장",
+          "english": "stadium",
+          "nepali": "रङ्गशाला",
+          "page": 341
+        },
+        {
+          "korean": "관람하다",
+          "english": "to watch",
+          "nepali": "हेर्नु",
+          "page": 341
+        },
+        {
+          "korean": "관중",
+          "english": "spectator",
+          "nepali": "दर्शक",
+          "page": 341
+        },
+        {
+          "korean": "관중석",
+          "english": "spectator seat",
+          "nepali": "दर्शक सिट",
+          "page": 341
+        },
+        {
+          "korean": "프로 팀",
+          "english": "professional team",
+          "nepali": "व्यावसायिक टोली",
+          "page": 341
+        },
+        {
+          "korean": "응원단",
+          "english": "cheering squad",
+          "nepali": "हुटिङ टोली",
+          "page": 341
+        },
+        {
+          "korean": "응원가",
+          "english": "cheering chant",
+          "nepali": "हुटिङ नारा",
+          "page": 341
+        },
+        {
+          "korean": "응원하다",
+          "english": "to cheer",
+          "nepali": "हुटिङ गर्नु",
+          "page": 341
+        },
+        {
+          "korean": "유니폼",
+          "english": "uniform",
+          "nepali": "युनिफर्म",
+          "page": 341
+        },
+        {
+          "korean": "팬 클럽",
+          "english": "fan club",
+          "nepali": "फ्यान क्लब",
+          "page": 341
+        },
+        {
+          "korean": "입장권",
+          "english": "entry ticket",
+          "nepali": "प्रवेश टिकट",
+          "page": 341
+        },
+        {
+          "korean": "예매하다",
+          "english": "to reserve (tickets)",
+          "nepali": "टिकट बुक गर्नु",
+          "page": 341
+        },
+        {
+          "korean": "인기",
+          "english": "popularity",
+          "nepali": "लोकप्रियता",
+          "page": 341
+        },
+        {
+          "korean": "K-팝",
+          "english": "K-pop",
+          "nepali": "K-pop",
+          "page": 344
+        },
+        {
+          "korean": "K-댄스",
+          "english": "K-dance",
+          "nepali": "K-dance",
+          "page": 344
+        },
+        {
+          "korean": "K-드라마",
+          "english": "K-drama",
+          "nepali": "K-drama",
+          "page": 344
+        },
+        {
+          "korean": "K-푸드",
+          "english": "K-food",
+          "nepali": "K-food",
+          "page": 344
+        },
+        {
+          "korean": "K-뷰티",
+          "english": "K-beauty",
+          "nepali": "K-beauty",
+          "page": 344
+        },
+        {
+          "korean": "K-웹툰",
+          "english": "K-webtoon",
+          "nepali": "K-webtoon",
+          "page": 344
+        },
+        {
+          "korean": "K-예능",
+          "english": "K-variety show",
+          "nepali": "K-variety show",
+          "page": 344
+        },
+        {
+          "korean": "가수",
+          "english": "singer",
+          "nepali": "गायक",
+          "page": 344
+        },
+        {
+          "korean": "아이돌",
+          "english": "K-pop idol",
+          "nepali": "K-pop idol (गायक कलाकार)",
+          "page": 344
+        },
+        {
+          "korean": "배우",
+          "english": "actor",
+          "nepali": "अभिनेता",
+          "page": 344
+        },
+        {
+          "korean": "인기를 끌다",
+          "english": "to gain popularity",
+          "nepali": "लोकप्रियता पाउनु",
+          "page": 344
+        },
+        {
+          "korean": "영향을 주다",
+          "english": "to influence",
+          "nepali": "प्रभाव पार्नु",
+          "page": 344
+        },
+        {
+          "korean": "따라 추다",
+          "english": "to dance along",
+          "nepali": "सँगै नाच्नु",
+          "page": 344
+        },
+        {
+          "korean": "따라 부르다",
+          "english": "to sing along",
+          "nepali": "सँगै गाउनु",
+          "page": 344
+        },
+        {
+          "korean": "가사",
+          "english": "lyrics",
+          "nepali": "गीतका शब्द",
+          "page": 344
+        },
+        {
+          "korean": "단체",
+          "english": "group",
+          "nepali": "समूह",
+          "page": 344
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-는/(으)ㄴ 것 같다’는 동사, 형용사에 붙여 현재의 행위나 상태를 추측하거나 자신의 생각을 부드럽게 말할 때 사용한다.",
+          "english": "‘-는/(으)ㄴ 것 같다’ is attached to verbs or adjectives to make a guess about a current action or state, or to politely express one’s opinion.",
+          "nepali": "‘-는/(으)ㄴ 것 같다’ क्रिया वा विशेषणमा जोडिएर वर्तमानको काम वा अवस्थाबारे अनुमान गर्न वा शिष्ट रूपमा आफ्नो विचार व्यक्त गर्न प्रयोग गरिन्छ।",
+          "page": 342
+        },
+        {
+          "korean": "‘-기 쉽다, 어렵다’는 동사에 붙어 그 행위를 하기가 쉽거나 어려움을 나타낸다.",
+          "english": "‘-기 쉽다, 어렵다’ is attached to verbs to express that it is easy or difficult to do something.",
+          "nepali": "‘-기 쉽다, 어렵다’ क्रियामा जोडिएर कुनै काम गर्न सजिलो वा गाह्रो छ भन्ने बुझाउँछ।",
+          "page": 345
+        },
+        {
+          "korean": "‘-기’는 ‘쉽다, 어렵다’뿐만 아니라 ‘좋다, 싫다, 편하다, 불편하다’ 등의 형용사와도 함께 사용할 수 있다.",
+          "english": "‘-기’ can be used not only with ‘쉽다 (easy)’ and ‘어렵다 (difficult)’ but also with adjectives such as ‘좋다 (good), 싫다 (dislike), 편하다 (comfortable), and 불편하다 (uncomfortable)’.",
+          "nepali": "‘-기’ ‘쉽다 (सजिलो)’ र ‘어렵다 (गाह्रो)’ सँग मात्र होइन, ‘좋다 (राम्रो), 싫다 (मन नपर्नु), 편하다 (आरामदायी), 불편하다 (असुविधाजनक)’ जस्ता विशेषणसँग पनि प्रयोग गर्न सकिन्छ।",
+          "page": 345
+        },
+        {
+          "korean": "‘-기’는 ‘-는 것이’로 바꿀 수 있다.",
+          "english": "‘-기’ can be replaced with ‘-는 것이’.",
+          "nepali": "‘-기’ को सट्टा ‘-는 것이’ प्रयोग गर्न सकिन्छ।",
+          "page": 345
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "여기가 우리 자리예요. 자야 씨는 한국에서 야구 경기장에 처음 왔지요?",
+          "english": "These are our seats. Jaya, this is your first time at a baseball stadium in Korea, isn't it?",
+          "nepali": "यी हाम्रा सिटहरू हुन्। जया जी, कोरियाको बेसबल रङ्गशालामा आउनुभएको यो पहिलो पटक हो, होइन?",
+          "page": 343
+        },
+        {
+          "korean": "네, 처음 왔어요. 그런데 경기장에 사람들이 많네요. 한국에서는 야구가 인기가 많은 것 같아요.",
+          "english": "Yes, it’s my first time. There are so many people here. It seems baseball is very popular in Korea.",
+          "nepali": "हो, मेरो पहिलो पटक हो। यहाँ धेरै मानिसहरू छन्। कोरियामा बेसबल धेरै लोकप्रिय रहेछ जस्तो छ।",
+          "page": 343
+        },
+        {
+          "korean": "맞아요. 인기 있는 팀 경기는 표를 예매하는 게 힘들어요.",
+          "english": "That’s right. It’s hard to get tickets for popular team games.",
+          "nepali": "हो नि। लोकप्रिय टोलीको खेलको टिकट पाउन गाह्रो हुन्छ।",
+          "page": 343
+        },
+        {
+          "korean": "음식을 먹는 사람들도 많네요.",
+          "english": "There are also many people eating food.",
+          "nepali": "खाना खाइरहेका मानिसहरू पनि धेरै रहेछन्।",
+          "page": 343
+        },
+        {
+          "korean": "네, 경기를 볼 때 음식을 먹으면 더 맛있어요. 우리도 치킨 먹을까요?",
+          "english": "Yes, food tastes better while watching a game. Shall we have some fried chicken too?",
+          "nepali": "हो, खेल हेर्दै खाँदा खाना अझ मीठो हुन्छ। हामी पनि फ्राइड चिकेन खाऔँ त?",
+          "page": 343
+        },
+        {
+          "korean": "좋아요. 제가 사 올게요.",
+          "english": "Sounds good. I’ll go buy some.",
+          "nepali": "हुन्छ। म गएर किनेर ल्याउँछु।",
+          "page": 343
+        },
+        {
+          "korean": "닛차난 씨 뭐 해요?",
+          "english": "Nitchanan, what are you doing?",
+          "nepali": "निच्चानन, तपाईं के गर्दै हुनुहुन्छ?",
+          "page": 346
+        },
+        {
+          "korean": "K-팝을 듣고 있어요.",
+          "english": "I’m listening to K-pop.",
+          "nepali": "म K-pop सुनिरहेको छु।",
+          "page": 346
+        },
+        {
+          "korean": "그래요? 닛차난 씨는 K-팝을 정말 좋아하는 것 같아요.",
+          "english": "Really? You seem to really like K-pop.",
+          "nepali": "हो र? तपाईंलाई K-pop धेरै मन पर्ने जस्तो छ।",
+          "page": 346
+        },
+        {
+          "korean": "네, 맞아요. 고향에 있을 때부터 K-팝을 좋아했어요.",
+          "english": "Yes, that’s right. I’ve liked Kpop since I was back in my hometown.",
+          "nepali": "हो, त्यस्तै हो। म गाउँमा हुँदादेखि नै K-pop मन पराउँछु।",
+          "page": 346
+        },
+        {
+          "korean": "K-팝을 왜 좋아해요?",
+          "english": "Why do you like K-pop?",
+          "nepali": "तपाईंलाई K-pop किन मन पर्छ?",
+          "page": 346
+        },
+        {
+          "korean": "K-팝은 가사가 재미있고 따라 부르기 쉬워요. 그리고 가수들이 단체로 춤을 추는 것이 멋있어요.",
+          "english": "K-pop lyrics are fun, and it’s easy to sing along. Also, the way the singers dance in groups is so cool.",
+          "nepali": "K-pop का गीतका शब्द रमाइला छन् र सँगै गाउन सजिलो छ। साथै गायकहरू समूहमा नाचेको देख्दा धेरै राम्रो लाग्छ।",
+          "page": 346
+        },
+        {
+          "korean": "다음에 뵙겠습니다.",
+          "english": "See you next time!",
+          "nepali": "अर्को पटक भेटौँला!",
+          "page": 346
+        },
+        {
+          "korean": "잘 지내시고 가끔 놀러 오세요.",
+          "english": "Take care, and drop by sometime.",
+          "nepali": "राम्रोसँग जानुहोस्, कहिलेकाहीँ आउनुहोस्।",
+          "page": 346
+        },
+        {
+          "korean": "네, 반장님도 잘 지내세요. 다음에 뵙겠습니다.",
+          "english": "Yes, you too, Banjangnim. See you next time.",
+          "nepali": "हो, तपाईं पनि, बान्जाङनिम। अर्को पटक भेटौँला।",
+          "page": 346
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한류 문화",
+          "english": "Hallyu Culture",
+          "nepali": "Hallyu संस्कृति",
+          "page": 347
+        },
+        {
+          "korean": "한류는 한국의 음악, 드라마, 영화, 패션, 뷰티 등의 다양한 콘텐츠가 세계 여러 국가에서 사랑받고 소비되는 것을 의미하는데, 한국 문화의 다양성과 매력을 세계에 알리는 데 큰 역할을 합니다.",
+          "english": "Hallyu refers to the global popularity and consumption of various Korean content, including music, dramas, movies, fashion, and beauty. It plays a significant role in promoting the diversity and charm of Korean culture worldwide.",
+          "nepali": "Hallyu भनेको सङ्गीत, नाटक, चलचित्र, फेसन र सौन्दर्य लगायत विभिन्न कोरियाली सामग्रीको विश्वव्यापी लोकप्रियता र उपभोग हो। यसले विश्वभर कोरियाली संस्कृतिको विविधता र आकर्षण चिनाउन महत्त्वपूर्ण भूमिका खेल्छ।",
+          "page": 347
+        },
+        {
+          "korean": "K-팝(K-pop)은 다양한 음악 장르와 멋진 안무, 화려한 무대로 사랑을 받고 있습니다. 비티에스(BTS), 블랙핑크(BLACKPINK), 뉴진스(NEW JEANS) 등의 아이돌 그룹이 해외에서 큰 인기를 끌며 한류의 중심이 되고 있습니다. K-드라마(K-drama)는 흥미진진한 이야기, 배우의 실감 나는 연기, 아름다운 영상 등으로 큰 인기를 얻고 있습니다. ‘도깨비’, ‘미스터 션샤인’, ‘태양의 후예’, ‘오징어 게임’ 등이 대표적인 작품입니다.",
+          "english": "K-pop is loved for its diverse music genres, impressive choreography, and dazzling performances. Idol groups like BTS, BLACKPINK, and New Jeans are at the forefront of Hallyu, gaining immense popularity overseas. K-dramas are also popular due to their intriguing stories, acting with feeling, and beautiful cinematography, with notable examples including ‘Goblin’, ‘Mr. Sunshine’, ‘Descendants of the Sun’, and ‘Squid Game’.",
+          "nepali": "K-pop विविध सङ्गीत विधा, प्रभावशाली नृत्य र भव्य प्रस्तुतिका कारण मन पराइन्छ। BTS, BLACKPINK र New Jeans जस्ता idol समूहहरू विदेशमा ठूलो लोकप्रियता पाउँदै Hallyu को केन्द्रमा छन्। K-drama पनि रोचक कथा, भावनात्मक अभिनय र सुन्दर छायाङ्कनका कारण लोकप्रिय छ; ‘Goblin’, ‘Mr. Sunshine’, ‘Descendants of the Sun’ र ‘Squid Game’ यसका उल्लेखनीय उदाहरण हुन्।",
+          "page": 347
+        },
+        {
+          "korean": "또한 한국의 패션과 뷰티도 인기를 얻고 있는데, 특히 한국 K-팝 아이돌의 패션 스타일과 메이크업이 세계적인 트렌드를 이끌고 있습니다. 한국의 스킨케어 제품은 한국 여행에서 꼭 구매하는 물품 중의 하나가 되었습니다.",
+          "english": "Additionally, Korean fashion and beauty trends are gaining popularity, particularly the styles and makeup of K-pop idols which are setting global trends. Korean skincare products have become a must-buy item for travelers to Korea.",
+          "nepali": "साथै कोरियाली फेसन र सौन्दर्यका चलन लोकप्रिय हुँदै छन्, विशेष गरी K-pop idol हरूको शैली र मेकअपले विश्वव्यापी चलन बनाइरहेको छ। कोरियाली छाला हेरचाहका उत्पादन कोरिया आउने यात्रुका लागि किन्नैपर्ने वस्तु बनेका छन्।",
+          "page": 347
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

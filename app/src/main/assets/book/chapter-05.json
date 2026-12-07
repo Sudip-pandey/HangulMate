@@ -1,0 +1,592 @@
+{
+  "chapter": 5,
+  "title_ko": "날짜와 요일",
+  "title_ne": "मिति र हप्ताका दिनहरू",
+  "title_en": "Dates and Days of the Week",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "요일을 말할 수 있다.",
+          "english": "Can name the days of the week.",
+          "nepali": "हप्ताका दिनको नाम भन्न सकिन्छ।",
+          "page": 90
+        },
+        {
+          "korean": "날짜를 묻고 대답할 수 있다.",
+          "english": "Can ask and answer what date it is.",
+          "nepali": "कति गते हो भनेर सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 90
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "월요일",
+          "english": "MONDAY",
+          "nepali": "सोमबार",
+          "page": 91
+        },
+        {
+          "korean": "화요일",
+          "english": "TUESDAY",
+          "nepali": "मङ्गलबार",
+          "page": 91
+        },
+        {
+          "korean": "수요일",
+          "english": "WEDNESDAY",
+          "nepali": "बुधबार",
+          "page": 91
+        },
+        {
+          "korean": "목요일",
+          "english": "THURSDAY",
+          "nepali": "बिहीबार",
+          "page": 91
+        },
+        {
+          "korean": "금요일",
+          "english": "FRIDAY",
+          "nepali": "शुक्रबार",
+          "page": 91
+        },
+        {
+          "korean": "토요일",
+          "english": "SATURDAY",
+          "nepali": "शनिबार",
+          "page": 91
+        },
+        {
+          "korean": "일요일",
+          "english": "SUNDAY",
+          "nepali": "आइतबार",
+          "page": 91
+        },
+        {
+          "korean": "어제",
+          "english": "yesterday",
+          "nepali": "हिजो",
+          "page": 91
+        },
+        {
+          "korean": "오늘",
+          "english": "today",
+          "nepali": "आज",
+          "page": 91
+        },
+        {
+          "korean": "내일",
+          "english": "tomorrow",
+          "nepali": "भोलि",
+          "page": 91
+        },
+        {
+          "korean": "평일",
+          "english": "weekday",
+          "nepali": "कार्यदिन",
+          "page": 91
+        },
+        {
+          "korean": "주말",
+          "english": "weekend",
+          "nepali": "सप्ताहन्त",
+          "page": 91
+        },
+        {
+          "korean": "매일",
+          "english": "everyday",
+          "nepali": "हरेक दिन",
+          "page": 91
+        },
+        {
+          "korean": "'무슨'은 명사 앞에 쓰여 그 명사와 관련된 모르는 것에 대해 물을 때 사용한다.",
+          "english": "‘무슨’ is used before a noun to ask about something related to that noun that is unknown.",
+          "nepali": "‘무슨’ अज्ञात कुराबारे सोध्न नामअगाडि प्रयोग गरिन्छ।",
+          "page": 91
+        },
+        {
+          "korean": "그림을 보고 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations.",
+          "nepali": "चित्र हेरेर कुराकानी पूरा गर्नुहोस्।",
+          "page": 91
+        },
+        {
+          "korean": "지난달",
+          "english": "last month",
+          "nepali": "गत महिना",
+          "page": 94
+        },
+        {
+          "korean": "이번 달",
+          "english": "this month",
+          "nepali": "यो महिना",
+          "page": 94
+        },
+        {
+          "korean": "다음 달",
+          "english": "next month",
+          "nepali": "अर्को महिना",
+          "page": 94
+        },
+        {
+          "korean": "월",
+          "english": "month",
+          "nepali": "महिना",
+          "page": 94
+        },
+        {
+          "korean": "1월",
+          "english": "January",
+          "nepali": "जनवरी",
+          "page": 94
+        },
+        {
+          "korean": "2월",
+          "english": "February",
+          "nepali": "फेब्रुअरी",
+          "page": 94
+        },
+        {
+          "korean": "3월",
+          "english": "March",
+          "nepali": "मार्च",
+          "page": 94
+        },
+        {
+          "korean": "4월",
+          "english": "April",
+          "nepali": "अप्रिल",
+          "page": 94
+        },
+        {
+          "korean": "5월",
+          "english": "May",
+          "nepali": "मे",
+          "page": 94
+        },
+        {
+          "korean": "6월",
+          "english": "June",
+          "nepali": "जुन",
+          "page": 94
+        },
+        {
+          "korean": "7월",
+          "english": "July",
+          "nepali": "जुलाइ",
+          "page": 94
+        },
+        {
+          "korean": "8월",
+          "english": "August",
+          "nepali": "अगस्ट",
+          "page": 94
+        },
+        {
+          "korean": "9월",
+          "english": "September",
+          "nepali": "सेप्टेम्बर",
+          "page": 94
+        },
+        {
+          "korean": "10월",
+          "english": "October",
+          "nepali": "अक्टोबर",
+          "page": 94
+        },
+        {
+          "korean": "11월",
+          "english": "November",
+          "nepali": "नोभेम्बर",
+          "page": 94
+        },
+        {
+          "korean": "12월",
+          "english": "December",
+          "nepali": "डिसेम्बर",
+          "page": 94
+        },
+        {
+          "korean": "일",
+          "english": "day",
+          "nepali": "दिन",
+          "page": 94
+        },
+        {
+          "korean": "지난주",
+          "english": "last week",
+          "nepali": "गत हप्ता",
+          "page": 94
+        },
+        {
+          "korean": "이번 주",
+          "english": "this week",
+          "nepali": "यो हप्ता",
+          "page": 94
+        },
+        {
+          "korean": "다음 주",
+          "english": "next week",
+          "nepali": "अर्को हप्ता",
+          "page": 94
+        },
+        {
+          "korean": "숫자",
+          "english": "numbers",
+          "nepali": "सङ्ख्या",
+          "page": 94
+        },
+        {
+          "korean": "일",
+          "english": "one",
+          "nepali": "एक",
+          "page": 94
+        },
+        {
+          "korean": "이",
+          "english": "two",
+          "nepali": "दुई",
+          "page": 94
+        },
+        {
+          "korean": "삼",
+          "english": "three",
+          "nepali": "तीन",
+          "page": 94
+        },
+        {
+          "korean": "사",
+          "english": "four",
+          "nepali": "चार",
+          "page": 94
+        },
+        {
+          "korean": "오",
+          "english": "five",
+          "nepali": "पाँच",
+          "page": 94
+        },
+        {
+          "korean": "육",
+          "english": "six",
+          "nepali": "छ",
+          "page": 94
+        },
+        {
+          "korean": "칠",
+          "english": "seven",
+          "nepali": "सात",
+          "page": 94
+        },
+        {
+          "korean": "팔",
+          "english": "eight",
+          "nepali": "आठ",
+          "page": 94
+        },
+        {
+          "korean": "구",
+          "english": "nine",
+          "nepali": "नौ",
+          "page": 94
+        },
+        {
+          "korean": "십",
+          "english": "ten",
+          "nepali": "दश",
+          "page": 94
+        },
+        {
+          "korean": "이십",
+          "english": "twenty",
+          "nepali": "बीस",
+          "page": 94
+        },
+        {
+          "korean": "삼십",
+          "english": "thirty",
+          "nepali": "तीस",
+          "page": 94
+        },
+        {
+          "korean": "작년",
+          "english": "last year",
+          "nepali": "गत वर्ष",
+          "page": 94
+        },
+        {
+          "korean": "올해",
+          "english": "this year",
+          "nepali": "यो वर्ष",
+          "page": 94
+        },
+        {
+          "korean": "내년",
+          "english": "next year",
+          "nepali": "अर्को वर्ष",
+          "page": 94
+        },
+        {
+          "korean": "언제",
+          "english": "when",
+          "nepali": "कहिले",
+          "page": 94
+        },
+        {
+          "korean": "생일",
+          "english": "birthday",
+          "nepali": "जन्मदिन",
+          "page": 94
+        },
+        {
+          "korean": "친구",
+          "english": "friend",
+          "nepali": "साथी",
+          "page": 94
+        },
+        {
+          "korean": "케이크",
+          "english": "cake",
+          "nepali": "केक",
+          "page": 94
+        },
+        {
+          "korean": "미역국",
+          "english": "seaweed soup",
+          "nepali": "समुन्द्री झारको सुप",
+          "page": 94
+        },
+        {
+          "korean": "'언제, 몇 월, 며칠'은 시간이나 날짜를 물을 때 사용한다.",
+          "english": "‘언제,’ ‘몇 월,’ ‘며칠’ are used to ask about the time or the date.",
+          "nepali": "‘언제, 몇 월, 며칠’ समय वा मिति सोध्न प्रयोग गरिन्छ।",
+          "page": 94
+        },
+        {
+          "korean": "그림을 보고 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations.",
+          "nepali": "चित्र हेरेर कुराकानी पूरा गर्नुहोस्।",
+          "page": 94
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "'에'는 시간을 나타내는 명사와 결합하여 어떤 일이 일어나는 때를 나타낸다.",
+          "english": "‘에’ combines with nouns to show the time when something happens.",
+          "nepali": "‘에’ नामसँग जोडिएर कुनै कुरा हुने समय देखाउँछ।",
+          "page": 92
+        },
+        {
+          "korean": "'에'는 시간을 나타내는 명사와 결합하면 어떤 일이 일어나는 때를 나타내고, 장소를 나타내는 명사와 결합하면 사람이나 물건이 존재하는 곳을 나타내거나 이동의 목적지를 나타낸다.",
+          "english": "When '에' combines with a noun indicating time, it expresses the time when something happens, and when it combines with a noun indicating a place, it shows the location where a person or object exists, or the destination of a movement.",
+          "nepali": "‘에’ समय जनाउने नामसँग जोडिँदा कुनै कुरा हुने समय देखाउँछ, र ठाउँ जनाउने नामसँग जोडिँदा मानिस वा वस्तु रहेको ठाउँ वा गन्तव्य देखाउँछ।",
+          "page": 92
+        },
+        {
+          "korean": "시간을 나타내는 '어제, 오늘, 내일, 지금' 등과는 결합하지 않는다.",
+          "english": "It does not combine with time-related words like ‘yesterday, today, tomorrow, now’, etc.",
+          "nepali": "यो ‘हिजो, आज, भोलि, अहिले’ जस्ता समयसम्बन्धी शब्दसँग जोडिँदैन।",
+          "page": 92
+        },
+        {
+          "korean": "그림을 보고 문장을 쓰세요.",
+          "english": "Look at the pictures and write the sentences.",
+          "nepali": "चित्र हेरेर वाक्य लेख्नुहोस्।",
+          "page": 92
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 92
+        },
+        {
+          "korean": "'-았/었-'은 동사, 형용사에 붙어 일이나 상황이 이미 일어났음을 나타낸다.",
+          "english": "‘-았/었-’ attaches to verbs and adjectives to show that something has already happened.",
+          "nepali": "‘-았/었-’ क्रिया र विशेषणमा जोडिएर कुनै कुरा भइसकेको देखाउँछ।",
+          "page": 95
+        },
+        {
+          "korean": "그림을 보고 문장을 완성하세요.",
+          "english": "Look at the pictures and complete the sentences.",
+          "nepali": "चित्र हेरेर वाक्य पूरा गर्नुहोस्।",
+          "page": 95
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 95
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "푸캄 씨, 주말에 뭐 해요?",
+          "english": "Phukham, what do you do on the weekend?",
+          "nepali": "फुखाम, तपाईं सप्ताहन्तमा के गर्नुहुन्छ?",
+          "page": 93
+        },
+        {
+          "korean": "토요일에 한국어를 공부해요. 일요일에 운동해요.",
+          "english": "I study Korean on Saturdays. I exercise on Sundays.",
+          "nepali": "म शनिबार कोरियाली भाषा पढ्छु। आइतबार व्यायाम गर्छु।",
+          "page": 93
+        },
+        {
+          "korean": "오늘은 뭐 해요?",
+          "english": "What are you doing today?",
+          "nepali": "तपाईं आज के गरिरहनुभएको छ?",
+          "page": 93
+        },
+        {
+          "korean": "오늘은 영화를 봐요.",
+          "english": "I am watching a movie today.",
+          "nepali": "म आज चलचित्र हेर्दै छु।",
+          "page": 93
+        },
+        {
+          "korean": "푸캄 씨는 매일 한국어를 배워요?",
+          "english": "Does Phukham study Korean every day?",
+          "nepali": "के फुखाम हरेक दिन कोरियाली भाषा पढ्छन्?",
+          "page": 93
+        },
+        {
+          "korean": "푸캄 씨는 일요일에 뭐 해요?",
+          "english": "What does Phukham do on Sundays?",
+          "nepali": "फुखाम आइतबार के गर्छन्?",
+          "page": 93
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 93
+        },
+        {
+          "korean": "낱말의 첫음절 이외의 'ㅢ'는 [의] 또는 [이]로 발음한다. 조사 '의'는 [의] 또는 [에]로 발음한다.",
+          "english": "In syllables other than the first, ‘ㅢ’ is pronounced as [의] or [이]. ‘의’ used as a particle is pronounced as [의] or [에].",
+          "nepali": "पहिलोबाहेकका अक्षरमा ‘ㅢ’ को उच्चारण [의] वा [이] हुन्छ। ‘의’ विभक्तिका रूपमा आउँदा [의] वा [에] उच्चारण हुन्छ।",
+          "page": 93
+        },
+        {
+          "korean": "생일이 언제예요?",
+          "english": "When is your birthday?",
+          "nepali": "तपाईंको जन्मदिन कहिले हो?",
+          "page": 96
+        },
+        {
+          "korean": "5월 20일이에요.",
+          "english": "It's May 20th.",
+          "nepali": "मे 20 तारिख हो।",
+          "page": 96
+        },
+        {
+          "korean": "생일에 뭐 했어요?",
+          "english": "What did you do on your birthday?",
+          "nepali": "तपाईंले जन्मदिनमा के गर्नुभयो?",
+          "page": 96
+        },
+        {
+          "korean": "친구가 기숙사에 왔어요.",
+          "english": "My friend came to the dormitory.",
+          "nepali": "मेरो साथी छात्रावासमा आयो।",
+          "page": 96
+        },
+        {
+          "korean": "케이크를 먹었어요.",
+          "english": "We ate cake.",
+          "nepali": "हामीले केक खायौं।",
+          "page": 96
+        },
+        {
+          "korean": "다라 씨의 생일은 언제예요?",
+          "english": "When is Dara's birthday?",
+          "nepali": "दाराको जन्मदिन कहिले हो?",
+          "page": 96
+        },
+        {
+          "korean": "다라 씨는 생일에 뭐 했어요?",
+          "english": "What did Dara do on his birthday?",
+          "nepali": "दाराले जन्मदिनमा के गरे?",
+          "page": 96
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 96
+        },
+        {
+          "korean": "가: 손님, 뭐 드시겠어요?",
+          "english": "(Customer) What would you like to eat?",
+          "nepali": "(ग्राहक) तपाईं के खान चाहनुहुन्छ?",
+          "page": 96
+        },
+        {
+          "korean": "나: 비빔밥 주세요.",
+          "english": "Can I have the bibimbap, please?",
+          "nepali": "कृपया मलाई bibimbap (मिसिएको भात) दिनुहोस्।",
+          "page": 96
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "양력과 음력",
+          "english": "Solar and Lunar Calendars",
+          "nepali": "सौर्य र चन्द्र पात्रो",
+          "page": 97
+        },
+        {
+          "korean": "한국의 달력을 보면 큰 숫자와 함께 작은 숫자로 날짜가 적혀 있는 것을 볼 수 있습니다. 큰 숫자는 양력을 기준으로 한 날짜이고, 작은 숫자는 음력을 기준으로 한 날짜입니다. 한국에서는 양력과 함께 음력을 아직 사용하기 때문에 달력에도 양력과 음력을 함께 표시해 줍니다.",
+          "english": "If you look at a Korean calendar, you will see dates marked with both large and small numbers. The large numbers are based on the solar calendar, and the small numbers are based on the lunar calendar. In Korea, both the solar and lunar calendars are still used, so both are shown on the calendar.",
+          "nepali": "कोरियाली पात्रो हेर्नुभयो भने ठूला र साना दुवै सङ्ख्याले मिति चिन्ह लगाइएको देखिन्छ। ठूला सङ्ख्या सौर्य पात्रोमा र साना सङ्ख्या चन्द्र पात्रोमा आधारित हुन्छन्। कोरियामा सौर्य र चन्द्र दुवै पात्रो अझै प्रयोग हुने भएकाले पात्रोमा दुवै देखाइन्छ।",
+          "page": 97
+        },
+        {
+          "korean": "회사나 학교, 정부 기관 등의 일정은 모두 양력을 기준으로 합니다. 광복절이나 한글날 등 국경일이나 법정 공휴일도 양력이 기준입니다. 그러나 전통 명절인 설날이나 추석은 음력을 기준으로 합니다. 그래서 한국에는 양력 1월 1일과 음력 1월 1일, 새해 첫날이 두 번 있습니다. 그리고 개인의 종교가 존중되는 한국에서는 예수님과 부처님의 탄생일이 모두 공휴일입니다. 예수님의 탄생일인 크리스마스(12월 25일)는 양력을 기준으로, 부처님의 탄생일(4월 8일)은 음력을 기준으로 기념합니다.",
+          "english": "Schedules for companies, schools, and government agencies are all based on the solar calendar. National holidays and legal holidays, like Independence Day and Hangeul Day, are also based on the solar calendar. However, traditional holidays like Lunar New Year (Seollal) and Chuseok are based on the lunar calendar. Therefore, Korea has two New Year's Days: January 1st in the solar calendar and January 1st in the lunar calendar. Additionally, as Korea is a country where individual religions are all respected, the birthdays of both Jesus and the Buddha are public holidays. Christmas (December 25th), the birthday of Jesus, is based on the solar calendar, while Buddha’s birthday (April 8th) is based on the lunar calendar.",
+          "nepali": "कम्पनी, विद्यालय र सरकारी निकायका तालिका सबै सौर्य पात्रोमा आधारित हुन्छन्। स्वतन्त्रता दिवस र हाङ्गुल दिवसजस्ता राष्ट्रिय बिदा र कानुनी बिदा पनि सौर्य पात्रोमा आधारित हुन्छन्। तर चन्द्र नयाँ वर्ष (Seollal) र Chuseok (फसल चाड) जस्ता परम्परागत चाड चन्द्र पात्रोमा आधारित हुन्छन्। त्यसैले कोरियामा दुईवटा नयाँ वर्ष हुन्छन्: सौर्य पात्रोमा जनवरी 1 र चन्द्र पात्रोमा जनवरी 1। साथै, कोरिया सबै धर्मलाई सम्मान गर्ने देश भएकाले येशु र बुद्ध दुवैको जन्मदिन सार्वजनिक बिदा हुन्छ। क्रिसमस (डिसेम्बर 25), येशुको जन्मदिन, सौर्य पात्रोमा आधारित छ भने बुद्धको जन्मदिन (अप्रिल 8) चन्द्र पात्रोमा आधारित छ।",
+          "page": 97
+        },
+        {
+          "korean": "생일의 경우에도 양력을 기준으로 하는 사람이 있고, 음력을 기준으로 하는 사람이 있습니다. 이렇게 양력과 음력이 함께 쓰이고 있어서 진짜 생일이 아닌 날에 백화점이나 병원 등으로부터 \"고객님, 생일 축하합니다!\"라는 문자를 받는 해프닝이 일어나기도 합니다.",
+          "english": "Some people use the solar calendar for their birthday, while others use the lunar calendar. Because of the dual use of solar and lunar calendars, there can be amusing situations where people receive messages like “Happy Birthday!” from department stores or hospitals on a day that is not their real birthday.",
+          "nepali": "केही मानिस जन्मदिनका लागि सौर्य पात्रो प्रयोग गर्छन् भने अरू चन्द्र पात्रो प्रयोग गर्छन्। सौर्य र चन्द्र पात्रो दुवै प्रयोग हुने भएकाले, वास्तविक जन्मदिन नभएको दिनमा डिपार्टमेन्ट स्टोर वा अस्पतालबाट ‘जन्मदिनको शुभकामना!’ भन्ने सन्देश आउने रमाइला अवस्था हुन सक्छन्।",
+          "page": 97
+        },
+        {
+          "korean": "요일을 묻고 대답할 수 있다.",
+          "english": "I can ask and answer what day of the week it is.",
+          "nepali": "म आज हप्ताको कुन दिन हो भनेर सोध्न र उत्तर दिन सक्छु।",
+          "page": 97
+        },
+        {
+          "korean": "날짜를 묻고 대답할 수 있다.",
+          "english": "I can ask and answer what date it is.",
+          "nepali": "म कति गते हो भनेर सोध्न र उत्तर दिन सक्छु।",
+          "page": 97
+        },
+        {
+          "korean": "과거의 일에 대해 말할 수 있다.",
+          "english": "I can talk about past events.",
+          "nepali": "म विगतका घटनाबारे कुरा गर्न सक्छु।",
+          "page": 97
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

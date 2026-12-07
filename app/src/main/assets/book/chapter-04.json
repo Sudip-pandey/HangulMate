@@ -1,0 +1,424 @@
+{
+  "chapter": 4,
+  "title_ko": "동작과 사물",
+  "title_ne": "कार्य र वस्तुहरू",
+  "title_en": "Actions and Objects",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "하고 있는 일을 말할 수 있다.",
+          "english": "Can talk about what someone is doing.",
+          "nepali": "कोही के गरिरहेको छ भन्ने कुरा गर्न सकिन्छ।",
+          "page": 80
+        },
+        {
+          "korean": "무엇을 하는지 묻고 대답할 수 있다.",
+          "english": "Can ask and answer what someone is doing.",
+          "nepali": "कोही के गरिरहेको छ भनेर सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 80
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "일하다",
+          "english": "to work",
+          "nepali": "काम गर्नु",
+          "page": 81
+        },
+        {
+          "korean": "공부하다",
+          "english": "to study",
+          "nepali": "अध्ययन गर्नु",
+          "page": 81
+        },
+        {
+          "korean": "운동하다",
+          "english": "to exercise",
+          "nepali": "व्यायाम गर्नु",
+          "page": 81
+        },
+        {
+          "korean": "전화하다",
+          "english": "to call",
+          "nepali": "फोन गर्नु",
+          "page": 81
+        },
+        {
+          "korean": "요리하다",
+          "english": "to cook",
+          "nepali": "खाना पकाउनु",
+          "page": 81
+        },
+        {
+          "korean": "쇼핑하다",
+          "english": "to shop",
+          "nepali": "किनमेल गर्नु",
+          "page": 81
+        },
+        {
+          "korean": "쉬다",
+          "english": "to take a break",
+          "nepali": "आराम गर्नु",
+          "page": 81
+        },
+        {
+          "korean": "자다",
+          "english": "to sleep",
+          "nepali": "सुत्नु",
+          "page": 81
+        },
+        {
+          "korean": "'가다', '오다'는 '장소+에'와 함께 사용해요.",
+          "english": "Verbs ‘가다 (to go)’ and ‘오다 (to come)’ are used with ‘place +에’.",
+          "nepali": "क्रिया ‘가다 (जानु)’ र ‘오다 (आउनु)’ ‘ठाउँ +에’ सँग प्रयोग गरिन्छ।",
+          "page": 81
+        },
+        {
+          "korean": "가다",
+          "english": "to go",
+          "nepali": "जानु",
+          "page": 81
+        },
+        {
+          "korean": "오다",
+          "english": "to come",
+          "nepali": "आउनु",
+          "page": 81
+        },
+        {
+          "korean": "하다",
+          "english": "to do",
+          "nepali": "गर्नु",
+          "page": 81
+        },
+        {
+          "korean": "관계있는 것끼리 연결하세요.",
+          "english": "Connect the related items.",
+          "nepali": "सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।",
+          "page": 81
+        },
+        {
+          "korean": "밥",
+          "english": "rice",
+          "nepali": "भात",
+          "page": 84
+        },
+        {
+          "korean": "빵",
+          "english": "bread",
+          "nepali": "पाउरोटी",
+          "page": 84
+        },
+        {
+          "korean": "물",
+          "english": "water",
+          "nepali": "पानी",
+          "page": 84
+        },
+        {
+          "korean": "주스",
+          "english": "juice",
+          "nepali": "जुस",
+          "page": 84
+        },
+        {
+          "korean": "먹다",
+          "english": "to eat",
+          "nepali": "खानु",
+          "page": 84
+        },
+        {
+          "korean": "마시다",
+          "english": "to drink",
+          "nepali": "पिउनु",
+          "page": 84
+        },
+        {
+          "korean": "사과",
+          "english": "apple",
+          "nepali": "स्याउ",
+          "page": 84
+        },
+        {
+          "korean": "과자",
+          "english": "snack",
+          "nepali": "खाजा",
+          "page": 84
+        },
+        {
+          "korean": "우유",
+          "english": "milk",
+          "nepali": "दूध",
+          "page": 84
+        },
+        {
+          "korean": "커피",
+          "english": "coffee",
+          "nepali": "कफी",
+          "page": 84
+        },
+        {
+          "korean": "보다",
+          "english": "to watch",
+          "nepali": "हेर्नु",
+          "page": 84
+        },
+        {
+          "korean": "읽다",
+          "english": "to read",
+          "nepali": "पढ्नु",
+          "page": 84
+        },
+        {
+          "korean": "텔레비전",
+          "english": "television",
+          "nepali": "टेलिभिजन",
+          "page": 84
+        },
+        {
+          "korean": "영화",
+          "english": "movie",
+          "nepali": "चलचित्र",
+          "page": 84
+        },
+        {
+          "korean": "책",
+          "english": "book",
+          "nepali": "किताब",
+          "page": 84
+        },
+        {
+          "korean": "신문",
+          "english": "newspaper",
+          "nepali": "अखबार",
+          "page": 84
+        },
+        {
+          "korean": "지금",
+          "english": "now",
+          "nepali": "अहिले",
+          "page": 84
+        },
+        {
+          "korean": "오늘",
+          "english": "today",
+          "nepali": "आज",
+          "page": 84
+        },
+        {
+          "korean": "빈칸에 들어갈 말로 알맞은 것을 쓰세요.",
+          "english": "Fill in the blanks with the correct words.",
+          "nepali": "सही शब्दले खाली ठाउँ भर्नुहोस्।",
+          "page": 84
+        },
+        {
+          "korean": "모음으로 끝나는 용언들은 '-아요/어요'가 붙을 때 '-아/어'가 탈락하거나 어간의 마지막 모음과 '-아/어'가 하나의 모음으로 축약되기도 한다.",
+          "english": "When combining ‘-아요/어요’ with verbs or adjectives ending with a vowel, ‘-아/어’ is sometimes omitted or combines with the last vowel of the verb or adjective stem into a single vowel.",
+          "nepali": "‘-아요/어요’ स्वरमा टुङ्गिने क्रिया वा विशेषणसँग जोडिँदा ‘-아/어’ कहिलेकाहीँ हट्छ वा क्रिया/विशेषणको मूलको अन्तिम स्वरसँग मिलेर एउटै स्वर बन्छ।",
+          "page": 84
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "'-아요/어요'는 동사, 형용사에 붙여 비격식 상황에서 듣는 사람을 높이면서 문장을 끝맺을 때 사용한다. 설명, 질문, 명령, 요청의 상황에서 모두 사용할 수 있다.",
+          "english": "‘-아요/어요’ is used to end sentences to make the listener higher in informal situations when attached to verbs and adjectives. It can be used for explanations, questions, commands, and requests.",
+          "nepali": "‘-아요/어요’ क्रिया र विशेषणमा जोडिएर अनौपचारिक अवस्थामा श्रोतालाई आदर गर्दै वाक्य टुङ्ग्याउन प्रयोग गरिन्छ। यो व्याख्या, प्रश्न, आदेश र अनुरोधका लागि प्रयोग गर्न सकिन्छ।",
+          "page": 82
+        },
+        {
+          "korean": "[보기]와 같이 문장을 쓰세요.",
+          "english": "Write the sentences as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै वाक्य लेख्नुहोस्।",
+          "page": 82
+        },
+        {
+          "korean": "[보기]와 같이 대화해 보세요.",
+          "english": "Practice speaking as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 82
+        },
+        {
+          "korean": "'을/를'은 명사와 결합하여 문장의 목적어임을 나타낸다.",
+          "english": "‘을/를’ combines with a noun to show the object of a sentence.",
+          "nepali": "‘을/를’ नामसँग जोडिएर वाक्यको कर्म जनाउँछ।",
+          "page": 85
+        },
+        {
+          "korean": "'동작 명사+-하다' 용언은 의미 변화 없이 '동작 명사+을/를 하다'의 형태로 사용할 수 있다.",
+          "english": "The verb form ‘(action noun)+ -하다’ can be used as ‘(action noun)+을/를 하다’ without changing the meaning.",
+          "nepali": "क्रिया रूप ‘(क्रियावाचक नाम)+ -하다’ लाई अर्थ नबदली ‘(क्रियावाचक नाम)+을/를 하다’ का रूपमा पनि प्रयोग गर्न सकिन्छ।",
+          "page": 85
+        },
+        {
+          "korean": "알맞은 것을 골라 문장을 완성하세요.",
+          "english": "Complete the sentences with the correct options.",
+          "nepali": "सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्।",
+          "page": 85
+        },
+        {
+          "korean": "[보기]와 같이 대화해 보세요.",
+          "english": "Practice speaking as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 85
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "다라 씨는 뭐 해요?",
+          "english": "What is Dara doing?",
+          "nepali": "दारा के गरिरहेका छन्?",
+          "page": 83
+        },
+        {
+          "korean": "다라 씨는 요리해요.",
+          "english": "Dara is cooking.",
+          "nepali": "दारा खाना पकाइरहेका छन्।",
+          "page": 83
+        },
+        {
+          "korean": "닛차난 씨도 요리해요?",
+          "english": "Is Nitchanan also cooking?",
+          "nepali": "के निचानान पनि खाना पकाइरहेकी छिन्?",
+          "page": 83
+        },
+        {
+          "korean": "아니요, 닛차난 씨는 운동해요.",
+          "english": "No, Nitchanan is exercising.",
+          "nepali": "होइन, निचानान व्यायाम गरिरहेकी छिन्।",
+          "page": 83
+        },
+        {
+          "korean": "'뭐'는 모르는 사실이나 사물을 물을 때 사용한다.",
+          "english": "‘뭐’ is used to ask what an unknown fact or object is.",
+          "nepali": "‘뭐’ अज्ञात तथ्य वा वस्तु के हो भनेर सोध्न प्रयोग गरिन्छ।",
+          "page": 83
+        },
+        {
+          "korean": "다라 씨는 뭐 해요?",
+          "english": "What is Dara doing?",
+          "nepali": "दारा के गरिरहेका छन्?",
+          "page": 83
+        },
+        {
+          "korean": "닛차난 씨는 운동해요?",
+          "english": "Is Nitchanan exercising?",
+          "nepali": "के निचानान व्यायाम गरिरहेकी छिन्?",
+          "page": 83
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 83
+        },
+        {
+          "korean": "'ㅢ'는 낱말의 첫음절에서 [의]로 발음한다. 그러나 자음을 첫소리로 가지고 있는 음절의 'ㅢ'는 [이]로 발음한다.",
+          "english": "‘ㅢ’ is pronounced as [의] in the first syllable of a word, but in syllables where it is preceded by a consonant, it is pronounced as [이].",
+          "nepali": "‘ㅢ’ शब्दको पहिलो अक्षरमा आउँदा [의] जस्तै उच्चारण हुन्छ, तर व्यञ्जनलाई पहिलो ध्वनिका रूपमा लिएको अक्षरमा रहेको ‘ㅢ’ भने [이] जस्तै गरी उच्चारण हुन्छ।",
+          "page": 83
+        },
+        {
+          "korean": "왕민 씨, 지금 뭐 해요?",
+          "english": "Wangmin, what are you doing now?",
+          "nepali": "वाङमिन, तपाईं अहिले के गरिरहनुभएको छ?",
+          "page": 86
+        },
+        {
+          "korean": "저는 텔레비전을 봐요. 프엉 씨도 지금 텔레비전을 봐요?",
+          "english": "I'm watching TV. Are you also watching TV?",
+          "nepali": "म टिभी हेरिरहेको छु। के तपाईं पनि टिभी हेरिरहनुभएको छ?",
+          "page": 86
+        },
+        {
+          "korean": "아니요. 저는 밥을 먹어요.",
+          "english": "No, I'm eating.",
+          "nepali": "होइन, म खाइरहेको छु।",
+          "page": 86
+        },
+        {
+          "korean": "왕민 씨는 지금 뭐 해요?",
+          "english": "What is Wangmin doing now?",
+          "nepali": "वाङमिन अहिले के गरिरहेका छन्?",
+          "page": 86
+        },
+        {
+          "korean": "프엉 씨는 지금 텔레비전을 봐요?",
+          "english": "Is Phuong watching TV now?",
+          "nepali": "के फुओङ अहिले टिभी हेरिरहेकी छिन्?",
+          "page": 86
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 86
+        },
+        {
+          "korean": "가: 어서 오세요. 뭐 찾으세요?",
+          "english": "Welcome. What are you looking for?",
+          "nepali": "स्वागत छ। तपाईं के खोजिरहनुभएको छ?",
+          "page": 86
+        },
+        {
+          "korean": "나: 주스 한 병 주세요.",
+          "english": "Can I have a bottle of juice please?",
+          "nepali": "कृपया मलाई एक बोतल जुस दिनुहोस्।",
+          "page": 86
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 좌식 문화",
+          "english": "Korea's Floor-sitting Culture",
+          "nepali": "कोरियाको भुइँमा बस्ने संस्कृति",
+          "page": 87
+        },
+        {
+          "korean": "한국인들은 방이나 마루의 바닥에 앉아서 식사를 하거나 휴식을 취하는 좌식 문화를 가지고 있습니다. 이러한 좌식 문화는 가족이나 가까운 친구들끼리 함께 소통하고 유대감을 형성하는 데 도움을 줍니다. 좌식 문화로 인해 한국 사람들은 대부분 집안에서 신발을 벗고 생활하며, 바닥에 앉아서 식사를 하는 식당도 쉽게 볼 수 있습니다.",
+          "english": "Koreans have a floor-sitting culture where they sit on the floor in rooms or on the floors in communal spaces to eat or relax. This culture helps foster communication and bonding among family members or close friends. Due to this culture, Koreans usually take off their shoes at home, and you can easily find restaurants where people sit on the floor to eat.",
+          "nepali": "कोरियालीहरूको भुइँमा बस्ने संस्कृति छ, जहाँ उनीहरू कोठामा वा साझा ठाउँको भुइँमा बसेर खान्छन् वा आराम गर्छन्। यो संस्कृतिले परिवारका सदस्य वा नजिकका साथीबीच कुराकानी र आत्मीयता बढाउन मद्दत गर्छ। यस संस्कृतिका कारण कोरियालीहरू प्रायः घरमा जुत्ता फुकाल्छन्, र भुइँमा बसेर खाने रेस्टुरेन्टहरू सजिलै भेटिन्छन्।",
+          "page": 87
+        },
+        {
+          "korean": "좌식 문화가 현대에도 지속되는 이유는 한국의 전통 난방 방식인 '온돌'의 영향 때문이라고 합니다. 온돌은 바닥을 따뜻하게 하는 한국의 전통 난방 시스템으로, 여러 가구가 모여 사는 아파트에서도 바닥에 파이프를 깔아 뜨거운 물을 순환시키는 방식으로 사용됩니다. 밖에서는 주로 소파나 의자에 앉아 생활하는 젊은 사람들도 집안에서는 자주 따뜻한 바닥에 앉아 TV를 보거나 쉬기도 합니다.",
+          "english": "The reason this floor-sitting culture continues into modern times is due to ‘ondol’. Ondol is a traditional Korean heating system that warms the floor. It is also used in apartments where many households live together by laying pipes in the floor to circulate hot water. Outside, young people usually sit on sofas or chairs, but at home, they often sit on the warm floor to watch TV or relax.",
+          "nepali": "यो भुइँमा बस्ने संस्कृति आधुनिक समयसम्म जारी रहनुको कारण ‘ondol’ हो। Ondol भुइँ तताउने परम्परागत कोरियाली प्रणाली हो। धेरै परिवार सँगै बस्ने अपार्टमेन्टमा पनि भुइँमा पाइप राखेर तातो पानी घुमाई यो प्रयोग गरिन्छ। बाहिर युवाहरू प्रायः सोफा वा कुर्सीमा बस्छन्, तर घरमा प्रायः न्यानो भुइँमा बसेर टिभी हेर्छन् वा आराम गर्छन्।",
+          "page": 87
+        },
+        {
+          "korean": "지금 하고 있는 일을 말할 수 있다.",
+          "english": "I can talk about what somebody is doing now.",
+          "nepali": "म कोही अहिले के गरिरहेको छ भन्ने कुरा गर्न सक्छु।",
+          "page": 87
+        },
+        {
+          "korean": "동작과 사물에 관한 어휘들을 말할 수 있다.",
+          "english": "I can name verbs and objects related to actions.",
+          "nepali": "म कार्यसम्बन्धी क्रिया र वस्तुको नाम भन्न सक्छु।",
+          "page": 87
+        },
+        {
+          "korean": "무엇을 하는지 묻고 대답할 수 있다.",
+          "english": "I can ask and answer what someone is doing.",
+          "nepali": "म कोही के गरिरहेको छ भनेर सोध्न र उत्तर दिन सक्छु।",
+          "page": 87
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

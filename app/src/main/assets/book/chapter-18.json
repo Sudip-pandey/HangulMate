@@ -1,0 +1,412 @@
+{
+  "chapter": 18,
+  "title_ko": "취미",
+  "title_ne": "रुचिहरू",
+  "title_en": "Hobbies",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "취미에 대해 말할 수 있다.",
+          "english": "Can talk about hobbies.",
+          "nepali": "रुचिको बारेमा कुरा गर्न सकिन्छ।",
+          "page": 220
+        },
+        {
+          "korean": "좋아하는 운동에 대해 말할 수 있다.",
+          "english": "Can talk about favorite sports.",
+          "nepali": "मनपर्ने खेलकुदको बारेमा कुरा गर्न सकिन्छ।",
+          "page": 220
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "실내",
+          "english": "indoors",
+          "nepali": "घरभित्र",
+          "page": 221
+        },
+        {
+          "korean": "독서하다",
+          "english": "to read(books)",
+          "nepali": "किताब पढ्नु",
+          "page": 221
+        },
+        {
+          "korean": "외국어를 배우다",
+          "english": "to learn a foreign language",
+          "nepali": "विदेशी भाषा सिक्नु",
+          "page": 221
+        },
+        {
+          "korean": "음악을 듣다",
+          "english": "to listen to music",
+          "nepali": "संगीत सुन्नु",
+          "page": 221
+        },
+        {
+          "korean": "노래하다",
+          "english": "to sing",
+          "nepali": "गीत गाउनु",
+          "page": 221
+        },
+        {
+          "korean": "영화를 보다",
+          "english": "to watch movies",
+          "nepali": "फिल्म हेर्नु",
+          "page": 221
+        },
+        {
+          "korean": "그림을 그리다",
+          "english": "to draw",
+          "nepali": "चित्र कोर्नु",
+          "page": 221
+        },
+        {
+          "korean": "기타를 치다",
+          "english": "to play the guitar",
+          "nepali": "गिटार बजाउनु",
+          "page": 221
+        },
+        {
+          "korean": "피아노를 치다",
+          "english": "to play the piano",
+          "nepali": "पियानो बजाउनु",
+          "page": 221
+        },
+        {
+          "korean": "춤을 추다",
+          "english": "to dance",
+          "nepali": "नाच्नु",
+          "page": 221
+        },
+        {
+          "korean": "실외",
+          "english": "outdoors",
+          "nepali": "बाहिर",
+          "page": 221
+        },
+        {
+          "korean": "낚시하다",
+          "english": "to fish",
+          "nepali": "माछा मार्नु",
+          "page": 221
+        },
+        {
+          "korean": "여행하다",
+          "english": "to travel",
+          "nepali": "भ्रमण गर्नु",
+          "page": 221
+        },
+        {
+          "korean": "등산하다",
+          "english": "to hike",
+          "nepali": "पहाड चढ्नु",
+          "page": 221
+        },
+        {
+          "korean": "사진을 찍다",
+          "english": "to take photos",
+          "nepali": "तस्बिर खिच्नु",
+          "page": 221
+        },
+        {
+          "korean": "운동 경기를 보다",
+          "english": "to watch sports",
+          "nepali": "खेलकुद हेर्नु",
+          "page": 221
+        },
+        {
+          "korean": "콘서트를 보다",
+          "english": "to go to concerts",
+          "nepali": "कन्सर्ट हेर्नु",
+          "page": 221
+        },
+        {
+          "korean": "힘들다",
+          "english": "to be difficult",
+          "nepali": "गाह्रो हुनु",
+          "page": 221
+        },
+        {
+          "korean": "살다",
+          "english": "to live",
+          "nepali": "बस्नु",
+          "page": 221
+        },
+        {
+          "korean": "자주",
+          "english": "often",
+          "nepali": "प्रायः",
+          "page": 221
+        },
+        {
+          "korean": "인터넷",
+          "english": "internet",
+          "nepali": "इन्टरनेट",
+          "page": 221
+        },
+        {
+          "korean": "주로",
+          "english": "mainly",
+          "nepali": "मुख्यतया",
+          "page": 221
+        },
+        {
+          "korean": "하다",
+          "english": "to do",
+          "nepali": "गर्नु",
+          "page": 224
+        },
+        {
+          "korean": "축구",
+          "english": "soccer",
+          "nepali": "फुटबल",
+          "page": 224
+        },
+        {
+          "korean": "농구",
+          "english": "basketball",
+          "nepali": "बास्केटबल",
+          "page": 224
+        },
+        {
+          "korean": "야구",
+          "english": "baseball",
+          "nepali": "बेसबल",
+          "page": 224
+        },
+        {
+          "korean": "수영",
+          "english": "swimming",
+          "nepali": "पौडी",
+          "page": 224
+        },
+        {
+          "korean": "조깅",
+          "english": "jogging",
+          "nepali": "जोगिङ",
+          "page": 224
+        },
+        {
+          "korean": "치다",
+          "english": "to hit",
+          "nepali": "हान्नु",
+          "page": 224
+        },
+        {
+          "korean": "테니스",
+          "english": "tennis",
+          "nepali": "टेनिस",
+          "page": 224
+        },
+        {
+          "korean": "배드민턴",
+          "english": "badminton",
+          "nepali": "बैडमिन्टन",
+          "page": 224
+        },
+        {
+          "korean": "볼링",
+          "english": "bowling",
+          "nepali": "बलिङ",
+          "page": 224
+        },
+        {
+          "korean": "골프",
+          "english": "golf",
+          "nepali": "गोल्फ",
+          "page": 224
+        },
+        {
+          "korean": "타다",
+          "english": "to ride",
+          "nepali": "चढ्नु",
+          "page": 224
+        },
+        {
+          "korean": "스케이트",
+          "english": "skate",
+          "nepali": "स्केट",
+          "page": 224
+        },
+        {
+          "korean": "스키",
+          "english": "ski",
+          "nepali": "स्की",
+          "page": 224
+        },
+        {
+          "korean": "자전거",
+          "english": "bicycle",
+          "nepali": "साइकल",
+          "page": 224
+        },
+        {
+          "korean": "동호회",
+          "english": "club",
+          "nepali": "क्लब",
+          "page": 224
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-는 것’은 동사에 붙어 그 동사를 명사처럼 쓰이게 한다.",
+          "english": "‘-는 것’ is attached to a verb to make it function like a noun.",
+          "nepali": "‘-는 것’ क्रियामा जोडिएर यसलाई नामपद जस्तै बनाउँछ।",
+          "page": 222
+        },
+        {
+          "korean": "타동사가 ‘-는 것’과 결합하는 경우 그 목적어의 ‘을/를’은 보통 생략된다.",
+          "english": "When a transitive verb is combined with ‘-는 것’, the object marker ‘을/를’ is usually omitted.",
+          "nepali": "सकर्मक क्रिया ‘-는 것’ सँग जोडिँदा कर्म विभक्ति ‘을/를’ प्राय: छुटाइन्छ।",
+          "page": 222
+        },
+        {
+          "korean": "‘-는 것이’는 ‘-는 게’로, ‘-는 것을’은 ‘-는 걸’로, ‘-는 것이에요’는 ‘-는 거예요’로 줄여서 사용할 수 있다.",
+          "english": "‘-는 것이’ can be shortened to ‘-는 게’, ‘는 것을’ to ‘-는 걸’, and ‘-는 것이에요’ to ‘-는 거예요’.",
+          "nepali": "‘-는 것이’ लाई ‘-는 게’, ‘-는 것을’ लाई ‘-는 걸’, र ‘-는 것이에요’ लाई ‘-는 거예요’ मा छोट्याउन सकिन्छ।",
+          "page": 222
+        },
+        {
+          "korean": "‘-(으)ㄹ까요?’는 동사에 붙어 상대방에게 제안하거나 상대방의 의견을 물을 때 사용한다.",
+          "english": "‘-(으)ㄹ까요?’ is attached to a verb to suggest something or ask for someone’s opinion.",
+          "nepali": "‘-(으)ㄹ까요?’ क्रियामा जोडिएर कुनै कुराको प्रस्ताव गर्न वा कसैको विचार सोध्न प्रयोग गरिन्छ।",
+          "page": 225
+        },
+        {
+          "korean": "‘-아요/어요’는 동사에 붙어 같이 행동할 것을 제안하거나 상대방의 제안을 수락할 때 사용할 수 있다.",
+          "english": "‘-아요/어요’ is also attached to a verb to suggest doing something together or to accept a suggestion.",
+          "nepali": "‘-아요/어요’ क्रियामा जोडिएर सँगै केही गर्ने प्रस्ताव गर्न वा प्रस्ताव स्वीकार गर्न पनि प्रयोग गरिन्छ।",
+          "page": 225
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "왕민: 자야 씨는 취미가 뭐예요?",
+          "english": "Jaya, what is your hobby?",
+          "nepali": "जाया, तपाईंको रुचि के हो?",
+          "page": 223
+        },
+        {
+          "korean": "자야: 제 취미는 등산이에요. 왕민 씨는 시간이 있을 때 뭐 해요?",
+          "english": "My hobby is hiking. What do you do in your free time, Wangmin?",
+          "nepali": "मेरो रुचि पहाड चढ्नु हो। वाङमिन, फुर्सदको समयमा के गर्नुहुन्छ?",
+          "page": 223
+        },
+        {
+          "korean": "왕민: 전 영화 보는 것을 좋아해서 영화관에 자주 가요.",
+          "english": "I like watching movies, so I often go to the cinema.",
+          "nepali": "मलाई फिल्म हेर्न मन पर्छ, त्यसैले म प्रायः सिनेमा हलमा जान्छु।",
+          "page": 223
+        },
+        {
+          "korean": "자야: 저도 영화 보는 것을 좋아해요.",
+          "english": "I like watching movies too.",
+          "nepali": "मलाई पनि फिल्म हेर्न मन पर्छ।",
+          "page": 223
+        },
+        {
+          "korean": "왕민: 그럼 자야 씨도 영화관에 자주 가요?",
+          "english": "Then do you often go to the cinema too, Jaya?",
+          "nepali": "त्यसोभए जाया पनि प्रायः सिनेमा हलमा जानुहुन्छ?",
+          "page": 223
+        },
+        {
+          "korean": "자야: 아니요, 저는 보통 집에서 인터넷으로 영화를 봐요.",
+          "english": "No, I usually watch movies at home on the internet.",
+          "nepali": "होइन, म सामान्यतया घरमै इन्टरनेटमा फिल्म हेर्छु।",
+          "page": 223
+        },
+        {
+          "korean": "민수: 아궁 씨, 무슨 운동을 좋아해요?",
+          "english": "Agung, what sports do you like?",
+          "nepali": "आगुङ, तपाईंलाई कुन खेल मन पर्छ?",
+          "page": 226
+        },
+        {
+          "korean": "아궁: 저는 축구를 좋아해요. 민수 씨는요?",
+          "english": "I like soccer. What about you, Minsu?",
+          "nepali": "मलाई फुटबल मन पर्छ। मिन्सु, तपाईंलाई नि?",
+          "page": 226
+        },
+        {
+          "korean": "민수: 저도 축구를 좋아해요. 그래서 토요일마다 동호회 친구들하고 같이 축구를 해요.",
+          "english": "I like soccer too, so I play soccer with my soccer club friends every Saturday.",
+          "nepali": "मलाई पनि फुटबल मन पर्छ, त्यसैले म हरेक शनिबार मेरो फुटबल क्लबका साथीहरूसँग फुटबल खेल्छु।",
+          "page": 226
+        },
+        {
+          "korean": "아궁: 그래요? 저도 같이 하고 싶어요.",
+          "english": "Really? I’d like to join too.",
+          "nepali": "हो र? म पनि सहभागी हुन चाहन्छु।",
+          "page": 226
+        },
+        {
+          "korean": "민수: 그럼 이번 주말에 같이 축구할까요?",
+          "english": "Then shall we play soccer together this weekend?",
+          "nepali": "त्यसो भए यो सप्ताहन्तमा सँगै फुटबल खेलौँ त?",
+          "page": 226
+        },
+        {
+          "korean": "아궁: 네, 좋아요. 이번 주말에 만나요.",
+          "english": "Yes, sounds good. See you this weekend.",
+          "nepali": "हुन्छ, राम्रो हुन्छ। यो सप्ताहन्तमा भेटौँला।",
+          "page": 226
+        },
+        {
+          "korean": "먼저 들어가세요.",
+          "english": "You can leave first.",
+          "nepali": "तपाईं पहिले जान सक्नुहुन्छ।",
+          "page": 226
+        },
+        {
+          "korean": "가: 퇴근 시간인데 집에 안 가요?",
+          "english": "It’s time to go home, aren’t you leaving?",
+          "nepali": "घर जाने समय भयो, जानुहुन्न?",
+          "page": 226
+        },
+        {
+          "korean": "나: 네, 먼저 들어가세요. 저는 이따가 갈게요.",
+          "english": "Yes, you can leave first. I’ll leave later.",
+          "nepali": "हजुर, तपाईं पहिले जानुहोस्। म पछि जान्छु।",
+          "page": 226
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국인의 여가 생활",
+          "english": "Korea People's Leisure Activities",
+          "nepali": "कोरियालीहरूको फुर्सदका गतिविधि",
+          "page": 227
+        },
+        {
+          "korean": "주 52시간 근무제가 정착되고 출퇴근 시간을 탄력적으로 선택할 수 있는 유연근무제가 확대되면서 한국인들의 여가 시간이 늘어나고 있습니다. 문화체육관광부(2023)에서 실시한 ‘국민여가활동조사’에 따르면, 한국인의 평균 여가 시간은 평일에는 3.6시간, 주말에는 5.5시간이라고 합니다. 한국인 10명 가운데 6명은 자신이 즐기는 문화 및 여가 생활에 만족하고 있는 것으로 나타났습니다. 또한 한국인들이 가장 많이 하는 여가 활동에 대해 조사한 결과, ‘TV 시청’이 60.8%로 가장 높게 나타났습니다. ‘산책 및 걷기’가 43.5%, ‘모바일 콘텐츠 및 OTT 시청’이 43.3%로 그 뒤를 이었습니다. 이어 ‘잡담·통화하기’(32.8%), ‘쇼핑·외식’(26.3%), ‘인터넷 검색·영상 편집’(25.3%), ‘친구와의 만남’(22%)의 순이었습니다.",
+          "english": "As the 52 hour work week has been established and the flexible working hours system expands, Koreans' leisure time is increasing. According to the ‘National Leisure Activity Survey’ conducted by the Ministry of Culture, Sports and Tourism (2023), the average leisure time of Koreans is 3.6 hours on weekdays and 5.5 hours on weekends. Six out of ten Koreans are satisfied with their cultural and leisure activities. In a survey on the most common leisure activities for Koreans, watching TV ranked the highest at 60.8%, followed by taking a walk or power- walking (43.5%) and watching mobile content and streaming platforms (43.3%). This was followed by chatting or talking on the phone (32.8%), shopping or dining out (26.3%), internet browsing or video editing (25.3%), and meeting friends (22%).",
+          "nepali": "हप्तामा ५२ घण्टा काम गर्ने नियम लागू भएसँगै र लचिलो कार्य समय प्रणाली विस्तार हुँदै जाँदा कोरियालीहरूको फुर्सदको समय बढ्दै गएको छ। संस्कृति, खेलकुद तथा पर्यटन मन्त्रालयद्वारा गरिएको ‘राष्ट्रिय फुर्सद गतिविधि सर्वेक्षण’ (२०२३) अनुसार कोरियालीहरूको औसत फुर्सदको समय कामको दिनमा ३.६ घण्टा र सप्ताहन्तमा ५.५ घण्टा रहेको छ। १० जना मध्ये ६ जना कोरियालीहरू आफ्नो सांस्कृतिक तथा फुर्सदका गतिविधिप्रति सन्तुष्ट छन्। कोरियालीहरूको सबैभन्दा बढी फुर्सदका गतिविधि सम्बन्धी सर्वेक्षणमा टिभी हेर्ने कार्य ६०.८% ले शीर्ष स्थानमा रहेको छ, त्यसपछि घुम्न जाने र हिँड्ने (४३.५%) र मोबाइल सामग्री तथा स्ट्रिमिङ प्लेटफर्म हेर्ने (४३.३%) रहेका छन्। यसपछि गफगाफ वा फोनमा कुरा गर्ने (३२.८%), किनमेल वा बाहिर खाना खाने (२६.३%), इन्टरनेट ब्राउजिङ वा भिडियो सम्पादन (२५.३%), र साथीहरूलाई भेट्ने (२२%) रहेका छन्।",
+          "page": 227
+        },
+        {
+          "korean": "한국에서 일과 삶의 조화로운 균형을 중시하는 사회적 분위기가 확산하면서 여가의 질을 높이려는 사람들의 관심 또한 높아지고 있습니다. 여가에 관한 전문 서적이 출간되기도 하고, 대학에 관련 학과가 개설되기도 하였습니다. 큰 부담 없이 여럿이 즐길 수 있는 파크골프나 풋살과 같은 다양한 스포츠 시설도 증설되고 있습니다.",
+          "english": "As a social atmosphere that values work-life balance spreads in Korea, interest in improving the quality of leisure time is also increasing. Books on leisure are being published, and related departments are being established in universities. Various sports facilities, such as park golf and futsal, which can be enjoyed by many without much burden, are also being made available.",
+          "nepali": "कोरियामा काम र जीवनको सन्तुलनलाई महत्त्व दिने सामाजिक वातावरण फैलिएसँगै फुर्सदको समयको गुणस्तर सुधार गर्ने चासो पनि बढ्दै गएको छ। फुर्सद सम्बन्धी पुस्तकहरू प्रकाशित भइरहेका छन् र विश्वविद्यालयहरूमा सम्बन्धित विभागहरू स्थापना भइरहेका छन्। धेरै बोझ बिना धेरैले आनन्द लिन सक्ने पार्क गोल्फ र फुटसल जस्ता विभिन्न खेलकुद सुविधाहरू पनि उपलब्ध गराइँदैछ।",
+          "page": 227
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

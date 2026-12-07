@@ -1,0 +1,502 @@
+{
+  "chapter": 8,
+  "title_ko": "가족과 친구",
+  "title_ne": "परिवार र साथीहरू",
+  "title_en": "Family and Friends",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "가족과 친구에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about family and friends.",
+          "nepali": "परिवार र साथीहरूबारे सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 120
+        },
+        {
+          "korean": "외모와 성격에 대해 말할 수 있다.",
+          "english": "Can talk about appearance and personality.",
+          "nepali": "रूप र स्वभावबारे कुरा गर्न सकिन्छ।",
+          "page": 120
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "가족",
+          "english": "Family",
+          "nepali": "परिवार",
+          "page": 121
+        },
+        {
+          "korean": "이름",
+          "english": "name",
+          "nepali": "नाम",
+          "page": 121
+        },
+        {
+          "korean": "성함",
+          "english": "name (honorific)",
+          "nepali": "नाम (आदरार्थी)",
+          "page": 121
+        },
+        {
+          "korean": "집",
+          "english": "house",
+          "nepali": "घर",
+          "page": 121
+        },
+        {
+          "korean": "댁",
+          "english": "house (honorific)",
+          "nepali": "घर (आदरार्थी)",
+          "page": 121
+        },
+        {
+          "korean": "나이",
+          "english": "age",
+          "nepali": "उमेर",
+          "page": 121
+        },
+        {
+          "korean": "연세",
+          "english": "age (honorific)",
+          "nepali": "उमेर (आदरार्थी)",
+          "page": 121
+        },
+        {
+          "korean": "있다",
+          "english": "to exist",
+          "nepali": "हुनु",
+          "page": 121
+        },
+        {
+          "korean": "계시다",
+          "english": "to exist (honorific)",
+          "nepali": "हुनुहुनु",
+          "page": 121
+        },
+        {
+          "korean": "먹다",
+          "english": "to eat",
+          "nepali": "खानु",
+          "page": 121
+        },
+        {
+          "korean": "잡수시다/드시다",
+          "english": "to eat (honorific)",
+          "nepali": "खानुहुनु",
+          "page": 121
+        },
+        {
+          "korean": "자다",
+          "english": "to sleep",
+          "nepali": "सुत्नु",
+          "page": 121
+        },
+        {
+          "korean": "주무시다",
+          "english": "to sleep (honorific)",
+          "nepali": "सुत्नुहुनु",
+          "page": 121
+        },
+        {
+          "korean": "말하다",
+          "english": "to speak",
+          "nepali": "बोल्नु",
+          "page": 121
+        },
+        {
+          "korean": "말씀하시다",
+          "english": "to speak (honorific)",
+          "nepali": "बोल्नुहुनु",
+          "page": 121
+        },
+        {
+          "korean": "아프다",
+          "english": "to be sick",
+          "nepali": "बिरामी हुनु",
+          "page": 121
+        },
+        {
+          "korean": "편찮으시다",
+          "english": "to be sick (honorific)",
+          "nepali": "बिरामी हुनुहुनु",
+          "page": 121
+        },
+        {
+          "korean": "할아버지",
+          "english": "grandfather",
+          "nepali": "हजुरबुबा",
+          "page": 121
+        },
+        {
+          "korean": "할머니",
+          "english": "grandmother",
+          "nepali": "हजुरआमा",
+          "page": 121
+        },
+        {
+          "korean": "부모님",
+          "english": "parents",
+          "nepali": "आमाबुबा",
+          "page": 121
+        },
+        {
+          "korean": "아버지(아빠)",
+          "english": "father (dad)",
+          "nepali": "बुबा",
+          "page": 121
+        },
+        {
+          "korean": "어머니(엄마)",
+          "english": "mother (mom)",
+          "nepali": "आमा",
+          "page": 121
+        },
+        {
+          "korean": "형/오빠",
+          "english": "older brother (to a younger brother) / older brother (to a younger sister)",
+          "nepali": "दाइ (भाइले भन्ने) / दाइ (बहिनीले भन्ने)",
+          "page": 121
+        },
+        {
+          "korean": "누나/언니",
+          "english": "older sister (to a younger brother) / older sister (to a younger sister)",
+          "nepali": "दिदी (भाइले भन्ने) / दिदी (बहिनीले भन्ने)",
+          "page": 121
+        },
+        {
+          "korean": "나(남자)",
+          "english": "me (man)",
+          "nepali": "म (पुरुष)",
+          "page": 121
+        },
+        {
+          "korean": "아내",
+          "english": "wife",
+          "nepali": "श्रीमती",
+          "page": 121
+        },
+        {
+          "korean": "여동생",
+          "english": "younger sister",
+          "nepali": "बहिनी",
+          "page": 121
+        },
+        {
+          "korean": "남동생",
+          "english": "younger brother",
+          "nepali": "भाइ",
+          "page": 121
+        },
+        {
+          "korean": "나(여자)",
+          "english": "me (woman)",
+          "nepali": "म (महिला)",
+          "page": 121
+        },
+        {
+          "korean": "남편",
+          "english": "husband",
+          "nepali": "श्रीमान्",
+          "page": 121
+        },
+        {
+          "korean": "아들",
+          "english": "son",
+          "nepali": "छोरा",
+          "page": 121
+        },
+        {
+          "korean": "딸",
+          "english": "daughter",
+          "nepali": "छोरी",
+          "page": 121
+        },
+        {
+          "korean": "형제",
+          "english": "brothers",
+          "nepali": "दाजुभाइ",
+          "page": 121
+        },
+        {
+          "korean": "자매",
+          "english": "sisters",
+          "nepali": "दिदीबहिनी",
+          "page": 121
+        },
+        {
+          "korean": "남매",
+          "english": "brother and sister",
+          "nepali": "दाजुबहिनी",
+          "page": 121
+        },
+        {
+          "korean": "피자",
+          "english": "pizza",
+          "nepali": "पिज्जा",
+          "page": 121
+        },
+        {
+          "korean": "비빔밥",
+          "english": "bibimbap",
+          "nepali": "बिबिम्बाप",
+          "page": 121
+        },
+        {
+          "korean": "마당",
+          "english": "yard",
+          "nepali": "आँगन",
+          "page": 121
+        },
+        {
+          "korean": "창문",
+          "english": "window",
+          "nepali": "झ्याल",
+          "page": 121
+        },
+        {
+          "korean": "닦다",
+          "english": "to wipe",
+          "nepali": "पुछ्नु",
+          "page": 121
+        },
+        {
+          "korean": "외모와 성격",
+          "english": "Looks and Personality",
+          "nepali": "रूप र स्वभाव",
+          "page": 124
+        },
+        {
+          "korean": "예쁘다",
+          "english": "to be pretty",
+          "nepali": "राम्री हुनु",
+          "page": 124
+        },
+        {
+          "korean": "멋있다",
+          "english": "to be good looking",
+          "nepali": "राम्रो देखिनु",
+          "page": 124
+        },
+        {
+          "korean": "귀엽다",
+          "english": "to be cute",
+          "nepali": "मायालु देखिनु",
+          "page": 124
+        },
+        {
+          "korean": "잘생기다",
+          "english": "to be handsome",
+          "nepali": "सुन्दर हुनु",
+          "page": 124
+        },
+        {
+          "korean": "키가 크다",
+          "english": "to be tall",
+          "nepali": "अग्लो हुनु",
+          "page": 124
+        },
+        {
+          "korean": "키가 작다",
+          "english": "to be short",
+          "nepali": "होचो हुनु",
+          "page": 124
+        },
+        {
+          "korean": "머리가 길다",
+          "english": "to have long hair",
+          "nepali": "लामो कपाल हुनु",
+          "page": 124
+        },
+        {
+          "korean": "머리가 짧다",
+          "english": "to have short hair",
+          "nepali": "छोटो कपाल हुनु",
+          "page": 124
+        },
+        {
+          "korean": "재미있다",
+          "english": "to be interesting",
+          "nepali": "रमाइलो हुनु",
+          "page": 124
+        },
+        {
+          "korean": "친절하다",
+          "english": "to be kind",
+          "nepali": "दयालु हुनु",
+          "page": 124
+        },
+        {
+          "korean": "착하다",
+          "english": "to be nice",
+          "nepali": "असल हुनु",
+          "page": 124
+        },
+        {
+          "korean": "부지런하다",
+          "english": "to be diligent",
+          "nepali": "मेहनती हुनु",
+          "page": 124
+        },
+        {
+          "korean": "활발하다",
+          "english": "to be active",
+          "nepali": "सक्रिय हुनु",
+          "page": 124
+        },
+        {
+          "korean": "얌전하다",
+          "english": "to be calm",
+          "nepali": "शान्त हुनु",
+          "page": 124
+        },
+        {
+          "korean": "똑똑하다",
+          "english": "to be smart",
+          "nepali": "बुद्धिमान् हुनु",
+          "page": 124
+        },
+        {
+          "korean": "성격이 급하다",
+          "english": "to be impatient",
+          "nepali": "हतार गर्ने हुनु",
+          "page": 124
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-(으)시-’는 동사, 형용사에 붙어 문장의 주체가 높임의 대상임을 나타낸다.",
+          "english": "‘-(으)시-’ is attached to verbs and adjectives to show that the subject of the sentence is honorific.",
+          "nepali": "‘-(으)시-’ क्रिया र विशेषणमा जोडिएर वाक्यको कर्ता आदर गर्नुपर्ने व्यक्ति हो भन्ने जनाउँछ।",
+          "page": 122
+        },
+        {
+          "korean": "서술어에 주체를 높이는 ‘-(으)시-’가 있으면 조사 ‘이/가’ 대신에 ‘께서’, ‘은/는’ 대신에 ‘께서는’을 사용한다.",
+          "english": "When the predicate includes ‘-(으)시-’, which is the subject honorific marker, ‘이/가’ is replaced with ‘께서’, and ‘은/는’ is replaced with ‘께서는’.",
+          "nepali": "विधेयमा कर्ता आदरार्थी चिन्ह ‘-(으)시-’ भएमा ‘이/가’ को सट्टा ‘께서’ र ‘은/는’ को सट्टा ‘께서는’ प्रयोग हुन्छ।",
+          "page": 122
+        },
+        {
+          "korean": "‘-고’는 동사, 형용사에 붙여 두 가지 이상의 상태, 행위, 사실을 나열함을 나타낸다.",
+          "english": "‘-고’ is attached to verbs and adjectives to list two or more states, actions, or facts.",
+          "nepali": "‘-고’ क्रिया र विशेषणमा जोडिएर दुई वा बढी अवस्था, कार्य वा तथ्य क्रमैसँग भनिन्छ।",
+          "page": 125
+        },
+        {
+          "korean": "두 가지 이상의 행위를 시간적인 순서대로 연결할 때에도 ‘-고’를 사용한다.",
+          "english": "‘-고’ is also used to connect two or more actions in chronological order.",
+          "nepali": "‘-고’ दुई वा बढी कार्यलाई समयको क्रममा जोड्न पनि प्रयोग हुन्छ।",
+          "page": 125
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "프엉 씨, 어머니께서 한국에 계세요?",
+          "english": "Phuong, is your mother in Korea?",
+          "nepali": "फुओङ, तपाईंकी आमा कोरियामा हुनुहुन्छ?",
+          "page": 123
+        },
+        {
+          "korean": "네, 같이 살아요.",
+          "english": "Yes, she lives with me.",
+          "nepali": "हो, उहाँ मसँगै बस्नुहुन्छ।",
+          "page": 123
+        },
+        {
+          "korean": "어머니께서는 한국에서 무슨 일을 하세요?",
+          "english": "What does your mother do in Korea?",
+          "nepali": "तपाईंकी आमा कोरियामा के गर्नुहुन्छ?",
+          "page": 123
+        },
+        {
+          "korean": "베트남 식당에서 일하세요. 어머니께서 요리를 잘하세요.",
+          "english": "She works at a Vietnamese restaurant. She is good at cooking.",
+          "nepali": "उहाँ भियतनामी रेस्टुरेन्टमा काम गर्नुहुन्छ। उहाँ खाना पकाउन सिपालु हुनुहुन्छ।",
+          "page": 123
+        },
+        {
+          "korean": "‘ㅂ, ㅃ, ㅍ’는 입술에서 공기가 파열되어 발음되는 자음이다. ‘ㅃ’는 공기의 세기가 가장 약한 자음이고, ‘ㅍ’는 공기의 세기가 가장 센 자음이다. ‘ㅂ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+          "english": "'ㅂ, ㅃ, ㅍ' are bi-labial plosive consonants. ‘ㅃ’ is pronounced with the weakest aspiration, ‘ㅍ’ with the strongest, and ‘ㅂ’ with a moderate aspiration.",
+          "nepali": "‘ㅂ, ㅃ, ㅍ’ दुवै ओठबाट उच्चारण हुने स्पर्श व्यञ्जन हुन्। ‘ㅃ’ सबैभन्दा कम हावासहित, ‘ㅍ’ सबैभन्दा बढी हावासहित र ‘ㅂ’ मध्यम हावासहित उच्चारण हुन्छ।",
+          "page": 123
+        },
+        {
+          "korean": "가족사진이네요. 이분이 어머니세요?",
+          "english": "Oh, a family photo. Is this your mother?",
+          "nepali": "अहो, परिवारको फोटो। यो तपाईंकी आमा हो?",
+          "page": 126
+        },
+        {
+          "korean": "네, 이분이 어머니시고, 이분이 아버지세요.",
+          "english": "Yes, this is my mother, and this is my father.",
+          "nepali": "हो, यो मेरी आमा र यो मेरो बुबा हो।",
+          "page": 126
+        },
+        {
+          "korean": "아버지께서 키가 크고 멋있으세요. 아버지께서는 무슨 일을 하세요?",
+          "english": "Your father is so tall and good-looking. What does your father do?",
+          "nepali": "तपाईंको बुबा धेरै अग्लो र राम्रो देखिनुहुन्छ। उहाँ के गर्नुहुन्छ?",
+          "page": 126
+        },
+        {
+          "korean": "아버지께서는 경찰관이세요.",
+          "english": "My father is a police officer.",
+          "nepali": "मेरो बुबा प्रहरी हुनुहुन्छ।",
+          "page": 126
+        },
+        {
+          "korean": "한 번 더 말씀해 주시겠어요?",
+          "english": "Could you say that again?",
+          "nepali": "फेरि भनिदिनुहुन्छ?",
+          "page": 126
+        },
+        {
+          "korean": "죄송하지만 한 번 더 말씀해 주시겠어요? 제가 잘 못 들었어요.",
+          "english": "I’m sorry, but could you say that again? I didn’t hear you well.",
+          "nepali": "माफ गर्नुहोस्, फेरि भनिदिनुहुन्छ? मैले राम्रोसँग सुनिनँ।",
+          "page": 126
+        },
+        {
+          "korean": "아, 이천 원 더 주셔야 돼요.",
+          "english": "Ah, you need to pay 2,000 won more.",
+          "nepali": "अहो, तपाईंले थप 2,000 वन तिर्नुपर्छ।",
+          "page": 126
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "높임말과 반말",
+          "english": "Honorific Language and Non-honorific (Banmal)",
+          "nepali": "आदरार्थी भाषा र अनादरार्थी (banmal)",
+          "page": 127
+        },
+        {
+          "korean": "한국어에는 높임말(존댓말)과 반말이 있습니다. 높임말은 자신보다 나이가 많거나 지위가 높은 사람에게 사용하며, 반말은 나이가 적은 사람에게 사용합니다. 그러나 자신보다 나이가 적어도 처음 만난 사람이나 가깝지 않은 사람에게는 상대를 존중하는 의미로 높임말을 사용하는 것이 좋습니다. 최근에는 직장에서도 자신보다 나이가 어리거나 지위가 낮은 사람에게 높임말을 사용하는 경우가 많습니다. 한국어로 말할 때는 대화 상대방이나 대화 상황에 따라 높임말과 반말을 잘 구별해서 사용해야 합니다. 그렇지 않으면 상대방을 불편하게 할 수 있습니다.",
+          "english": "In Korean there is honorific (polite) language, and non-honorific language. Honorific language is used for people who are older or higher in status than yourself. Non-honorific language is used for people who are younger than you. However, even if someone is younger, if you are meeting them for the first time or if you are not close, it is better to use honorific language to show respect. Recently, it is common in workplaces to still use honorific language with colleagues who are younger or lower in hierarchy. When speaking in Korean, it is important to choose well between honorific and non-honorific language depending on the conversation partner or situation to avoid making them uncomfortable.",
+          "nepali": "कोरियालीमा आदरार्थी (शिष्ट) भाषा र अनादरार्थी भाषा हुन्छ। आदरार्थी भाषा आफूभन्दा जेठा वा उच्च पदका व्यक्तिका लागि प्रयोग हुन्छ। अनादरार्थी भाषा आफूभन्दा कान्छा व्यक्तिका लागि प्रयोग हुन्छ। तर कान्छो भए पनि पहिलो पटक भेटेको वा नजिकको सम्बन्ध नभए आदर देखाउन आदरार्थी भाषा प्रयोग गर्नु राम्रो हुन्छ। आजकल कार्यस्थलमा कान्छा वा तल्लो पदका सहकर्मीसँग पनि आदरार्थी भाषा प्रयोग गर्ने चलन छ। कोरियाली बोल्दा कुराकानी गर्ने व्यक्ति र अवस्था अनुसार आदरार्थी वा अनादरार्थी भाषा राम्रोसँग छान्नु महत्त्वपूर्ण हुन्छ, नत्र अर्को व्यक्तिलाई असजिलो हुन सक्छ।",
+          "page": 127
+        },
+        {
+          "korean": "한편, 자신보다 나이가 많아도 가족과 같이 아주 가까운 관계라면 반말을 사용하기도 합니다. 딸이나 아들이 부모님께 반말을 하는 것을 쉽게 들을 수 있는 것도 이 때문입니다. 이와 같이 높임말과 반말은 존중의 정도뿐만 아니라 친밀감의 정도를 드러내는 중요한 역할을 합니다.",
+          "english": "On the other hand, even with older family members or very close relationships, non-honorific language can be used. It is common to hear children using non-honorific language with their parents because of this. Thus, honorific and non-honorific language reflects not only the degree of respect but also the degree of intimacy.",
+          "nepali": "अर्कोतर्फ, जेठा परिवारका सदस्य वा धेरै नजिकको सम्बन्धमा अनादरार्थी भाषा पनि प्रयोग गर्न सकिन्छ। त्यसैले बच्चाहरूले आमाबुबासँग अनादरार्थी भाषा बोलेको प्रायः सुनिन्छ। यसरी आदरार्थी र अनादरार्थी भाषाले आदरको मात्रा मात्र होइन, नजिकपन पनि देखाउँछ।",
+          "page": 127
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

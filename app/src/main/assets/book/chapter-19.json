@@ -1,0 +1,430 @@
+{
+  "chapter": 19,
+  "title_ko": "요리",
+  "title_ne": "खाना पकाउने",
+  "title_en": "Cooking",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "음식의 맛을 말할 수 있다.",
+          "english": "Can talk about the taste of food.",
+          "nepali": "खानाको स्वादको बारेमा कुरा गर्न सकिन्छ।",
+          "page": 230
+        },
+        {
+          "korean": "음식 재료와 조리법을 말할 수 있다.",
+          "english": "Can speak about ingredients and cooking methods.",
+          "nepali": "सामग्री र पकाउने तरिकाको बारेमा कुरा गर्न सकिन्छ।",
+          "page": 230
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "맛이 좋다",
+          "english": "to be tasty",
+          "nepali": "मीठो हुनु",
+          "page": 231
+        },
+        {
+          "korean": "맵다",
+          "english": "to be spicy",
+          "nepali": "पिरो हुनु",
+          "page": 231
+        },
+        {
+          "korean": "달다",
+          "english": "to be sweet",
+          "nepali": "गुलियो हुनु",
+          "page": 231
+        },
+        {
+          "korean": "짜다",
+          "english": "to be salty",
+          "nepali": "नुनिलो हुनु",
+          "page": 231
+        },
+        {
+          "korean": "싱겁다",
+          "english": "to be bland",
+          "nepali": "खल्लो हुनु",
+          "page": 231
+        },
+        {
+          "korean": "쓰다",
+          "english": "to be bitter",
+          "nepali": "तीतो हुनु",
+          "page": 231
+        },
+        {
+          "korean": "시다",
+          "english": "to be sour",
+          "nepali": "अमिलो हुनु",
+          "page": 231
+        },
+        {
+          "korean": "고소하다",
+          "english": "to be nutty",
+          "nepali": "बास्नादार हुनु",
+          "page": 231
+        },
+        {
+          "korean": "레몬",
+          "english": "lemon",
+          "nepali": "कागती",
+          "page": 231
+        },
+        {
+          "korean": "한번",
+          "english": "once",
+          "nepali": "एक पटक",
+          "page": 231
+        },
+        {
+          "korean": "요리법",
+          "english": "cooking method",
+          "nepali": "पकाउने तरिका",
+          "page": 231
+        },
+        {
+          "korean": "요리 교실",
+          "english": "cooking class",
+          "nepali": "खाना पकाउने कक्षा",
+          "page": 231
+        },
+        {
+          "korean": "다니다",
+          "english": "to attend",
+          "nepali": "सहभागी हुनु",
+          "page": 231
+        },
+        {
+          "korean": "떡볶이",
+          "english": "tteokbokki",
+          "nepali": "तोकबोक्की",
+          "page": 231
+        },
+        {
+          "korean": "재료",
+          "english": "ingredient",
+          "nepali": "सामग्री",
+          "page": 234
+        },
+        {
+          "korean": "고기&생선",
+          "english": "meat & fish",
+          "nepali": "मासु र माछा",
+          "page": 234
+        },
+        {
+          "korean": "소고기",
+          "english": "beef",
+          "nepali": "गाईको मासु",
+          "page": 234
+        },
+        {
+          "korean": "돼지고기",
+          "english": "pork",
+          "nepali": "सुँगुरको मासु",
+          "page": 234
+        },
+        {
+          "korean": "닭고기",
+          "english": "chicken",
+          "nepali": "कुखुराको मासु",
+          "page": 234
+        },
+        {
+          "korean": "생선",
+          "english": "fish",
+          "nepali": "माछा",
+          "page": 234
+        },
+        {
+          "korean": "채소",
+          "english": "vegetables",
+          "nepali": "तरकारी",
+          "page": 234
+        },
+        {
+          "korean": "파",
+          "english": "green onion",
+          "nepali": "हरियो प्याज",
+          "page": 234
+        },
+        {
+          "korean": "양파",
+          "english": "onion",
+          "nepali": "प्याज",
+          "page": 234
+        },
+        {
+          "korean": "마늘",
+          "english": "garlic",
+          "nepali": "लसुन",
+          "page": 234
+        },
+        {
+          "korean": "당근",
+          "english": "carrot",
+          "nepali": "गाजर",
+          "page": 234
+        },
+        {
+          "korean": "양념",
+          "english": "seasonings",
+          "nepali": "मसलाहरू",
+          "page": 234
+        },
+        {
+          "korean": "소금",
+          "english": "salt",
+          "nepali": "नुन",
+          "page": 234
+        },
+        {
+          "korean": "설탕",
+          "english": "sugar",
+          "nepali": "चिनी",
+          "page": 234
+        },
+        {
+          "korean": "후추",
+          "english": "pepper",
+          "nepali": "मरिच",
+          "page": 234
+        },
+        {
+          "korean": "간장",
+          "english": "soy sauce",
+          "nepali": "सोया सास",
+          "page": 234
+        },
+        {
+          "korean": "조리법",
+          "english": "cooking method",
+          "nepali": "पकाउने तरिका",
+          "page": 234
+        },
+        {
+          "korean": "깎다",
+          "english": "to peel",
+          "nepali": "ताछ्नु",
+          "page": 234
+        },
+        {
+          "korean": "썰다",
+          "english": "to slice",
+          "nepali": "टुक्रा काट्नु",
+          "page": 234
+        },
+        {
+          "korean": "끓이다",
+          "english": "to boil (in broth)",
+          "nepali": "झोलमा उमाल्नु",
+          "page": 234
+        },
+        {
+          "korean": "삶다",
+          "english": "to boil (in water)",
+          "nepali": "पानीमा उमाल्नु",
+          "page": 234
+        },
+        {
+          "korean": "찌다",
+          "english": "to steam",
+          "nepali": "बाफमा पकाउनु",
+          "page": 234
+        },
+        {
+          "korean": "굽다",
+          "english": "to grill",
+          "nepali": "पोल्नु",
+          "page": 234
+        },
+        {
+          "korean": "볶다",
+          "english": "to stir fry",
+          "nepali": "भुट्नु",
+          "page": 234
+        },
+        {
+          "korean": "튀기다",
+          "english": "to deep fry",
+          "nepali": "तार्नु",
+          "page": 234
+        },
+        {
+          "korean": "만두",
+          "english": "dumplings",
+          "nepali": "मम",
+          "page": 234
+        },
+        {
+          "korean": "데우다",
+          "english": "to reheat",
+          "nepali": "पुनः तताउनु",
+          "page": 234
+        },
+        {
+          "korean": "계란",
+          "english": "egg",
+          "nepali": "अण्डा",
+          "page": 234
+        },
+        {
+          "korean": "떡",
+          "english": "rice cake",
+          "nepali": "चामलको केक",
+          "page": 234
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-아/어 보다’는 동사에 붙어 어떤 일을 시험 삼아 해 볼 때 사용한다. 다른 사람에게 시도할 것을 권유할 때는 ‘-아/어 보세요’의 구성으로 주로 쓰인다.",
+          "english": "‘-아/어 보다’ is attached to a verb to indicate trying something. It is commonly used in the form ‘-아/어 보세요’ when recommending something to others.",
+          "nepali": "‘-아/어 보다’ क्रियापदमा जोडिएर कुनै काम गरी हेर्ने भन्ने जनाउँछ। अरूलाई सिफारिस गर्दा सामान्यतया ‘-아/어 보세요’ को रूपमा प्रयोग गरिन्छ।",
+          "page": 232
+        },
+        {
+          "korean": "‘-아서/어서’는 동사에 붙어 앞의 내용이 먼저 일어나고 뒤의 내용이 나중에 일어남을 나타낸다.",
+          "english": "‘-아서/어서’ is attached to a verb to indicate that the first action happens and then the second action happens.",
+          "nepali": "‘-아서/어서’ क्रियामा जोडिएर पहिलो काम भएपछि दोस्रो काम हुन्छ भन्ने जनाउँछ।",
+          "page": 235
+        },
+        {
+          "korean": "‘-아서/어서’는 앞뒤 절에 있는 행위의 관련성이 밀접한 경우에 사용되고, ‘-고’는 관련성이 없는 경우에 사용된다.",
+          "english": "‘-아서/어서’ is used when there is a close relationship between the actions in the preceding and following clauses, while ‘-고’ is used when there is no such relationship.",
+          "nepali": "अघिल्लो र पछिल्लो वाक्यका कामहरू बीच घनिष्ठ सम्बन्ध हुँदा ‘-아서/어서’ को प्रयोग गरिन्छ, भने त्यस्तो सम्बन्ध नहुँदा ‘-고’ को प्रयोग गरिन्छ।",
+          "page": 235
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "자야: 와, 이게 무슨 음식이에요? 다라 씨가 만들었어요?",
+          "english": "Wow, what dish is this? Did you make it, Dara?",
+          "nepali": "वाह, यो के परिकार हो? दारा, के तपाईंले बनाउनुभएको हो?",
+          "page": 233
+        },
+        {
+          "korean": "다라: 네, 불고기예요. 한번 먹어 보세요.",
+          "english": "Yes, it's bulgogi. Try it.",
+          "nepali": "हो, यो बुल्गोगी हो। चाखी हेर्नुहोस्।",
+          "page": 233
+        },
+        {
+          "korean": "자야: 불고기 요리법을 어디에서 배웠어요?",
+          "english": "Where did you learn how to cook bulgogi?",
+          "nepali": "बुल्गोगी पकाउन कहाँ सिक्नुभयो?",
+          "page": 233
+        },
+        {
+          "korean": "다라: 요리 교실에서 배웠어요. 불고기 맛이 어때요? 좀 싱거워요?",
+          "english": "I learned it at a cooking class. How is it? Is it a bit bland?",
+          "nepali": "खाना पकाउने कक्षामा सिकेँ। कस्तो छ? अलि खल्लो छ कि?",
+          "page": 233
+        },
+        {
+          "korean": "자야: 아니요, 안 싱거워요. 아주 맛있어요.",
+          "english": "No, it's not bland. It's very delicious.",
+          "nepali": "अहँ, खल्लो छैन। धेरै मीठो छ।",
+          "page": 233
+        },
+        {
+          "korean": "왕민: 프엉 씨는 요리하는 것을 좋아해요?",
+          "english": "Phuong, do you like cooking?",
+          "nepali": "फुओङ, तपाईंलाई खाना पकाउन मन पर्छ?",
+          "page": 236
+        },
+        {
+          "korean": "프엉: 네, 요리하는 게 취미예요.",
+          "english": "Yes, cooking is my hobby.",
+          "nepali": "हजुर, खाना पकाउने मेरो रुचि हो।",
+          "page": 236
+        },
+        {
+          "korean": "왕민: 무슨 음식을 잘 만들어요?",
+          "english": "What food do you cook well?",
+          "nepali": "तपाईं कुन खाना मीठो पकाउनुहुन्छ?",
+          "page": 236
+        },
+        {
+          "korean": "프엉: 저는 떡볶이를 잘 만들어요. 그래서 떡볶이를 자주 만들어서 먹어요.",
+          "english": "I’m good at making tteokbokki. So, I often make and eat tteokbokki.",
+          "nepali": "म तोकबोक्की मीठो बनाउँछु। त्यसैले म प्रायः तोकबोक्की बनाएर खान्छु।",
+          "page": 236
+        },
+        {
+          "korean": "왕민: 떡볶이는 어떻게 만들어요?",
+          "english": "How do you make tteokbokki?",
+          "nepali": "तपाईं तोकबोक्की कसरी बनाउनुहुन्छ?",
+          "page": 236
+        },
+        {
+          "korean": "프엉: 떡에 채소하고 양념을 넣고 끓여요. 저는 떡볶이에 라면도 넣어요.",
+          "english": "I put rice cakes, vegetables, and seasoning together and boil them. I also add ramen to my tteokbokki.",
+          "nepali": "म चामलका केक, तरकारी र मसला सँगै हालेर उमाल्छु। म तोकबोक्कीमा रामेन पनि हाल्छु।",
+          "page": 236
+        },
+        {
+          "korean": "여기 무슨 고기 들어갔어요?",
+          "english": "What kind of meat is in this?",
+          "nepali": "यसमा कुन मासु छ?",
+          "page": 236
+        },
+        {
+          "korean": "가: 여기 무슨 고기 들어갔어요?",
+          "english": "What kind of meat is in this?",
+          "nepali": "यसमा कुन मासु छ?",
+          "page": 236
+        },
+        {
+          "korean": "나: 아, 여기는 닭고기가 조금 들어갔어요.",
+          "english": "Oh, there is some chicken in this.",
+          "nepali": "अहो, यसमा कुखुराको मासु छ।",
+          "page": 236
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "특별한 날 먹는 음식",
+          "english": "Food for special occasions",
+          "nepali": "विशेष अवसरमा खाइने खाना",
+          "page": 237
+        },
+        {
+          "korean": "한국 사람들이 특별한 날에 먹는 음식에는 무엇이 있을까요? 미역국은 생일날 먹는 음식인데, 소고기나 멸치 등을 넣고 오래 끓여 만든 국물에 불린 미역을 넣고 끓인 국입니다. 미역국은 원래 어머니가 아기를 낳은 후에 먹는 음식입니다. 그래서 생일에 미역국을 먹는 것은 낳아 주신 어머니의 은혜를 기억하고 감사한다는 의미를 가지고 있습니다.",
+          "english": "What foods do Korean people eat on special occasions? Miyeokguk (seaweed soup) is a dish eaten on birthdays. It is made by simmering beef or anchovies in broth and then adding soaked seaweed. Miyeokguk is originally a dish that mothers eat after giving birth. Eating miyeokguk on one’s birthday is a way to remember and be thankful to the mother whom gave birth.",
+          "nepali": "कोरियालीहरू विशेष अवसरमा के कस्ता खाना खान्छन्? miyeokguk (समुन्द्री झारको सुप) जन्मदिनमा खाइने परिकार हो। यो गाईको मासु वा एन्चोभी पकाएको झोलमा भिजाएको समुन्द्री झार हालेर उमालेर बनाइन्छ। miyeokguk वास्तवमा आमाले बच्चा जन्माएपछि खाने परिकार हो। जन्मदिनमा miyeokguk खानु जन्म दिने आमालाई सम्झिने र धन्यवाद दिने तरिका हो।",
+          "page": 237
+        },
+        {
+          "korean": "삼계탕은 덥고 습한 여름 중 가장 더운 복날에 먹는 음식입니다. 삼계탕은 어린 닭에 인삼이나 찹쌀, 밤, 마늘과 같이 건강에 좋은 재료를 넣고 푹 끓인 음식입니다. 여름에 땀을 많이 흘려 기운이 없을 때 삼계탕을 먹으면 새 힘이 납니다.",
+          "english": "Samgyetang is a dish eaten on the hottest and most humid day of summer, called Boknal. It is a soup made by simmering a young chicken stuffed with ingredients like ginseng, glutinous rice, chestnuts, and garlic, which are all good for health. When feeling drained from sweating a lot in the summer, eating samgyetang restores your energy.",
+          "nepali": "samgyetang (कुखुराको सुप) गर्मीको सबैभन्दा तातो र गुम्सिने दिनमा खाइने परिकार हो, जसलाई Boknal भनिन्छ। यो स्वास्थ्यका लागि राम्रा मानिने जिन्सेङ, लट्टे चामल, कटुस, र लसुन जस्ता सामग्रीहरू सानो कुखुराको पेटभित्र हालेर बिस्तारै उमालेर बनाइने सुप हो। गर्मीमा धेरै पसिना बगेर थकित हुँदा samgyetang खाएमा शक्ति पुनः प्राप्त हुन्छ।",
+          "page": 237
+        },
+        {
+          "korean": "떡국은 설날 아침에 온 가족이 둘러앉아 먹는 음식입니다. 떡국은 소고기, 멸치 등을 넣고 오래 끓여 만든 국물에 흰떡을 넣고 끓인 다음 계란 지단이나 김, 파 등을 올려 먹는 음식입니다. 한국 사람들은 떡국을 먹으면서 새해의 시작을 기념하며 서로 덕담을 주고받습니다.",
+          "english": "Tteokguk is a dish that the whole family gathers to eat on the morning of Lunar New Year. It is made by boiling white rice cakes in a broth that has been simmered for a long time with ingredients such as beef or anchovies, and then topped with egg strips, seaweed, or green onions before eating. Koreans eat tteokguk to celebrate the start of the new year and exchange well-wishes with each other.",
+          "nepali": "tteokguk नयाँ वर्षको बिहान परिवारका सबै सदस्य भेला भएर खाने परिकार हो। यो गाईको मासु वा एन्चोभी हालेर लामो समय उकालेको झोलमा सेतो चामलको केक हालेर पकाइन्छ, र खानुअघि माथिबाट अण्डाका पातला टुक्रा, समुन्द्री झार वा हरियो प्याज सजाएर खाइन्छ। कोरियालीहरू नयाँ वर्षको सुरुवातको उत्सव मनाउन र आपसमा शुभकामना साटासाट गर्न tteokguk खान्छन्।",
+          "page": 237
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,466 @@
+{
+  "chapter": 23,
+  "title_ko": "우체국",
+  "title_ne": "हुलाक कार्यालय",
+  "title_en": "Post Office",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "소포 발송에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about sending packages.",
+          "nepali": "पार्सल पठाउने बारेमा सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 270
+        },
+        {
+          "korean": "국제 우편 업무 처리에 필요한 표현을 사용할 수 있다.",
+          "english": "Can use expressions needed to handle international postal services.",
+          "nepali": "अन्तर्राष्ट्रिय हुलाक सेवाका लागि आवश्यक अभिव्यक्ति प्रयोग गर्न सकिन्छ।",
+          "page": 270
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "편지 봉투",
+          "english": "letter envelope",
+          "nepali": "चिठीको खाम",
+          "page": 271
+        },
+        {
+          "korean": "보내는 사람/발신인",
+          "english": "sender",
+          "nepali": "पठाउने व्यक्ति",
+          "page": 271
+        },
+        {
+          "korean": "우표",
+          "english": "stamp",
+          "nepali": "हुलाक टिकट",
+          "page": 271
+        },
+        {
+          "korean": "주소",
+          "english": "address",
+          "nepali": "ठेगाना",
+          "page": 271
+        },
+        {
+          "korean": "받는 사람/수취인",
+          "english": "recipient",
+          "nepali": "पाउने व्यक्ति",
+          "page": 271
+        },
+        {
+          "korean": "우편번호",
+          "english": "post code",
+          "nepali": "हुलाक कोड",
+          "page": 271
+        },
+        {
+          "korean": "우편물",
+          "english": "mail",
+          "nepali": "हुलाक",
+          "page": 271
+        },
+        {
+          "korean": "일반 우편",
+          "english": "standard mail",
+          "nepali": "साधारण हुलाक",
+          "page": 271
+        },
+        {
+          "korean": "등기 우편",
+          "english": "registered mail",
+          "nepali": "दर्ता हुलाक",
+          "page": 271
+        },
+        {
+          "korean": "국내 소포",
+          "english": "domestic package",
+          "nepali": "स्वदेशी पार्सल",
+          "page": 271
+        },
+        {
+          "korean": "국제 우편",
+          "english": "international mail",
+          "nepali": "अन्तर्राष्ट्रिय हुलाक",
+          "page": 271
+        },
+        {
+          "korean": "우체통",
+          "english": "mailbox",
+          "nepali": "हुलाक बाकस",
+          "page": 271
+        },
+        {
+          "korean": "택배",
+          "english": "package delivery service",
+          "nepali": "पार्सल डेलिभरी सेवा",
+          "page": 271
+        },
+        {
+          "korean": "등기 소포",
+          "english": "registered package",
+          "nepali": "दर्ता पार्सल",
+          "page": 271
+        },
+        {
+          "korean": "익일 특급",
+          "english": "next-day delivery",
+          "nepali": "भोलिपल्ट डेलिभरी",
+          "page": 271
+        },
+        {
+          "korean": "일반 소포",
+          "english": "regular package",
+          "nepali": "साधारण पार्सल",
+          "page": 271
+        },
+        {
+          "korean": "항공 우편",
+          "english": "air mail",
+          "nepali": "हवाई डाक",
+          "page": 271
+        },
+        {
+          "korean": "선박 우편",
+          "english": "surface mail",
+          "nepali": "जहाज हुलाक",
+          "page": 271
+        },
+        {
+          "korean": "국제 특급 우편(EMS)",
+          "english": "Express Mail Service (EMS)",
+          "nepali": "द्रुत हुलाक सेवा (EMS)",
+          "page": 271
+        },
+        {
+          "korean": "하루",
+          "english": "one day",
+          "nepali": "एक दिन",
+          "page": 271
+        },
+        {
+          "korean": "이틀",
+          "english": "two days",
+          "nepali": "दुई दिन",
+          "page": 271
+        },
+        {
+          "korean": "사흘",
+          "english": "three days",
+          "nepali": "तीन दिन",
+          "page": 271
+        },
+        {
+          "korean": "나흘",
+          "english": "four days",
+          "nepali": "चार दिन",
+          "page": 271
+        },
+        {
+          "korean": "알맞은 것을 골라 문장을 완성하세요.",
+          "english": "Complete the sentences with the correct options.",
+          "nepali": "सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्।",
+          "page": 271
+        },
+        {
+          "korean": "부치다",
+          "english": "to send",
+          "nepali": "पठाउनु",
+          "page": 274
+        },
+        {
+          "korean": "배송하다",
+          "english": "to deliver",
+          "nepali": "डेलिभरी गर्नु",
+          "page": 274
+        },
+        {
+          "korean": "받다",
+          "english": "to receive",
+          "nepali": "पाउनु",
+          "page": 274
+        },
+        {
+          "korean": "주소를 쓰다",
+          "english": "to write an address",
+          "nepali": "ठेगाना लेख्नु",
+          "page": 274
+        },
+        {
+          "korean": "포장하다",
+          "english": "to pack",
+          "nepali": "प्याक गर्नु",
+          "page": 274
+        },
+        {
+          "korean": "요금을 내다",
+          "english": "to pay a fee",
+          "nepali": "शुल्क तिर्नु",
+          "page": 274
+        },
+        {
+          "korean": "킬로그램(kg)",
+          "english": "kilogram (kg)",
+          "nepali": "किलोग्राम (kg)",
+          "page": 274
+        },
+        {
+          "korean": "저울에 올리다",
+          "english": "to place on a scale",
+          "nepali": "तराजुमा राख्नु",
+          "page": 274
+        },
+        {
+          "korean": "무게를 재다",
+          "english": "to weigh",
+          "nepali": "तौलनु",
+          "page": 274
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 274
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-는데/(으)ㄴ데’는 동사, 형용사에 붙어 앞의 내용이 뒤의 내용에 대한 배경이 됨을 나타낸다.",
+          "english": "‘-는데/(으)ㄴ데’ attaches to verbs and adjectives to show that the preceding content serves as the background for the following content.",
+          "nepali": "‘-는데/(으)ㄴ데’ क्रिया वा विशेषणमा जोडिएर अघिल्लो कुरा पछिल्लो कुराको पृष्ठभूमि हो भन्ने जनाउँछ।",
+          "page": 272
+        },
+        {
+          "korean": "1. [보기]와 같이 문장을 완성하세요.",
+          "english": "Complete the sentences as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै वाक्य पूरा गर्नुहोस्।",
+          "page": 272
+        },
+        {
+          "korean": "2. 그림을 보고 [보기]와 같이 대화해 보세요.",
+          "english": "Look at the picture and practice speaking as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 272
+        },
+        {
+          "korean": "‘-지요?’는 동사, 형용사에 붙여 말하는 사람이 알고 있는 일을 듣는 사람도 알고 있다고 생각하면서 그 일에 대하여 확인하거나 동의를 구할 때 사용한다.",
+          "english": "‘-지요?’ is attached to verbs and adjectives when the speaker assumes that the listener also knows the information but is seeking confirmation or agreement.",
+          "nepali": "‘-지요?’ क्रिया वा विशेषणमा जोडिन्छ, जब बोल्नेले सुन्नेले पनि त्यो कुरा जानेको छ भन्ने ठानेर पुष्टि वा सहमति खोज्छ।",
+          "page": 275
+        },
+        {
+          "korean": "말할 때는 ‘-죠?’와 같은 축약 형태로 사용할 수 있다.",
+          "english": "In conversation, it can be shortened to ‘-죠?’.",
+          "nepali": "कुराकानीमा यसलाई छोटोमा ‘-죠?’ भन्न सकिन्छ।",
+          "page": 275
+        },
+        {
+          "korean": "1. [보기]와 같이 문장을 완성하세요.",
+          "english": "Complete the sentences as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै वाक्य पूरा गर्नुहोस्।",
+          "page": 275
+        },
+        {
+          "korean": "2. 그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 275
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "이 소포를 부산으로 보내고 싶은데 지금 보내면 언제 도착해요?",
+          "english": "I want to send this package to Busan. If I send it now, when will it arrive?",
+          "nepali": "म यो पार्सल बुसान पठाउन चाहन्छु। अहिले पठाए कहिले पुग्छ?",
+          "page": 273
+        },
+        {
+          "korean": "일반 소포는 보통 3일이 걸리는데 익일 특급으로 보내면 내일 도착해요. 어떻게 보낼까요?",
+          "english": "Regular packages usually take 3 days, but if you send it by next-day delivery, it will arrive tomorrow. How would you like to send it?",
+          "nepali": "साधारण पार्सल सामान्यतया ३ दिनमा पुग्छ, तर भोलिपल्ट डेलिभरीबाट पठाए भोलि नै पुग्छ। कसरी पठाउनुहुन्छ?",
+          "page": 273
+        },
+        {
+          "korean": "그럼 익일 특급으로 보내 주세요.",
+          "english": "Then please send it by next-day delivery.",
+          "nepali": "त्यसो भए भोलिपल्ट डेलिभरीबाट पठाइदिनुहोस्।",
+          "page": 273
+        },
+        {
+          "korean": "그런데 소포 안에 뭐가 있어요?",
+          "english": "By the way, what’s in the package?",
+          "nepali": "अनि, पार्सलमा के छ?",
+          "page": 273
+        },
+        {
+          "korean": "옷하고 과자가 있어요.",
+          "english": "There are clothes and snacks.",
+          "nepali": "लुगा र खाजा छ।",
+          "page": 273
+        },
+        {
+          "korean": "네, 여기 주소하고 전화번호 좀 써 주세요.",
+          "english": "Ok. Please write the address and phone number here.",
+          "nepali": "हुन्छ। यहाँ ठेगाना र फोन नम्बर लेख्नुहोस्।",
+          "page": 273
+        },
+        {
+          "korean": "다린두 씨는 소포를 어디로 보낼 거예요?",
+          "english": "Where will Thalindu send the package?",
+          "nepali": "तालिन्दुले पार्सल कहाँ पठाउँछन्?",
+          "page": 273
+        },
+        {
+          "korean": "소포를 보내는 방법에는 어떤 것이 있어요?",
+          "english": "What ways are there to send a package?",
+          "nepali": "पार्सल पठाउने तरिकाहरू के के छन्?",
+          "page": 273
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 273
+        },
+        {
+          "korean": "‘ㄻ, ㄺ’는 어말이나 자음 앞에서 뒤 자음만 발음된다.",
+          "english": "Only the latter consonant is pronounced in ‘ㄻ, ㄺ’ at the end of a word or before another consonant.",
+          "nepali": "शब्दको अन्त्यमा वा अर्को व्यञ्जनअघि ‘ㄻ, ㄺ’ मा पछिल्लो व्यञ्जन मात्र उच्चारण हुन्छ।",
+          "page": 273
+        },
+        {
+          "korean": "어서 오세요. 뭘 도와드릴까요?",
+          "english": "Welcome! How can I help you?",
+          "nepali": "आउनुहोस्! कसरी मद्दत गरूँ?",
+          "page": 276
+        },
+        {
+          "korean": "이 소포를 캄보디아로 보내고 싶은데요.",
+          "english": "I’d like to send this package to Cambodia.",
+          "nepali": "म यो पार्सल कम्बोडिया पठाउन चाहन्छु।",
+          "page": 276
+        },
+        {
+          "korean": "저울 위에 올려 주세요. 비행기로 보내시지요?",
+          "english": "Please place it on this scale. You’re sending it by air, right?",
+          "nepali": "यसलाई तराजुमा राख्नुहोस्। हवाई हुलाकबाट पठाउने हो, हैन?",
+          "page": 276
+        },
+        {
+          "korean": "네, 그런데 우편 요금이 얼마예요?",
+          "english": "Yes. By the way, how much is the postage?",
+          "nepali": "हो। अनि, हुलाक शुल्क कति हो?",
+          "page": 276
+        },
+        {
+          "korean": "무게가 4kg이니까 일반 항공 우편으로 보내면 27,000원이고 EMS로 보내면 34,000원이에요.",
+          "english": "It weighs 4kg, so it’s 27,000 KRW by regular air mail and 34,000 KRW by EMS.",
+          "nepali": "तौल 4kg छ, त्यसैले साधारण हवाई हुलाकबाट 27,000 वोन र EMS बाट 34,000 वोन लाग्छ।",
+          "page": 276
+        },
+        {
+          "korean": "그럼 EMS로 보내 주세요.",
+          "english": "Then please send it by EMS.",
+          "nepali": "त्यसो भए EMS बाट पठाइदिनुहोस्।",
+          "page": 276
+        },
+        {
+          "korean": "다라 씨는 왜 우체국에 왔어요?",
+          "english": "Why did Dara come to the post office?",
+          "nepali": "दारा किन हुलाक कार्यालयमा आए?",
+          "page": 276
+        },
+        {
+          "korean": "다라 씨는 우편 요금을 얼마 내야 돼요?",
+          "english": "How much does Dara need to pay for postage?",
+          "nepali": "दाराले हुलाक शुल्क कति तिर्नुपर्छ?",
+          "page": 276
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 276
+        },
+        {
+          "korean": "오랜만이에요.",
+          "english": "Long time no see.",
+          "nepali": "धेरैपछि भेट भयो।",
+          "page": 276
+        },
+        {
+          "korean": "푸캄 씨, 오랜만이에요.",
+          "english": "Phukham, long time no see.",
+          "nepali": "फुखाम, धेरैपछि भेट भयो।",
+          "page": 276
+        },
+        {
+          "korean": "네, 오랜만이에요. 그동안 잘 지냈어요?",
+          "english": "Yes, it’s been a while. How have you been?",
+          "nepali": "हो, धेरै भयो। तपाईंलाई कस्तो छ?",
+          "page": 276
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "우체국은 다른 사람에게 편지나 문서, 소포 등을 보낼 때 이용하는 곳입니다. 외국에 물건을 보낼 때는 국제 특급 우편 서비스인 EMS(Express Mail Service)를 이용하면 편리합니다. EMS로 우편물을 보내면 빠르고 안전하게 받는 사람에게 전달할 수 있으며, 온라인에서 실시간으로 배달 상황을 조회할 수 있어 좋습니다.",
+          "english": "The post office is a place you use to send others letters, documents, packages, etc., to others. When sending items abroad, it’s convenient to use EMS (Express Mail Service), an international express mail service. With EMS, you can send your mail quickly and safely, and it's great that you can track its delivery status online in real time.",
+          "nepali": "हुलाक कार्यालय अरूलाई चिठी, कागजात, पार्सल आदि पठाउने ठाउँ हो। विदेशमा सामान पठाउँदा अन्तर्राष्ट्रिय द्रुत हुलाक सेवा EMS (Express Mail Service) प्रयोग गर्नु सुविधाजनक हुन्छ। EMS बाट हुलाक छिटो र सुरक्षित रूपमा पठाउन सकिन्छ, र डेलिभरीको अवस्था अनलाइनमा तत्काल हेर्न सकिने भएकाले राम्रो छ।",
+          "page": 277
+        },
+        {
+          "korean": "EMS나 국제 소포(항공편, 선박)로는 편지, 책, 옷, 화장품 등을 보낼 수 있지만 음식, 약, 현금 등은 보낼 수 없습니다. 물론 동식물이나 인화성 물질, 폭발물 등도 보낼 수 없습니다.",
+          "english": "Through EMS or international parcel services (airmail, surface mail), you can send letters, books, clothes, cosmetics, etc., but not food, medicine, cash, etc. Of course, you also can’t send things that are alive, flammable materials, explosives, etc.",
+          "nepali": "EMS वा अन्तर्राष्ट्रिय पार्सल सेवा (हवाई हुलाक, जहाज हुलाक) बाट चिठी, किताब, लुगा, सौन्दर्य सामग्री आदि पठाउन सकिन्छ, तर खाना, औषधि, नगद आदि पठाउन सकिँदैन। जीवित वस्तु, ज्वलनशील पदार्थ, विस्फोटक पदार्थ आदि पनि पठाउन सकिँदैन।",
+          "page": 277
+        },
+        {
+          "korean": "국내에서 중요한 문서나 고가의 물품 등을 보낼 때는 수령 확인 서비스를 제공하는 등기로 보내면 보다 안전합니다. 우편물을 등기로 보내면 받은 사람이 수령 후 서명을 하게 되어 있기 때문에 보낸 사람이 수령 사실을 확인할 수 있습니다.",
+          "english": "When sending important documents or expensive items within Korea, it’s safer to send them by registered mail, which provides a receipt confirmation service. With registered mail, the recipient must sign upon receiving the item, allowing the sender to confirm receipt.",
+          "nepali": "कोरियाभित्र महत्त्वपूर्ण कागजात वा महँगो सामान पठाउँदा प्राप्ति पुष्टि सेवा दिने दर्ता हुलाकबाट पठाउनु सुरक्षित हुन्छ। दर्ता हुलाकमा पाउनेले सामान बुझ्दा हस्ताक्षर गर्नुपर्छ, जसले पठाउनेलाई प्राप्ति पुष्टि गर्न दिन्छ।",
+          "page": 277
+        },
+        {
+          "korean": "한편, 한국의 우체국은 우편물 서비스 외에 간단한 은행 서비스도 제공합니다. 우체국에서도 은행과 같이 계좌를 개설하거나, 보험이나 적금에 가입할 수도 있고 공과금을 납부할 수도 있습니다.",
+          "english": "Additionally, Korean post offices offer basic banking services. Similar to what a bank offers, you can open an account, sign up for insurance and installment savings plans, and pay utility bills.",
+          "nepali": "साथै, कोरियाली हुलाक कार्यालयले आधारभूत बैंकिङ सेवा पनि दिन्छ। बैंकमा जस्तै खाता खोल्न, बिमा र किस्ताबन्दी बचतमा सामेल हुन, र बिजुली-पानी जस्ता शुल्क तिर्न सकिन्छ।",
+          "page": 277
+        },
+        {
+          "korean": "소포 발송에 대해 묻고 대답할 수 있다.",
+          "english": "I can ask and answer questions about sending packages.",
+          "nepali": "म पार्सल पठाउने बारेमा सोध्न र जवाफ दिन सक्छु।",
+          "page": 277
+        },
+        {
+          "korean": "국제 우편 업무 처리에 필요한 표현을 사용할 수 있다.",
+          "english": "I can use expressions needed to handle international postal services.",
+          "nepali": "म अन्तर्राष्ट्रिय हुलाक सेवाका लागि आवश्यक अभिव्यक्ति प्रयोग गर्न सक्छु।",
+          "page": 277
+        },
+        {
+          "korean": "아는 것을 확인하는 질문을 할 수 있다.",
+          "english": "I can ask questions to confirm something I know.",
+          "nepali": "म आफूले जानेको कुरा पुष्टि गर्न प्रश्न सोध्न सक्छु।",
+          "page": 277
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

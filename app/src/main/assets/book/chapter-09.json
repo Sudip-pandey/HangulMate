@@ -1,0 +1,436 @@
+{
+  "chapter": 9,
+  "title_ko": "음식 주문",
+  "title_ne": "खाना अर्डर गर्ने",
+  "title_en": "Ordering Food",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "음식을 주문할 수 있다.",
+          "english": "Can order food.",
+          "nepali": "खाना अर्डर गर्न सकिन्छ।",
+          "page": 130
+        },
+        {
+          "korean": "물건의 개수를 말할 수 있다.",
+          "english": "Can say how many items there are.",
+          "nepali": "कति वटा छन् भन्न सकिन्छ।",
+          "page": 130
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "음식",
+          "english": "Food",
+          "nepali": "खाना",
+          "page": 131
+        },
+        {
+          "korean": "비빔밥",
+          "english": "bibimbap",
+          "nepali": "बिबिम्बाप",
+          "page": 131
+        },
+        {
+          "korean": "김밥",
+          "english": "gimbap",
+          "nepali": "गिम्बाप",
+          "page": 131
+        },
+        {
+          "korean": "우동",
+          "english": "udon",
+          "nepali": "उदोन",
+          "page": 131
+        },
+        {
+          "korean": "라면",
+          "english": "ramen",
+          "nepali": "रामेन",
+          "page": 131
+        },
+        {
+          "korean": "김치찌개",
+          "english": "kimchi-jjigae (kimchi stew)",
+          "nepali": "kimchi-jjigae (किम्ची झोल)",
+          "page": 131
+        },
+        {
+          "korean": "된장찌개",
+          "english": "doenjang-jjigae (soybean paste stew)",
+          "nepali": "doenjang-jjigae (सोयाबिन झोल)",
+          "page": 131
+        },
+        {
+          "korean": "불고기",
+          "english": "bulgogi",
+          "nepali": "बुल्गोगी",
+          "page": 131
+        },
+        {
+          "korean": "돈가스",
+          "english": "pork cutlet",
+          "nepali": "सुँगुरको कटलेट",
+          "page": 131
+        },
+        {
+          "korean": "자장면",
+          "english": "black-bean-sauce noodles",
+          "nepali": "कालो सिमी सस चाउचाउ",
+          "page": 131
+        },
+        {
+          "korean": "탕수육",
+          "english": "sweet and sour pork",
+          "nepali": "गुलियो-अमिलो सुँगुर",
+          "page": 131
+        },
+        {
+          "korean": "피자",
+          "english": "pizza",
+          "nepali": "पिज्जा",
+          "page": 131
+        },
+        {
+          "korean": "치킨",
+          "english": "chicken",
+          "nepali": "चिकेन",
+          "page": 131
+        },
+        {
+          "korean": "좋아하다",
+          "english": "to like",
+          "nepali": "मन पराउनु",
+          "page": 131
+        },
+        {
+          "korean": "싫어하다",
+          "english": "to dislike",
+          "nepali": "मन नपराउनु",
+          "page": 131
+        },
+        {
+          "korean": "맛있다",
+          "english": "to be delicious",
+          "nepali": "मीठो हुनु",
+          "page": 131
+        },
+        {
+          "korean": "맛없다",
+          "english": "to be not delicious",
+          "nepali": "मीठो नहुनु",
+          "page": 131
+        },
+        {
+          "korean": "좀",
+          "english": "please",
+          "nepali": "दिनुहोस्",
+          "page": 131
+        },
+        {
+          "korean": "숫자와 분류사",
+          "english": "Numbers and Classifiers",
+          "nepali": "सङ्ख्या र गणक शब्द",
+          "page": 134
+        },
+        {
+          "korean": "숫자",
+          "english": "Numbers",
+          "nepali": "सङ्ख्या",
+          "page": 134
+        },
+        {
+          "korean": "하나",
+          "english": "one",
+          "nepali": "एक",
+          "page": 134
+        },
+        {
+          "korean": "둘",
+          "english": "two",
+          "nepali": "दुई",
+          "page": 134
+        },
+        {
+          "korean": "셋",
+          "english": "three",
+          "nepali": "तीन",
+          "page": 134
+        },
+        {
+          "korean": "넷",
+          "english": "four",
+          "nepali": "चार",
+          "page": 134
+        },
+        {
+          "korean": "다섯",
+          "english": "five",
+          "nepali": "पाँच",
+          "page": 134
+        },
+        {
+          "korean": "여섯",
+          "english": "six",
+          "nepali": "छ",
+          "page": 134
+        },
+        {
+          "korean": "일곱",
+          "english": "seven",
+          "nepali": "सात",
+          "page": 134
+        },
+        {
+          "korean": "여덟",
+          "english": "eight",
+          "nepali": "आठ",
+          "page": 134
+        },
+        {
+          "korean": "아홉",
+          "english": "nine",
+          "nepali": "नौ",
+          "page": 134
+        },
+        {
+          "korean": "열",
+          "english": "ten",
+          "nepali": "दस",
+          "page": 134
+        },
+        {
+          "korean": "분류사",
+          "english": "Classifiers",
+          "nepali": "गणक शब्द",
+          "page": 134
+        },
+        {
+          "korean": "개",
+          "english": "unit (thing)",
+          "nepali": "वटा (वस्तु)",
+          "page": 134
+        },
+        {
+          "korean": "명",
+          "english": "unit (person)",
+          "nepali": "जना (व्यक्ति)",
+          "page": 134
+        },
+        {
+          "korean": "분",
+          "english": "unit (person/honorific)",
+          "nepali": "जना (आदरार्थी)",
+          "page": 134
+        },
+        {
+          "korean": "마리",
+          "english": "unit (animal)",
+          "nepali": "वटा (जनावर)",
+          "page": 134
+        },
+        {
+          "korean": "권",
+          "english": "unit (volume)",
+          "nepali": "वटा (किताब)",
+          "page": 134
+        },
+        {
+          "korean": "공기",
+          "english": "bowl",
+          "nepali": "कचौरा",
+          "page": 134
+        },
+        {
+          "korean": "그릇",
+          "english": "dish",
+          "nepali": "भाँडो",
+          "page": 134
+        },
+        {
+          "korean": "접시",
+          "english": "plate",
+          "nepali": "प्लेट",
+          "page": 134
+        },
+        {
+          "korean": "잔",
+          "english": "cup",
+          "nepali": "कप",
+          "page": 134
+        },
+        {
+          "korean": "병",
+          "english": "bottle",
+          "nepali": "बोतल",
+          "page": 134
+        },
+        {
+          "korean": "사람이나 물건을 셀 때는 ‘명사+숫자+분류사’의 순서로 쓴다.",
+          "english": "When counting people or objects, use the order ‘noun+number+classifier’.",
+          "nepali": "मानिस वा वस्तु गन्दा ‘नाम+सङ्ख्या+गणक शब्द’ को क्रम प्रयोग गर्नुहोस्।",
+          "page": 134
+        },
+        {
+          "korean": "‘하나, 둘, 셋, 넷’은 분류사 앞에서 ‘한, 두, 세, 네’로 쓴다.",
+          "english": "The numbers ‘하나, 둘, 셋, 넷’ change to ‘한, 두, 세, 네’ before a classifier.",
+          "nepali": "‘하나, 둘, 셋, 넷’ गणक शब्दअघि ‘한, 두, 세, 네’ मा बदलिन्छन्।",
+          "page": 134
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘주세요’는 명사 뒤에 쓰여 그 명사가 지시하는 대상을 달라는 요청이나 명령을 나타낸다.",
+          "english": "The phrase ‘주세요’ is placed after a noun to express a request or command for the item indicated by the noun.",
+          "nepali": "‘주세요’ नामपछि राखेर त्यस नामले जनाएको वस्तु माग्ने वा आदेश दिने भाव प्रकट गरिन्छ।",
+          "page": 132
+        },
+        {
+          "korean": "‘하고’는 명사와 결합하여 그 명사를 다른 명사와 연결하거나 그 명사가 지시하는 대상이 어떤 일을 함께 하는 대상임을 나타낸다.",
+          "english": "‘하고’ combines with nouns to link them to other nouns or to show that the noun it is attached to is participating in an action with another noun.",
+          "nepali": "‘하고’ नामसँग जोडिएर अर्को नामसँग जोड्छ, वा त्यो नाम अर्को नामसँगै कार्यमा सहभागी छ भन्ने जनाउँछ।",
+          "page": 135
+        },
+        {
+          "korean": "주로 구어에서 사용하는 ‘하고’와 달리 ‘와/과’는 대개 격식적 상황이나 문어에서 사용한다. 앞에 오는 명사의 마지막 음절에 받침이 있으면 ‘과’, 받침이 없으면 ‘와’를 붙인다.",
+          "english": "Unlike the colloquial ‘하고’, ‘와/과’ is used in formal situations or written language. If the last syllable of the preceding noun has a final consonant, use ‘과’. If it does not, use ‘와’.",
+          "nepali": "बोलचालको ‘하고’ भन्दा फरक, ‘와/과’ औपचारिक अवस्था वा लेख्य भाषामा प्रयोग हुन्छ। अघिल्लो नामको अन्तिम अक्षरमा अन्तिम व्यञ्जन भए ‘과’, नभए ‘와’ प्रयोग गर्नुहोस्।",
+          "page": 135
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "어서 오세요. 뭐 드시겠어요?",
+          "english": "Welcome! What would you like to eat?",
+          "nepali": "स्वागत छ! के खानुहुन्छ?",
+          "page": 133
+        },
+        {
+          "korean": "저는 비빔밥 주세요.",
+          "english": "I would like bibimbap, please.",
+          "nepali": "बिबिम्बाप दिनुहोस्।",
+          "page": 133
+        },
+        {
+          "korean": "저는 김치찌개 주세요.",
+          "english": "I would like kimchi stew, please.",
+          "nepali": "किम्ची झोल दिनुहोस्।",
+          "page": 133
+        },
+        {
+          "korean": "네, 알겠습니다.",
+          "english": "Okay, understood.",
+          "nepali": "हुन्छ, बुझेँ।",
+          "page": 133
+        },
+        {
+          "korean": "물도 좀 주세요.",
+          "english": "Please give us some water as well.",
+          "nepali": "पानी पनि दिनुहोस्।",
+          "page": 133
+        },
+        {
+          "korean": "‘ㅂ’는 어두의 초성에 올 때는 무성음으로 [p]와 비슷하게 발음되고, 모음 사이에 올 때는 유성음으로 [b]와 비슷하게 발음된다.",
+          "english": "When ‘ㅂ’ appears as the initial consonant of a word, it is pronounced as a voiceless sound similar to [p]. When it appears between vowels, it is pronounced as a voiced sound similar to [b].",
+          "nepali": "शब्दको सुरुमा ‘ㅂ’ आएमा अघोष [p] जस्तै उच्चारण हुन्छ। स्वरहरूको बिचमा आएमा सघोष [b] जस्तै उच्चारण हुन्छ।",
+          "page": 133
+        },
+        {
+          "korean": "어서 오세요. 뭐 드시겠어요?",
+          "english": "Welcome! What would you like?",
+          "nepali": "स्वागत छ! के लिनुहुन्छ?",
+          "page": 136
+        },
+        {
+          "korean": "커피 두 잔 주세요. 빵 있어요?",
+          "english": "Two cups of coffee, please. Do you have bread?",
+          "nepali": "दुई कप कफी दिनुहोस्। पाउरोटी छ?",
+          "page": 136
+        },
+        {
+          "korean": "아니요, 없어요. 케이크는 있어요.",
+          "english": "No, we don’t. We have cake.",
+          "nepali": "छैन। केक छ।",
+          "page": 136
+        },
+        {
+          "korean": "그럼 커피 두 잔하고 케이크 주세요.",
+          "english": "Then, two cups of coffee and some cake, please.",
+          "nepali": "त्यसो भए दुई कप कफी र केक दिनुहोस्।",
+          "page": 136
+        },
+        {
+          "korean": "네, 알겠습니다.",
+          "english": "Okay, understood.",
+          "nepali": "हुन्छ, बुझेँ।",
+          "page": 136
+        },
+        {
+          "korean": "맛있게 드세요.",
+          "english": "Enjoy your meal.",
+          "nepali": "राम्रोसँग खानुहोस्।",
+          "page": 136
+        },
+        {
+          "korean": "자, 식사합시다. 맛있게 드세요.",
+          "english": "Let’s eat. Enjoy your meal.",
+          "nepali": "खाऔँ। राम्रोसँग खानुहोस्।",
+          "page": 136
+        },
+        {
+          "korean": "네, 반장님도 맛있게 드세요.",
+          "english": "Yes, enjoy your meal too, Banjangnim.",
+          "nepali": "हजुर, बान्जाङनिम पनि राम्रोसँग खानुहोस्।",
+          "page": 136
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국인의 식사",
+          "english": "Korean Meals",
+          "nepali": "कोरियाली खाना",
+          "page": 137
+        },
+        {
+          "korean": "한국 사람들은 주로 밥, 국, 반찬으로 구성된 식사를 합니다. 밥은 한국 사람들의 주식으로 쌀로 짓습니다. 국은 국물이 있는 음식으로, 된장국이나 미역국 등 다양한 종류가 있습니다. 반찬은 김치나 나물과 같이 밥에 곁들여 먹는 음식으로, 함께 식사하는 사람들 간에 나누어 먹는 것이 일반적입니다. 식당에서 식사할 때는 보통 반찬이 무료로 제공됩니다. 한국 사람들은 가족과 함께 식사하는 것을 중요하게 생각하며, 함께 음식을 나누는 것을 소중히 여깁니다.",
+          "english": "Korean people usually have meals consisting of rice, soup, and side dishes. Rice is the staple food of the meal. There are various kinds of soups like soybean paste soup or seaweed soup made with broth. Side dishes, such as kimchi or vegetables, are served alongside the rice and are typically shared among the people dining together. Side dishes are usually provided for free at restaurants. Koreans value eating with their family and cherish sharing food together.",
+          "nepali": "कोरियालीहरू प्रायः भात, सुप र साइड डिश भएको खाना खान्छन्। भात खानाको मुख्य भाग हो। झोलबाट बनाइने सोयाबिन पेस्टको सुप वा समुन्द्री झारको सुपजस्ता विभिन्न सुप हुन्छन्। किम्ची वा तरकारीजस्ता साइड डिश भातसँगै दिइन्छ र प्रायः सँगै खानेहरूले बाँडेर खान्छन्। रेस्टुरेन्टमा साइड डिश प्रायः सित्तैमा दिइन्छ। कोरियालीहरू परिवारसँग खाना खान र खाना बाँडेर खान महत्त्व दिन्छन्।",
+          "page": 137
+        },
+        {
+          "korean": "최근에는 외식이 증가하면서 다양한 음식을 제공하는 식당이 많아지고, 편의를 위해 키오스크를 사용하여 음식을 주문하는 가게가 늘어나고 있습니다.",
+          "english": "Recently, eating out has increased, leading to a variety of restaurants offering different foods. For convenience, more places are using kiosks for ordering food.",
+          "nepali": "आजकल बाहिर खाने चलन बढेको छ र विभिन्न खाना पाइने रेस्टुरेन्ट धेरै भएका छन्। सजिलोका लागि खाना अर्डर गर्न किओस्क प्रयोग गर्ने ठाउँ बढिरहेका छन्।",
+          "page": 137
+        },
+        {
+          "korean": "키오스크를 이용하면 터치스크린을 통해 메뉴를 선택하고 결제까지 한 번에 할 수 있어 매우 편리합니다. 키오스크를 이용하는 방법은 간단합니다. 원하는 메뉴와 개수, 옵션을 선택한 후 결제 버튼을 누르고, 카드나 모바일 결제를 통해 결제하면 됩니다. 주문이 완료되면 영수증이 출력됩니다.",
+          "english": "Kiosks allow customers to choose their menu items and pay at the same time via touchscreen, making the process very convenient. The process of using a kiosk is simple. You select your desired menu items, quantity, and options, then press the payment button and pay with a card or mobile payment. Once the order is completed, a receipt is printed.",
+          "nepali": "किओस्कमा ग्राहकले टचस्क्रिनबाट मेनु छानेर त्यहीँ भुक्तानी पनि गर्न सक्छन्, त्यसैले यो धेरै सजिलो छ। किओस्क प्रयोग गर्ने तरिका सरल छ। चाहेको मेनु, सङ्ख्या र विकल्प छानेर भुक्तानी बटन थिची कार्ड वा मोबाइल भुक्तानीबाट तिर्नुहोस्। अर्डर सकिएपछि रसिद छापिन्छ।",
+          "page": 137
+        },
+        {
+          "korean": "키오스크를 이용하면 메뉴를 자세히 볼 수 있고, 주문을 빠르게 할 수 있습니다. 키오스크 덕분에 사람들이 간편하게 음식을 주문할 수 있게 되었습니다.",
+          "english": "Using a kiosk allows you to view the menu in detail and place orders quickly. Thanks to kiosks, people can order food conveniently.",
+          "nepali": "किओस्क प्रयोग गर्दा मेनु विस्तारमा हेरेर छिटो अर्डर गर्न सकिन्छ। किओस्कका कारण मानिसहरू सजिलै खाना अर्डर गर्न सक्छन्।",
+          "page": 137
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,388 @@
+{
+  "chapter": 15,
+  "title_ko": "옷차림",
+  "title_ne": "लुगाफाटा",
+  "title_en": "Clothing",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "옷차림에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about clothing.",
+          "nepali": "लुगाबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 190
+        },
+        {
+          "korean": "물건의 색깔을 말할 수 있다.",
+          "english": "Can talk about the color of objects.",
+          "nepali": "वस्तुको रङबारे कुरा गर्न सकिन्छ।",
+          "page": 190
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "입다",
+          "english": "to wear (clothes)",
+          "nepali": "लुगा लगाउनु",
+          "page": 191
+        },
+        {
+          "korean": "청바지",
+          "english": "jeans",
+          "nepali": "जिन्स",
+          "page": 191
+        },
+        {
+          "korean": "티셔츠",
+          "english": "t-shirt",
+          "nepali": "टि-सर्ट",
+          "page": 191
+        },
+        {
+          "korean": "잠바(점퍼)",
+          "english": "jacket",
+          "nepali": "ज्याकेट",
+          "page": 191
+        },
+        {
+          "korean": "원피스",
+          "english": "dress",
+          "nepali": "ड्रेस",
+          "page": 191
+        },
+        {
+          "korean": "치마",
+          "english": "skirt",
+          "nepali": "स्कर्ट",
+          "page": 191
+        },
+        {
+          "korean": "반바지",
+          "english": "shorts",
+          "nepali": "छोटो पाइन्ट",
+          "page": 191
+        },
+        {
+          "korean": "신다",
+          "english": "to wear (shoes)",
+          "nepali": "जुत्ता लगाउनु",
+          "page": 191
+        },
+        {
+          "korean": "운동화",
+          "english": "sneakers",
+          "nepali": "खेलकुद जुत्ता",
+          "page": 191
+        },
+        {
+          "korean": "슬리퍼",
+          "english": "slippers",
+          "nepali": "चप्पल",
+          "page": 191
+        },
+        {
+          "korean": "구두",
+          "english": "(formal) shoes",
+          "nepali": "(औपचारिक) जुत्ता",
+          "page": 191
+        },
+        {
+          "korean": "양말",
+          "english": "socks",
+          "nepali": "मोजा",
+          "page": 191
+        },
+        {
+          "korean": "장화",
+          "english": "rain boots",
+          "nepali": "रेन बुट",
+          "page": 191
+        },
+        {
+          "korean": "쓰다",
+          "english": "to wear (on the head)",
+          "nepali": "टोपी लगाउनु",
+          "page": 191
+        },
+        {
+          "korean": "안경",
+          "english": "glasses",
+          "nepali": "चस्मा",
+          "page": 191
+        },
+        {
+          "korean": "선글라스",
+          "english": "sunglasses",
+          "nepali": "सनग्लास",
+          "page": 191
+        },
+        {
+          "korean": "모자",
+          "english": "cap",
+          "nepali": "टोपी",
+          "page": 191
+        },
+        {
+          "korean": "빨간색",
+          "english": "red",
+          "nepali": "रातो",
+          "page": 194
+        },
+        {
+          "korean": "주황색",
+          "english": "orange",
+          "nepali": "सुन्तला रङ",
+          "page": 194
+        },
+        {
+          "korean": "노란색",
+          "english": "yellow",
+          "nepali": "पहेँलो",
+          "page": 194
+        },
+        {
+          "korean": "초록색",
+          "english": "green",
+          "nepali": "हरियो",
+          "page": 194
+        },
+        {
+          "korean": "하늘색",
+          "english": "sky blue",
+          "nepali": "आकाशे नीलो",
+          "page": 194
+        },
+        {
+          "korean": "파란색",
+          "english": "blue",
+          "nepali": "नीलो",
+          "page": 194
+        },
+        {
+          "korean": "보라색",
+          "english": "violet",
+          "nepali": "बैजनी",
+          "page": 194
+        },
+        {
+          "korean": "분홍색",
+          "english": "pink",
+          "nepali": "गुलाबी",
+          "page": 194
+        },
+        {
+          "korean": "회색",
+          "english": "gray",
+          "nepali": "खरानी रङ",
+          "page": 194
+        },
+        {
+          "korean": "까만색",
+          "english": "black",
+          "nepali": "कालो",
+          "page": 194
+        },
+        {
+          "korean": "하얀색",
+          "english": "white",
+          "nepali": "सेतो",
+          "page": 194
+        },
+        {
+          "korean": "갈색",
+          "english": "brown",
+          "nepali": "खैरो",
+          "page": 194
+        },
+        {
+          "korean": "쇼핑몰",
+          "english": "shopping mall",
+          "nepali": "सपिङ मल",
+          "page": 194
+        },
+        {
+          "korean": "결혼식",
+          "english": "wedding",
+          "nepali": "विवाह",
+          "page": 194
+        },
+        {
+          "korean": "밝다",
+          "english": "to be bright",
+          "nepali": "उज्यालो हुनु",
+          "page": 194
+        },
+        {
+          "korean": "어둡다",
+          "english": "to be dark",
+          "nepali": "अँध्यारो हुनु",
+          "page": 194
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-고 있다’는 ‘입다, 신다, 쓰다, 들다, 벗다, 타다, 가지다, 알다, 좋아하다, 사랑하다’ 등의 일부 동사에 붙어 행위가 끝난 뒤의 그 결과가 지속되거나 감정, 인지가 지속되는 상태임을 나타낸다.",
+          "english": "‘-고 있다’ is used with verbs like ‘입다 (to wear), 신다 (to wear shoes), 쓰다 (to wear on the head), 들다 (to hold), 벗다 (to take off), 타다 (to ride), 가지다 (to have), 알다 (to know), 좋아하다 (to like), 사랑하다 (to love)’, etc., to show a state where the action is finished and the result of that action stays that way. It is also used to indicate that someone's feelings or perception continues.",
+          "nepali": "‘-고 있다’ ‘입다 (लुगा लगाउनु), 신다 (जुत्ता लगाउनु), 쓰다 (टोपी लगाउनु), 들다 (समात्नु), 벗다 (फुकाल्नु), 타다 (चढ्नु), 가지다 (हुनु), 알다 (थाहा हुनु), 좋아하다 (मन पराउनु), 사랑하다 (माया गर्नु)’ जस्ता क्रियासँग प्रयोग गरिन्छ र कार्य सकिएर त्यसको परिणाम त्यसै रहेको अवस्था देखाउँछ। कसैको भावना वा बुझाइ जारी रहेको जनाउन पनि यो प्रयोग गरिन्छ।",
+          "page": 192
+        },
+        {
+          "korean": "문장의 주체가 높임의 대상일 경우에는 ‘-고 있다’ 대신 ‘-고 계시다’를 사용한다.",
+          "english": "When the subject of the sentence is someone who is to be respected, ‘-고 계시다’ is used instead of ‘-고 있다’.",
+          "nepali": "वाक्यको कर्ता सम्मान गर्नुपर्ने व्यक्ति भए ‘-고 있다’ को सट्टा ‘-고 계시다’ प्रयोग गरिन्छ।",
+          "page": 192
+        },
+        {
+          "korean": "‘-(으)ㄴ’은 형용사에 붙어 그 형용사가 표현하는 상태가 뒤에 오는 명사의 현재 상태임을 나타낸다.",
+          "english": "‘-(으)ㄴ’ is attached to adjectives to describe the current state of the noun that follows.",
+          "nepali": "‘-(으)ㄴ’ विशेषणमा जोडिएर पछाडि आउने संज्ञाको हालको अवस्था वर्णन गर्छ।",
+          "page": 195
+        },
+        {
+          "korean": "‘재미있다, 재미없다’, ‘맛있다, 맛없다’ 등의 형용사에는 ‘-는’을 붙인다.",
+          "english": "For adjectives like ‘재미있다 (to be fun), 재미없다 (to be uninteresting)’, ‘맛있다 (to be delicious), 맛없다 (to be not delicious)’, ‘-는’ is used.",
+          "nepali": "‘재미있다 (रमाइलो हुनु), 재미없다 (रमाइलो नहुनु)’, ‘맛있다 (मीठो हुनु), 맛없다 (मीठो नहुनु)’ जस्ता विशेषणमा ‘-는’ प्रयोग गरिन्छ।",
+          "page": 195
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "왕민 씨, 지금 어디에 있어요?",
+          "english": "Where are you now, Wangmin?",
+          "nepali": "वाङमिन, अहिले कहाँ हुनुहुन्छ?",
+          "page": 193
+        },
+        {
+          "korean": "영화관 앞에 있어요.",
+          "english": "I’m in front of the movie theater.",
+          "nepali": "म चलचित्र हलअगाडि छु।",
+          "page": 193
+        },
+        {
+          "korean": "저도 영화관 앞에 있어요. 무슨 옷을 입고 있어요?",
+          "english": "I’m also in front of the movie theater. What are you wearing?",
+          "nepali": "म पनि चलचित्र हलअगाडि छु। तपाईंले के लगाउनुभएको छ?",
+          "page": 193
+        },
+        {
+          "korean": "셔츠하고 반바지를 입고 있어요.",
+          "english": "I’m wearing a shirt and shorts.",
+          "nepali": "मैले सर्ट र छोटो पाइन्ट लगाएको छु।",
+          "page": 193
+        },
+        {
+          "korean": "그리고 모자를 쓰고 있어요.",
+          "english": "I’m also wearing a cap.",
+          "nepali": "मैले टोपी पनि लगाएको छु।",
+          "page": 193
+        },
+        {
+          "korean": "아, 저기 왕민 씨가 있네요. 왕민 씨!",
+          "english": "Ah, there you are. Wangmin!",
+          "nepali": "अहा, त्यहाँ हुनुहुँदो रहेछ। वाङमिन!",
+          "page": 193
+        },
+        {
+          "korean": "‘ㅅ, ㅆ’는 치조 마찰음이다. ‘ㅅ’는 영어의 자음 앞 ‘s’(예, small, street)처럼 평음으로 발음되고, ‘ㅆ’는 모음 앞 ‘s’(예, song, sack)처럼 경음으로 발음된다.",
+          "english": "‘ㅅ, ㅆ’ are alveolar fricatives. ‘ㅅ’ is pronounced like the neutral ‘s’ before consonants in English words like ‘small, street', and ‘ㅆ’ is pronounced like the tense ‘s’ in words like ‘song, sack.’",
+          "nepali": "‘ㅅ, ㅆ’ दन्तमूलीय घर्षी व्यञ्जन हुन्। ‘ㅅ’ अङ्ग्रेजी ‘small, street’ जस्ता शब्दमा व्यञ्जनअगाडिको सामान्य ‘s’ जस्तै र ‘ㅆ’ ‘song, sack’ जस्ता शब्दमा कडा ‘s’ जस्तै उच्चारण गरिन्छ।",
+          "page": 193
+        },
+        {
+          "korean": "딜로바 씨, 뭐 봐요?",
+          "english": "What are you looking at, Dilova?",
+          "nepali": "दिलोभा, के हेर्दै हुनुहुन्छ?",
+          "page": 196
+        },
+        {
+          "korean": "인터넷 쇼핑몰에서 옷을 봐요. 이번 주 일요일에 친구 결혼식이 있어서 옷을 사야 돼요.",
+          "english": "I’m looking at clothes on an online shopping mall. I have to buy clothes because I have a friend’s wedding this Sunday.",
+          "nepali": "म अनलाइन सपिङ मलमा लुगा हेर्दै छु। यस आइतबार साथीको विवाह भएकाले लुगा किन्नुपर्छ।",
+          "page": 196
+        },
+        {
+          "korean": "이 노란색 치마가 예쁘네요. 이 치마 어때요?",
+          "english": "This yellow skirt is pretty. What do you think of this skirt?",
+          "nepali": "यो पहेँलो स्कर्ट राम्रो छ। यो स्कर्ट तपाईंलाई कस्तो लाग्छ?",
+          "page": 196
+        },
+        {
+          "korean": "좀 짧아요. 저는 짧은 치마를 안 좋아해요.",
+          "english": "It’s a bit short. I don’t like short skirts.",
+          "nepali": "अलि छोटो छ। मलाई छोटो स्कर्ट मन पर्दैन।",
+          "page": 196
+        },
+        {
+          "korean": "그럼 이 파란색 원피스는 어때요?",
+          "english": "Then how about this blue dress?",
+          "nepali": "त्यसो भए यो नीलो ड्रेस कस्तो छ?",
+          "page": 196
+        },
+        {
+          "korean": "마음에 들어요.",
+          "english": "I like it.",
+          "nepali": "मलाई मन पर्छ।",
+          "page": 196
+        },
+        {
+          "korean": "이 잠바 어때요?",
+          "english": "How about this jacket?",
+          "nepali": "यो ज्याकेट कस्तो छ?",
+          "page": 196
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 전통 의상",
+          "english": "Korea's Traditional Clothing",
+          "nepali": "कोरियाको परम्परागत लुगा",
+          "page": 197
+        },
+        {
+          "korean": "한복은 한국의 전통 의상입니다. 한복은 색상이 화려하며, 디자인이 우아하고 아름답습니다. 그래서 한국 사람들은 설날이나 결혼식과 같이 특별하고 중요한 날에는 전통 한복을 입습니다.",
+          "english": "‘Hanbok’ is the traditional clothing of Korea. Hanbok is colorful, and its design is elegant and beautiful. Therefore, Koreans wear traditional hanbok on special and important days, such as New Year's Day or weddings.",
+          "nepali": "‘hanbok (हानबोक)’ कोरियाको परम्परागत लुगा हो। hanbok रङ्गीचङ्गी हुन्छ र यसको बनावट सुन्दर र आकर्षक हुन्छ। त्यसैले कोरियालीहरू नयाँ वर्ष वा विवाह जस्ता विशेष र महत्त्वपूर्ण दिनमा परम्परागत hanbok लगाउँछन्।",
+          "page": 197
+        },
+        {
+          "korean": "남성 한복은 바지와 저고리, 조끼로 구성되고, 여성 한복은 치마와 저고리로 구성됩니다. 한복은 자연스러운 주름과 풍성한 실루엣으로 모든 체형의 사람들에게 어울린다는 장점이 있습니다.",
+          "english": "Men's hanbok consists of pants, a jacket, and a vest, while women's hanbok consists of a skirt and a jacket. Hanbok has the advantage of looking good on people of all body shapes due to its natural pleats and voluminous silhouette.",
+          "nepali": "पुरुषको hanbok मा पाइन्ट, ज्याकेट र भेस्ट हुन्छ भने महिलाको hanbok मा स्कर्ट र ज्याकेट हुन्छ। प्राकृतिक मुजा र फराकिलो बनावटका कारण hanbok सबै शरीरका मानिसलाई सुहाउँछ।",
+          "page": 197
+        },
+        {
+          "korean": "그러나 전통 한복은 평상복으로 입기에는 다소 불편한 점이 있어 요즘에는 전통 한복을 개량하여 만든 생활한복을 입는 사람들이 많아지고 있습니다. 생활한복은 전통 한복보다 디자인이 단순하고 실용적이어서 언제나 편하게 입을 수 있습니다. 이러한 한복의 변화는 한복의 대중화에 기여하였습니다.",
+          "english": "However, traditional hanbok can be somewhat uncomfortable to wear as everyday clothing. That's why in recent times more people have been wearing modified hanbok, called saenghwal hanbok (modernized hanbok), which is simpler in design and more practical. As it is more comfortable to wear at any time, this change in hanbok has contributed to its popularization.",
+          "nepali": "तर परम्परागत hanbok दैनिक लुगाका रूपमा लगाउन केही असजिलो हुन सक्छ। त्यसैले हाल धेरै मानिसले परिमार्जित hanbok लगाउन थालेका छन्, जसलाई saenghwal hanbok (आधुनिक hanbok) भनिन्छ; यो बनावटमा सरल र बढी व्यावहारिक छ। जुनसुकै बेला लगाउन सजिलो भएकाले hanbok को यो परिवर्तनले यसको लोकप्रियता बढाएको छ।",
+          "page": 197
+        },
+        {
+          "korean": "한복은 입는 사람의 연령이나 역할 등에 따라 색깔과 디자인이 조금 다릅니다. 결혼식에서 신랑의 어머니는 보통 푸른색 계통의 점잖은 한복을 입고, 신부의 어머니는 분홍색 계통의 단아한 한복을 입습니다.",
+          "english": "The color and design of hanbok vary slightly depending on the wearer's age and role. For example, at a wedding, the groom's mother usually wears a decorous hanbok in blue tones, while the bride's mother wears a modest hanbok in pink tones.",
+          "nepali": "hanbok को रङ र बनावट लगाउने व्यक्तिको उमेर र भूमिकाअनुसार अलि फरक हुन्छ। उदाहरणका लागि विवाहमा दुलाहाकी आमा सामान्यतया नीलो रङको मर्यादित hanbok लगाउँछिन् भने दुलहीकी आमा गुलाबी रङको साधारण hanbok लगाउँछिन्।",
+          "page": 197
+        },
+        {
+          "korean": "최근 들어서는 한복 페스티벌이나 한복 패션쇼 등을 통해 한복의 아름다움을 세계적으로 널리 알리려는 노력이 이어지고 있습니다.",
+          "english": "Recently efforts have been made to promote the beauty of hanbok globally through hanbok festivals and hanbok fashion shows.",
+          "nepali": "हाल hanbok महोत्सव र hanbok फेसन शोमार्फत hanbok को सुन्दरता विश्वभर चिनाउने प्रयास भइरहेको छ।",
+          "page": 197
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

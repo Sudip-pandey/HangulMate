@@ -1,0 +1,460 @@
+{
+  "chapter": 3,
+  "title_ko": "위치와 장소",
+  "title_ne": "स्थान र ठाउँहरू",
+  "title_en": "Locations and Places",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "집에 있는 물건에 대해 말할 수 있다.",
+          "english": "Can talk about items at home.",
+          "nepali": "घरका सामानबारे कुरा गर्न सकिन्छ।",
+          "page": 70
+        },
+        {
+          "korean": "사람이나 물건이 있는 장소에 대해 말할 수 있다.",
+          "english": "Can talk about where a person or object is.",
+          "nepali": "मानिस वा वस्तु कहाँ छ भन्ने कुरा गर्न सकिन्छ।",
+          "page": 70
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "에어컨",
+          "english": "air conditioner",
+          "nepali": "एयर कन्डिसनर",
+          "page": 71
+        },
+        {
+          "korean": "침대",
+          "english": "bed",
+          "nepali": "ओछ्यान",
+          "page": 71
+        },
+        {
+          "korean": "의자",
+          "english": "chair",
+          "nepali": "कुर्सी",
+          "page": 71
+        },
+        {
+          "korean": "책상",
+          "english": "desk",
+          "nepali": "डेस्क",
+          "page": 71
+        },
+        {
+          "korean": "옷장",
+          "english": "closet",
+          "nepali": "दराज",
+          "page": 71
+        },
+        {
+          "korean": "소파",
+          "english": "sofa",
+          "nepali": "सोफा",
+          "page": 71
+        },
+        {
+          "korean": "텔레비전",
+          "english": "television",
+          "nepali": "टेलिभिजन",
+          "page": 71
+        },
+        {
+          "korean": "전자레인지",
+          "english": "microwave",
+          "nepali": "माइक्रोवेभ",
+          "page": 71
+        },
+        {
+          "korean": "세탁기",
+          "english": "washer",
+          "nepali": "वासिङ मेसिन",
+          "page": 71
+        },
+        {
+          "korean": "냉장고",
+          "english": "refrigerator",
+          "nepali": "फ्रिज",
+          "page": 71
+        },
+        {
+          "korean": "청소기",
+          "english": "vacuum cleaner",
+          "nepali": "भ्याकुम क्लिनर",
+          "page": 71
+        },
+        {
+          "korean": "식탁",
+          "english": "table",
+          "nepali": "टेबल",
+          "page": 71
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 71
+        },
+        {
+          "korean": "회사",
+          "english": "workplace",
+          "nepali": "कार्यस्थल",
+          "page": 74
+        },
+        {
+          "korean": "식당",
+          "english": "restaurant",
+          "nepali": "रेस्टुरेन्ट",
+          "page": 74
+        },
+        {
+          "korean": "은행",
+          "english": "bank",
+          "nepali": "बैंक",
+          "page": 74
+        },
+        {
+          "korean": "커피숍",
+          "english": "coffee shop",
+          "nepali": "कफी पसल",
+          "page": 74
+        },
+        {
+          "korean": "편의점",
+          "english": "convenience store",
+          "nepali": "सुविधा पसल",
+          "page": 74
+        },
+        {
+          "korean": "시장",
+          "english": "market",
+          "nepali": "बजार",
+          "page": 74
+        },
+        {
+          "korean": "미용실",
+          "english": "hair salon",
+          "nepali": "कपाल काट्ने पसल",
+          "page": 74
+        },
+        {
+          "korean": "슈퍼마켓",
+          "english": "supermarket",
+          "nepali": "सुपरमार्केट",
+          "page": 74
+        },
+        {
+          "korean": "약국",
+          "english": "pharmacy",
+          "nepali": "औषधि पसल",
+          "page": 74
+        },
+        {
+          "korean": "병원",
+          "english": "hospital",
+          "nepali": "अस्पताल",
+          "page": 74
+        },
+        {
+          "korean": "우체국",
+          "english": "post office",
+          "nepali": "हुलाक कार्यालय",
+          "page": 74
+        },
+        {
+          "korean": "집",
+          "english": "house",
+          "nepali": "घर",
+          "page": 74
+        },
+        {
+          "korean": "방",
+          "english": "room",
+          "nepali": "कोठा",
+          "page": 74
+        },
+        {
+          "korean": "화장실",
+          "english": "restroom",
+          "nepali": "शौचालय",
+          "page": 74
+        },
+        {
+          "korean": "거실",
+          "english": "living room",
+          "nepali": "बैठक कोठा",
+          "page": 74
+        },
+        {
+          "korean": "부엌",
+          "english": "here",
+          "nepali": "यहाँ",
+          "page": 74
+        },
+        {
+          "korean": "여기",
+          "english": "there",
+          "nepali": "त्यहाँ",
+          "page": 74
+        },
+        {
+          "korean": "거기",
+          "english": "kitchen",
+          "nepali": "भान्सा",
+          "page": 74
+        },
+        {
+          "korean": "저기",
+          "english": "over there",
+          "nepali": "उता",
+          "page": 74
+        },
+        {
+          "korean": "어디",
+          "english": "where",
+          "nepali": "कहाँ",
+          "page": 74
+        },
+        {
+          "korean": "기숙사",
+          "english": "dorm (dormitory)",
+          "nepali": "छात्रावास (डर्मिटरी)",
+          "page": 74
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 74
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "'이/가'는 명사와 결합하여 문장의 주어임을 나타낸다.",
+          "english": "‘이/가’ combines with a noun to indicate the subject of a sentence.",
+          "nepali": "‘이/가’ नामसँग जोडिएर वाक्यको कर्ता जनाउँछ।",
+          "page": 72
+        },
+        {
+          "korean": "'이/가 있어요'는 사람이나 물건의 존재, 소유를 나타낸다. '이/가 없어요'는 존재하지 않거나 소유하고 있지 않을 때 사용한다.",
+          "english": "‘이/가 있어요’ shows the existence or possession of a person or object. ‘이/가 없어요’ is used when something does not exist or is not possessed.",
+          "nepali": "‘이/가 있어요’ ले मानिस वा वस्तु छ वा कसैसँग छ भन्ने देखाउँछ। ‘이/가 없어요’ केही छैन वा कसैसँग छैन भन्दा प्रयोग गरिन्छ।",
+          "page": 72
+        },
+        {
+          "korean": "존재나 소유에 대하여 물을 때는 형태 변화 없이 '이/가 있어요?, 없어요?'를 사용한다.",
+          "english": "When asking about the existence or possession of something, ‘이/가 있어요?, 없어요?’ is used.",
+          "nepali": "कुनै कुरा छ कि छैन भनेर सोध्दा ‘이/가 있어요?, 없어요?’ प्रयोग गरिन्छ।",
+          "page": 72
+        },
+        {
+          "korean": "[보기]와 같이 문장을 쓰세요.",
+          "english": "Write the sentences as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै वाक्य लेख्नुहोस्।",
+          "page": 72
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the picture and complete the conversation as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 72
+        },
+        {
+          "korean": "'에'는 장소를 나타내는 명사와 결합하여 사람이나 물건이 존재하는 장소를 나타낸다.",
+          "english": "‘에’ combines with a noun to show a place where a person or object is.",
+          "nepali": "‘에’ नामसँग जोडिएर मानिस वा वस्तु रहेको ठाउँ देखाउँछ।",
+          "page": 75
+        },
+        {
+          "korean": "[보기]와 같이 문장을 쓰세요.",
+          "english": "Write the sentences as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै वाक्य लेख्नुहोस्।",
+          "page": 75
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 75
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "침대가 있어요?",
+          "english": "Is there a bed?",
+          "nepali": "के ओछ्यान छ?",
+          "page": 73
+        },
+        {
+          "korean": "네, 침대가 있어요.",
+          "english": "Yes, there is a bed.",
+          "nepali": "हो, ओछ्यान छ।",
+          "page": 73
+        },
+        {
+          "korean": "옷장도 있어요?",
+          "english": "Is there also a closet?",
+          "nepali": "के दराज पनि छ?",
+          "page": 73
+        },
+        {
+          "korean": "아니요, 옷장은 없어요. 소파가 있어요.",
+          "english": "No, there is no closet. There is a sofa.",
+          "nepali": "होइन, दराज छैन। सोफा छ।",
+          "page": 73
+        },
+        {
+          "korean": "'도'는 명사와 결합하여 이미 있는 어떤 것에 다른 것이 추가적으로 포함됨을 나타낸다.",
+          "english": "‘도’ combines with nouns to show that something is additionally included with something.",
+          "nepali": "‘도’ नामसँग जोडिएर कुनै कुरा थप रूपमा समावेश छ भन्ने देखाउँछ।",
+          "page": 73
+        },
+        {
+          "korean": "옷장이 있어요?",
+          "english": "Is there a closet?",
+          "nepali": "के दराज छ?",
+          "page": 73
+        },
+        {
+          "korean": "소파가 있어요?",
+          "english": "Is there a sofa?",
+          "nepali": "के सोफा छ?",
+          "page": 73
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 73
+        },
+        {
+          "korean": "'ㅚ', 'ㅟ'는 각각 [ø], [y]로 발음하거나 이중모음인 [we]나 [wi]로 발음한다.",
+          "english": "‘ㅚ’ and ‘ㅟ’ are pronounced as [ø] and [y], or as diphthongs [we] and [wi].",
+          "nepali": "‘ㅚ’ र ‘ㅟ’ को उच्चारण [ø] र [y], वा द्विस्वर [we] र [wi] का रूपमा हुन्छ।",
+          "page": 73
+        },
+        {
+          "korean": "닛차난 씨는 어디에 있어요?",
+          "english": "Where is Nitchanan?",
+          "nepali": "निचानान कहाँ छिन्?",
+          "page": 76
+        },
+        {
+          "korean": "식당에 있어요.",
+          "english": "She is at the restaurant.",
+          "nepali": "उनी रेस्टुरेन्टमा छिन्।",
+          "page": 76
+        },
+        {
+          "korean": "아지자 씨도 식당에 있어요?",
+          "english": "Is Aziza also at the restaurant?",
+          "nepali": "के अजिजा पनि रेस्टुरेन्टमा छिन्?",
+          "page": 76
+        },
+        {
+          "korean": "아니요, 아지자 씨는 미용실에 있어요.",
+          "english": "No, Aziza is at the hair salon.",
+          "nepali": "होइन, अजिजा कपाल काट्ने पसलमा छिन्।",
+          "page": 76
+        },
+        {
+          "korean": "닛차난 씨는 식당에 있어요?",
+          "english": "Is Nitchanan at the restaurant?",
+          "nepali": "के निचानान रेस्टुरेन्टमा छिन्?",
+          "page": 76
+        },
+        {
+          "korean": "아지자 씨는 어디에 있어요?",
+          "english": "Where is Aziza?",
+          "nepali": "अजिजा कहाँ छिन्?",
+          "page": 76
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 76
+        },
+        {
+          "korean": "가: 디안 씨, 이따 두 시에 전화하세요.",
+          "english": "Dian, please call me at two o'clock.",
+          "nepali": "दियान, कृपया मलाई दुई बजे फोन गर्नुहोस्।",
+          "page": 76
+        },
+        {
+          "korean": "나: 네, 반장님. 알겠습니다.",
+          "english": "Yes, Banjangnim. Understood.",
+          "nepali": "हुन्छ, बान्जाङनिम। बुझेँ।",
+          "page": 76
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 도시",
+          "english": "Korea's Cities",
+          "nepali": "कोरियाका सहरहरू",
+          "page": 77
+        },
+        {
+          "korean": "한국에는 한 개의 특별시(서울)와 한 개의 특별자치시(세종), 여섯 개의 광역시(인천, 대전, 부산, 울산, 대구, 광주)가 있습니다. 서울은 한국에서 가장 큰 도시로 정치, 경제, 문화의 중심지입니다. 주변의 인천, 경기도와 함께 수도권을 이루며, 이 지역에는 50%가 넘는 한국 사람들이 거주합니다. 인천은 대한민국의 관문으로서, 인천국제공항과 인천항이 위치해 있습니다.",
+          "english": "Korea has one special city (Seoul), one special self-governing city (Sejong), and six metropolitan cities (Incheon, Daejeon, Busan, Ulsan, Daegu, Gwangju). Seoul is the largest city in Korea and the center of politics, economy, and culture. Along with Incheon and Gyeonggi Province, it forms the Seoul Capital Area, where over 50% of Koreans live. Incheon is the gateway to Korea, with Incheon International Airport and Incheon Port.",
+          "nepali": "कोरियामा एउटा विशेष सहर (सउल), एउटा विशेष स्वशासित सहर (सेजोङ) र छवटा महानगरीय सहर (इन्चोन, देजोन, बुसान, उल्सान, देगु, ग्वाङजु) छन्। सउल कोरियाको सबैभन्दा ठूलो सहर र राजनीति, अर्थतन्त्र र संस्कृतिको केन्द्र हो। इन्चोन र ग्योङगी प्रान्तसँग मिलेर यसले सउल राजधानी क्षेत्र बनाउँछ, जहाँ 50% भन्दा बढी कोरियाली बस्छन्। इन्चोन कोरियाको प्रवेशद्वार हो, जहाँ इन्चोन अन्तर्राष्ट्रिय विमानस्थल र इन्चोन बन्दरगाह छन्।",
+          "page": 77
+        },
+        {
+          "korean": "한편, 세종특별자치시는 2012년에 행정 업무를 효율적으로 수행하기 위해 만들어진 행정중심복합도시로, 교육부, 고용노동부 등 대부분의 정부 부처가 위치해 있습니다. 인근에는 경부선과 호남선이 지나가는 교통과 과학의 중심지인 대전이 있습니다.",
+          "english": "Sejong Special Self-Governing City was established in 2012 to efficiently conduct administrative work and is home to most government ministries such as the Ministry of Education and the Ministry of Employment and Labor. Nearby is Daejeon, a hub of transportation and science, through which the Gyeongbu Railway Line and the Honam Railway Line pass.",
+          "nepali": "सेजोङ विशेष स्वशासित सहर प्रशासनिक काम प्रभावकारी रूपमा गर्न 2012 मा स्थापना गरिएको हो र यहाँ शिक्षा मन्त्रालय तथा रोजगार र श्रम मन्त्रालयजस्ता धेरैजसो सरकारी मन्त्रालय छन्। नजिकै यातायात र विज्ञानको केन्द्र देजोन छ, जहाँबाट ग्योङबु रेलमार्ग र होनाम रेलमार्ग जान्छन्।",
+          "page": 77
+        },
+        {
+          "korean": "부산은 한국에서 두 번째로 큰 도시로, 세계적인 규모의 부산항이 있으며, 아름다운 해변이 있어 많은 관광객이 방문합니다. 인근에는 자동차, 조선, 중화학 산업이 발달한 공업 도시 울산이 있습니다.",
+          "english": "Busan is the second-largest city in Korea, with the world- renowned Busan Port and beautiful beaches that attract many tourists. Nearby is Ulsan, an industrial city with developed automobile, shipbuilding, and petrochemical industries.",
+          "nepali": "बुसान कोरियाको दोस्रो ठूलो सहर हो, जहाँ विश्वप्रसिद्ध बुसान बन्दरगाह र सुन्दर समुद्री किनारहरू छन् जसले धेरै पर्यटक आकर्षित गर्छन्। नजिकै उल्सान छ, जुन अटोमोबाइल, जहाज निर्माण र पेट्रोकेमिकल उद्योग विकसित भएको औद्योगिक सहर हो।",
+          "page": 77
+        },
+        {
+          "korean": "이 외에도 한국의 남동쪽인 경상도 지방에는 섬유 산업의 도시인 대구가 있고, 남서쪽인 전라도 지방에는 문화와 예술의 도시인 광주가 있습니다.",
+          "english": "In addition, in the Gyeongsang province in the southeast of Korea, there is Daegu, a city known for its textile industry, and in the Jeolla province in the southwest, there is Gwangju, a city of culture and arts.",
+          "nepali": "यसबाहेक, कोरियाको दक्षिणपूर्वी ग्योङसाङ प्रान्तमा कपडा उद्योगका लागि प्रसिद्ध देगु सहर छ भने दक्षिणपश्चिमी जोल्ला प्रान्तमा संस्कृति र कलाको सहर ग्वाङजु छ।",
+          "page": 77
+        },
+        {
+          "korean": "집에 있는 물건의 이름을 말할 수 있다.",
+          "english": "I can talk about items at home.",
+          "nepali": "म घरका सामानबारे कुरा गर्न सक्छु।",
+          "page": 77
+        },
+        {
+          "korean": "사람이나 물건이 있는 장소를 말할 수 있다.",
+          "english": "I can say where a person or object is.",
+          "nepali": "म मानिस वा वस्तु कहाँ छ भन्न सक्छु।",
+          "page": 77
+        },
+        {
+          "korean": "장소를 묻고 대답할 수 있다.",
+          "english": "I can ask and answer questions about places.",
+          "nepali": "म ठाउँबारे प्रश्न सोध्न र उत्तर दिन सक्छु।",
+          "page": 77
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

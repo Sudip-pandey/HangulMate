@@ -1,0 +1,496 @@
+{
+  "chapter": 11,
+  "title_ko": "집안일",
+  "title_ne": "घरायसी कामहरू",
+  "title_en": "Household Chores",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "쓰레기 버리는 법에 대해 묻고 답할 수 있다.",
+          "english": "Can ask and answer questions about waste disposal.",
+          "nepali": "फोहोर विसर्जनको बारेमा प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 150
+        },
+        {
+          "korean": "집안일에 대해 말할 수 있다.",
+          "english": "Can talk about household chores.",
+          "nepali": "घरायसी कामको बारेमा कुरा गर्न सकिन्छ।",
+          "page": 150
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "일반쓰레기",
+          "english": "general waste",
+          "nepali": "साधारण फोहोर",
+          "page": 151
+        },
+        {
+          "korean": "음식물쓰레기",
+          "english": "food waste",
+          "nepali": "खानाको फोहोर",
+          "page": 151
+        },
+        {
+          "korean": "재활용품",
+          "english": "recyclable materials",
+          "nepali": "पुनःप्रयोगयोग्य सामग्री",
+          "page": 151
+        },
+        {
+          "korean": "유리",
+          "english": "glass",
+          "nepali": "सिसा",
+          "page": 151
+        },
+        {
+          "korean": "종이",
+          "english": "paper",
+          "nepali": "कागज",
+          "page": 151
+        },
+        {
+          "korean": "캔",
+          "english": "cans",
+          "nepali": "क्यानहरू",
+          "page": 151
+        },
+        {
+          "korean": "플라스틱",
+          "english": "plastic",
+          "nepali": "प्लास्टिक",
+          "page": 151
+        },
+        {
+          "korean": "헌 옷",
+          "english": "old clothes",
+          "nepali": "पुराना कपडाहरू",
+          "page": 151
+        },
+        {
+          "korean": "쓰레기봉투에 넣다",
+          "english": "to put in a trash bag",
+          "nepali": "फोहोरको झोलामा हाल्नु",
+          "page": 151
+        },
+        {
+          "korean": "음식물 쓰레기통에 버리다",
+          "english": "to throw away in the food waste bin",
+          "nepali": "खानाको फोहोर फाल्ने भाँडोमा फाल्नु",
+          "page": 151
+        },
+        {
+          "korean": "따로 버리다",
+          "english": "to throw away separately",
+          "nepali": "छुट्याएर फाल्नु",
+          "page": 151
+        },
+        {
+          "korean": "수거함에 버리다",
+          "english": "to throw in a collection bin",
+          "nepali": "सङ्कलन भाँडोमा फाल्नु",
+          "page": 151
+        },
+        {
+          "korean": "음식물 쓰레기봉투에 넣다",
+          "english": "to put in a food waste bag",
+          "nepali": "खानाको फोहोरको झोलामा हाल्नु",
+          "page": 151
+        },
+        {
+          "korean": "쓰레기를 버리다",
+          "english": "to throw away trash",
+          "nepali": "फोहोर फाल्नु",
+          "page": 151
+        },
+        {
+          "korean": "같이",
+          "english": "together",
+          "nepali": "सँगै",
+          "page": 151
+        },
+        {
+          "korean": "일",
+          "english": "work",
+          "nepali": "काम",
+          "page": 151
+        },
+        {
+          "korean": "시작하다",
+          "english": "to start",
+          "nepali": "सुरु गर्नु",
+          "page": 151
+        },
+        {
+          "korean": "그래서",
+          "english": "so",
+          "nepali": "त्यसैले",
+          "page": 151
+        },
+        {
+          "korean": "빨래",
+          "english": "laundry",
+          "nepali": "धुने लुगा",
+          "page": 154
+        },
+        {
+          "korean": "세탁기를 돌리다",
+          "english": "to run the washing machine",
+          "nepali": "वासिङ मेसिन चलाउनु",
+          "page": 154
+        },
+        {
+          "korean": "빨래를 널다",
+          "english": "to hang the laundry",
+          "nepali": "लुगा सुकाउनु",
+          "page": 154
+        },
+        {
+          "korean": "빨래를 걷다",
+          "english": "to take down the laundry",
+          "nepali": "लुगा भित्र्याउनु",
+          "page": 154
+        },
+        {
+          "korean": "옷을 다리다",
+          "english": "to iron clothes",
+          "nepali": "लुगा आइरन गर्नु",
+          "page": 154
+        },
+        {
+          "korean": "옷을 개다",
+          "english": "to fold clothes",
+          "nepali": "लुगा पट्याउनु",
+          "page": 154
+        },
+        {
+          "korean": "다리미",
+          "english": "iron",
+          "nepali": "इस्त्री",
+          "page": 154
+        },
+        {
+          "korean": "청소",
+          "english": "cleaning",
+          "nepali": "सरसफाइ",
+          "page": 154
+        },
+        {
+          "korean": "먼지를 털다",
+          "english": "to dust off",
+          "nepali": "धूलो झाड्नु",
+          "page": 154
+        },
+        {
+          "korean": "정리하다",
+          "english": "to organize",
+          "nepali": "मिलाउनु",
+          "page": 154
+        },
+        {
+          "korean": "빗자루",
+          "english": "broom",
+          "nepali": "कुचो",
+          "page": 154
+        },
+        {
+          "korean": "쓸다",
+          "english": "to sweep",
+          "nepali": "बढार्नु",
+          "page": 154
+        },
+        {
+          "korean": "청소기를 돌리다",
+          "english": "to run the vacuum cleaner",
+          "nepali": "भ्याकुम क्लिनर चलाउनु",
+          "page": 154
+        },
+        {
+          "korean": "걸레",
+          "english": "cleaning cloth",
+          "nepali": "पुछ्ने टालो",
+          "page": 154
+        },
+        {
+          "korean": "닦다",
+          "english": "to wipe",
+          "nepali": "पुछ्नु",
+          "page": 154
+        },
+        {
+          "korean": "요리",
+          "english": "cooking",
+          "nepali": "खाना पकाउने",
+          "page": 154
+        },
+        {
+          "korean": "밥솥",
+          "english": "rice cooker",
+          "nepali": "राइस कुकर",
+          "page": 154
+        },
+        {
+          "korean": "냄비",
+          "english": "pot",
+          "nepali": "भाँडा",
+          "page": 154
+        },
+        {
+          "korean": "밥을 하다/짓다",
+          "english": "to cook rice",
+          "nepali": "भात पकाउनु",
+          "page": 154
+        },
+        {
+          "korean": "음식을 만들다",
+          "english": "to make food",
+          "nepali": "खाना बनाउनु",
+          "page": 154
+        },
+        {
+          "korean": "설거지를 하다",
+          "english": "to wash the dishes",
+          "nepali": "भाँडा माझ्नु",
+          "page": 154
+        },
+        {
+          "korean": "전기밥솥",
+          "english": "electric rice cooker",
+          "nepali": "विद्युतीय राइस कुकर",
+          "page": 154
+        },
+        {
+          "korean": "프라이팬",
+          "english": "frying pan",
+          "nepali": "फ्राइङ प्यान",
+          "page": 154
+        },
+        {
+          "korean": "세탁 세제",
+          "english": "laundry detergent",
+          "nepali": "लुगा धुने डिटर्जेंट",
+          "page": 154
+        },
+        {
+          "korean": "주방 세제",
+          "english": "dish-soap",
+          "nepali": "भाँडा धुने साबुन",
+          "page": 154
+        },
+        {
+          "korean": "바닥",
+          "english": "floor",
+          "nepali": "भुइँ",
+          "page": 154
+        },
+        {
+          "korean": "창문",
+          "english": "window",
+          "nepali": "झ्याल",
+          "page": 154
+        },
+        {
+          "korean": "갑자기",
+          "english": "suddenly",
+          "nepali": "अचानक",
+          "page": 154
+        },
+        {
+          "korean": "왜",
+          "english": "why",
+          "nepali": "किन",
+          "page": 154
+        },
+        {
+          "korean": "도와주다",
+          "english": "to help",
+          "nepali": "मद्दत गर्नु",
+          "page": 154
+        },
+        {
+          "korean": "그러면",
+          "english": "then",
+          "nepali": "त्यसो भए",
+          "page": 154
+        },
+        {
+          "korean": "천천히",
+          "english": "slowly",
+          "nepali": "बिस्तारै",
+          "page": 154
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-아야/어야 되다’는 동사, 형용사에 붙어 문장의 주체가 지니는 의무를 나타내거나 어떤 일이 당연히 그렇게 되어야 한다는 당위성이나 필요성을 나타낸다.",
+          "english": "‘-아야/어야 되다’ is attached to verbs and adjectives to show that the subject of the sentence must do something or that it is necessary that something must be done in a certain way.",
+          "nepali": "‘-아야/어야 되다’ क्रिया वा विशेषणमा जोडिएर वाक्यको कर्ताले केही गर्नुपर्छ वा कुनै काम निश्चित तरिकाले हुनुपर्छ भन्ने जनाउँछ।",
+          "page": 152
+        },
+        {
+          "korean": "‘-아야/어야 되다’ 대신에 ‘-아야/어야 하다’를 사용할 수 있다. ‘-아야/어야 하다’는 문어나 격식적인 상황에서 주로 사용한다.",
+          "english": "‘-아야/어야 되다’ can be replaced with ‘-아야/어야 하다’. ‘-아야/어야 하다’ is more often used in formal or literary contexts.",
+          "nepali": "‘-아야/어야 되다’ लाई ‘-아야/어야 하다’ सँग साट्न सकिन्छ। ‘-아야/어야 하다’ औपचारिक वा लिखित रूपमा बढी प्रयोग गरिन्छ।",
+          "page": 152
+        },
+        {
+          "korean": "‘-(으)ㄹ게요’는 동사에 붙어 어떤 일을 하겠다는 화자의 의지나 약속을 나타낸다.",
+          "english": "‘-(으)ㄹ게요’ is attached to verbs to express the speaker's intention or promise to do something.",
+          "nepali": "‘-(으)ㄹ게요’ क्रियापदमा जोडिएर वक्ताको कुनै काम गर्ने इरादा वा प्रतिज्ञा व्यक्त गर्दछ।",
+          "page": 155
+        },
+        {
+          "korean": "주어가 1인칭일 때만 사용할 수 있으며, 의문문에는 사용할 수 없다. 상대방의 명령이나 요구에 대한 답으로 사용하는 경우가 많다.",
+          "english": "It can only be used when the subject is the first person and cannot be used in questions. It is often used in response to someone else's request or command.",
+          "nepali": "यो कर्ता प्रथम पुरुष हुँदा मात्र प्रयोग गर्न सकिन्छ र प्रश्नहरूमा प्रयोग गर्न सकिँदैन। यो प्रायः अरूको अनुरोध वा आदेशको जवाफमा प्रयोग गरिन्छ।",
+          "page": 155
+        },
+        {
+          "korean": "‘ㅅ’ 불규칙 활용: 용언의 어간이 ‘ㅅ’으로 끝나는 일부 동사나 형용사는 모음으로 시작하는 어미와 결합할 때 용언 어간의 ‘ㅅ’이 탈락한다. 어간이 ‘ㅅ’으로 끝나는 동사 중 ‘웃다, 빗다, 벗다, 씻다’ 등은 규칙 활용을 한다.",
+          "english": "In some verbs and adjectives where the stem ends with ‘ㅅ’, the ‘ㅅ’ in the stem is omitted when combined with an ending that begins with a vowel. However, other verbs which also have a stem ending in ‘ㅅ’ follow regular conjugation, such as ‘웃다’ (to laugh), ‘빗다’ (to comb), ‘벗다’ (to take off), and ‘씻다’ (to wash).",
+          "nepali": "केही क्रिया र विशेषणका धातुको अन्त्यमा ‘ㅅ’ आउँदा स्वरवर्णबाट सुरु हुने प्रत्ययसँग जोडिँदा धातुको ‘ㅅ’ हट्छ। तर ‘ㅅ’ मा अन्त्य हुने अन्य क्रियाहरू जस्तै ‘웃다’ (हाँस्नु), ‘빗다’ (कोर्नु), ‘벗다’ (फुकाल्नु), र ‘씻다’ (पखाल्नु) नियमित रूपमा रूपान्तरण हुन्छन्।",
+          "page": 155
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "푸캄 씨, 쓰레기가 많네요.",
+          "english": "Phukham, that's a lot of trash!",
+          "nepali": "फुखाम, फोहोर त धेरै रहेछ!",
+          "page": 153
+        },
+        {
+          "korean": "네. 어제 집에서 친구들하고 저녁을 먹었어요. 그래서 쓰레기가 많아요.",
+          "english": "Yes. I had dinner with friends at home yesterday, so there's a lot of trash.",
+          "nepali": "हो। हिजो घरमा साथीहरूसँग बेलुकीको खाना खाएकोले फोहोर धेरै भयो।",
+          "page": 153
+        },
+        {
+          "korean": "푸캄 씨, 쓰레기봉투가 없어요? 쓰레기는 쓰레기봉투에 넣어야 돼요.",
+          "english": "Phukham, don’t you have trash bags? You need to put the trash in a trash bag.",
+          "nepali": "फुखाम, तपाईंसँग फोहोरको झोला छैन र? फोहोरलाई फोहोरको झोलामा हाल्नुपर्छ।",
+          "page": 153
+        },
+        {
+          "korean": "아, 네. 캔도 쓰레기봉투에 넣어요?",
+          "english": "Oh, okay. Do I put the cans in the trash bag too?",
+          "nepali": "अहो, हो र? क्यानहरू पनि फोहोरको झोलामा हाल्ने हो?",
+          "page": 153
+        },
+        {
+          "korean": "그건 따로 버려야 돼요.",
+          "english": "Those need to be thrown away separately.",
+          "nepali": "ती त छुट्याएर फाल्नुपर्छ।",
+          "page": 153
+        },
+        {
+          "korean": "‘ㄱ’는 어두의 초성에 올 때는 무성음으로 [k]와 비슷하게 발음되고 모음 사이에 올 때는 유성음으로 [g]와 비슷하게 발음된다.",
+          "english": "When ‘ㄱ’ appears at the initial position of a syllable, it is pronounced as a voiceless sound similar to [k], and when it occurs between vowels, it is pronounced as a voiced velar sound similar to the [g] sound.",
+          "nepali": "‘ㄱ’ अक्षरको सुरुमा आउँदा [k] जस्तै अघोष ध्वनिमा उच्चारण हुन्छ र स्वरवर्णहरूको बीचमा आउँदा [g] ध्वनि जस्तै सघोष कण्ठ्य ध्वनिमा उच्चारण हुन्छ।",
+          "page": 153
+        },
+        {
+          "korean": "아궁 씨, 저 마두예요. 지금 기숙사에 있어요?",
+          "english": "Agung, it's Madhu. Are you at the dorms now?",
+          "nepali": "आगुङ, म मधु हुँ। के तपाईं अहिले छात्रावासमा हुनुहुन्छ?",
+          "page": 156
+        },
+        {
+          "korean": "네, 기숙사예요. 그런데 갑자기 왜 전화했어요?",
+          "english": "Yes, I’m at the dorm. Why did you call so suddenly?",
+          "nepali": "हो, म छात्रावासमा छु। किन यति अचानक फोन गर्नुभयो?",
+          "page": 156
+        },
+        {
+          "korean": "아궁 씨, 제가 지금 시내에 있어요. 그런데 비가 와요. 빨래 좀 걷어 주세요.",
+          "english": "Agung, I’m in the city right now, and it’s raining. Please take my laundry down for me.",
+          "nepali": "आगुङ, म अहिले बजारमा छु र पानी परिरहेको छ। कृपया मेरो लुगा भित्र्याइदिनुहोस् न।",
+          "page": 156
+        },
+        {
+          "korean": "그래요? 제가 빨리 빨래를 걷을게요. 천천히 오세요.",
+          "english": "Oh, I’ll take your laundry down. Don’t worry.",
+          "nepali": "अहा, म लुगा भित्र्याइदिनेछु। चिन्ता नगर्नुहोस्।",
+          "page": 156
+        },
+        {
+          "korean": "조심해서 들어가세요.",
+          "english": "Have a safe trip home.",
+          "nepali": "सुरक्षित घर फर्कनुहोस्।",
+          "page": 156
+        },
+        {
+          "korean": "유수프 씨, 먼저 갑니다. 내일 봐요.",
+          "english": "Yusuf, I am going to leave first. See you tomorrow.",
+          "nepali": "युसुफ, म पहिले जान्छु। भोलि भेटौँला।",
+          "page": 156
+        },
+        {
+          "korean": "네, 과장님. 조심해서 들어가세요.",
+          "english": "Yes, Gwajangnim. Have a safe trip home.",
+          "nepali": "हजुर, क्वाजाङनिम। सुरक्षित घर फर्कनुहोस्।",
+          "page": 156
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "쓰레기 분리배출",
+          "english": "Waste Separation and Disposal",
+          "nepali": "फोहोर वर्गीकरण र विसर्जन",
+          "page": 157
+        },
+        {
+          "korean": "한국에서는 쓰레기를 버릴 때 쓰레기의 종류에 따라 분리해서 버려야 합니다. 쓰레기의 종류에는 일반쓰레기, 음식물 쓰레기, 재활용품, 헌 옷, 그리고 대형 쓰레기가 있습니다.",
+          "english": "In Korea, waste must be separated by type when it is thrown away. The types of waste include general waste, food waste, recyclable materials, old clothes, and large waste items.",
+          "nepali": "कोरियामा फोहोर फाल्दा प्रकार अनुसार छुट्ट्याउनुपर्छ। फोहोरका प्रकारहरूमा साधारण फोहोर, खानाको फोहोर, पुनःप्रयोगयोग्य सामग्री, पुराना कपडाहरू र ठूला फोहोरहरू पर्छन्।",
+          "page": 157
+        },
+        {
+          "korean": "일반쓰레기는 종량제 봉투에 넣어서 버립니다. 버리는 날짜와 장소는 정해져 있는데 지역마다 다릅니다. 종량제 봉투는 마트나 편의점, 슈퍼마켓에서 살 수 있는데 5ℓ, 10ℓ, 20ℓ, 30ℓ, 50ℓ, 75ℓ짜리가 있습니다.",
+          "english": "General waste is disposed of in special waste bags. The dates and locations for disposal are set, and they vary by region. Special waste bags can be purchased at supermarkets or convenience stores, and they come in 5ℓ, 10ℓ, 20ℓ, 30ℓ, 50ℓ, and 75ℓ sizes.",
+          "nepali": "साधारण फोहोर तोकिएको फोहोरको झोलामा फालिन्छ। फोहोर फाल्ने मिति र ठाउँहरू तोकिएका हुन्छन् र क्षेत्र अनुसार फरक पर्छन्। फोहोरका झोलाहरू सुपरमार्केट वा कम्बिनीयन्स स्टोरबाट किन्न सकिन्छ र यी ५ℓ, १०ℓ, २०ℓ, ३०ℓ, ५०ℓ र ७५ℓ आकारमा पाइन्छन्।",
+          "page": 157
+        },
+        {
+          "korean": "음식물 쓰레기는 최대한 물기를 제거한 후 버려야 합니다. 닭 뼈나 달걀 껍데기와 같이 동물이 먹을 수 없는 것은 일반쓰레기로 분리해서 버려야 합니다. 음식물 쓰레기는 음식물 쓰레기 수거통에 버리거나, 수거통이 없을 경우 음식물 쓰레기봉투에 담아서 버리면 됩니다.",
+          "english": "Food waste should have as much liquid as possible removed before being disposed of. Items like chicken bones or eggshells that animals cannot eat should be separated as general waste. Food waste should be thrown in food waste bins or, if there are no bins, in food waste bags.",
+          "nepali": "खानाको फोहोर फाल्नु अघि सम्भव भएसम्म पानी निचोरेर फाल्नुपर्छ। कुखुराको हड्डी वा अन्डाको बोक्रा जस्ता जनावरले खान नसक्ने वस्तुहरू साधारण फोहोरको रूपमा छुट्ट्याउनुपर्छ। खानाको फोहोरलाई खानाको फोहोर बाकसमा वा बाकस नभए खानाको फोहोर फाल्ने झोलामा फाल्नुपर्छ।",
+          "page": 157
+        },
+        {
+          "korean": "재활용품의 종류로는 플라스틱, 비닐, 종이, 캔, 빈 병이 있습니다. 재활용품은 종류별로 분리해서 버리면 됩니다.",
+          "english": "Recyclables include plastic, vinyl, paper, cans, and empty bottles. These should be separated by type when being thrown away.",
+          "nepali": "पुनःप्रयोगयोग्य वस्तुहरूमा प्लास्टिक, भिनिल, कागज, क्यान र खाली बोतलहरू पर्छन्। यी वस्तुहरू फाल्दा प्रकार अनुसार छुट्ट्याउनुपर्छ।",
+          "page": 157
+        },
+        {
+          "korean": "헌 옷이나 신발, 가방, 담요와 같은 것은 의류 수거함에 버려야 하는데, 의류 수거함은 보통 행정복지센터 앞이나 주택가의 골목, 아파트의 쓰레기 수거장 안에 있습니다.",
+          "english": "Old clothes, shoes, bags, and blankets should be disposed of in clothing collection bins, which are usually found in front of community centers, in residential alleys, or in apartment complex waste disposal areas.",
+          "nepali": "पुराना कपडा, जुत्ता, झोला र कम्बलहरू कपडा सङ्कलन बाकसमा फाल्नुपर्छ, जुन सामान्यतया वडा कार्यालय अगाडि, आवासीय गल्लीहरू वा अपार्टमेन्ट परिसरका फोहोर फ्याँक्ने ठाउँहरूमा हुन्छन्।",
+          "page": 157
+        },
+        {
+          "korean": "대형 쓰레기는 책상이나 침대, 냉장고, 텔레비전과 같이 큰 쓰레기를 말합니다. 대형 쓰레기를 버릴 때는 폐기물 스티커를 붙인 후 집 앞에 버려야 합니다. 스티커 비용은 쓰레기의 크기와 무게에 따라 다르며, 행정복지센터에서 구매할 수 있습니다.",
+          "english": "Large waste items like desks, beds, refrigerators, and televisions are considered bulky waste. When disposing of bulky waste, a disposal sticker must be attached before placing it outside the house. The cost of the sticker varies based on the size and weight of the item and can be purchased at the community center.",
+          "nepali": "डेस्क, खाट, फ्रिज र टेलिभिजन जस्ता ठूला वस्तुहरूलाई ठूला फोहोर मानिन्छ। ठूला फोहोर फाल्दा घरबाहिर राख्नु अघि फोहोर फाल्ने स्टिकर टाँस्नुपर्छ। स्टिकरको मूल्य वस्तुको आकार र तौल अनुसार फरक हुन्छ र वडा कार्यालयबाट किन्न सकिन्छ।",
+          "page": 157
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,424 @@
+{
+  "chapter": 27,
+  "title_ko": "한국의 기념일",
+  "title_ne": "कोरियाका स्मरण दिवसहरू",
+  "title_en": "Korean Commemorative Days",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "한국의 국경일과 기념일에 하는 일을 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about activities on Korea's national holidays and commemorative days.",
+          "nepali": "कोरियाका राष्ट्रिय बिदा र स्मरण दिवसहरूका गतिविधिहरूबारे प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 310
+        },
+        {
+          "korean": "한국의 특별한 날에 대해 말할 수 있다.",
+          "english": "Can talk about special days in Korea.",
+          "nepali": "कोरियाका विशेष दिनहरूबारे कुराकानी गर्न सकिन्छ।",
+          "page": 310
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "국경일",
+          "english": "national holidays",
+          "nepali": "राष्ट्रिय बिदाहरू",
+          "page": 311
+        },
+        {
+          "korean": "삼일절",
+          "english": "Independence Movement Day",
+          "nepali": "स्वतन्त्रता आन्दोलन दिवस",
+          "page": 311
+        },
+        {
+          "korean": "광복절",
+          "english": "National Liberation Day",
+          "nepali": "राष्ट्रिय मुक्ति दिवस",
+          "page": 311
+        },
+        {
+          "korean": "개천절",
+          "english": "National Foundation Day",
+          "nepali": "राष्ट्रिय स्थापना दिवस",
+          "page": 311
+        },
+        {
+          "korean": "한글날",
+          "english": "Hangeul Day",
+          "nepali": "हाङ्गुल दिवस",
+          "page": 311
+        },
+        {
+          "korean": "기념일",
+          "english": "commemorative days",
+          "nepali": "स्मरण दिवसहरू",
+          "page": 311
+        },
+        {
+          "korean": "근로자의 날",
+          "english": "Labor Day",
+          "nepali": "मजदुर दिवस",
+          "page": 311
+        },
+        {
+          "korean": "어린이날",
+          "english": "Children’s Day",
+          "nepali": "बाल दिवस",
+          "page": 311
+        },
+        {
+          "korean": "어버이날",
+          "english": "Parent’s Day",
+          "nepali": "अभिभावक दिवस",
+          "page": 311
+        },
+        {
+          "korean": "스승의 날",
+          "english": "Teacher’s Day",
+          "nepali": "शिक्षक दिवस",
+          "page": 311
+        },
+        {
+          "korean": "기념하다",
+          "english": "to commemorate",
+          "nepali": "स्मरण गर्नु",
+          "page": 311
+        },
+        {
+          "korean": "국기를 달다",
+          "english": "to raise the national flag",
+          "nepali": "राष्ट्रिय झण्डा फहराउनु",
+          "page": 311
+        },
+        {
+          "korean": "행사를 하다",
+          "english": "to hold an event",
+          "nepali": "कार्यक्रम आयोजना गर्नु",
+          "page": 311
+        },
+        {
+          "korean": "꽃을 달아 드리다",
+          "english": "to pin on a flower",
+          "nepali": "फूल लगाइदिनु",
+          "page": 311
+        },
+        {
+          "korean": "마음을 전하다",
+          "english": "to express one’s heart",
+          "nepali": "आफ्नो मनको भावना व्यक्त गर्नु",
+          "page": 311
+        },
+        {
+          "korean": "선물을 주다/드리다",
+          "english": "to give a gift",
+          "nepali": "उपहार दिनु",
+          "page": 311
+        },
+        {
+          "korean": "이날",
+          "english": "this day",
+          "nepali": "यो दिन",
+          "page": 311
+        },
+        {
+          "korean": "감사",
+          "english": "gratitude",
+          "nepali": "कृतज्ञता",
+          "page": 311
+        },
+        {
+          "korean": "어리다",
+          "english": "to be young",
+          "nepali": "सानो उमेरको हुनु",
+          "page": 311
+        },
+        {
+          "korean": "조카",
+          "english": "niece/nephew",
+          "nepali": "भान्जा/भतिजा",
+          "page": 311
+        },
+        {
+          "korean": "독립",
+          "english": "independence",
+          "nepali": "स्वतन्त्रता",
+          "page": 311
+        },
+        {
+          "korean": "돌",
+          "english": "first birthday",
+          "nepali": "पहिलो जन्मदिन",
+          "page": 314
+        },
+        {
+          "korean": "환갑/회갑",
+          "english": "60th birthday",
+          "nepali": "६०औँ जन्मदिन",
+          "page": 314
+        },
+        {
+          "korean": "칠순",
+          "english": "70th birthday",
+          "nepali": "७०औँ जन्मदिन",
+          "page": 314
+        },
+        {
+          "korean": "결혼식",
+          "english": "wedding ceremony",
+          "nepali": "विवाह समारोह",
+          "page": 314
+        },
+        {
+          "korean": "축의금",
+          "english": "congratulatory money",
+          "nepali": "बधाई रकम",
+          "page": 314
+        },
+        {
+          "korean": "장례식",
+          "english": "funeral",
+          "nepali": "अन्त्येष्टि",
+          "page": 314
+        },
+        {
+          "korean": "조의금",
+          "english": "condolence money",
+          "nepali": "समवेदना रकम",
+          "page": 314
+        },
+        {
+          "korean": "초대하다",
+          "english": "to invite",
+          "nepali": "निमन्त्रणा गर्नु",
+          "page": 314
+        },
+        {
+          "korean": "초대를 받다",
+          "english": "to be invited",
+          "nepali": "निमन्त्रणा पाउनु",
+          "page": 314
+        },
+        {
+          "korean": "참석하다",
+          "english": "to attend",
+          "nepali": "सहभागी हुनु",
+          "page": 314
+        },
+        {
+          "korean": "축하하다",
+          "english": "to congratulate",
+          "nepali": "बधाई दिनु",
+          "page": 314
+        },
+        {
+          "korean": "동료",
+          "english": "colleague",
+          "nepali": "सहकर्मी",
+          "page": 314
+        },
+        {
+          "korean": "잔치",
+          "english": "party",
+          "nepali": "पार्टी",
+          "page": 314
+        },
+        {
+          "korean": "돌잔치",
+          "english": "first birthday party",
+          "nepali": "पहिलो जन्मदिनको पार्टी",
+          "page": 314
+        },
+        {
+          "korean": "아기",
+          "english": "baby",
+          "nepali": "बच्चा",
+          "page": 314
+        },
+        {
+          "korean": "첫 번째",
+          "english": "first",
+          "nepali": "पहिलो",
+          "page": 314
+        },
+        {
+          "korean": "장난감",
+          "english": "toy",
+          "nepali": "खेलौना",
+          "page": 314
+        },
+        {
+          "korean": "금반지",
+          "english": "gold ring",
+          "nepali": "सुनको औँठी",
+          "page": 314
+        },
+        {
+          "korean": "아직",
+          "english": "not yet",
+          "nepali": "अझै छैन",
+          "page": 314
+        },
+        {
+          "korean": "집들이",
+          "english": "housewarming party",
+          "nepali": "गृहप्रवेश पार्टी",
+          "page": 314
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-는’은 동사에 붙어 뒤에 오는 명사를 꾸며 주면서 현재 일어나는 일이나 반복되는 일, 일반적 사실임을 나타낸다.",
+          "english": "The suffix ‘-는’ is attached to verbs to modify the following noun, showing that the action is currently happening, is a recurring event, or represents a general fact.",
+          "nepali": "प्रत्यय ‘-는’ क्रियापदमा जोडिएर पछिल्लो नामपदको विशेषता जनाउँछ, जसले कार्य हाल भइरहेको, दोहोरिने घटना भएको वा सामान्य तथ्य भएको देखाउँछ।",
+          "page": 312
+        },
+        {
+          "korean": "‘-아/어 봤다’는 동사에 붙어 어떤 일에 대한 경험을 나타낸다.",
+          "english": "‘-아/어 봤다’ is attached to verbs to indicate having the experience of doing an action.",
+          "nepali": "‘-아/어 봤다’ क्रियामा जोडिएर कुनै काम गरेको अनुभव भएको जनाउँछ।",
+          "page": 315
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "유진 씨, 같이 저녁 먹을래요?",
+          "english": "Would you like to have dinner together, Yujin?",
+          "nepali": "युजिनजी, सँगै साँझको खाना खाने हो?",
+          "page": 313
+        },
+        {
+          "korean": "미안해요. 내일이 어버이날이라서 선물 사러 가야 해요.",
+          "english": "I’m sorry. I have to go buy a gift because tomorrow is Parent’s Day.",
+          "nepali": "माफ गर्नुहोस्। भोलि अभिभावक दिवस भएकोले म उपहार किन्न जानुपर्छ।",
+          "page": 313
+        },
+        {
+          "korean": "어버이날이요? 그게 무슨 날인데요?",
+          "english": "Parent’s Day? What kind of day is that?",
+          "nepali": "अभिभावक दिवस? त्यो कस्तो दिन हो?",
+          "page": 313
+        },
+        {
+          "korean": "어버이날은 부모님께 감사의 마음을 전하는 날이에요.",
+          "english": "Parent’s Day is a day to express gratitude to your parents.",
+          "nepali": "अभिभावक दिवस भनेको आमाबाबुप्रति कृतज्ञता व्यक्त गर्ने दिन हो।",
+          "page": 313
+        },
+        {
+          "korean": "이날 부모님께 꽃을 달아 드리고 선물도 드려요. 마두 씨 나라에도 어버이날이 있어요?",
+          "english": "On this day, we pin flowers on our parents and give them gifts. Is there a Parent’s Day in your country, Madhu?",
+          "nepali": "यो दिनमा हामी आमाबाबुलाई फूल लगाइदिन्छौँ र उपहार दिन्छौँ। मधुजी, तपाईंको देशमा पनि अभिभावक दिवस छ?",
+          "page": 313
+        },
+        {
+          "korean": "네, 그렇지만 네팔에는 어머니날과 아버지의 날이 따로 있어요. 어버이날 이야기를 하니까 고향에 계시는 부모님이 보고 싶네요.",
+          "english": "Yes, but in Nepal, we have separate days for Mother’s Day and Father’s Day. Talking about Parent’s Day makes me miss my parents back home.",
+          "nepali": "हो, तर नेपालमा आमाको दिवस र बाबुको दिवस छुट्टाछुट्टै हुन्छन्। अभिभावक दिवसको कुरा गर्दा मलाई घरका आमाबाबुको सम्झना आउँछ।",
+          "page": 313
+        },
+        {
+          "korean": "자야 씨, 돌잔치에 가 봤어요?",
+          "english": "Have you ever been to a first birthday party, Jaya?",
+          "nepali": "जयाजी, के तपाईं कहिल्यै पहिलो जन्मदिनको पार्टीमा जानुभएको छ?",
+          "page": 316
+        },
+        {
+          "korean": "네, 동료의 아기 돌잔치에 가 봤어요.",
+          "english": "Yes, I’ve been to the first birthday party of a colleague's baby.",
+          "nepali": "हजुर, म सहकर्मीको बच्चाको पहिलो जन्मदिनको पार्टीमा गएकी छु।",
+          "page": 316
+        },
+        {
+          "korean": "그래요? 저도 이번 주말에 돌잔치에 초대를 받았는데요. 한국의 돌잔치는 어때요?",
+          "english": "Really? I’ve been invited to a first birthday party this weekend. What is a first birthday party like in Korea?",
+          "nepali": "हो र? मलाई यो सप्ताहान्तमा पहिलो जन्मदिनको पार्टीमा निमन्त्रणा गरिएको छ। कोरियामा पहिलो जन्मदिनको पार्टी कस्तो हुन्छ?",
+          "page": 316
+        },
+        {
+          "korean": "가족과 친구들이 아기의 첫 번째 생일을 축하하고 같이 밥도 먹어요.",
+          "english": "Family and friends gather to celebrate the baby’s first birthday and also to share a meal.",
+          "nepali": "परिवार र साथीहरू जम्मा भई बच्चाको पहिलो जन्मदिनको बधाई दिन्छन् र सँगै खाना खान्छन्।",
+          "page": 316
+        },
+        {
+          "korean": "아기에게 선물을 하고 싶은데 자야 씨는 뭘 선물했어요?",
+          "english": "I want to give a gift to the baby. What present did you give, Jaya?",
+          "nepali": "म बच्चालाई उपहार दिन चाहन्छु। जयाजी, तपाईंले के उपहार दिनुभयो?",
+          "page": 316
+        },
+        {
+          "korean": "저는 아기 옷하고 장난감을 사 줬는데 금반지를 주는 사람들도 있었어요.",
+          "english": "I bought baby clothes and toys, but some people gave gold rings.",
+          "nepali": "मैले बच्चाको कपडा र खेलौना किनेँ, तर केही मानिसहरूले सुनको औँठी पनि दिए।",
+          "page": 316
+        },
+        {
+          "korean": "그래요? 저도 예쁜 아기 옷을 선물하고 싶은데 자야 씨가 좀 도와줄래요?",
+          "english": "Really? I also want to buy some cute baby clothes. Can you help me?",
+          "nepali": "हो र? म पनि केही राम्रा बच्चाका कपडाहरू किन्न चाहन्छु। मलाई सहयोग गर्न सक्नुहुन्छ?",
+          "page": 316
+        },
+        {
+          "korean": "입에 잘 맞아요.",
+          "english": "It suits my taste.",
+          "nepali": "मेरो स्वादसँग मिल्छ।",
+          "page": 316
+        },
+        {
+          "korean": "한국 음식이 매워서 먹기 힘들지요?",
+          "english": "Isn't it hard to eat Korean food because it's spicy?",
+          "nepali": "कोरियाली खाना पिरो हुने भएकाले खान गाह्रो छैन र?",
+          "page": 316
+        },
+        {
+          "korean": "아니요, 입에 잘 맞아요.",
+          "english": "No, it suits my taste.",
+          "nepali": "होइन, मेरो स्वादसँग मिल्छ।",
+          "page": 316
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 특별한 날",
+          "english": "Special Days in Korea",
+          "nepali": "कोरियाका विशेष दिनहरू",
+          "page": 317
+        },
+        {
+          "korean": "국경일은 나라에서 정한 특별한 날로, 역사적으로 뜻깊은 날을 기념하거나 경축하는 날입니다. 이러한 국경일에는 우리나라의 독립을 위해 만세를 부른 삼일절(3월 1일), 일본의 식민 지배로부터 해방된 것을 기념하는 광복절(8월 15일), 한민족의 첫 국가인 고조선의 개국을 경축하는 개천절(10월 3일), 그리고 세종대왕이 한글을 창제하신 것을 기념하는 한글날(10월 9일) 등이 해당합니다. 국경일은 법정공휴일로 지정되어 있으며, 각종 기념식과 경축 행사가 열립니다. 가정에서는 기쁨을 함께하기 위하여 국기를 게양합니다.",
+          "english": "National holidays are special days designated by the country to commemorate or celebrate significant historical events. In Korea, national holidays include Independence Movement Day, which commemorates the March 1st Movement for independence, Liberation Day (August 15th), which celebrates liberation from Japanese colonial rule National Foundation Day (October 3rd), which celebrates the founding of the first Korean state, Gojoseon, and Hangeul Day (October 9th), which commemorates the creation of Hangeul by King Sejong. National holidays are recognized as legal public holidays, and various ceremonies and celebrations are held. People often raise the national flag at home to share in the joy of the day.",
+          "nepali": "राष्ट्रिय बिदा भनेका महत्त्वपूर्ण ऐतिहासिक घटनाको सम्झना वा उत्सवका लागि देशले तोकेका विशेष दिन हुन्। कोरियाका राष्ट्रिय बिदामा मार्च १ को स्वतन्त्रता आन्दोलनको सम्झनामा मनाइने स्वतन्त्रता आन्दोलन दिवस, मुक्ति दिवस (अगस्ट १५) जसले जापानी औपनिवेशिक शासनबाट मुक्तिको उत्सव मनाउँछ, राष्ट्रिय स्थापना दिवस (अक्टोबर ३) जसले पहिलो कोरियाली राज्य गोजोसोनको स्थापना मनाउँछ, र हाङ्गुल दिवस (अक्टोबर ९) जसले राजा सेजोङले हाङ्गुल बनाएको सम्झना गर्छ। राष्ट्रिय बिदालाई कानुनी सार्वजनिक बिदा मानिन्छ र विभिन्न समारोह तथा उत्सव आयोजना गरिन्छ। मानिसहरू प्रायः यस दिनको खुसी साट्न घरमा राष्ट्रिय झण्डा फहराउँछन्।",
+          "page": 317
+        },
+        {
+          "korean": "한편으로 개인의 일생 중 축하하거나 애도하는 특별한 날도 있습니다. 먼저 돌은 아기가 태어난 지 1년이 되는 날로 가족과 친지들이 모여 아기의 1살 생일을 축하하고 건강하게 자랄 것을 기원하는 돌잔치를 합니다. 결혼도 중요한 일생의례로 예전에는 전통 방식의 혼례가 많았지만, 요즘에는 대부분 현대적인 결혼식을 합니다. 하지만 결혼식 후에 신랑 부모님과 친척들께 인사를 드리는 폐백과 같은 전통적인 풍습이 여전히 남아 있습니다.",
+          "english": "On the other hand, there are also special personal days for celebrating or mourning throughout one's life. When a baby turns one year old, a first birthday party is held where family and relatives gather to wish for the baby to grow up healthy. Weddings are another significant life event, and while traditional wedding ceremonies were more common in the past, most weddings today are done in modern fashion. However, traditional customs such as paying respect to the groom’s parents and relatives after the wedding still persist.",
+          "nepali": "अर्कोतर्फ, जीवनभर उत्सव मनाउने वा शोक व्यक्त गर्ने विशेष व्यक्तिगत दिनहरू पनि हुन्छन्। बच्चा एक वर्षको हुँदा, परिवार र आफन्तहरू भेला भई बच्चा स्वस्थ हुर्कियोस् भनेर कामना गर्दै पहिलो जन्मदिनको पार्टी मनाइन्छ। विवाह जीवनको अर्को महत्त्वपूर्ण घटना हो। पहिले परम्परागत विवाह समारोह बढी प्रचलित भए पनि आजभोलि धेरैजसो विवाह आधुनिक शैलीमा गरिन्छ। तर विवाहपछि दुलहाका आमाबाबु र आफन्तलाई ढोग्ने जस्ता परम्परागत चलन अझै कायम छन्।",
+          "page": 317
+        },
+        {
+          "korean": "가족이나 지인이 돌아가시면 보통 3일이나 5일 동안 장례를 치릅니다. 조문객은 검은색 옷을 입고 장례식장에 가서 돌아가신 분에 대한 묵념을 하거나 절을 하고 돌아가신 분의 가족들을 위로합니다. 또한 매년 조상이 돌아가신 날을 기일이라고 하여 가족들이 제사를 지냅니다. 요즘에는 제사의 형식도 다양화되어 추모 기도 등을 하기도 하지만 여전히 많은 가정에서 이날을 중요하게 여깁니다.",
+          "english": "When a family member or acquaintance passes away, funerals are typically held for three to five days. Mourners wear black clothes and visit the funeral hall to bow or offer a silent prayer for the deceased, and to console the deceased’s family. Additionally, on the anniversary of a loved one's passing, called 기일, families hold a memorial service. Although the form of these memorials has become more diverse, with some opting for prayer services instead, many families still consider this day important.",
+          "nepali": "परिवारको सदस्य वा चिनजानका व्यक्तिको निधन हुँदा साधारणतया तीनदेखि पाँच दिनसम्म अन्त्येष्टि गरिन्छ। मलामीहरू काला कपडा लगाएर अन्त्येष्टि हलमा जान्छन्, मृतकलाई ढोग गर्छन् वा मौन प्रार्थना गर्छन् र मृतकका परिवारलाई सान्त्वना दिन्छन्। साथै, दिवङ्गत व्यक्तिको मृत्युको वार्षिक तिथि, जसलाई 기일 भनिन्छ, मा परिवारले श्राद्ध गर्छन्। श्राद्धको रूप विविध हुँदै गएको छ; केहीले प्रार्थना सभा रोज्छन् भने धेरै परिवारले अझै यस दिनलाई महत्त्वपूर्ण मान्छन्।",
+          "page": 317
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

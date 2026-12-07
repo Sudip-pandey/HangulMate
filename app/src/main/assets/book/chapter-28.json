@@ -1,0 +1,358 @@
+{
+  "chapter": 28,
+  "title_ko": "한국의 명절",
+  "title_ne": "कोरियाका परम्परागत चाडहरू",
+  "title_en": "Korean Traditional Holidays",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "설날과 추석에 하는 일에 대해 말할 수 있다.",
+          "english": "Can talk about activities done on Lunar New Year and Chuseok.",
+          "nepali": "चन्द्र नयाँ वर्ष र Chuseok मा गरिने गतिविधिबारे कुरा गर्न सकिन्छ।",
+          "page": 320
+        },
+        {
+          "korean": "어떤 일을 하는 방법을 아는지 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about knowing how to do something.",
+          "nepali": "केही गर्न जान्ने/नजान्नेबारे प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 320
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "설날(음력 1월 1일)",
+          "english": "Lunar New Year (January 1st on the lunar calendar)",
+          "nepali": "चन्द्र नयाँ वर्ष (चन्द्र पात्रोको जनवरी १)",
+          "page": 321
+        },
+        {
+          "korean": "한복을 입다",
+          "english": "to wear hanbok (traditional Korean clothing)",
+          "nepali": "hanbok (परम्परागत कोरियाली लुगा) लगाउनु",
+          "page": 321
+        },
+        {
+          "korean": "세배하다",
+          "english": "to do the New Year's bow",
+          "nepali": "नयाँ वर्षको ढोग गर्नु",
+          "page": 321
+        },
+        {
+          "korean": "덕담을 하다",
+          "english": "to give well-wishing remarks",
+          "nepali": "शुभकामना दिनु",
+          "page": 321
+        },
+        {
+          "korean": "덕담을 듣다",
+          "english": "to receive well-wishing remarks",
+          "nepali": "शुभकामना पाउनु",
+          "page": 321
+        },
+        {
+          "korean": "세뱃돈을 주다",
+          "english": "to give new year’s cash gift",
+          "nepali": "नयाँ वर्षको नगद उपहार दिनु",
+          "page": 321
+        },
+        {
+          "korean": "세뱃돈을 받다",
+          "english": "to receive new year’s cash gift",
+          "nepali": "नयाँ वर्षको नगद उपहार पाउनु",
+          "page": 321
+        },
+        {
+          "korean": "차례를 지내다",
+          "english": "to hold a memorial service for ancestors",
+          "nepali": "पुर्खाहरूको श्राद्ध गर्नु",
+          "page": 321
+        },
+        {
+          "korean": "떡국을 먹다",
+          "english": "to eat tteokguk (sliced rice cake soup)",
+          "nepali": "tteokguk (चामलको केकको सुप) खानु",
+          "page": 321
+        },
+        {
+          "korean": "설날에 하는 놀이",
+          "english": "games played during Lunar New Year",
+          "nepali": "चन्द्र नयाँ वर्षमा खेलिने खेलहरू",
+          "page": 321
+        },
+        {
+          "korean": "절하다",
+          "english": "to bow",
+          "nepali": "ढोग्नु",
+          "page": 321
+        },
+        {
+          "korean": "윷놀이",
+          "english": "Yunnori",
+          "nepali": "Yunnori (परम्परागत खेल)",
+          "page": 321
+        },
+        {
+          "korean": "제기차기",
+          "english": "Jegichagi",
+          "nepali": "Jegichagi (शटलकक खेल)",
+          "page": 321
+        },
+        {
+          "korean": "연날리기",
+          "english": "kite flying",
+          "nepali": "चङ्गा उडाउनु",
+          "page": 321
+        },
+        {
+          "korean": "전통",
+          "english": "tradition",
+          "nepali": "परम्परा",
+          "page": 321
+        },
+        {
+          "korean": "연휴",
+          "english": "long holiday",
+          "nepali": "लामो बिदा",
+          "page": 321
+        },
+        {
+          "korean": "추석(음력 8월 15일)",
+          "english": "Chuseok (August 15th on the lunar calendar)",
+          "nepali": "Chuseok (चन्द्र पात्रोको अगस्ट १५)",
+          "page": 324
+        },
+        {
+          "korean": "고향에 내려가다",
+          "english": "to visit one's hometown",
+          "nepali": "आफ्नो गाउँ जानु",
+          "page": 324
+        },
+        {
+          "korean": "부모님을 찾아뵙다",
+          "english": "to visit parents",
+          "nepali": "आमाबाबुलाई भेट्न जानु",
+          "page": 324
+        },
+        {
+          "korean": "친척집에 가다",
+          "english": "to visit relatives’ homes",
+          "nepali": "आफन्तका घर जानु",
+          "page": 324
+        },
+        {
+          "korean": "성묘하다",
+          "english": "to visit ancestral graves",
+          "nepali": "पुर्खाको चिहानमा जानु",
+          "page": 324
+        },
+        {
+          "korean": "추석 음식을 장만하다",
+          "english": "to prepare Chuseok food",
+          "nepali": "Chuseok को खाना तयार गर्नु",
+          "page": 324
+        },
+        {
+          "korean": "송편을 만들다",
+          "english": "to make songpyeon",
+          "nepali": "songpyeon बनाउनु",
+          "page": 324
+        },
+        {
+          "korean": "차례상을 차리다",
+          "english": "to set up the memorial table",
+          "nepali": "श्राद्धको टेबल सजाउनु",
+          "page": 324
+        },
+        {
+          "korean": "추석에 하는 놀이",
+          "english": "games played during Chuseok",
+          "nepali": "Chuseok मा खेलिने खेलहरू",
+          "page": 324
+        },
+        {
+          "korean": "줄다리기",
+          "english": "tug-of-war",
+          "nepali": "डोरी तान्ने खेल",
+          "page": 324
+        },
+        {
+          "korean": "강강술래",
+          "english": "Ganggangsullae",
+          "nepali": "Ganggangsullae (नृत्य खेल)",
+          "page": 324
+        },
+        {
+          "korean": "보름달을 보다",
+          "english": "to look at the full moon",
+          "nepali": "पूर्णिमाको चन्द्रमा हेर्नु",
+          "page": 324
+        },
+        {
+          "korean": "소원을 빌다",
+          "english": "to make a wish",
+          "nepali": "मनोकामना गर्नु",
+          "page": 324
+        },
+        {
+          "korean": "전날",
+          "english": "the day before",
+          "nepali": "अघिल्लो दिन",
+          "page": 324
+        },
+        {
+          "korean": "모이다",
+          "english": "to gather",
+          "nepali": "भेला हुनु",
+          "page": 324
+        },
+        {
+          "korean": "뵙다",
+          "english": "to see/visit (honorific)",
+          "nepali": "भेट्न जानु (आदरार्थी)",
+          "page": 324
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-고 나서’는 동사에 붙어 어떤 행위를 끝낸 다음에 다른 행위를 함을 나타낸다.",
+          "english": "‘-고 나서’ is attached to a verb to indicate that after completing one action, another action is performed.",
+          "nepali": "‘-고 나서’ क्रियामा जोडिएर एउटा काम सकेपछि अर्को काम गरिन्छ भन्ने बुझाउँछ।",
+          "page": 322
+        },
+        {
+          "korean": "‘-(으)ㄹ 줄 알다, 모르다’는 동사에 붙어 어떤 행위를 하는 방법을 알거나 모름을 나타낸다. 또한 그 행위를 할 능력이 있거나 없음을 나타내기도 한다.",
+          "english": "‘-(으)ㄹ 줄 알다, 모르다’ is attached to verbs to indicate whether someone knows or doesn’t know how to do something. It can also indicate whether one has the ability to do it or not.",
+          "nepali": "‘-(으)ㄹ 줄 알다, 모르다’ क्रियामा जोडिएर कसैलाई केही गर्न आउँछ वा आउँदैन भन्ने बुझाउँछ। केही गर्न जान्ने वा नजान्ने कुरा पनि यसले बुझाउन सक्छ।",
+          "page": 325
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "닛차난 씨, 연휴 때 뭐 했어요?",
+          "english": "Nitchanan, what did you do during the long holiday?",
+          "nepali": "निच्चानन, लामो बिदामा तपाईंले के गर्नुभयो?",
+          "page": 323
+        },
+        {
+          "korean": "고향 친구들하고 같이 집에서 고향 음식을 만들어 먹었어요. 진수 씨는 설날에 뭐 했어요?",
+          "english": "I made food from my hometown at home with my hometown friends. What did you do on Lunar New Year, Jinsu?",
+          "nepali": "मैले घरमा गाउँका साथीहरूसँग गाउँको खाना बनाएँ। जिन्सु, तपाईंले चन्द्र नयाँ वर्षमा के गर्नुभयो?",
+          "page": 323
+        },
+        {
+          "korean": "저는 할아버지 댁에 갔어요. 차례를 지내고 나서 떡국을 먹었어요.",
+          "english": "I went to my grandfather's house. After holding a memorial service, we ate rice cake soup.",
+          "nepali": "म हजुरबुबाको घर गएँ। श्राद्ध गरेपछि हामीले चामलको केकको सुप खायौँ।",
+          "page": 323
+        },
+        {
+          "korean": "떡국이 뭐예요?",
+          "english": "What is rice cake soup?",
+          "nepali": "चामलको केकको सुप भनेको के हो?",
+          "page": 323
+        },
+        {
+          "korean": "떡국은 한국 사람들이 설날에 먹는 음식이에요. 닛차난 씨는 떡국을 안 먹어 봤지요? 다음에 우리 집에서 같이 떡국을 만들어 먹어요.",
+          "english": "Rice cake soup is a dish that Koreans eat on Lunar New Year. You haven't tried rice cake soup before, have you? Next time let's make rice cake soup together and eat it at my house.",
+          "nepali": "चामलको केकको सुप कोरियालीहरूले चन्द्र नयाँ वर्षमा खाने परिकार हो। तपाईंले पहिले यो सुप खानुभएको छैन, होइन? अर्को पटक मेरो घरमा सँगै बनाएर खाऔँ।",
+          "page": 323
+        },
+        {
+          "korean": "이번 추석에 우리 할머니 댁에 같이 갈래요? 할머니 댁에 가서 할머니도 뵙고 송편도 만들어 먹어요.",
+          "english": "Would you like to come to my grandmother’s house this Chuseok? We can visit my grandmother and make songpyeon together.",
+          "nepali": "यो Chuseok मा मेरो हजुरआमाको घर आउनुहुन्छ? हामी हजुरआमालाई भेट्न र सँगै songpyeon बनाउन सक्छौँ।",
+          "page": 326
+        },
+        {
+          "korean": "네, 좋아요. 그런데 송편이 뭐예요?",
+          "english": "Yes, that sounds great. But what is songpyeon?",
+          "nepali": "हुन्छ, राम्रो लाग्यो। तर songpyeon भनेको के हो?",
+          "page": 326
+        },
+        {
+          "korean": "송편은 한국 사람들이 추석에 먹는 떡이에요. 한국에서는 추석 전날에 가족들이 같이 모여서 송편을 만들어요.",
+          "english": "It’s rice cake that Koreans eat during Chuseok. In Korea, families gather together the day before Chuseok to make songpyeon.",
+          "nepali": "यो कोरियालीहरूले Chuseok मा खाने चामलको केक हो। कोरियामा परिवारहरू Chuseok को अघिल्लो दिन भेला भएर songpyeon बनाउँछन्।",
+          "page": 326
+        },
+        {
+          "korean": "좋아요. 그런데 대리님은 송편을 만들 줄 알아요?",
+          "english": "Sounds good. But do you know how to make songpyeon?",
+          "nepali": "राम्रो लाग्यो। तर तपाईंलाई songpyeon बनाउन आउँछ?",
+          "page": 326
+        },
+        {
+          "korean": "저는 만들 줄 몰라요. 할머니하고 어머니께서 만드실 거예요.",
+          "english": "I don’t know how to make it. My grandmother and mother will make it.",
+          "nepali": "मलाई बनाउन आउँदैन। हजुरआमा र आमाले बनाउनुहुन्छ।",
+          "page": 326
+        },
+        {
+          "korean": "별일 없지요?",
+          "english": "Everything alright?",
+          "nepali": "सबै ठीक छ?",
+          "page": 326
+        },
+        {
+          "korean": "생산 팀에 별일 없지요?",
+          "english": "Everything alright in the production team?",
+          "nepali": "उत्पादन टोलीमा सबै ठीक छ?",
+          "page": 326
+        },
+        {
+          "korean": "네, 다 잘되고 있습니다.",
+          "english": "Yes, everything is going well.",
+          "nepali": "हो, सबै राम्रो भइरहेको छ।",
+          "page": 326
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 명절",
+          "english": "Korean Traditional Holidays",
+          "nepali": "कोरियाका परम्परागत चाडहरू",
+          "page": 327
+        },
+        {
+          "korean": "한국에는 무슨 명절이 있을까요? 한국의 대표적인 명절로는 설날, 정월대보름, 추석이 있습니다.",
+          "english": "What holidays are there in Korea? The major holidays in Korea include Lunar New Year, Daeboreum, and Chuseok.",
+          "nepali": "कोरियामा के-के चाड छन्? कोरियाका प्रमुख चाडमा चन्द्र नयाँ वर्ष, Daeboreum र Chuseok पर्छन्।",
+          "page": 327
+        },
+        {
+          "korean": "설날은 음력 1월 1일로, 한국의 가장 큰 명절입니다. 설날이 되면 따로 살던 가족들이 함께 모여 조상께 차례를 지내고 어른들께 세배를 드립니다. 설날에는 떡국을 함께 나눠 먹고 윷놀이를 하면서 가족들과 함께 즐거운 시간을 보냅니다. 그리고 행복하고 건강하기를 바라는 마음으로 친한 사람들과 \"새해 복 많이 받으세요.\"라는 인사를 주고받습니다.",
+          "english": "Lunar New Year is the most important holiday in Korea, celebrated on the first day of the lunar calendar. Families gather to hold a memorial service for their ancestors and perform the New Year’s bow to the elders. On Lunar New Year, people share rice cake soup and enjoy playing games like Yunnori with their families. They also exchange greetings such as \"새해 복 많이 받으세요\" (Happy New Year) with close friends and relatives, wishing for happiness and good health.",
+          "nepali": "चन्द्र नयाँ वर्ष कोरियाको सबैभन्दा महत्त्वपूर्ण चाड हो, जुन चन्द्र पात्रोको पहिलो दिन मनाइन्छ। परिवारहरू भेला भएर पुर्खाहरूको श्राद्ध गर्छन् र ठूलाबडालाई नयाँ वर्षको ढोग गर्छन्। चन्द्र नयाँ वर्षमा मानिसहरू चामलको केकको सुप बाँडेर खान्छन् र परिवारसँग Yunnori जस्ता खेल खेल्न रमाउँछन्। साथीभाइ र आफन्तसँग ‘새해 복 많이 받으세요’ (नयाँ वर्षको शुभकामना) भन्दै सुख र राम्रो स्वास्थ्यको कामना साटासाट पनि गर्छन्।",
+          "page": 327
+        },
+        {
+          "korean": "정월대보름은 음력 1월 15일로, 새해가 되고 처음으로 보름달이 뜨는 날입니다. 사람들은 다섯 가지 곡식으로 지은 오곡밥과 여러 가지 말린 나물을 먹습니다. 땅콩이나 호두 등 껍질이 단단한 견과류인 부럼을 깨물어 먹는데, 부럼을 먹으면 피부병이 생기지 않는다는 이야기가 있습니다.",
+          "english": "Daeboreum, celebrated on the 15th day of the first month of the lunar calendar, is the day when the first full moon of the newyear appears. On this day, people eat five-grain rice and various dried vegetables. They also eat hard-shelled nuts like peanuts and walnuts, known as ‘부럼’, which are believed to prevent skin diseases.",
+          "nepali": "चन्द्र पात्रोको पहिलो महिनाको १५ तारिखमा मनाइने Daeboreum नयाँ वर्षको पहिलो पूर्णिमा देखिनेदिन हो। यस दिन मानिसहरू पाँच अन्नको भात र विभिन्न सुकाएका तरकारी खान्छन्। बदाम र ओखर जस्ता कडा बोक्रा भएका गेडागुडी पनि खान्छन्, जसलाई ‘부럼’ भनिन्छ र यसले छालाका रोग रोक्छ भन्ने विश्वास छ।",
+          "page": 327
+        },
+        {
+          "korean": "추석은 음력 8월 15일로, ‘한가위’라고도 합니다. 추석에는 차례를 지내고, 성묘를 합니다. 그리고 햅쌀로 밥을 지어 먹고, 송편도 만들어 먹습니다. 밤에는 보름달을 보면서 소원을 빕니다. 예전에는 추석날 밤에 여성들이 밝은 달빛 아래에서 손을 잡고 노래를 부르면서 동그랗게 빙글빙글 도는 ‘강강술래’라는 놀이를 하기도 하였습니다.",
+          "english": "Chuseok, also known as Hangawi, is celebrated on the 15th day of the eighth month of the lunar calendar. During Chuseok,people hold memorial services, visit ancestral graves, and prepare meals with newly harvested rice and songpyeon. At night, they gaze at the full moon and make wishes. Traditionally, on Chuseok night, women would gather under the bright moonlight, hold hands, and sing while dancing in a circle in a game called Ganggangsullae.",
+          "nepali": "Hangawi पनि भनिने Chuseok चन्द्र पात्रोको आठौँ महिनाको १५ तारिखमा मनाइन्छ। Chuseok मामानिसहरू श्राद्ध गर्छन्, पुर्खाको चिहानमा जान्छन् र भर्खरै भित्र्याएको चामल र songpyeon ले खाना तयार गर्छन्। राति पूर्णिमाको चन्द्रमा हेरेर मनोकामना गर्छन्। परम्परागत रूपमा Chuseok को रात महिलाहरू उज्यालो चन्द्रमाको प्रकाशमा भेला भएर हात समाती गोलो घेरामा नाच्दै गाउँथे, जसलाई Ganggangsullae खेल भनिन्छ।",
+          "page": 327
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,412 @@
+{
+  "chapter": 26,
+  "title_ko": "한국의 주거 문화와 음식 문화",
+  "title_ne": "कोरियाली आवास संस्कृति र खाना संस्कृति",
+  "title_en": "Korean Housing Culture and Food Culture",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "한국의 주거 문화에 대해 말할 수 있다.",
+          "english": "Can talk about the housing culture in Korea.",
+          "nepali": "कोरियाको आवास संस्कृतिबारे कुरा गर्न सकिन्छ।",
+          "page": 300
+        },
+        {
+          "korean": "여러 나라의 음식 문화를 비교하여 말할 수 있다.",
+          "english": "Can compare food cultures of different countries.",
+          "nepali": "विभिन्न देशका खाना संस्कृतिको तुलना गर्न सकिन्छ।",
+          "page": 300
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "한옥",
+          "english": "hanok (traditional Korean house)",
+          "nepali": "hanok (परम्परागत कोरियाली घर)",
+          "page": 301
+        },
+        {
+          "korean": "지붕",
+          "english": "roof",
+          "nepali": "छाना",
+          "page": 301
+        },
+        {
+          "korean": "마당",
+          "english": "yard",
+          "nepali": "आँगन",
+          "page": 301
+        },
+        {
+          "korean": "대문",
+          "english": "main gate",
+          "nepali": "मूल ढोका",
+          "page": 301
+        },
+        {
+          "korean": "담",
+          "english": "perimeter wall",
+          "nepali": "कम्पाउन्ड पर्खाल",
+          "page": 301
+        },
+        {
+          "korean": "마루",
+          "english": "maru (floor space for gathering)",
+          "nepali": "maru (भेला हुने भुइँ ठाउँ)",
+          "page": 301
+        },
+        {
+          "korean": "방문",
+          "english": "room door",
+          "nepali": "कोठाको ढोका",
+          "page": 301
+        },
+        {
+          "korean": "온돌",
+          "english": "ondol (Korean floor heating)",
+          "nepali": "ondol (भुइँ तताउने प्रणाली)",
+          "page": 301
+        },
+        {
+          "korean": "방바닥",
+          "english": "floor",
+          "nepali": "भुइँ",
+          "page": 301
+        },
+        {
+          "korean": "아파트",
+          "english": "apartment",
+          "nepali": "अपार्टमेन्ट",
+          "page": 301
+        },
+        {
+          "korean": "베란다",
+          "english": "veranda",
+          "nepali": "बरन्डा",
+          "page": 301
+        },
+        {
+          "korean": "거실",
+          "english": "living room",
+          "nepali": "बैठक कोठा",
+          "page": 301
+        },
+        {
+          "korean": "현관",
+          "english": "entrance",
+          "nepali": "प्रवेशद्वार",
+          "page": 301
+        },
+        {
+          "korean": "현관문",
+          "english": "entrance door",
+          "nepali": "प्रवेश ढोका",
+          "page": 301
+        },
+        {
+          "korean": "답답하다",
+          "english": "to feel stifled",
+          "nepali": "उकुसमुकुस हुनु",
+          "page": 301
+        },
+        {
+          "korean": "마음에 들다",
+          "english": "to like (something)",
+          "nepali": "मन पर्नु",
+          "page": 301
+        },
+        {
+          "korean": "난방",
+          "english": "heating",
+          "nepali": "हीटिङ",
+          "page": 301
+        },
+        {
+          "korean": "둘러보다",
+          "english": "to look around",
+          "nepali": "घुमेर हेर्नु",
+          "page": 301
+        },
+        {
+          "korean": "한식",
+          "english": "Korean food",
+          "nepali": "कोरियाली खाना",
+          "page": 304
+        },
+        {
+          "korean": "반찬",
+          "english": "side dish",
+          "nepali": "साइड डिश",
+          "page": 304
+        },
+        {
+          "korean": "젓가락",
+          "english": "chopsticks",
+          "nepali": "चोपस्टिक",
+          "page": 304
+        },
+        {
+          "korean": "밥",
+          "english": "rice",
+          "nepali": "भात",
+          "page": 304
+        },
+        {
+          "korean": "국",
+          "english": "soup",
+          "nepali": "सुप",
+          "page": 304
+        },
+        {
+          "korean": "숟가락",
+          "english": "spoon",
+          "nepali": "चम्चा",
+          "page": 304
+        },
+        {
+          "korean": "깍두기",
+          "english": "cubed radish kimchi",
+          "nepali": "मुलाको किम्ची",
+          "page": 304
+        },
+        {
+          "korean": "김",
+          "english": "seaweed",
+          "nepali": "समुन्द्री झार",
+          "page": 304
+        },
+        {
+          "korean": "생선구이",
+          "english": "grilled fish",
+          "nepali": "पोलेको माछा",
+          "page": 304
+        },
+        {
+          "korean": "생일",
+          "english": "birthday",
+          "nepali": "जन्मदिन",
+          "page": 304
+        },
+        {
+          "korean": "미역국",
+          "english": "seaweed soup",
+          "nepali": "समुन्द्री झारको सुप",
+          "page": 304
+        },
+        {
+          "korean": "정월대보름",
+          "english": "daeboreum (full moon day in January)",
+          "nepali": "daeboreum (जनवरीको पूर्णिमा)",
+          "page": 304
+        },
+        {
+          "korean": "오곡밥",
+          "english": "five-grain rice",
+          "nepali": "पाँच अन्नको भात",
+          "page": 304
+        },
+        {
+          "korean": "동지",
+          "english": "winter solstice",
+          "nepali": "हिउँदे संक्रान्ति",
+          "page": 304
+        },
+        {
+          "korean": "팥죽",
+          "english": "red bean porridge",
+          "nepali": "रातो सिमीको जाउलो",
+          "page": 304
+        },
+        {
+          "korean": "복날",
+          "english": "the hottest days of summer",
+          "nepali": "गर्मीको सबैभन्दा तातो दिनहरू",
+          "page": 304
+        },
+        {
+          "korean": "삼계탕",
+          "english": "samgyetang",
+          "nepali": "samgyetang (कुखुराको सुप)",
+          "page": 304
+        },
+        {
+          "korean": "예전",
+          "english": "in the past",
+          "nepali": "विगतमा",
+          "page": 304
+        },
+        {
+          "korean": "포크",
+          "english": "fork",
+          "nepali": "काँटा",
+          "page": 304
+        },
+        {
+          "korean": "특별하다",
+          "english": "to be special",
+          "nepali": "विशेष हुनु",
+          "page": 304
+        },
+        {
+          "korean": "날",
+          "english": "day",
+          "nepali": "दिन",
+          "page": 304
+        },
+        {
+          "korean": "생선회",
+          "english": "raw fish",
+          "nepali": "काँचो माछा",
+          "page": 304
+        },
+        {
+          "korean": "죽",
+          "english": "porridge",
+          "nepali": "जाउलो",
+          "page": 304
+        },
+        {
+          "korean": "대접하다",
+          "english": "to serve",
+          "nepali": "पस्कनु",
+          "page": 304
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-아도/어도 되다’는 동사, 형용사에 붙어 어떤 행위나 상태를 허용함을 나타낸다.",
+          "english": "‘-아도/어도 되다’ is attached to verbs or adjectives to express permission for a certain action or state.",
+          "nepali": "‘-아도/어도 되다’ क्रिया वा विशेषणमा जोडिएर कुनै कार्य वा अवस्थाको अनुमति प्रकट गर्छ।",
+          "page": 302
+        },
+        {
+          "korean": "‘-는데/(으)ㄴ데’는 동사, 형용사에 붙어 앞의 내용과 대조되는 상황이나 결과가 뒤의 내용으로 이어짐을 나타낸다.",
+          "english": "The suffix ‘-는데/(으)ㄴ데’ is attached to verbs and adjectives to indicate that the following content presents a situation or result that is in contrast to the previous content.",
+          "nepali": "प्रत्यय ‘-는데/(으)ㄴ데’ क्रिया वा विशेषणमा जोडिन्छ र पछिको कुरा अघिल्लो कुरासँग विपरीत अवस्था वा परिणाम हो भन्ने देखाउँछ।",
+          "page": 305
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "집이 정말 예쁘네요. 집 구경 좀 해도 돼요?",
+          "english": "Your house is very beautiful. May I take a look around your house?",
+          "nepali": "तपाईंको घर धेरै राम्रो छ। घर हेर्न सक्छु?",
+          "page": 303
+        },
+        {
+          "korean": "그럼요. 천천히 구경하세요.",
+          "english": "Of course. Take your time looking.",
+          "nepali": "अवश्य। बिस्तारै हेर्नुहोस्।",
+          "page": 303
+        },
+        {
+          "korean": "과장님은 왜 한옥에서 살아요?",
+          "english": "Why do you live in a hanok?",
+          "nepali": "तपाईं किन hanok मा बस्नुहुन्छ?",
+          "page": 303
+        },
+        {
+          "korean": "작년 여름까지는 아파트에서 살았어요. 그런데 너무 답답해서 이 집으로 이사했어요. 마당이 넓고 나무가 많아서 마음에 들었어요.",
+          "english": "I lived in an apartment until last summer. But I felt too stifled, so I moved to this house. I liked that it has a large yard with many trees.",
+          "nepali": "म गत गर्मीयामसम्म अपार्टमेन्टमा बस्थेँ। तर उकुसमुकुस भएकाले यो घरमा सरेँ। ठूलो आँगन र धेरै रुख भएकाले मन पर्यो।",
+          "page": 303
+        },
+        {
+          "korean": "한옥은 마당이 있어서 참 좋네요. 마당에 나가 봐도 돼요?",
+          "english": "Hanoks are really nice because they have a yard. May I go into the yard?",
+          "nepali": "Hanok मा आँगन भएकाले साँच्चै राम्रो छ। म आँगनमा जान सक्छु?",
+          "page": 303
+        },
+        {
+          "korean": "그럼요. 날씨가 좋으니까 우리 마당에서 차를 마셔요.",
+          "english": "Sure. The weather is nice, so let's have tea in the yard.",
+          "nepali": "हुन्छ। मौसम राम्रो छ, त्यसैले आँगनमा चिया खाऔँ।",
+          "page": 303
+        },
+        {
+          "korean": "왕민 씨, 중국에서도 생일에 미역국을 먹어요?",
+          "english": "Wangmin, do you also eat seaweed soup on birthdays in China?",
+          "nepali": "वाङमिन, चीनमा पनि जन्मदिनमा समुन्द्री झारको सुप खाइन्छ?",
+          "page": 306
+        },
+        {
+          "korean": "아니요, 한국에서는 생일에 미역국을 먹는데 중국에서는 국수를 먹어요. 국수는 생일에도 먹고 결혼식 날에도 먹어요.",
+          "english": "No, in Korea, you eat seaweed soup on birthdays, but in China, we eat noodles. We eat noodles on birthdays and also at weddings.",
+          "nepali": "अहँ, कोरियामा जन्मदिनमा समुन्द्री झारको सुप खाइन्छ, तर चीनमा हामी चाउचाउ खान्छौँ। हामी जन्मदिनमा चाउचाउ खान्छौँ र विवाह समारोहमा पनि।",
+          "page": 306
+        },
+        {
+          "korean": "예전에는 한국에서도 결혼식 날 국수를 먹었어요. 결혼식에서 손님들에게 국수를 대접했어요.",
+          "english": "In Korea, people also used to eat noodles at weddings. At the wedding, noodles were served to the guests.",
+          "nepali": "कोरियामा पनि पहिला विवाहमा चाउचाउ खाने गरिन्थ्यो। विवाहमा पाहुनाहरूलाई चाउचाउ पस्कने गरिन्थ्यो।",
+          "page": 306
+        },
+        {
+          "korean": "그래요? 한국에서도 국수는 좋은 날 먹는 음식이네요.",
+          "english": "Oh really? So in Korea people also eat noodles on good days.",
+          "nepali": "अहो, हो र? कोरियामा पनि शुभ दिनमा चाउचाउ खाइँदो रहेछ।",
+          "page": 306
+        },
+        {
+          "korean": "구경 좀 할게요.",
+          "english": "Can I take a look?",
+          "nepali": "हेर्न सक्छु?",
+          "page": 306
+        },
+        {
+          "korean": "안녕하세요? 신발 구경 좀 할게요.",
+          "english": "Hello? Can I take a look at the shoes?",
+          "nepali": "नमस्कार! जुत्ता हेर्न सक्छु?",
+          "page": 306
+        },
+        {
+          "korean": "네, 구경하세요. 운동화는 여기, 구두는 저쪽에 있어요.",
+          "english": "Yes, please. The sneakers are here, and the dress shoes are over there.",
+          "nepali": "हुन्छ, हेर्नुहोस्। स्नीकर्स यहाँ छन्, र छालाको जुत्ता उता छन्।",
+          "page": 306
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 식사 예절",
+          "english": "Korean Dining Etiquette",
+          "nepali": "कोरियाली भोजन शिष्टाचार",
+          "page": 307
+        },
+        {
+          "korean": "어느 나라에나 식사할 때 지켜야 하는 예절이 있습니다. 한국도 예외는 아닙니다. 식사를 위해 식탁이나 밥상에 앉을 때, 어른이 중앙의 좋은 자리에 앉을 수 있도록 배려합니다. 식사를 시작할 때는 어른이 먼저 수저를 든 다음에 아랫사람이 수저를 들고, 어른이 먼저 식사를 시작한 다음에 아랫사람이 먹기 시작합니다. 혹시 식사를 먼저 마쳐도 어른이 식사를 끝내기 전까지는 자리에서 일어나지 않습니다.",
+          "english": "Every country has its own dining etiquette that must be followed, and Korea is no exception. When sitting at the table for a meal, it's customary to allow the eldest to sit in the central, most honored seat. When beginning the meal, the elder starts by picking up their spoon first, followed by those younger. Even if you finish your meal first, you should not leave the table until the elder has finished eating.",
+          "nepali": "हरेक देशको आफ्नै खाना खाने शिष्टाचार हुन्छ र कोरिया पनि यसको अपवाद होइन। खाना खान टेबलमा बस्दा सबैभन्दा जेठो व्यक्तिलाई बिचको मुख्य स्थानमा बस्न दिने चलन छ। खाना सुरु गर्दा जेठो व्यक्तिले पहिले चम्चा उठाएपछि मात्र सानाहरूले खान सुरु गर्छन्। आफूले पहिले खाइसके पनि जेठोले खाइसक्नुअघि टेबल छोड्नु हुँदैन।",
+          "page": 307
+        },
+        {
+          "korean": "식사할 때는 포크와 나이프 대신 숟가락과 젓가락을 사용하는데, 숟가락으로는 밥과 국을 먹고, 젓가락으로는 반찬을 먹습니다. 그러나 요즘은 밥도 젓가락으로 먹는 사람들이 많아졌습니다. 숟가락과 젓가락은 동시에 들지 말아야 하며, 밥그릇이나 국그릇을 손으로 들고 먹으면 안 됩니다. 보통 밥과 국은 개인별로 먹지만 반찬은 함께 나눠 먹습니다. 예전에는 찌개나 찜을 여러 사람이 함께 먹기도 했지만 요즘은 개인 접시에 덜어서 먹는 사람이 많습니다.",
+          "english": "In Korea, spoons and chopsticks are used instead of forks and knives. Spoons are used for rice and soup, while chopsticks are used for side dishes. However, these days, many people also eat rice with chopsticks. You should not hold both the spoon and the chopsticks in one hand, and it is considered impolite to hold the rice or soup bowl with your hand while eating. Usually, rice and soup are eaten individually, but side dishes are shared. In the past, people would eat stew or braised dishes from a shared pot, but nowadays, more people prefer to serve themselves on individual plates.",
+          "nepali": "कोरियामा काँटा र चक्कुको सट्टा चम्चा र चोपस्टिकको प्रयोग गरिन्छ। भात र सुपको लागि चम्चा र साइड डिशको लागि चोपस्टिक प्रयोग गरिन्छ। तर आजभोलि धेरै मानिसहरू चोपस्टिकले पनि भात खान्छन्। एउटै हातमा चम्चा र चोपस्टिक दुवै समात्नु हुँदैन, र खाँदा भात वा सुपको कचौरा हातले उचालेर खानु अभद्र मानिन्छ। सामान्यतया भात र सुप व्यक्तिगत रूपमा खाइन्छ, तर साइड डिश बाँडेर खाइन्छ। पहिले मानिसहरू एउटै भाँडोबाट झोल वा तरकारी खान्थे, तर आजभोलि धेरैजसोले व्यक्तिगत प्लेटमा पस्केर खान मन पराउँछन्।",
+          "page": 307
+        },
+        {
+          "korean": "그리고 식사 중에 의자에 발을 올리거나 음식 씹는 소리를 크게 내는 것은 좋지 않습니다. 음식을 먹기 전에는 \"잘 먹겠습니다.\", 다 먹은 후에는 \"잘 먹었습니다.\"라고 인사를 합니다.",
+          "english": "It's also considered impolite to put your feet on the chair or make loud chewing noises during the meal. Before eating, you should say, 잘 먹겠습니다 (I will eat well), and after finishing, 잘 먹었습니다 (I ate well).",
+          "nepali": "खाना खाँदा कुर्सीमा खुट्टा राख्नु वा चपाउँदा ठूलो आवाज निकाल्नुलाई पनि अभद्र मानिन्छ। खाना खानुअघि 잘 먹겠습니다 (राम्ररी खानेछु) र खाइसकेपछि 잘 먹었습니다 (राम्ररी खाएँ) भन्नुपर्छ।",
+          "page": 307
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,394 @@
+{
+  "chapter": 17,
+  "title_ko": "휴가",
+  "title_ne": "बिदा",
+  "title_en": "Vacation",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "휴가 계획을 말할 수 있다.",
+          "english": "Can talk about vacation plans.",
+          "nepali": "बिदाको योजनाको बारेमा कुराकानी गर्न सकिन्छ।",
+          "page": 210
+        },
+        {
+          "korean": "여행 경험에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about travel experiences.",
+          "nepali": "भ्रमणका अनुभवहरूबारे प्रश्न र उत्तर गर्न सकिन्छ।",
+          "page": 210
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "여행을 계획하다",
+          "english": "to plan a trip",
+          "nepali": "भ्रमणको योजना बनाउनु",
+          "page": 211
+        },
+        {
+          "korean": "표를 사다",
+          "english": "to buy tickets",
+          "nepali": "टिकट किन्नु",
+          "page": 211
+        },
+        {
+          "korean": "숙소를 예약하다",
+          "english": "to book an accommodation",
+          "nepali": "बासस्थान बुक गर्नु",
+          "page": 211
+        },
+        {
+          "korean": "짐을 싸다",
+          "english": "to pack luggage",
+          "nepali": "सामान प्याक गर्नु",
+          "page": 211
+        },
+        {
+          "korean": "출발하다",
+          "english": "to depart",
+          "nepali": "प्रस्थान गर्नु",
+          "page": 211
+        },
+        {
+          "korean": "도착하다",
+          "english": "to arrive",
+          "nepali": "आइपुग्नु",
+          "page": 211
+        },
+        {
+          "korean": "짐을 풀다",
+          "english": "to unpack luggage",
+          "nepali": "सामान खोल्नु",
+          "page": 211
+        },
+        {
+          "korean": "묵다",
+          "english": "to stay",
+          "nepali": "बस्नु",
+          "page": 211
+        },
+        {
+          "korean": "이번",
+          "english": "this time",
+          "nepali": "यस पटक",
+          "page": 211
+        },
+        {
+          "korean": "휴가",
+          "english": "vacation",
+          "nepali": "बिदा",
+          "page": 211
+        },
+        {
+          "korean": "그래요?",
+          "english": "really?",
+          "nepali": "साँच्चै?",
+          "page": 211
+        },
+        {
+          "korean": "숙소",
+          "english": "accommodation",
+          "nepali": "बासस्थान",
+          "page": 211
+        },
+        {
+          "korean": "콘도",
+          "english": "membership resort",
+          "nepali": "सदस्यता रिसोर्ट",
+          "page": 211
+        },
+        {
+          "korean": "호텔",
+          "english": "hotel",
+          "nepali": "होटेल",
+          "page": 211
+        },
+        {
+          "korean": "민박",
+          "english": "B&B (bed and breakfast)",
+          "nepali": "बी एन्ड बी (बेड र ब्रेकफास्ट)",
+          "page": 211
+        },
+        {
+          "korean": "유스 호스텔",
+          "english": "youth hostel",
+          "nepali": "युथ होस्टेल",
+          "page": 211
+        },
+        {
+          "korean": "펜션",
+          "english": "cottage",
+          "nepali": "कटेज",
+          "page": 211
+        },
+        {
+          "korean": "산",
+          "english": "mountain",
+          "nepali": "पहाड",
+          "page": 214
+        },
+        {
+          "korean": "호수",
+          "english": "lake",
+          "nepali": "ताल",
+          "page": 214
+        },
+        {
+          "korean": "강",
+          "english": "river",
+          "nepali": "नदी",
+          "page": 214
+        },
+        {
+          "korean": "바다",
+          "english": "sea",
+          "nepali": "समुद्र",
+          "page": 214
+        },
+        {
+          "korean": "섬",
+          "english": "island",
+          "nepali": "टापु",
+          "page": 214
+        },
+        {
+          "korean": "온천",
+          "english": "hot spring",
+          "nepali": "तातो पानी कुण्ड",
+          "page": 214
+        },
+        {
+          "korean": "유적지",
+          "english": "historic site",
+          "nepali": "ऐतिहासिक स्थल",
+          "page": 214
+        },
+        {
+          "korean": "민속촌",
+          "english": "folk village",
+          "nepali": "लोक गाउँ",
+          "page": 214
+        },
+        {
+          "korean": "놀이공원",
+          "english": "amusement park",
+          "nepali": "मनोरञ्जन पार्क",
+          "page": 214
+        },
+        {
+          "korean": "해수욕장",
+          "english": "beach",
+          "nepali": "समुद्र तट",
+          "page": 214
+        },
+        {
+          "korean": "아름답다",
+          "english": "to be beautiful",
+          "nepali": "सुन्दर हुनु",
+          "page": 214
+        },
+        {
+          "korean": "유명하다",
+          "english": "to be famous",
+          "nepali": "प्रसिद्ध हुनु",
+          "page": 214
+        },
+        {
+          "korean": "경치가 좋다",
+          "english": "to be scenic",
+          "nepali": "दृश्य मनोरम हुनु",
+          "page": 214
+        },
+        {
+          "korean": "구경하다",
+          "english": "to sightsee",
+          "nepali": "घुमेर हेर्नु",
+          "page": 214
+        },
+        {
+          "korean": "관람하다",
+          "english": "to watch",
+          "nepali": "हेर्नु",
+          "page": 214
+        },
+        {
+          "korean": "아주",
+          "english": "very",
+          "nepali": "धेरै",
+          "page": 214
+        },
+        {
+          "korean": "등산",
+          "english": "hiking",
+          "nepali": "पदयात्रा",
+          "page": 214
+        },
+        {
+          "korean": "다음",
+          "english": "next",
+          "nepali": "अर्को",
+          "page": 214
+        },
+        {
+          "korean": "꼭",
+          "english": "definitely",
+          "nepali": "पक्कै पनि",
+          "page": 214
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-(으)ㄹ 때’는 동사, 형용사에 붙어 어떤 일이 일어나는 순간이나 계속되는 동안을 나타낸다.",
+          "english": "‘-(으)ㄹ 때’ is attached to verbs and adjectives to indicate the moment when something happens or the duration during which something continues.",
+          "nepali": "‘-(으)ㄹ 때’ क्रियापद र विशेषणमा जोडिएर कुनै काम हुने समय वा अवधि जनाउँछ।",
+          "page": 212
+        },
+        {
+          "korean": "시간을 나타내는 명사와 함께 사용할 때는 ‘명사 때’의 구성으로 사용할 수 있다. 단, ‘주말’, ‘요일’, ‘오전’, ‘오후’ 등의 명사와는 사용할 수 없다.",
+          "english": "When used with nouns indicating time, it can be used in the form ‘noun + 때’. However, it cannot be used with nouns like ‘주말 (weekend)’, ‘요일 (day of the week)’, ‘오전 (AM)’, or ‘오후 (PM)’.",
+          "nepali": "समय जनाउने नामसँग पनि प्रयोग हुन्छ। तर ‘주말 (सप्ताहान्त)’, ‘요일 (वार)’, ‘오전 (बिहान)’ वा ‘오후 (दिउँसो)’ जस्ता नामसँग भने प्रयोग गर्न सकिँदैन।",
+          "page": 212
+        },
+        {
+          "korean": "‘-(으)려고 하다’는 동사에 붙어 어떤 행위를 하고자 하는 의향이 있음을 나타낸다.",
+          "english": "‘-(으)려고 하다’ is attached to verbs to indicate an intention to do an action.",
+          "nepali": "‘-(으)려고 하다’ क्रियामा जोडिएर कुनै काम गर्ने विचार वा योजना व्यक्त गर्दछ।",
+          "page": 215
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "마두: 아궁 씨, 이번 휴가 때 뭐 할 거예요?",
+          "english": "What are you going to do during this vacation, Agung?",
+          "nepali": "आगुङ, यो बिदामा के गर्नुहुन्छ?",
+          "page": 213
+        },
+        {
+          "korean": "아궁: 친구하고 부산에 여행을 갈 거예요.",
+          "english": "I’m going on a trip to Busan with a friend.",
+          "nepali": "साथीसँग बुसान भ्रमणमा जानेछु।",
+          "page": 213
+        },
+        {
+          "korean": "마두: 그래요? 부산에 갈 때 뭘 타고 가요?",
+          "english": "Really? How are you getting to Busan?",
+          "nepali": "साँचै? बुसान कसरी जानुहुन्छ?",
+          "page": 213
+        },
+        {
+          "korean": "아궁: KTX를 탈 거예요.",
+          "english": "I’m going to take the KTX.",
+          "nepali": "KTX चढेर जानेछु।",
+          "page": 213
+        },
+        {
+          "korean": "마두: 숙소는 예약했어요?",
+          "english": "Have you booked accomodation?",
+          "nepali": "बासस्थान बुक गर्नुभयो?",
+          "page": 213
+        },
+        {
+          "korean": "아궁: 네, 싸고 좋은 호텔이 있어서 그 호텔을 예약했어요.",
+          "english": "Yes, there’s a cheap and nice hotel, so I booked that hotel.",
+          "nepali": "हजुर, सस्तो र राम्रो होटेल भएकाले त्यो होटेल बुक गरेँ।",
+          "page": 213
+        },
+        {
+          "korean": "자야: 왕민 씨, 제주도 여행은 어땠어요?",
+          "english": "Wangmin, how was your trip to Jejudo Island?",
+          "nepali": "वाङमिन, जेजु टापुको भ्रमण कस्तो भयो?",
+          "page": 216
+        },
+        {
+          "korean": "왕민: 아주 좋았어요. 경치가 좋고 음식도 맛있었어요.",
+          "english": "It was very nice. The scenery was beautiful and the food was delicious.",
+          "nepali": "धेरै राम्रो थियो। दृश्य सुन्दर थियो र खाना मीठो थियो।",
+          "page": 216
+        },
+        {
+          "korean": "자야: 제주도에서 뭐 했어요?",
+          "english": "What did you do in Jejudo Island?",
+          "nepali": "जेजु टापुमा के गर्नुभयो?",
+          "page": 216
+        },
+        {
+          "korean": "왕민: 해수욕장에 갔어요. 그리고 한라산 등산도 했어요.",
+          "english": "I went to the beach. I also hiked Hallasan Mountain.",
+          "nepali": "म समुद्र तटमा गएँ। हान्लासान पहाड पनि चढेँ।",
+          "page": 216
+        },
+        {
+          "korean": "자야: 저도 다음 휴가 때 가족하고 제주도에 가려고 해요.",
+          "english": "I’m planning to go to Jejudo Island with my family for my next vacation.",
+          "nepali": "म अर्को बिदामा परिवारसँग जेजु टापु जाने योजनामा छु।",
+          "page": 216
+        },
+        {
+          "korean": "왕민: 그래요? 해수욕장하고 한라산에 꼭 가세요. 정말 아름다워요.",
+          "english": "Really? Definitely visit the beach and Hallasan Mountain. They’re really beautiful.",
+          "nepali": "हो र? समुद्र तट र हान्लासान पहाड पक्कै जानुहोस्। ती साँच्चै सुन्दर छन्।",
+          "page": 216
+        },
+        {
+          "korean": "이따가 전화 드릴게요.",
+          "english": "I'll call you later.",
+          "nepali": "पछि फोन गर्छु।",
+          "page": 216
+        },
+        {
+          "korean": "가: 여보세요? 자야 씨, 바빠요?",
+          "english": "Hello? Jaya, are you busy?",
+          "nepali": "हेलो? जाया, तपाईं व्यस्त हुनुहुन्छ?",
+          "page": 216
+        },
+        {
+          "korean": "나: 네, 좀 바빠요. 이따가 전화 드릴게요.",
+          "english": "Yes, I’m a bit busy. I’ll call you later.",
+          "nepali": "हो, म अलि व्यस्त छु। म पछि फोन गर्छु।",
+          "page": 216
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 문화유산",
+          "english": "Korea's Cultural Heritage",
+          "nepali": "कोरियाको सांस्कृतिक सम्पदा",
+          "page": 217
+        },
+        {
+          "korean": "한국은 오랜 역사와 풍부한 문화유산을 가진 나라입니다. 수도인 서울에는 경복궁과 창덕궁 등 조선 시대의 궁궐이 잘 보존되어 있습니다. 경복궁은 가장 크고 아름다운 궁궐로 한국의 전통 건축 양식을 잘 보여 주고, 창덕궁은 ‘비원’이라고 불리는 아름다운 정원으로 유명합니다. 이러한 역사적인 건축물은 현대적인 빌딩과 어우러져 서울의 모습을 더욱 아름답게 합니다.",
+          "english": "Korea is a country with a long history and rich cultural heritage. In the capital city of Seoul, the palaces of the Joseon Dynasty, such as Gyeongbokgung and Changdeokgung, are well preserved. Gyeongbokgung is the largest and most beautiful palace, showcasing traditional Korean architecture, while Changdeokgung is famous for its beautiful garden, known as ‘Biwon’. These historic buildings combine with modern structures that enhance the beauty of Seoul’s appearance.",
+          "nepali": "कोरिया लामो इतिहास र समृद्ध सांस्कृतिक सम्पदा भएको देश हो। राजधानी सियोलमा जोसोन राजवंशका दरबारहरू जस्तै क्योङबोकगुङ र छाङदेओकगुङ राम्ररी संरक्षण गरिएका छन्। क्योङबोकगुङ कोरियाली परम्परागत वास्तुकला प्रदर्शन गर्ने सबैभन्दा ठूलो र सुन्दर दरबार हो भने छाङदेओकगुङ ‘बिवोन’ भनिने आफ्नो सुन्दर बगैँचाका लागि प्रसिद्ध छ। यी ऐतिहासिक भवनहरू आधुनिक संरचनाहरूसँग मिलेर सियोलको सुन्दरता बढाउँछन्।",
+          "page": 217
+        },
+        {
+          "korean": "경주는 옛날 신라의 수도였던 도시로 다양한 문화유산이 보존되어 있습니다. 불국사와 석굴암은 신라의 불교문화를 상징하는 대표적인 문화유산입니다. 불국사에는 아름다운 전설을 지닌 석가탑과 다보탑이 있습니다. 석굴암에는 한국에서 가장 아름답다는 돌로 만든 불상이 있습니다. 이 불상을 통하여 신라 사람들의 뛰어난 기술과 예술적 감각을 엿볼 수 있습니다. 그래서 경주에는 많은 관광객이 찾아갑니다.",
+          "english": "Gyeongju, the ancient capital of the Silla Dynasty, has preserved a variety of cultural heritage sites. The Bulguksa Temple and the Seokguram Grotto are representative cultural heritage sites symbolizing Silla's Buddhist culture. Bulguksa Temple is home to the Seokgatap and Dabotap pagodas, which are associated with beautiful legends. Seokguram Grotto houses what is considered the most beautiful stone Buddha statue in Korea, showcasing the advanced technology and artistic sensibilities of the Silla people. As a result, Gyeongju attracts many tourists.",
+          "nepali": "सिल्ला राजवंशको प्राचीन राजधानी क्योङजुले विभिन्न सांस्कृतिक सम्पदा स्थलहरू संरक्षण गरेको छ। बुलगुक्सा मन्दिर र सोकगुराम गुफा सिल्लाको बौद्ध संस्कृतिलाई संकेत गर्ने प्रतिनिधि सांस्कृतिक सम्पदा स्थलहरू हुन्। बुलगुक्सा मन्दिरमा सुन्दर किंवदन्तीहरूसँग जोडिएका सोकगाताप र दाबोताप प्यागोडाहरू छन्। सोकगुराम गुफामा कोरियाको सबैभन्दा सुन्दर मानिने ढुङ्गाको बुद्ध मूर्ति छ, जसले सिल्लाका मानिसहरूको उन्नत प्रविधि र कलात्मक चेतना प्रदर्शन गर्दछ। फलस्वरूप, क्योङजुले धेरै पर्यटकहरूलाई आकर्षित गर्दछ।",
+          "page": 217
+        },
+        {
+          "korean": "한국의 문화유산을 말할 때 빼놓을 수 없는 곳은 안동입니다. 안동은 하회마을과 도산서원 등 조선 시대의 유교 문화가 고스란히 남아있는 도시입니다. 하회마을에는 전통 가옥이 그대로 보존되어 있으며, 1999년에는 영국의 엘리자베스 여왕이 방문하기도 했습니다. 그리고 도산서원은 조선시대의 교육 기관으로, 건물과 정원이 한국의 전통적인 미적 감각을 잘 보여줍니다.",
+          "english": "An obvious choice when discussing Korea’s cultural heritage is Andong. Andong is a city where the Confucian culture of the Joseon Dynasty is well preserved, with sites like Hahoe Village and Dosan Seowon. Hahoe Village has traditional houses preserved as they were in the past, and in 1999, Queen Elizabeth II of the United Kingdom visited the village. Dosan Seowon is an education institute from the Joseon Dynasty that showcases the traditional Korean aesthetic sense through its buildings and gardens.",
+          "nepali": "कोरियाको सांस्कृतिक सम्पदाबारे कुरा गर्दा आन्दोङ एउटा मुख्य रोजाइ हो। आन्दोङ हाहोए गाउँ र दोसान सोवोन जस्ता स्थलहरूसहित जोसोन राजवंशको कन्फ्युसियस संस्कृति राम्ररी संरक्षित भएको शहर हो। हाहोए गाउँमा विगतका जस्तै परम्परागत घरहरू संरक्षित छन्, र सन् १९९९ मा बेलायतकी रानी एलिजाबेथ द्वितीयले यस गाउँको भ्रमण गरेकी थिइन्। दोसान सोवोन जोसोन राजवंशको एउटा शैक्षिक संस्था हो जसले आफ्ना भवनहरू र बगैँचाहरूमार्फत परम्परागत कोरियाली सौन्दर्य चेतना प्रदर्शन गर्दछ।",
+          "page": 217
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

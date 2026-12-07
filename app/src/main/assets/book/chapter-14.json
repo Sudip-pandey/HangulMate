@@ -1,0 +1,394 @@
+{
+  "chapter": 14,
+  "title_ko": "길 찾기",
+  "title_ne": "बाटो सोध्ने",
+  "title_en": "Getting Directions",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "위치와 방향에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about location and directions.",
+          "nepali": "स्थान र दिशाबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 180
+        },
+        {
+          "korean": "명령형 문장을 사용해 다른 사람에게 지시할 수 있다.",
+          "english": "Can use imperative sentences to give instructions to others.",
+          "nepali": "अरूलाई निर्देशन दिन आज्ञार्थक वाक्य प्रयोग गर्न सकिन्छ।",
+          "page": 180
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "(의자) 위",
+          "english": "on (the chair)",
+          "nepali": "(कुर्सी)माथि",
+          "page": 181
+        },
+        {
+          "korean": "(의자) 아래/밑",
+          "english": "under/beneath (the chair)",
+          "nepali": "(कुर्सी)मुनि",
+          "page": 181
+        },
+        {
+          "korean": "(건물) 앞",
+          "english": "in front of (the building)",
+          "nepali": "(भवन)अगाडि",
+          "page": 181
+        },
+        {
+          "korean": "(건물) 뒤",
+          "english": "behind (the building)",
+          "nepali": "(भवन)पछाडि",
+          "page": 181
+        },
+        {
+          "korean": "(건물) 안",
+          "english": "inside (the building)",
+          "nepali": "(भवन)भित्र",
+          "page": 181
+        },
+        {
+          "korean": "(건물) 밖",
+          "english": "outside (the building)",
+          "nepali": "(भवन)बाहिर",
+          "page": 181
+        },
+        {
+          "korean": "(건물) 옆",
+          "english": "next to (the building)",
+          "nepali": "(भवन)छेउमा",
+          "page": 181
+        },
+        {
+          "korean": "(건물) 사이",
+          "english": "between (the buildings)",
+          "nepali": "(भवनहरू)बीचमा",
+          "page": 181
+        },
+        {
+          "korean": "왼쪽",
+          "english": "left hand side",
+          "nepali": "बायाँतिर",
+          "page": 181
+        },
+        {
+          "korean": "오른쪽",
+          "english": "right hand side",
+          "nepali": "दायाँतिर",
+          "page": 181
+        },
+        {
+          "korean": "건너편/맞은편",
+          "english": "across from/opposite",
+          "nepali": "सामुन्ने",
+          "page": 181
+        },
+        {
+          "korean": "위치 명사는 기준이 되는 사물 뒤에 온다.",
+          "english": "Location nouns come after the reference object.",
+          "nepali": "स्थान जनाउने संज्ञा सन्दर्भ वस्तुपछि आउँछ।",
+          "page": 181
+        },
+        {
+          "korean": "이쪽",
+          "english": "this way",
+          "nepali": "यता",
+          "page": 181
+        },
+        {
+          "korean": "저쪽",
+          "english": "that way",
+          "nepali": "त्यता",
+          "page": 181
+        },
+        {
+          "korean": "그쪽",
+          "english": "over there",
+          "nepali": "उता",
+          "page": 181
+        },
+        {
+          "korean": "어느 쪽",
+          "english": "which way",
+          "nepali": "कता",
+          "page": 181
+        },
+        {
+          "korean": "층",
+          "english": "floor",
+          "nepali": "तला",
+          "page": 181
+        },
+        {
+          "korean": "내려가다",
+          "english": "to go down",
+          "nepali": "तल जानु",
+          "page": 184
+        },
+        {
+          "korean": "내려오다",
+          "english": "to come down",
+          "nepali": "तल आउनु",
+          "page": 184
+        },
+        {
+          "korean": "올라가다",
+          "english": "to go up",
+          "nepali": "माथि जानु",
+          "page": 184
+        },
+        {
+          "korean": "올라오다",
+          "english": "to come up",
+          "nepali": "माथि आउनु",
+          "page": 184
+        },
+        {
+          "korean": "들어가다",
+          "english": "to go in",
+          "nepali": "भित्र जानु",
+          "page": 184
+        },
+        {
+          "korean": "들어오다",
+          "english": "to come in",
+          "nepali": "भित्र आउनु",
+          "page": 184
+        },
+        {
+          "korean": "나가다",
+          "english": "to go out",
+          "nepali": "बाहिर जानु",
+          "page": 184
+        },
+        {
+          "korean": "나오다",
+          "english": "to come out",
+          "nepali": "बाहिर आउनु",
+          "page": 184
+        },
+        {
+          "korean": "건너가다",
+          "english": "to cross (the street)",
+          "nepali": "बाटो तर्नु",
+          "page": 184
+        },
+        {
+          "korean": "횡단보도",
+          "english": "crosswalk",
+          "nepali": "जेब्रा क्रसिङ",
+          "page": 184
+        },
+        {
+          "korean": "육교",
+          "english": "overpass",
+          "nepali": "आकाशे पुल",
+          "page": 184
+        },
+        {
+          "korean": "옥상",
+          "english": "rooftop",
+          "nepali": "छत",
+          "page": 184
+        },
+        {
+          "korean": "지하",
+          "english": "underground",
+          "nepali": "भूमिगत",
+          "page": 184
+        },
+        {
+          "korean": "근처",
+          "english": "nearby",
+          "nepali": "नजिकै",
+          "page": 184
+        },
+        {
+          "korean": "사거리",
+          "english": "intersection",
+          "nepali": "चोक",
+          "page": 184
+        },
+        {
+          "korean": "마트",
+          "english": "mart",
+          "nepali": "मार्ट",
+          "page": 184
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘(으)로’가 장소 명사와 결합하면 행위의 방향이나 목적지를 나타낸다.",
+          "english": "‘(으)로’ combines with a noun to show the direction or destination of an action.",
+          "nepali": "‘(으)로’ संज्ञासँग जोडिएर कार्यको दिशा वा गन्तव्य देखाउँछ।",
+          "page": 182
+        },
+        {
+          "korean": "‘(으)로’가 구체 명사에 붙으면 수단, 방법, 도구, 재료를 나타낸다.",
+          "english": "When '(으)로' is attached to a concrete noun, it indicates means, method, tool, or material.",
+          "nepali": "‘(으)로’ मूर्त संज्ञामा जोडिँदा माध्यम, तरिका, औजार वा सामग्री जनाउँछ।",
+          "page": 182
+        },
+        {
+          "korean": "‘-(으)세요’는 동사에 붙여 듣는 사람에게 어떠한 행동을 할 것을 명령하거나 요청할 때 사용한다.",
+          "english": "‘-(으)세요’ is attached to a verb to command or request the listener to perform a certain action.",
+          "nepali": "‘-(으)세요’ क्रियामा जोडिएर श्रोतालाई कुनै काम गर्न आदेश वा अनुरोध गरिन्छ।",
+          "page": 185
+        },
+        {
+          "korean": "‘-(으)세요’는 명령할 때 주로 사용하고, ‘-아/어 주세요’는 부탁하거나 요청할 때 주로 사용한다.",
+          "english": "‘-(으)세요’ is typically used when giving commands, and ‘-아/어 주세요’ is mainly used when making a request or asking for a favor.",
+          "nepali": "‘-(으)세요’ सामान्यतया आदेश दिँदा प्रयोग गरिन्छ भने ‘-아/어 주세요’ मुख्यतया अनुरोध गर्दा वा मद्दत माग्दा प्रयोग गरिन्छ।",
+          "page": 185
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "왕민 씨, 어디 가요?",
+          "english": "Wangmin, where are you going?",
+          "nepali": "वाङमिन, कहाँ जाँदै हुनुहुन्छ?",
+          "page": 183
+        },
+        {
+          "korean": "마두 씨 방에 가요. 마두 씨 방은 어디에 있어요?",
+          "english": "I’m going to Madhu's room. Where is Madhu's room?",
+          "nepali": "म मधुको कोठामा जाँदै छु। मधुको कोठा कहाँ छ?",
+          "page": 183
+        },
+        {
+          "korean": "마두 씨 방은 휴게실 옆에 있어요. 2층으로 가야 돼요.",
+          "english": "Madhu's room is next to the lounge. You need to go to the 2nd floor.",
+          "nepali": "मधुको कोठा विश्राम कक्षछेउमा छ। दोस्रो तलामा जानुपर्छ।",
+          "page": 183
+        },
+        {
+          "korean": "고마워요.",
+          "english": "Thank you.",
+          "nepali": "धन्यवाद।",
+          "page": 183
+        },
+        {
+          "korean": "‘ㅈ, ㅉ, ㅊ’는 경구개 파열음이다. ‘ㅉ’는 공기의 세기가 가장 약한 자음이고, ‘ㅊ’는 공기의 세기가 가장 센 자음이다. ‘ㅈ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+          "english": "‘ㅈ, ㅉ, ㅊ’ are palatal affricates. ‘ㅉ’ is pronounced with the weakest aspiration, ‘ㅊ’ with the strongest, and ‘ㅈ’ with moderate aspiration.",
+          "nepali": "‘ㅈ, ㅉ, ㅊ’ तालव्य स्पर्श-घर्षी व्यञ्जन हुन्। ‘ㅉ’ सबैभन्दा कम हावासहित, ‘ㅊ’ सबैभन्दा बढी हावासहित र ‘ㅈ’ मध्यम हावासहित उच्चारण गरिन्छ।",
+          "page": 183
+        },
+        {
+          "korean": "회사 근처에 약국이 있어요?",
+          "english": "Is there a pharmacy near the office?",
+          "nepali": "कार्यालयनजिकै औषधि पसल छ?",
+          "page": 186
+        },
+        {
+          "korean": "네, 가까워요. 마트 안에 있어요.",
+          "english": "Yes, it's close. It’s inside the mart.",
+          "nepali": "छ, नजिकै छ। मार्टभित्र छ।",
+          "page": 186
+        },
+        {
+          "korean": "마트에 어떻게 가요?",
+          "english": "How do I get to the mart?",
+          "nepali": "मार्ट कसरी जाने?",
+          "page": 186
+        },
+        {
+          "korean": "회사 앞 사거리에서 오른쪽으로 가세요. 그러면 마트가 있어요.",
+          "english": "Go right at the intersection in front of the office. Then, you’ll see the mart.",
+          "nepali": "कार्यालयअगाडिको चोकबाट दायाँ जानुहोस्। त्यसपछि मार्ट देखिन्छ।",
+          "page": 186
+        },
+        {
+          "korean": "감사합니다.",
+          "english": "Thank you.",
+          "nepali": "धन्यवाद।",
+          "page": 186
+        },
+        {
+          "korean": "말씀 좀 여쭙겠습니다.",
+          "english": "Excuse me, may I ask you something?",
+          "nepali": "माफ गर्नुहोस्, के म तपाईंलाई केही सोध्न सक्छु?",
+          "page": 186
+        },
+        {
+          "korean": "말씀 좀 여쭙겠습니다. 지하철역에 어떻게 가요?",
+          "english": "Excuse me, may I ask you something? How do I get to the subway station?",
+          "nepali": "माफ गर्नुहोस्, केही सोध्न सक्छु? मेट्रो स्टेसन कसरी जाने?",
+          "page": 186
+        },
+        {
+          "korean": "저기 사거리에서 오른쪽으로 가세요.",
+          "english": "Go right at the intersection over there.",
+          "nepali": "उताको चोकबाट दायाँ जानुहोस्।",
+          "page": 186
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "도로명 주소",
+          "english": "Street Addresses",
+          "nepali": "सडक ठेगाना",
+          "page": 187
+        },
+        {
+          "korean": "한국에서는 ‘도로명 주소’를 사용합니다. 도로명 주소란 지정된 도로명을 기준으로 주소를 표기하는 것을 말하는데, 도로의 이름이 기준이 되기 때문에 주소를 알기 쉽습니다. 그래서 도로명 주소만 있으면 원하는 곳을 찾아갈 수 있습니다. 위의 예를 보면 알 수 있듯이 한국의 도로명 주소는 영어와는 반대로 큰 단위부터 시작하여 점차 작은 단위로 적습니다. 도로명 주소는 다음과 같이 구성됩니다.",
+          "english": "In Korea, ‘street name addresses’ are used. A street name address refers to an address system based on designated street names, making it easy to find an address because the street name is the reference point. So, as long as you have the street name, you can find your destination. As shown in the example above, Korean addresses start with a large unit and gradually move to smaller units, which is the opposite of how it is written in English. Addresses in Korea are structured as follows:",
+          "nepali": "कोरियामा ‘सडक नाम ठेगाना’ प्रयोग गरिन्छ। सडक नाम ठेगाना तोकिएका सडक नाममा आधारित ठेगाना प्रणाली हो; सडक नाम नै सन्दर्भ हुने भएकाले ठेगाना भेट्टाउन सजिलो हुन्छ। त्यसैले सडक नाम थाहा भए गन्तव्य भेट्टाउन सकिन्छ। माथिको उदाहरणमा जस्तै कोरियाली ठेगाना ठूलो एकाइबाट सुरु भएर क्रमशः साना एकाइतिर जान्छ, जुन अङ्ग्रेजीमा लेखिने तरिकाभन्दा उल्टो हो। कोरियामा ठेगानाको संरचना यस्तो हुन्छ:",
+          "page": 187
+        },
+        {
+          "korean": "경복궁: 서울특별시 종로구 사직로 161",
+          "english": "161, Sajik-ro, Jongno-gu, Seoul, Republic of Korea",
+          "nepali": "161, Sajik-ro, Jongno-gu, Seoul, कोरिया गणतन्त्र",
+          "page": 187
+        },
+        {
+          "korean": "한국산업인력공단: 울산광역시 중구 종가로 345",
+          "english": "345, Jongga-ro, Jung-gu, Ulsan, Republic of Korea",
+          "nepali": "345, Jongga-ro, Jung-gu, Ulsan, कोरिया गणतन्त्र",
+          "page": 187
+        },
+        {
+          "korean": "시/도: 해당 건물이 위치한 ‘시’나 ‘도’를 나타냅니다. 위에서는 ‘서울특별시’와 ‘울산광역시’가 이에 해당합니다.",
+          "english": "City/Province: Indicates the city or province where the building is located. In the example, this is ‘Seoul’ and ‘Ulsan Metropolitan City’.",
+          "nepali": "सहर/प्रदेश: भवन रहेको सहर वा प्रदेश जनाउँछ। उदाहरणमा यो ‘Seoul’ र ‘Ulsan Metropolitan City’ हो।",
+          "page": 187
+        },
+        {
+          "korean": "시/군/구: ‘시’나 ‘도’의 하위 행정구역을 나타냅니다. 특별시나 광역시의 경우 ‘구’나 ‘군’, ‘도’의 경우 ‘시’ 또는 ‘군’이 쓰입니다. 위에서는 ‘종로구’와 ‘중구’가 이에 해당합니다.",
+          "english": "District/County/Neighborhood: Refers to the administrative district under the city or province. In the case of special cities or metropolitan cities, ‘구 (district)’ or ‘군 (county)’ is used and in the case of provinces, ‘시 (city)’ or ‘군 (county)’ is used. In the example, this is ‘Jongno-gu’ and ‘Jung-gu’.",
+          "nepali": "जिल्ला/काउन्टी/टोल: सहर वा प्रदेशअन्तर्गतको प्रशासनिक क्षेत्र जनाउँछ। विशेष सहर वा महानगरमा ‘구 (जिल्ला)’ वा ‘군 (काउन्टी)’ प्रयोग गरिन्छ भने प्रदेशमा ‘시 (सहर)’ वा ‘군 (काउन्टी)’ प्रयोग गरिन्छ। उदाहरणमा यो ‘Jongno-gu’ र ‘Jung-gu’ हो।",
+          "page": 187
+        },
+        {
+          "korean": "도로명: 해당 건물이 위치한 도로의 이름을 나타냅니다. 8차로 이상일 경우에는 ‘대로’, 2차로에서 7차로까지는 ‘로’, ‘로’보다 좁은 길은 ‘길’로 구분됩니다. 예를 들어, ‘달구벌대로’, ‘테헤란로’, ‘소담길’ 등이 있습니다. 위에서는 ‘사직로’와 ‘종가로’가 이에 해당합니다.",
+          "english": "Street Name: Indicates the name of the street where the building is located. Roads with eight or more lanes are called ‘daero’, roads with two to seven lanes are called ‘ro’, and smaller roads are called ‘gil’. Examples include ‘Dalgubeol-daero’, ‘Teharan-ro’, and ‘Sodam-gil’. In the example this is ‘Sajik-ro’ and ‘Jongga-ro’.",
+          "nepali": "सडक नाम: भवन रहेको सडकको नाम जनाउँछ। आठ वा बढी लेन भएका सडकलाई ‘daero’, दुईदेखि सात लेन भएकालाई ‘ro’ र साना सडकलाई ‘gil’ भनिन्छ। उदाहरण: ‘Dalgubeol-daero’, ‘Teharan-ro’ र ‘Sodam-gil’। उदाहरणमा यो ‘Sajik-ro’ र ‘Jongga-ro’ हो।",
+          "page": 187
+        },
+        {
+          "korean": "건물 번호: 해당 건물의 번호를 나타냅니다. 왼쪽 건물은 홀수, 오른쪽 건물은 짝수로 표시합니다. 위에서는 161과 345가 이에 해당합니다.",
+          "english": "Building Number: Indicates the number of the building. Odd numbers are on the left side of the street, and even numbers are on the right side. In the example, this is 161 and 345.",
+          "nepali": "भवन नम्बर: भवनको नम्बर जनाउँछ। बिजोर नम्बर सडकको बायाँतिर र जोर नम्बर दायाँतिर हुन्छन्। उदाहरणमा यो १६१ र ३४५ हो।",
+          "page": 187
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,496 @@
+{
+  "chapter": 1,
+  "title_ko": "자기소개",
+  "title_ne": "आत्मपरिचय",
+  "title_en": "Self Introduction",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "어느 나라 사람인지 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about where someone is from.",
+          "nepali": "कोही कहाँबाट आएको हो भनेर प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 50
+        },
+        {
+          "korean": "직업이 무엇인지 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about what someone's occupation is.",
+          "nepali": "कसैको पेशा के हो भनेर प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "한국",
+          "english": "Republic of Korea",
+          "nepali": "कोरिया गणतन्त्र",
+          "page": 51
+        },
+        {
+          "korean": "네팔",
+          "english": "Nepal",
+          "nepali": "नेपाल",
+          "page": 51
+        },
+        {
+          "korean": "동티모르",
+          "english": "East Timor",
+          "nepali": "पूर्वी टिमोर",
+          "page": 51
+        },
+        {
+          "korean": "라오스",
+          "english": "Laos",
+          "nepali": "लाओस",
+          "page": 51
+        },
+        {
+          "korean": "몽골",
+          "english": "Mongolia",
+          "nepali": "मङ्गोलिया",
+          "page": 51
+        },
+        {
+          "korean": "미얀마",
+          "english": "Myanmar",
+          "nepali": "म्यानमार",
+          "page": 51
+        },
+        {
+          "korean": "방글라데시",
+          "english": "Bangladesh",
+          "nepali": "बाङ्गलादेश",
+          "page": 51
+        },
+        {
+          "korean": "베트남",
+          "english": "Vietnam",
+          "nepali": "भियतनाम",
+          "page": 51
+        },
+        {
+          "korean": "스리랑카",
+          "english": "Sri Lanka",
+          "nepali": "श्रीलङ्का",
+          "page": 51
+        },
+        {
+          "korean": "우즈베키스탄",
+          "english": "Uzbekistan",
+          "nepali": "उज्बेकिस्तान",
+          "page": 51
+        },
+        {
+          "korean": "인도네시아",
+          "english": "Indonesia",
+          "nepali": "इन्डोनेसिया",
+          "page": 51
+        },
+        {
+          "korean": "중국",
+          "english": "China",
+          "nepali": "चीन",
+          "page": 51
+        },
+        {
+          "korean": "캄보디아",
+          "english": "Cambodia",
+          "nepali": "कम्बोडिया",
+          "page": 51
+        },
+        {
+          "korean": "키르기스스탄",
+          "english": "Kyrgyzstan",
+          "nepali": "किर्गिजस्तान",
+          "page": 51
+        },
+        {
+          "korean": "타지키스탄",
+          "english": "Tajikistan",
+          "nepali": "ताजिकिस्तान",
+          "page": 51
+        },
+        {
+          "korean": "태국",
+          "english": "Thailand",
+          "nepali": "थाइल्यान्ड",
+          "page": 51
+        },
+        {
+          "korean": "파키스탄",
+          "english": "Pakistan",
+          "nepali": "पाकिस्तान",
+          "page": 51
+        },
+        {
+          "korean": "필리핀",
+          "english": "The Philippines",
+          "nepali": "फिलिपिन्स",
+          "page": 51
+        },
+        {
+          "korean": "어느",
+          "english": "which",
+          "nepali": "कुन",
+          "page": 51
+        },
+        {
+          "korean": "사람",
+          "english": "person",
+          "nepali": "मानिस",
+          "page": 51
+        },
+        {
+          "korean": "이름",
+          "english": "name",
+          "nepali": "नाम",
+          "page": 51
+        },
+        {
+          "korean": "국적",
+          "english": "nationality",
+          "nepali": "राष्ट्रियता",
+          "page": 51
+        },
+        {
+          "korean": "누구",
+          "english": "who",
+          "nepali": "को",
+          "page": 51
+        },
+        {
+          "korean": "관계있는 것끼리 연결하세요.",
+          "english": "Connect the related items.",
+          "nepali": "सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।",
+          "page": 51
+        },
+        {
+          "korean": "학생",
+          "english": "student",
+          "nepali": "विद्यार्थी",
+          "page": 54
+        },
+        {
+          "korean": "선생님",
+          "english": "teacher (honorific)",
+          "nepali": "शिक्षक (आदरार्थी)",
+          "page": 54
+        },
+        {
+          "korean": "회사원",
+          "english": "company employee",
+          "nepali": "कम्पनी कर्मचारी",
+          "page": 54
+        },
+        {
+          "korean": "근로자",
+          "english": "worker",
+          "nepali": "कामदार",
+          "page": 54
+        },
+        {
+          "korean": "경찰관",
+          "english": "police officer",
+          "nepali": "प्रहरी अधिकारी",
+          "page": 54
+        },
+        {
+          "korean": "소방관",
+          "english": "firefighter",
+          "nepali": "दमकलकर्मी",
+          "page": 54
+        },
+        {
+          "korean": "공무원",
+          "english": "public official",
+          "nepali": "सरकारी कर्मचारी",
+          "page": 54
+        },
+        {
+          "korean": "점원",
+          "english": "clerk",
+          "nepali": "पसलको कर्मचारी",
+          "page": 54
+        },
+        {
+          "korean": "의사",
+          "english": "doctor",
+          "nepali": "डाक्टर",
+          "page": 54
+        },
+        {
+          "korean": "간호사",
+          "english": "nurse",
+          "nepali": "नर्स",
+          "page": 54
+        },
+        {
+          "korean": "요리사",
+          "english": "cook",
+          "nepali": "भान्से",
+          "page": 54
+        },
+        {
+          "korean": "운전기사",
+          "english": "driver",
+          "nepali": "चालक",
+          "page": 54
+        },
+        {
+          "korean": "기술자",
+          "english": "technician",
+          "nepali": "प्राविधिक",
+          "page": 54
+        },
+        {
+          "korean": "목수",
+          "english": "carpenter",
+          "nepali": "सिकर्मी",
+          "page": 54
+        },
+        {
+          "korean": "농부",
+          "english": "farmer",
+          "nepali": "किसान",
+          "page": 54
+        },
+        {
+          "korean": "어부",
+          "english": "fisherperson",
+          "nepali": "माझी",
+          "page": 54
+        },
+        {
+          "korean": "씨",
+          "english": "Mr./Ms.",
+          "nepali": "जी",
+          "page": 54
+        },
+        {
+          "korean": "저",
+          "english": "I",
+          "nepali": "म",
+          "page": 54
+        },
+        {
+          "korean": "아니요",
+          "english": "no",
+          "nepali": "होइन",
+          "page": 54
+        },
+        {
+          "korean": "네",
+          "english": "yes",
+          "nepali": "हो",
+          "page": 54
+        },
+        {
+          "korean": "관계있는 것끼리 연결하세요.",
+          "english": "Connect the related items.",
+          "nepali": "सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।",
+          "page": 54
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "'입니다'는 주어의 속성을 나타내는 명사와 결합하여, 격식적 상황에서 듣는 사람을 높여 말하는 문장의 서술어가 된다. '입니까?'는 '입니다'의 의문형으로 주어의 속성에 대하여 물을 때 사용한다.",
+          "english": "‘입니다’ combines with a noun that shows an attribute of the subject and is the predicate of a sentence in formal situations, making the listener higher. ‘입니까?’ is the question form of ‘입니다’ and is used when asking about an attribute of the subject.",
+          "nepali": "‘입니다’ नामपदसँग जोडिएर औपचारिक स्थितिमा वाक्यको विधेय बन्छ र श्रोतालाई आदर व्यक्त गर्छ। ‘입니까?’ ‘입니다’ को प्रश्नवाचक रूप हो र विषयको विशेषताबारे सोध्दा प्रयोग गरिन्छ।",
+          "page": 52
+        },
+        {
+          "korean": "[보기]와 같이 자기소개를 해 보세요.",
+          "english": "Write to introduce yourself as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै आफ्नो परिचय लेख्नुहोस्।",
+          "page": 52
+        },
+        {
+          "korean": "[보기]와 같이 대화해 보세요.",
+          "english": "Practice speaking as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 52
+        },
+        {
+          "korean": "'은/는'은 명사와 결합하여 문장의 주제나 화제를 나타낸다.",
+          "english": "‘은/는’ combines with a noun to show the topic of a sentence.",
+          "nepali": "‘은/는’ नामसँग जोडिएर वाक्यको विषयवस्तु जनाउँछ।",
+          "page": 55
+        },
+        {
+          "korean": "맞는 것에 ○ 하세요.",
+          "english": "Circle the correct option.",
+          "nepali": "सही विकल्पमा गोलो लगाउनुहोस्।",
+          "page": 55
+        },
+        {
+          "korean": "[보기]와 같이 말해 보세요.",
+          "english": "Practice speaking as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "안녕하세요? 아궁입니다. 동티모르 사람입니다.",
+          "english": "Hello, I am Agung. I am from East Timor.",
+          "nepali": "नमस्ते, म आगुङ हुँ। म पूर्वी टिमोरबाट आएको हुँ।",
+          "page": 53
+        },
+        {
+          "korean": "안녕하세요? 마두입니다.",
+          "english": "Hello, I am Madhu.",
+          "nepali": "नमस्ते, म मधु हुँ।",
+          "page": 53
+        },
+        {
+          "korean": "어느 나라 사람입니까?",
+          "english": "Where are you from?",
+          "nepali": "तपाईं कहाँबाट आउनुभएको हो?",
+          "page": 53
+        },
+        {
+          "korean": "네팔 사람입니다.",
+          "english": "I am from Nepal.",
+          "nepali": "म नेपालबाट आएको हुँ।",
+          "page": 53
+        },
+        {
+          "korean": "아궁은 어느 나라 사람입니까?",
+          "english": "Where is Agung from?",
+          "nepali": "आगुङ कहाँबाट आएका हुन्?",
+          "page": 53
+        },
+        {
+          "korean": "마두는 어느 나라 사람입니까?",
+          "english": "Where is Madhu from?",
+          "nepali": "मधु कहाँबाट आएका हुन्?",
+          "page": 53
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 53
+        },
+        {
+          "korean": "'ㅏ'는 입을 짝 벌려 발음하고, 'ㅓ'는 'ㅏ'보다 입을 조금 덜 벌려 발음한다. 'ㅗ'는 'ㅓ'보다 입을 덜 벌리고 입술을 앞으로 내밀어 둥그렇게 하여 발음한다.",
+          "english": "‘ㅏ’ is pronounced with the mouth open wide, ‘ㅓ’ is pronounced with the mouth slightly less open than ‘ㅏ’. ‘ㅗ’ is pronounced with the mouth less open than ‘ㅓ’ and the lips rounded forward.",
+          "nepali": "‘ㅏ’ मुख ठूलो खोलेर उच्चारण गरिन्छ, ‘ㅓ’ ‘ㅏ’ भन्दा मुख अलि कम खोलेर उच्चारण गरिन्छ। ‘ㅗ’ ‘ㅓ’ भन्दा मुख अझ कम खोलेर ओठ अगाडि गोलो पारेर उच्चारण गरिन्छ।",
+          "page": 53
+        },
+        {
+          "korean": "안녕하세요? 저는 닛차난입니다. 태국 사람입니다.",
+          "english": "Hello, I am Nitchanan. I am from Thailand.",
+          "nepali": "नमस्ते, म निचानान हुँ। म थाइल्यान्डबाट आएको हुँ।",
+          "page": 56
+        },
+        {
+          "korean": "안녕하세요? 저는 칼로입니다. 필리핀 사람입니다.",
+          "english": "Hello, I am Carlo. I am from the Philippines.",
+          "nepali": "नमस्ते, म कार्लो हुँ। म फिलिपिन्सबाट आएको हुँ।",
+          "page": 56
+        },
+        {
+          "korean": "칼로 씨는 학생입니까?",
+          "english": "Carlo, are you a student?",
+          "nepali": "कार्लोजी, के तपाईं विद्यार्थी हुनुहुन्छ?",
+          "page": 56
+        },
+        {
+          "korean": "아니요. 저는 근로자입니다.",
+          "english": "No, I am a worker.",
+          "nepali": "होइन, म कामदार हुँ।",
+          "page": 56
+        },
+        {
+          "korean": "닛차난은 어느 나라 사람입니까?",
+          "english": "Where is Nitchanan from?",
+          "nepali": "निचानान कहाँबाट आएकी हुन्?",
+          "page": 56
+        },
+        {
+          "korean": "칼로는 학생입니까?",
+          "english": "Is Carlo a student?",
+          "nepali": "के कार्लो विद्यार्थी हुन्?",
+          "page": 56
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 56
+        },
+        {
+          "korean": "가: 안녕하세요? 처음 뵙겠습니다.",
+          "english": "Hello? A pleasure to meet you.",
+          "nepali": "नमस्ते? भेटेर खुसी लाग्यो।",
+          "page": 56
+        },
+        {
+          "korean": "나: 안녕하세요? 잘 부탁드립니다.",
+          "english": "Hello? Nice to meet you as well.",
+          "nepali": "नमस्ते? मलाई पनि भेटेर खुसी लाग्यो।",
+          "page": 56
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 인사 예절",
+          "english": "Korean Greeting Etiquette",
+          "nepali": "कोरियाली अभिवादन शिष्टाचार",
+          "page": 57
+        },
+        {
+          "korean": "한국에서는 상대에 따라 인사하는 방식이 다릅니다. 자신보다 나이가 많거나 지위가 높은 사람에게는 \"안녕하세요?\" 또는 \"안녕하십니까?\"라고 말하며 고개를 숙이거나 허리를 굽혀 인사합니다. 고개를 숙이거나 허리를 굽히는 것은 상대방에 대한 존경을 나타내는 제스처입니다. 한편 자신보다 나이가 어리거나 친한 사람에게는 \"안녕?\"이라고 말하며 한 손을 가볍게 들거나 흔들어 반가움을 나타냅니다.",
+          "english": "In Korea, the way of greeting varies depending on the person you are talking to. When greeting someone older or of higher status, you say “안녕하세요?” or “안녕하십니까?” and bow your head or bend at the waist. Bowing shows respect to the other person. When greeting someone younger or close to you, you say “안녕?” and raise your hand half way or wave it lightly to show friendliness.",
+          "nepali": "कोरियामा आफूले कुरा गरिरहेको मानिस अनुसार अभिवादन गर्ने तरिका फरक हुन्छ। आफूभन्दा उमेर वा पदमा ठूला व्यक्तिलाई अभिवादन गर्दा “안녕하세요?” वा “안녕하십니까?” भन्दै टाउको वा कम्मर निहुराउनुपर्छ। निहुरिनुले अर्को व्यक्तिप्रति आदर दर्शाउँछ। आफूभन्दा साना वा नजिकका व्यक्तिलाई अभिवादन गर्दा “안녕?” भन्दै हात आधा उठाउने वा हल्का हल्लाउने गरिन्छ।",
+          "page": 57
+        },
+        {
+          "korean": "\"안녕하세요?\", \"안녕하십니까?\", \"안녕?\"은 인사하는 시간에 상관없이 아침, 점심, 저녁 언제든지 사용할 수 있습니다.",
+          "english": "“안녕하세요?”, “안녕하십니까?”, and “안녕?” can be used at any time of the day, morning, afternoon, or evening.",
+          "nepali": "“안녕하세요?”, “안녕하십니까?” र “안녕?” बिहान, दिउँसो वा बेलुका, दिनको जुनसुकै समयमा प्रयोग गर्न सकिन्छ।",
+          "page": 57
+        },
+        {
+          "korean": "공적인 상황에서는 주로 악수를 하며 인사합니다. 다만, 자신보다 나이가 훨씬 많거나 지위가 높은 사람에게 인사할 때는 왼손으로 오른팔이나 오른손을 받치고 악수를 하는 것이 예의입니다.",
+          "english": "In formal situations, people usually shake hands. However, when greeting someone much older or of much higher status, it is polite to put your left hand under your right arm or hand while shaking hands.",
+          "nepali": "औपचारिक स्थितिमा मानिसहरू सामान्यतया हात मिलाउँछन्। तर, आफूभन्दा धेरै उमेर वा उच्च पदका व्यक्तिसँग हात मिलाउँदा बायाँ हात दाहिने पाखुरा वा हातमुनि राख्नु शिष्ट मानिन्छ।",
+          "page": 57
+        },
+        {
+          "korean": "자기소개를 할 수 있다.",
+          "english": "I can introduce myself.",
+          "nepali": "म आफ्नो परिचय दिन सक्छु।",
+          "page": 57
+        },
+        {
+          "korean": "어느 나라 사람인지 묻고 대답할 수 있다.",
+          "english": "I can ask and answer which country someone is from.",
+          "nepali": "म कोही कुन देशको हो भनेर सोध्न र उत्तर दिन सक्छु।",
+          "page": 57
+        },
+        {
+          "korean": "직업이 무엇인지 묻고 대답할 수 있다.",
+          "english": "I can ask and answer what someone's occupation is.",
+          "nepali": "म कोही व्यक्तिको पेसा के हो भनेर सोध्न र उत्तर दिन सक्छु।",
+          "page": 57
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

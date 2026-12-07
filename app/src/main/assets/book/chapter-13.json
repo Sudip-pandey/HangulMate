@@ -1,0 +1,400 @@
+{
+  "chapter": 13,
+  "title_ko": "주말 활동",
+  "title_ne": "सप्ताहन्तका गतिविधि",
+  "title_en": "Weekend Activities",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "주말 활동에 대해 말할 수 있다.",
+          "english": "Can talk about weekend plans.",
+          "nepali": "सप्ताहन्तको योजनाबारे कुरा गर्न सकिन्छ।",
+          "page": 170
+        },
+        {
+          "korean": "상태나 기분에 대해 말할 수 있다.",
+          "english": "Can talk about feelings and moods.",
+          "nepali": "भावना र मनस्थितिबारे कुरा गर्न सकिन्छ।",
+          "page": 170
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "축구하다",
+          "english": "to play soccer",
+          "nepali": "फुटबल खेल्नु",
+          "page": 171
+        },
+        {
+          "korean": "헬스를 하다",
+          "english": "to work out",
+          "nepali": "व्यायाम गर्नु",
+          "page": 171
+        },
+        {
+          "korean": "탁구를 치다",
+          "english": "to play table tennis",
+          "nepali": "टेबल टेनिस खेल्नु",
+          "page": 171
+        },
+        {
+          "korean": "운동",
+          "english": "exercise",
+          "nepali": "व्यायाम",
+          "page": 171
+        },
+        {
+          "korean": "고향 사람을 만나다",
+          "english": "to meet hometown people",
+          "nepali": "गाउँका मान्छे भेट्नु",
+          "page": 171
+        },
+        {
+          "korean": "고향 음식을 먹다",
+          "english": "to eat hometown food",
+          "nepali": "गाउँको खाना खानु",
+          "page": 171
+        },
+        {
+          "korean": "친구 집을 방문하다",
+          "english": "to visit a friend's house",
+          "nepali": "साथीको घरमा जानु",
+          "page": 171
+        },
+        {
+          "korean": "모임",
+          "english": "meetings",
+          "nepali": "भेला",
+          "page": 171
+        },
+        {
+          "korean": "교회/절/사원에 가다",
+          "english": "to go to church/temple/mosque",
+          "nepali": "चर्च/मन्दिर/मस्जिद जानु",
+          "page": 171
+        },
+        {
+          "korean": "기도를 하다",
+          "english": "to pray",
+          "nepali": "प्रार्थना गर्नु",
+          "page": 171
+        },
+        {
+          "korean": "예불을 드리다",
+          "english": "to attend a Buddhist service",
+          "nepali": "बौद्ध पूजामा सहभागी हुनु",
+          "page": 171
+        },
+        {
+          "korean": "종교 생활",
+          "english": "religious life",
+          "nepali": "धार्मिक जीवन",
+          "page": 171
+        },
+        {
+          "korean": "낮잠을 자다",
+          "english": "to take a nap",
+          "nepali": "दिउँसो सुत्नु",
+          "page": 171
+        },
+        {
+          "korean": "피시방에서 게임을 하다",
+          "english": "to play games at a PC room",
+          "nepali": "पिसी रुममा गेम खेल्नु",
+          "page": 171
+        },
+        {
+          "korean": "노래방에서 노래를 부르다",
+          "english": "to sing (a song) at a karaoke room",
+          "nepali": "काराओकेमा गीत गाउनु",
+          "page": 171
+        },
+        {
+          "korean": "휴식",
+          "english": "relaxation",
+          "nepali": "आराम",
+          "page": 171
+        },
+        {
+          "korean": "운동장",
+          "english": "sports field",
+          "nepali": "खेलमैदान",
+          "page": 171
+        },
+        {
+          "korean": "헬스장",
+          "english": "gym",
+          "nepali": "जिम",
+          "page": 171
+        },
+        {
+          "korean": "탁구장",
+          "english": "table tennis hall",
+          "nepali": "टेबल टेनिस हल",
+          "page": 171
+        },
+        {
+          "korean": "시간이 있다",
+          "english": "to have time",
+          "nepali": "समय हुनु",
+          "page": 174
+        },
+        {
+          "korean": "시간이 없다",
+          "english": "to not have time",
+          "nepali": "समय नहुनु",
+          "page": 174
+        },
+        {
+          "korean": "일이 많다",
+          "english": "to have a lot of work",
+          "nepali": "काम धेरै हुनु",
+          "page": 174
+        },
+        {
+          "korean": "일이 적다",
+          "english": "to have little work",
+          "nepali": "काम थोरै हुनु",
+          "page": 174
+        },
+        {
+          "korean": "약속이 있다",
+          "english": "to have an appointment",
+          "nepali": "भेट्ने योजना हुनु",
+          "page": 174
+        },
+        {
+          "korean": "약속이 없다",
+          "english": "to not have an appointment",
+          "nepali": "भेट्ने योजना नहुनु",
+          "page": 174
+        },
+        {
+          "korean": "바쁘다",
+          "english": "to be busy",
+          "nepali": "व्यस्त हुनु",
+          "page": 174
+        },
+        {
+          "korean": "한가하다",
+          "english": "to not be busy",
+          "nepali": "व्यस्त नहुनु",
+          "page": 174
+        },
+        {
+          "korean": "기분이 좋다",
+          "english": "to feel good",
+          "nepali": "मन राम्रो हुनु",
+          "page": 174
+        },
+        {
+          "korean": "기쁘다",
+          "english": "to be happy",
+          "nepali": "खुसी हुनु",
+          "page": 174
+        },
+        {
+          "korean": "슬프다",
+          "english": "to be sad",
+          "nepali": "दुःखी हुनु",
+          "page": 174
+        },
+        {
+          "korean": "피곤하다",
+          "english": "to be tired",
+          "nepali": "थकाइ लाग्नु",
+          "page": 174
+        },
+        {
+          "korean": "재미없다",
+          "english": "to be uninteresting",
+          "nepali": "रमाइलो नहुनु",
+          "page": 174
+        },
+        {
+          "korean": "즐겁다",
+          "english": "to be enjoyable",
+          "nepali": "रमाइलो हुनु",
+          "page": 174
+        },
+        {
+          "korean": "심심하다",
+          "english": "to be bored",
+          "nepali": "दिक्क लाग्नु",
+          "page": 174
+        },
+        {
+          "korean": "술",
+          "english": "alcohol",
+          "nepali": "रक्सी",
+          "page": 174
+        },
+        {
+          "korean": "돼지고기",
+          "english": "pork",
+          "nepali": "सुँगुरको मासु",
+          "page": 174
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-(으)ㄹ 거예요’는 동사에 붙어 앞으로의 계획이나 의지를 나타낸다.",
+          "english": "‘-(으)ㄹ 거예요’ is attached to a verb to show future plans or intentions.",
+          "nepali": "‘-(으)ㄹ 거예요’ क्रियामा जोडिएर भविष्यको योजना वा इरादा देखाउँछ।",
+          "page": 172
+        },
+        {
+          "korean": "주어가 1, 2인칭일 경우에는 계획이나 의지를 나타내지만, 3인칭일 경우에는 동사, 형용사에 붙어 어떤 일에 대한 추측을 나타낸다.",
+          "english": "When the subject is in first or second person, it expresses plans or intentions, but when it's in the third person, it expresses a guess or speculation about an event.",
+          "nepali": "कर्ता पहिलो वा दोस्रो पुरुष हुँदा योजना वा आशय व्यक्त गर्छ, तर तेस्रो पुरुष हुँदा घटनाको अनुमान व्यक्त गर्छ।",
+          "page": 172
+        },
+        {
+          "korean": "‘못’은 동사의 앞에 놓여 능력이 부족하거나 어떤 다른 이유가 있어서 주어가 어떤 일을 할 수 없음을 나타낸다.",
+          "english": "‘못’ is placed before a verb to indicate that the subject is unable to do something due to lack of ability or other reasons.",
+          "nepali": "‘못’ क्रियाअगाडि राखिन्छ र क्षमता वा अन्य कारणले कर्ताले काम गर्न नसक्ने जनाउँछ।",
+          "page": 175
+        },
+        {
+          "korean": "‘못’이 능력 부정을 나타낸다면, ‘안’은 단순 부정이나 주어의 의지에 의한 부정을 나타낸다.",
+          "english": "‘못’ indicates inability, ‘안’ simply indicates negation or the subject’s willful refusal.",
+          "nepali": "‘못’ ले नसक्ने अवस्था जनाउँछ, ‘안’ ले केवल नकार वा कर्ताको इच्छाले नगर्ने भाव जनाउँछ।",
+          "page": 175
+        },
+        {
+          "korean": "명사와 ‘-하다’가 결합된 동사를 부정할 때는 명사와 ‘하다’ 사이에 ‘못’을 쓴다.",
+          "english": "When negating a verb that combines a noun with ‘-하다’, ‘못’ is placed between the noun and ‘하다’.",
+          "nepali": "संज्ञा र ‘-하다’ मिलेको क्रियालाई नकार गर्दा ‘못’ संज्ञा र ‘하다’ बीचमा राखिन्छ।",
+          "page": 175
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "닛차난 씨는 주말에 뭐 할 거예요?",
+          "english": "What are you going to do on the weekend, Nitchanan?",
+          "nepali": "निच्चानन, सप्ताहन्तमा के गर्नुहुन्छ?",
+          "page": 173
+        },
+        {
+          "korean": "저는 태국 식당에 가서 고향 음식을 먹을 거예요. 다린두 씨는 주말에 뭐 할 거예요?",
+          "english": "I'm going to a Thai restaurant to eat my hometown food. What are you going to do, Tharindu?",
+          "nepali": "म गाउँको खाना खान थाई रेस्टुरेन्ट जाँदै छु। थारिन्दु, तपाईं के गर्नुहुन्छ?",
+          "page": 173
+        },
+        {
+          "korean": "저는 친구를 만날 거예요. 친구하고 탁구를 칠 거예요.",
+          "english": "I'm going to meet a friend. Together we are going to play table tennis.",
+          "nepali": "म साथीलाई भेट्न जाँदैछु। हामी सँगै टेबल टेनिस खेल्नेछौँ।",
+          "page": 173
+        },
+        {
+          "korean": "다린두 씨, 그럼 주말 잘 보내세요.",
+          "english": "Have a good weekend then, Tharindu.",
+          "nepali": "त्यसो भए राम्रो सप्ताहन्त बिताउनुहोस्, थारिन्दु।",
+          "page": 173
+        },
+        {
+          "korean": "닛차난 씨도요.",
+          "english": "You too, Nitchanan.",
+          "nepali": "तपाईं पनि, निच्चानन।",
+          "page": 173
+        },
+        {
+          "korean": "‘ㄷ’는 어두의 초성에 올 때는 무성음으로 [t]와 비슷하게 발음되고 모음 사이에 올 때는 유성음으로 [d]와 비슷하게 발음된다.",
+          "english": "When ‘ㄷ’ appears at the beginning of a syllable, it is pronounced as a voiceless sound similar to [t]. When it appears between vowels, it is pronounced as a voiced sound similar to [d].",
+          "nepali": "जब ‘ㄷ’ वर्णको सुरुमा आउँछ, यो [t] जस्तै अघोष ध्वनीको रूपमा उच्चारण हुन्छ। जब यो स्वरहरूको बीचमा आउँछ, यो [d] जस्तै सघोष ध्वनीको रूपमा उच्चारण हुन्छ।",
+          "page": 173
+        },
+        {
+          "korean": "아지자 씨, 오늘 친구를 만날 거예요?",
+          "english": "Aziza, are you going to meet your friend today?",
+          "nepali": "अजिजा, आज साथीलाई भेट्नुहुन्छ?",
+          "page": 176
+        },
+        {
+          "korean": "아니요, 친구가 너무 바빠서 못 만나요.",
+          "english": "No, my friend is too busy so we can't meet.",
+          "nepali": "अहँ, साथी धेरै व्यस्त भएकाले भेट्न सकिँदैन।",
+          "page": 176
+        },
+        {
+          "korean": "그럼 뭐 할 거예요?",
+          "english": "Then what are you going to do?",
+          "nepali": "त्यसो भए के गर्नुहुन्छ?",
+          "page": 176
+        },
+        {
+          "korean": "기숙사에서 책을 읽을 거예요. 다라 씨는 뭐 할 거예요?",
+          "english": "I'm going to read a book in the dormitory. What about you, Dara?",
+          "nepali": "म छात्रावासमा किताब पढ्छु। दारा, तपाईं नि?",
+          "page": 176
+        },
+        {
+          "korean": "어제 일을 많이 해서 피곤해요. 오늘은 쉴 거예요.",
+          "english": "I worked a lot yesterday, so I'm tired. I'm going to rest today.",
+          "nepali": "हिजो धेरै काम गरेकाले थकाइ लागेको छ। आज आराम गर्छु।",
+          "page": 176
+        },
+        {
+          "korean": "‘못’ 대신에 ‘-지 못하다’를 동사 뒤에 붙여 부정의 뜻을 나타낼 수 있다.",
+          "english": "‘-지 못하다’ can be attached to verbs to express negation instead of ‘못’.",
+          "nepali": "‘못’ को सट्टा क्रियामा ‘-지 못하다’ जोडेर पनि नकार व्यक्त गर्न सकिन्छ।",
+          "page": 176
+        },
+        {
+          "korean": "주말 잘 지내셨어요?",
+          "english": "Did you have a good weekend?",
+          "nepali": "के तपाईंको सप्ताहन्त राम्रो भयो?",
+          "page": 176
+        },
+        {
+          "korean": "네, 고향 친구들을 만나서 재미있게 놀았어요.",
+          "english": "Yes, I had a great time meeting my hometown friends.",
+          "nepali": "हो, गाउँका साथीहरूलाई भेटेर धेरै रमाइलो भयो।",
+          "page": 176
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국인의 종교",
+          "english": "Korean People's Religion",
+          "nepali": "कोरियाली जनताको धर्म",
+          "page": 177
+        },
+        {
+          "korean": "한국은 개인의 종교가 존중 받는 다종교 국가입니다. 한국리서치의 ‘여론 속의 여론’(2023)에 따르면, 개신교를 믿는 사람(20%)이 가장 많고, 다음으로 불교(17%), 천주교(11%)의 순입니다. 이슬람교 등 기타 종교를 믿는 사람은 아주 적습니다. 신자 중에는 남성보다 여성이 많고, 나이가 적은 사람보다는 나이가 많은 사람의 비율이 더 높습니다. 그런데 종교를 가진 사람보다는 종교가 없는 사람이 더 많습니다.",
+          "english": "Korea is a multireligious country where all individual religions are respected. According to the ‘Opinion within an Opinion’ survey conducted by Hankook Research in 2023, the religion with the most followers is Protestant Christianity (20%), followed by Buddhism (17%) and Catholicism (11%). Very few people practice other religions such as Islam. Among those who are religious, women outnumber men, and the older population has a higher proportion compared to the younger population. However, the number of people without religion is higher than those with a religion.",
+          "nepali": "कोरिया बहुधार्मिक देश हो, जहाँ सबै धर्मको सम्मान गरिन्छ। सन् २०२३ मा Hankook Research ले गरेको ‘Opinion within an Opinion’ सर्वेक्षणअनुसार सबैभन्दा धेरै अनुयायी प्रोटेस्टेन्ट इसाई धर्मका (२०%) छन्, त्यसपछि बौद्ध धर्म (१७%) र क्याथोलिक धर्म (११%) छन्। इस्लाम जस्ता अन्य धर्म मान्ने मानिस धेरै थोरै छन्। धार्मिक मानिसमध्ये महिला पुरुषभन्दा धेरै छन् र युवाभन्दा वृद्धमा धार्मिक हुने अनुपात बढी छ। तर धर्म नमान्ने मानिस धर्म मान्नेभन्दा धेरै छन्।",
+          "page": 177
+        },
+        {
+          "korean": "개신교 신자들은 교회에서 예배를 드립니다. 그리고 다양한 모임과 활동을 통해 신앙생활을 합니다. 천주교 신자들은 성당에서 미사를 드리며 개신교 신자들처럼 다양한 종교 활동을 합니다. 불교 신자들은 절에 가서 예불을 드립니다.",
+          "english": "Protestant Christians worship at churches. They also engage in various religious activities and meetings. Catholics attend Mass at cathedrals and engage in various religious activities similar to Protestants. Buddhists go to temples to participate in religious services.",
+          "nepali": "प्रोटेस्टेन्ट इसाईहरू चर्चमा पूजा गर्छन्। उनीहरू विभिन्न धार्मिक गतिविधि र भेलामा पनि सहभागी हुन्छन्। क्याथोलिकहरू गिर्जाघरमा मासमा सहभागी हुन्छन् र प्रोटेस्टेन्टजस्तै विभिन्न धार्मिक गतिविधि गर्छन्। बौद्धहरू मन्दिरमा गएर धार्मिक पूजामा सहभागी हुन्छन्।",
+          "page": 177
+        },
+        {
+          "korean": "한국에서는 예수님의 탄생일인 ‘크리스마스(양력 12월 25일)’와 부처님의 탄생일인 ‘부처님 오신 날(음력 4월 8일)’이 모두 공휴일로 지정되어 있습니다. 그날이 되면 교회나 절에 사람들이 많이 모입니다.",
+          "english": "In Korea, both Christmas (December 25th, the birth of Jesus) and Buddha's Birthday (April 8th on the lunar calendar) are designated as public holidays. On these days, many people gather at churches or temples.",
+          "nepali": "कोरियामा क्रिसमस (डिसेम्बर २५, येशुको जन्मदिन) र बुद्ध जयन्ती (चान्द्र पात्रोअनुसार अप्रिल ८) दुवै सार्वजनिक बिदा हुन्। यी दिनमा धेरै मानिस चर्च वा मन्दिरमा भेला हुन्छन्।",
+          "page": 177
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

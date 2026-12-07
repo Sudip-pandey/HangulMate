@@ -1,0 +1,442 @@
+{
+  "chapter": 10,
+  "title_ko": "물건 구입",
+  "title_ne": "किनमेल",
+  "title_en": "Shopping",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "물건의 상태에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer about the descriptions of things.",
+          "nepali": "वस्तुहरूको वर्णनबारे सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 140
+        },
+        {
+          "korean": "필요한 것을 상대방에게 요청할 수 있다.",
+          "english": "Can request items needed from others.",
+          "nepali": "अरूसँग चाहिने वस्तु माग्न सकिन्छ।",
+          "page": 140
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "상태 관련 어휘",
+          "english": "Vocabulary Related to Description Words",
+          "nepali": "वर्णन गर्ने शब्दसम्बन्धी शब्दावली",
+          "page": 141
+        },
+        {
+          "korean": "크다",
+          "english": "to be big",
+          "nepali": "ठूलो हुनु",
+          "page": 141
+        },
+        {
+          "korean": "작다",
+          "english": "to be small",
+          "nepali": "सानो हुनु",
+          "page": 141
+        },
+        {
+          "korean": "싱싱하다",
+          "english": "to be fresh",
+          "nepali": "ताजा हुनु",
+          "page": 141
+        },
+        {
+          "korean": "상하다",
+          "english": "to be spoiled",
+          "nepali": "बिग्रिएको हुनु",
+          "page": 141
+        },
+        {
+          "korean": "많다",
+          "english": "to be many/much",
+          "nepali": "धेरै हुनु",
+          "page": 141
+        },
+        {
+          "korean": "적다",
+          "english": "to be few",
+          "nepali": "थोरै हुनु",
+          "page": 141
+        },
+        {
+          "korean": "싸다",
+          "english": "to be cheap",
+          "nepali": "सस्तो हुनु",
+          "page": 141
+        },
+        {
+          "korean": "비싸다",
+          "english": "to be expensive",
+          "nepali": "महँगो हुनु",
+          "page": 141
+        },
+        {
+          "korean": "가볍다",
+          "english": "to be light",
+          "nepali": "हलुका हुनु",
+          "page": 141
+        },
+        {
+          "korean": "무겁다",
+          "english": "to be heavy",
+          "nepali": "गह्रौँ हुनु",
+          "page": 141
+        },
+        {
+          "korean": "길다",
+          "english": "to be long",
+          "nepali": "लामो हुनु",
+          "page": 141
+        },
+        {
+          "korean": "짧다",
+          "english": "to be short",
+          "nepali": "छोटो हुनु",
+          "page": 141
+        },
+        {
+          "korean": "과일",
+          "english": "fruit",
+          "nepali": "फलफूल",
+          "page": 141
+        },
+        {
+          "korean": "수박",
+          "english": "watermelon",
+          "nepali": "तरबुजा",
+          "page": 141
+        },
+        {
+          "korean": "딸기",
+          "english": "strawberry",
+          "nepali": "स्ट्रबेरी",
+          "page": 141
+        },
+        {
+          "korean": "오렌지",
+          "english": "orange",
+          "nepali": "सुन्तला",
+          "page": 141
+        },
+        {
+          "korean": "상자",
+          "english": "box",
+          "nepali": "बाकस",
+          "page": 141
+        },
+        {
+          "korean": "잘",
+          "english": "well",
+          "nepali": "राम्रोसँग",
+          "page": 141
+        },
+        {
+          "korean": "원",
+          "english": "won (Korean currency)",
+          "nepali": "वन (कोरियाली मुद्रा)",
+          "page": 141
+        },
+        {
+          "korean": "용언 어간의 마지막 모음 ‘ㅡ’는 ‘-아/어’로 시작하는 어미와 결합할 때 탈락한다.",
+          "english": "When the stem of a verb or adjective ends with ‘ㅡ’, the ‘ㅡ’ is omitted when combined with endings that start with ‘아/어’.",
+          "nepali": "क्रिया वा विशेषणको धातु ‘ㅡ’ मा सकिएमा ‘아/어’ बाट सुरु हुने प्रत्यय जोडिँदा ‘ㅡ’ हट्छ।",
+          "page": 141
+        },
+        {
+          "korean": "화폐 및 물품 구매 관련 어휘",
+          "english": "Vocabulary Related to Currency and Purchasing Items",
+          "nepali": "मुद्रा र किनमेलका वस्तुसम्बन्धी शब्दावली",
+          "page": 144
+        },
+        {
+          "korean": "지폐",
+          "english": "banknote",
+          "nepali": "नोट",
+          "page": 144
+        },
+        {
+          "korean": "동전",
+          "english": "coin",
+          "nepali": "सिक्का",
+          "page": 144
+        },
+        {
+          "korean": "돈",
+          "english": "money",
+          "nepali": "पैसा",
+          "page": 144
+        },
+        {
+          "korean": "백",
+          "english": "hundred",
+          "nepali": "सय",
+          "page": 144
+        },
+        {
+          "korean": "천",
+          "english": "thousand",
+          "nepali": "हजार",
+          "page": 144
+        },
+        {
+          "korean": "만",
+          "english": "ten thousand",
+          "nepali": "दस हजार",
+          "page": 144
+        },
+        {
+          "korean": "현금",
+          "english": "cash",
+          "nepali": "नगद",
+          "page": 144
+        },
+        {
+          "korean": "신용카드",
+          "english": "credit card",
+          "nepali": "क्रेडिट कार्ड",
+          "page": 144
+        },
+        {
+          "korean": "상품권",
+          "english": "gift certificate",
+          "nepali": "उपहार प्रमाणपत्र",
+          "page": 144
+        },
+        {
+          "korean": "값/가격",
+          "english": "price",
+          "nepali": "मूल्य",
+          "page": 144
+        },
+        {
+          "korean": "값을 깎다",
+          "english": "to bargain",
+          "nepali": "मोलमोलाइ गर्नु",
+          "page": 144
+        },
+        {
+          "korean": "계산하다",
+          "english": "to pay",
+          "nepali": "तिर्नु",
+          "page": 144
+        },
+        {
+          "korean": "넣다",
+          "english": "to put in",
+          "nepali": "हाल्नु",
+          "page": 144
+        },
+        {
+          "korean": "포장하다/싸다",
+          "english": "to wrap up",
+          "nepali": "बेर्नु",
+          "page": 144
+        },
+        {
+          "korean": "바꾸다/교환하다",
+          "english": "to exchange",
+          "nepali": "साट्नु",
+          "page": 144
+        },
+        {
+          "korean": "환불하다",
+          "english": "to refund",
+          "nepali": "पैसा फिर्ता गर्नु",
+          "page": 144
+        },
+        {
+          "korean": "바지",
+          "english": "pants",
+          "nepali": "पाइन्ट",
+          "page": 144
+        },
+        {
+          "korean": "들다",
+          "english": "to hold",
+          "nepali": "समात्नु",
+          "page": 144
+        },
+        {
+          "korean": "종이 가방",
+          "english": "paper bag",
+          "nepali": "कागजको झोला",
+          "page": 144
+        },
+        {
+          "korean": "어지럽다",
+          "english": "to be messy",
+          "nepali": "अव्यवस्थित हुनु",
+          "page": 144
+        },
+        {
+          "korean": "함께",
+          "english": "together",
+          "nepali": "सँगै",
+          "page": 144
+        },
+        {
+          "korean": "신발",
+          "english": "shoes",
+          "nepali": "जुत्ता",
+          "page": 144
+        },
+        {
+          "korean": "닫다",
+          "english": "to close",
+          "nepali": "बन्द गर्नु",
+          "page": 144
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-네요’는 동사, 형용사에 붙어 새롭게 안 사실 또는 지금 느끼거나 눈에 보이는 것에 대해서 가볍게 감탄하거나 놀람을 나타낸다.",
+          "english": "‘-네요’ is attached to verbs and adjectives to lightly express surprise or admiration about something newly learned, seen, or felt.",
+          "nepali": "‘-네요’ क्रिया र विशेषणमा जोडिएर नयाँ थाहा पाएको, देखेको वा महसुस गरेको कुरामा हलुका आश्चर्य वा प्रशंसा प्रकट गरिन्छ।",
+          "page": 142
+        },
+        {
+          "korean": "용언 어간의 마지막 자음 ‘ㄹ’은 ‘ㄴ, ㅂ, ㅅ’으로 시작되는 어미와 결합할 때 탈락한다.",
+          "english": "When the stem of a verb or adjective ends with ‘ㄹ’, the ‘ㄹ’ is omitted when combined with endings that start with ‘ㄴ,ㅂ, ㅅ’.",
+          "nepali": "क्रिया वा विशेषणको धातु ‘ㄹ’ मा सकिएमा ‘ㄴ, ㅂ, ㅅ’ बाट सुरु हुने प्रत्यय जोडिँदा ‘ㄹ’ हट्छ।",
+          "page": 142
+        },
+        {
+          "korean": "‘-아/어 주세요’는 동사에 붙어 다른 사람에게 그 동작을 부탁하거나 가볍게 명령할 때 쓰인다.",
+          "english": "‘-아/어 주세요’ is attached to verbs to request or lightly command someone to do that action.",
+          "nepali": "‘-아/어 주세요’ क्रियामा जोडिएर कसैलाई त्यो कार्य गर्न अनुरोध वा हलुका आदेश दिइन्छ।",
+          "page": 145
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "어서 오세요.",
+          "english": "Welcome.",
+          "nepali": "स्वागत छ।",
+          "page": 143
+        },
+        {
+          "korean": "안녕하세요? 과일이 싱싱하네요. 뭐가 맛있어요?",
+          "english": "Hello. The fruit looks fresh! Which ones are tasty?",
+          "nepali": "नमस्कार। फलफूल ताजा देखिन्छ! कुन मीठो छ?",
+          "page": 143
+        },
+        {
+          "korean": "딸기하고 오렌지가 맛있어요.",
+          "english": "Strawberries and oranges are tasty.",
+          "nepali": "स्ट्रबेरी र सुन्तला मीठो छ।",
+          "page": 143
+        },
+        {
+          "korean": "그럼 딸기 한 상자하고 오렌지 다섯 개 주세요.",
+          "english": "Then give me one box of strawberries and five oranges.",
+          "nepali": "त्यसो भए एक बाकस स्ट्रबेरी र पाँच वटा सुन्तला दिनुहोस्।",
+          "page": 143
+        },
+        {
+          "korean": "얼마예요?",
+          "english": "How much is it?",
+          "nepali": "कति हो?",
+          "page": 143
+        },
+        {
+          "korean": "이만 원이에요.",
+          "english": "It’s 20,000 won.",
+          "nepali": "20,000 वन हो।",
+          "page": 143
+        },
+        {
+          "korean": "‘ㄱ, ㄲ, ㅋ’는 연구개에서 공기가 파열되어 발음되는 자음이다. ‘ㄲ’는 공기의 세기가 가장 약한 자음이고, ‘ㅋ’는 공기의 세기가 가장 센 자음이다. ‘ㄱ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+          "english": "‘ㄱ, ㄲ, ㅋ’ are velar plosive consonants. ‘ㄲ’ is pronounced with the weakest aspiration, ‘ㅋ’ with the strongest, and ‘ㄱ’ with moderate aspiration.",
+          "nepali": "‘ㄱ, ㄲ, ㅋ’ घाँटीको पछाडिबाट उच्चारण हुने स्पर्श व्यञ्जन हुन्। ‘ㄲ’ सबैभन्दा कम हावासहित, ‘ㅋ’ सबैभन्दा बढी हावासहित र ‘ㄱ’ मध्यम हावासहित उच्चारण हुन्छ।",
+          "page": 143
+        },
+        {
+          "korean": "사장님, 이 바지 얼마예요?",
+          "english": "Hi, how much are these pants?",
+          "nepali": "नमस्कार, यो पाइन्ट कति हो?",
+          "page": 146
+        },
+        {
+          "korean": "사만 삼천 원이에요.",
+          "english": "43,000 won.",
+          "nepali": "43,000 वन।",
+          "page": 146
+        },
+        {
+          "korean": "사만 삼천 원요? 비싸네요. 좀 깎아 주세요.",
+          "english": "43,000 won? That’s a bit expensive. Can you please give me a discount?",
+          "nepali": "43,000 वन? अलि महँगो भयो। छुट दिनुहुन्छ?",
+          "page": 146
+        },
+        {
+          "korean": "알았어요. 사만 원 주세요.",
+          "english": "Okay. Give me 40,000 won.",
+          "nepali": "हुन्छ। 40,000 वन दिनुहोस्।",
+          "page": 146
+        },
+        {
+          "korean": "감사합니다. 종이 가방에 넣어 주세요.",
+          "english": "Thank you. Please put them in a paper bag.",
+          "nepali": "धन्यवाद। कागजको झोलामा हालिदिनुहोस्।",
+          "page": 146
+        },
+        {
+          "korean": "이건 한국말로 뭐예요?",
+          "english": "What is this in Korean?",
+          "nepali": "कोरियालीमा यसलाई के भनिन्छ?",
+          "page": 146
+        },
+        {
+          "korean": "그건 ‘종이’라고 해요.",
+          "english": "That is called ‘종이’.",
+          "nepali": "त्यसलाई ‘종이’ भनिन्छ।",
+          "page": 146
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "무인 판매점",
+          "english": "Unmanned Stores",
+          "nepali": "मानिसरहित पसल",
+          "page": 147
+        },
+        {
+          "korean": "무인 판매점은 사람이 직접 판매를 하지 않고, 자동화된 시스템을 통해 상품을 판매하는 가게입니다. 보통 고객이 원하는 상품을 선택한 후 카드나 스마트폰을 이용하여 직접 결제하는 방식으로 운영됩니다. 그러나 고급화된 센서, 카메라, RFID 기술 등을 활용한 매장에서는 고객이 모바일 앱으로 QR 코드를 스캔하여 사전 결제를 하면 상품이 나오는 방식으로 운영되기도 합니다.",
+          "english": "Unmanned stores are shops where goods are sold through automated systems without direct human involvement. Customers typically choose the products they want and pay using a card or smartphone. In more advanced stores that use sensors, cameras, and RFID technology, customers scan a QR code with a mobile app and make a prepayment, after which the product is dispensed.",
+          "nepali": "मानिसरहित पसल भनेका मानिसको प्रत्यक्ष संलग्नताबिना स्वचालित प्रणालीबाट सामान बेचिने पसल हुन्। ग्राहकले प्रायः चाहेको सामान छानेर कार्ड वा स्मार्टफोनबाट भुक्तानी गर्छन्। सेन्सर, क्यामेरा र RFID प्रविधि प्रयोग गर्ने विकसित पसलमा ग्राहकले मोबाइल एपबाट QR कोड स्क्यान गरी अग्रिम भुक्तानी गरेपछि सामान निस्कन्छ।",
+          "page": 147
+        },
+        {
+          "korean": "무인 판매점은 무인 슈퍼, 무인 편의점처럼 음료수, 과자, 라면, 생필품 등 다양한 종류의 상품을 판매하는 곳도 있고, 무인 생수 판매점, 무인 계란 판매점, 무인 아이스크림 판매점, 무인 라면 판매점, 무인 과일 판매점, 무인 문구점과 같이 특정 상품만을 취급하는 곳도 있습니다. 이 외에도 무인 세탁소와 무인 카페, 무인 골프장 등 무인으로 서비스를 제공하는 곳도 있습니다.",
+          "english": "There are various types of unmanned stores like unmanned supermarkets and unmanned convenience stores that sell drinks, snacks, instant noodles and daily necessities. There are also stores that specialize in specific items like unmanned water stores, unmanned egg stores, unmanned ice cream stores, unmanned noodle stores, unmanned fruit stores, and unmanned stationery stores. Other unmanned services include unmanned laundromats, unmanned cafes, and unmanned golf centers.",
+          "nepali": "पेय पदार्थ, खाजा, तयारी चाउचाउ र दैनिक आवश्यक सामान बेच्ने मानिसरहित सुपरमार्केट र सुविधा पसलजस्ता विभिन्न प्रकारका मानिसरहित पसल छन्। पानी, अण्डा, आइसक्रिम, चाउचाउ, फलफूल र स्टेशनरीका विशेष मानिसरहित पसल पनि छन्। अन्य मानिसरहित सेवामा लुगा धुने ठाउँ, क्याफे र गल्फ केन्द्र पर्छन्।",
+          "page": 147
+        },
+        {
+          "korean": "이러한 무인 판매점은 24시간 운영되고 있어 언제든지 필요할 때에 이용할 수 있다는 장점이 있습니다. 또한 외국인처럼 언어 장벽이 있는 사람들도 자유롭고 간편하게 이용할 수 있습니다.",
+          "english": "These unmanned stores operate 24 hours, making them convenient to use at any time. Foreigners and other people who have language barriers can also use these stores freely and conveniently.",
+          "nepali": "यी मानिसरहित पसल 24 घण्टा चल्ने भएकाले जुनसुकै बेला प्रयोग गर्न सजिलो हुन्छ। विदेशी र भाषा नबुझ्ने मानिसले पनि यी पसल स्वतन्त्र र सजिलै प्रयोग गर्न सक्छन्।",
+          "page": 147
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

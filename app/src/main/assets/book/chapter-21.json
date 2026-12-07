@@ -1,0 +1,598 @@
+{
+  "chapter": 21,
+  "title_ko": "병원",
+  "title_ne": "अस्पताल",
+  "title_en": "Hospital",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "병원 접수에 필요한 표현을 사용할 수 있다.",
+          "english": "Can use expressions needed for hospital registration.",
+          "nepali": "अस्पताल दर्ताका लागि आवश्यक अभिव्यक्तिहरू प्रयोग गर्न सकिन्छ।",
+          "page": 250
+        },
+        {
+          "korean": "증상에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about symptoms.",
+          "nepali": "लक्षणहरूका बारेमा प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 250
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "접수를 하다",
+          "english": "to register",
+          "nepali": "दर्ता गर्नु",
+          "page": 251
+        },
+        {
+          "korean": "기다리다",
+          "english": "to wait",
+          "nepali": "पर्खनु",
+          "page": 251
+        },
+        {
+          "korean": "체온을 재다",
+          "english": "to take one's temperature",
+          "nepali": "तापक्रम नाप्नु",
+          "page": 251
+        },
+        {
+          "korean": "진료를 하다/받다",
+          "english": "to provide/receive a medical consultation",
+          "nepali": "चिकित्सा परामर्श दिनु/लिनु",
+          "page": 251
+        },
+        {
+          "korean": "치료를 하다/받다",
+          "english": "to provide/receive treatment",
+          "nepali": "उपचार गर्नु/गराउनु",
+          "page": 251
+        },
+        {
+          "korean": "엑스레이를 찍다",
+          "english": "to take an x-ray",
+          "nepali": "एक्स-रे खिच्नु",
+          "page": 251
+        },
+        {
+          "korean": "주사를 놓다/맞다",
+          "english": "to give/get an injection",
+          "nepali": "सुई दिनु/लगाउनु",
+          "page": 251
+        },
+        {
+          "korean": "수술을 하다/받다",
+          "english": "to perform/undergo surgery",
+          "nepali": "शल्यक्रिया गर्नु/गराउनु",
+          "page": 251
+        },
+        {
+          "korean": "처방을 하다/받다",
+          "english": "to prescribe/receive a prescription",
+          "nepali": "औषधि सिफारिस गर्नु/पुर्जी पाउनु",
+          "page": 251
+        },
+        {
+          "korean": "약",
+          "english": "medicine",
+          "nepali": "औषधि",
+          "page": 251
+        },
+        {
+          "korean": "신분증",
+          "english": "identification card",
+          "nepali": "परिचयपत्र",
+          "page": 251
+        },
+        {
+          "korean": "처방전",
+          "english": "prescription",
+          "nepali": "औषधिको पुर्जी",
+          "page": 251
+        },
+        {
+          "korean": "저희",
+          "english": "we/our (humble form of 우리)",
+          "nepali": "हामी/हाम्रो (नम्र रूप)",
+          "page": 251
+        },
+        {
+          "korean": "처음",
+          "english": "first time",
+          "nepali": "पहिलो पटक",
+          "page": 251
+        },
+        {
+          "korean": "전화번호",
+          "english": "phone number",
+          "nepali": "फोन नम्बर",
+          "page": 251
+        },
+        {
+          "korean": "보호자",
+          "english": "guardian",
+          "nepali": "अभिभावक",
+          "page": 251
+        },
+        {
+          "korean": "진료실",
+          "english": "consultation room",
+          "nepali": "परामर्श कक्ष",
+          "page": 251
+        },
+        {
+          "korean": "부르다",
+          "english": "to call",
+          "nepali": "बोलाउनु",
+          "page": 251
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 251
+        },
+        {
+          "korean": "머리",
+          "english": "head",
+          "nepali": "टाउको",
+          "page": 254
+        },
+        {
+          "korean": "귀",
+          "english": "ear",
+          "nepali": "कान",
+          "page": 254
+        },
+        {
+          "korean": "얼굴",
+          "english": "face",
+          "nepali": "अनुहार",
+          "page": 254
+        },
+        {
+          "korean": "이",
+          "english": "tooth",
+          "nepali": "दाँत",
+          "page": 254
+        },
+        {
+          "korean": "눈",
+          "english": "eye",
+          "nepali": "आँखा",
+          "page": 254
+        },
+        {
+          "korean": "코",
+          "english": "nose",
+          "nepali": "नाक",
+          "page": 254
+        },
+        {
+          "korean": "입",
+          "english": "mouth",
+          "nepali": "मुख",
+          "page": 254
+        },
+        {
+          "korean": "가슴",
+          "english": "chest",
+          "nepali": "छाती",
+          "page": 254
+        },
+        {
+          "korean": "어깨",
+          "english": "shoulder",
+          "nepali": "काँध",
+          "page": 254
+        },
+        {
+          "korean": "팔",
+          "english": "arm",
+          "nepali": "पाखुरा",
+          "page": 254
+        },
+        {
+          "korean": "손",
+          "english": "hand",
+          "nepali": "हात",
+          "page": 254
+        },
+        {
+          "korean": "몸",
+          "english": "body",
+          "nepali": "शरीर",
+          "page": 254
+        },
+        {
+          "korean": "허리",
+          "english": "waist",
+          "nepali": "कम्मर",
+          "page": 254
+        },
+        {
+          "korean": "배",
+          "english": "stomach",
+          "nepali": "पेट",
+          "page": 254
+        },
+        {
+          "korean": "손목",
+          "english": "wrist",
+          "nepali": "नाडी",
+          "page": 254
+        },
+        {
+          "korean": "손가락",
+          "english": "finger",
+          "nepali": "औंला",
+          "page": 254
+        },
+        {
+          "korean": "다리",
+          "english": "leg",
+          "nepali": "खुट्टा",
+          "page": 254
+        },
+        {
+          "korean": "무릎",
+          "english": "knee",
+          "nepali": "घुँडा",
+          "page": 254
+        },
+        {
+          "korean": "발목",
+          "english": "ankle",
+          "nepali": "गोलीगाँठो",
+          "page": 254
+        },
+        {
+          "korean": "발",
+          "english": "foot",
+          "nepali": "गोडा",
+          "page": 254
+        },
+        {
+          "korean": "감기에 걸리다",
+          "english": "to catch a cold",
+          "nepali": "रुघा लाग्नु",
+          "page": 254
+        },
+        {
+          "korean": "머리가 아프다",
+          "english": "to have a headache",
+          "nepali": "टाउको दुख्नु",
+          "page": 254
+        },
+        {
+          "korean": "배가 아프다",
+          "english": "to have a stomachache",
+          "nepali": "पेट दुख्नु",
+          "page": 254
+        },
+        {
+          "korean": "다리를 다치다",
+          "english": "to injure one's leg",
+          "nepali": "खुट्टा चोट लाग्नु",
+          "page": 254
+        },
+        {
+          "korean": "눈병이 나다",
+          "english": "to get an eye infection",
+          "nepali": "आँखामा सङ्क्रमण हुनु",
+          "page": 254
+        },
+        {
+          "korean": "환자",
+          "english": "patient",
+          "nepali": "बिरामी",
+          "page": 254
+        },
+        {
+          "korean": "운전하다",
+          "english": "to drive",
+          "nepali": "गाडी चलाउनु",
+          "page": 254
+        },
+        {
+          "korean": "춥다",
+          "english": "to be cold",
+          "nepali": "जाडो हुनु",
+          "page": 254
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 254
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-(으)면’은 동사, 형용사에 붙어 앞의 내용이 뒤의 내용에 대한 조건이나 가정임을 나타낸다.",
+          "english": "‘-(으)면’ is attached to verbs or adjectives to show that the preceding content is a condition or assumption for the following content.",
+          "nepali": "‘-(으)면’ क्रिया वा विशेषणमा जोडिएर अघिल्लो कुरा पछिल्लो कुराको शर्त वा अनुमान हो भन्ने जनाउँछ।",
+          "page": 252
+        },
+        {
+          "korean": "1. 알맞은 것을 골라 [보기]와 같이 문장을 완성하세요.",
+          "english": "Complete the sentences with the correct options as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्।",
+          "page": 252
+        },
+        {
+          "korean": "2. 그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 252
+        },
+        {
+          "korean": "‘-지 마세요’는 동사에 붙여 어떤 행동을 하지 말 것을 요청하거나 어떤 행동을 하지 못하도록 금지할 때 사용한다.",
+          "english": "‘-지 마세요’ is attached to verbs to request that someone not do something or to prohibit an action.",
+          "nepali": "‘-지 마세요’ क्रियामा जोडिएर कसैलाई केही नगर्न अनुरोध गर्न वा कुनै कार्यलाई निषेध गर्न प्रयोग गरिन्छ।",
+          "page": 255
+        },
+        {
+          "korean": "1. 그림을 보고 [보기]와 같이 문장을 완성하세요.",
+          "english": "Look at the pictures and complete the sentences as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै वाक्य पूरा गर्नुहोस्।",
+          "page": 255
+        },
+        {
+          "korean": "2. 그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 255
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "안녕하세요? 저희 병원에 처음 오셨어요?",
+          "english": "Hello. Is this your first time at our hospital?",
+          "nepali": "नमस्कार। के हाम्रो अस्पतालमा पहिलो पटक आउनुभएको हो?",
+          "page": 253
+        },
+        {
+          "korean": "네, 처음이에요.",
+          "english": "Yes, it’s my first time.",
+          "nepali": "हजुर, पहिलो पटक हो।",
+          "page": 253
+        },
+        {
+          "korean": "그럼 여기에 이름과 전화번호를 써 주세요. 그리고 신분증을 보여 주세요.",
+          "english": "Then please write your name and phone number here. Also, please show me your identification card.",
+          "nepali": "त्यसो भए यहाँ आफ्नो नाम र फोन नम्बर लेख्नुहोस्। अनि आफ्नो परिचयपत्र पनि देखाउनुहोस्?",
+          "page": 253
+        },
+        {
+          "korean": "신분증 여기 있어요.",
+          "english": "Here’s my identification card.",
+          "nepali": "मेरो परिचयपत्र यहाँ छ।",
+          "page": 253
+        },
+        {
+          "korean": "잠시만 기다리세요. 그리고 이름을 부르면 진료실로 들어가세요.",
+          "english": "Please wait a moment. Please go into the consultation room when your name is called.",
+          "nepali": "कृपया एकैछिन पर्खनुहोस्। नाम बोलाएपछि परामर्श कक्षमा जानुहोस्।",
+          "page": 253
+        },
+        {
+          "korean": "네, 감사합니다.",
+          "english": "Alright, thank you.",
+          "nepali": "हुन्छ, धन्यवाद।",
+          "page": 253
+        },
+        {
+          "korean": "아지자 씨는 지금 어디에 있어요?",
+          "english": "Where is Aziza right now?",
+          "nepali": "अजिजा अहिले कहाँ छिन्?",
+          "page": 253
+        },
+        {
+          "korean": "병원에 처음 가면 무엇이 필요해요?",
+          "english": "What do you need when you go to the hospital for the first time?",
+          "nepali": "पहिलो पटक अस्पताल जाँदा के चाहिन्छ?",
+          "page": 253
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 253
+        },
+        {
+          "korean": "‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’는 초성에서는 서로 다르게 발음되는데 종성에서는 모두 파열되지 않은 [ㄷ]으로 발음된다.",
+          "english": "The consonants ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’ are pronounced differently in the initial position but are all pronounced as unreleased [ㄷ] in the final position.",
+          "nepali": "व्यञ्जन ‘ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ’ सुरुमा फरक उच्चारण हुन्छन्, तर अन्तिममा सबै नछुट्टिने [ㄷ] जस्तै उच्चारण हुन्छन्।",
+          "page": 253
+        },
+        {
+          "korean": "어디가 아프세요?",
+          "english": "Where does it hurt?",
+          "nepali": "कहाँ दुखेको छ?",
+          "page": 256
+        },
+        {
+          "korean": "목이 너무 아프고 머리도 아파요.",
+          "english": "My throat hurts a lot and I have a headache, too.",
+          "nepali": "मेरो घाँटी धेरै दुखेको छ र टाउको पनि दुखेको छ।",
+          "page": 256
+        },
+        {
+          "korean": "요즘 감기 환자가 많아요. 언제부터 아프셨어요?",
+          "english": "These days there are many patients with colds. How long have you been feeling this way?",
+          "nepali": "आजभोलि रुघाखोकीका बिरामीहरू धेरै छन्। तपाईंलाई कहिलेदेखि यस्तो भएको हो?",
+          "page": 256
+        },
+        {
+          "korean": "어제부터 아팠어요.",
+          "english": "Since yesterday.",
+          "nepali": "हिजोदेखि।",
+          "page": 256
+        },
+        {
+          "korean": "처방전을 드릴게요. 약을 드시고 따뜻한 물을 많이 드세요. 그리고 말을 많이 하지 마세요.",
+          "english": "I’ll give you a prescription. Take the medicine and drink plenty of warm water. Also, try not to talk too much.",
+          "nepali": "म औषधिको पुर्जी दिन्छु। औषधि खानुहोस् र प्रशस्त मनतातो पानी पिउनुहोस्। धेरै कुरा पनि नगर्नुहोस्।",
+          "page": 256
+        },
+        {
+          "korean": "네, 알겠습니다.",
+          "english": "Yes, I understand.",
+          "nepali": "हजुर, बुझेँ।",
+          "page": 256
+        },
+        {
+          "korean": "자야 씨는 어디가 아파요?",
+          "english": "What's wrong with Jaya?",
+          "nepali": "जायालाई के भएको छ?",
+          "page": 256
+        },
+        {
+          "korean": "자야 씨는 무엇을 하면 안 돼요?",
+          "english": "What should Jaya avoid doing?",
+          "nepali": "जायाले के गर्नु हुँदैन?",
+          "page": 256
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 256
+        },
+        {
+          "korean": "푹 쉬세요.",
+          "english": "Get plenty of rest.",
+          "nepali": "धेरै आराम गर्नुहोस्।",
+          "page": 256
+        },
+        {
+          "korean": "머리가 너무 아파요.",
+          "english": "My head hurts a lot.",
+          "nepali": "मेरो टाउको धेरै दुखेको छ।",
+          "page": 256
+        },
+        {
+          "korean": "약 먹고 푹 쉬세요.",
+          "english": "Take your medicine and get plenty of rest.",
+          "nepali": "औषधि खानुहोस् र प्रशस्त आराम गर्नुहोस्।",
+          "page": 256
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 병원은 1차, 2차, 3차 의료기관으로 나뉩니다. 1차 의료기관은 주로 외래 환자를 진료하는 작은 규모의 동네 의원이나 보건소를 말하고, 2차 의료기관은 병상 수가 30개 이상인 조금 큰 병원을 말합니다. 1차, 2차 의료기관에서 진료를 받는 데도 증상이 낫지 않거나 정밀검사, 복잡한 수술 등이 필요하면 3차 의료기관을 방문하게 됩니다. 3차 의료기관인 상급종합병원은 정부의 평가를 통과한 대형 병원으로, 1차, 2차 의료기관에서 발행한 진료 의뢰서가 있어야 진료를 받을 수 있습니다. 의료비는 상급 기관으로 갈수록 비싸지며, 2차, 3차 의료기관의 경우 예약을 해야 진료를 받을 수 있습니다.",
+          "english": "Korean hospitals are divided into three levels: primary, secondary, and tertiary medical institutions. Primary medical institutions refer to small local clinics or public health centers that primarily treat outpatients. Secondary medical institutions are slightly larger hospitals with 30 or more beds. If symptoms do not improve after visiting a primary or secondary medical institution, or if more detailed examinations or complex surgeries are needed, patients visit a tertiary medical institution. Tertiary medical institutions are large hospitals that have passed government evaluations where you need a referral from a primary or secondary medical institution to receive treatment. Medical costs increase as you move to higher level institutions, and you usually need to make a reservation to receive treatment at secondary or tertiary medical institutions.",
+          "nepali": "कोरियाली अस्पतालहरूलाई तीन तहमा विभाजन गरिएको छ: प्राथमिक, दोस्रो र तेस्रो तहका स्वास्थ्य संस्थाहरू। प्राथमिक स्वास्थ्य संस्था भन्नाले मुख्यतया बहिरङ्ग बिरामीहरूको उपचार गर्ने साना स्थानीय क्लिनिक वा जनस्वास्थ्य केन्द्रहरूलाई जनाउँछ। दोस्रो तहका स्वास्थ्य संस्थाहरू ३० वा सोभन्दा बढी श्य्या भएका अलि ठूला अस्पतालहरू हुन्। प्राथमिक वा दोस्रो तहको स्वास्थ्य संस्थामा जाँदा पनि लक्षणहरू सुधार भएनन् भने, वा अझ विस्तृत जाँच वा जटिल शल्यक्रियाहरू आवश्यक परेमा बिरामीहरू तेस्रो तहको स्वास्थ्य संस्थामा जान्छन्। तेस्रो तहका स्वास्थ्य संस्थाहरू सरकारी मूल्याङ्कन उत्तीर्ण गरेका ठूला अस्पतालहरू हुन् जहाँ उपचार पाउन प्राथमिक वा दोस्रो तहको स्वास्थ्य संस्थाबाट सिफारिस पत्र चाहिन्छ। उच्च तहका संस्थाहरूमा जाँदा उपचार खर्च बढ्दै जान्छ, र दोस्रो वा तेस्रो तहका स्वास्थ्य संस्थाहरूमा उपचार गराउन सामान्यतया अग्रिम बुकिङ गर्नुपर्छ।",
+          "page": 257
+        },
+        {
+          "korean": "몸이 아프면 먼저 의원에 갑니다. 전문 분야가 세분되어 있어 아픈 곳에 맞는 의원을 찾아가면 됩니다. 대부분의 의원에서도 전문의가 직접 진료합니다. 다음은 진료 분야입니다.",
+          "english": "If you feel unwell, you should first visit a clinic. The medical specialties are separated, so you should visit a clinic that matches your symptoms. Most clinics are staffed by specialists. Here are some examples of specialties:",
+          "nepali": "यदि तपाईंलाई सञ्चो छैन भने, पहिले क्लिनिक जानुपर्छ। चिकित्साका विभागहरू छुट्टाइएका हुन्छन्, त्यसैले आफ्ना लक्षणहरूसँग मिल्ने क्लिनिकमा जानुपर्छ। धेरैजसो क्लिनिकहरूमा विशेषज्ञ डाक्टरहरू हुन्छन्। केही विभागका उदाहरणहरू यस प्रकार छन्:",
+          "page": 257
+        },
+        {
+          "korean": "내과",
+          "english": "internal medicine",
+          "nepali": "आन्तरिक चिकित्सा",
+          "page": 257
+        },
+        {
+          "korean": "정형외과",
+          "english": "orthopedics",
+          "nepali": "हाडजोर्नी विभाग",
+          "page": 257
+        },
+        {
+          "korean": "치과",
+          "english": "dentistry",
+          "nepali": "दन्त विभाग",
+          "page": 257
+        },
+        {
+          "korean": "안과",
+          "english": "ophthalmology",
+          "nepali": "आँखा विभाग",
+          "page": 257
+        },
+        {
+          "korean": "소아청소년과",
+          "english": "pediatrics",
+          "nepali": "बाल विभाग",
+          "page": 257
+        },
+        {
+          "korean": "이비인후과",
+          "english": "otorhinolaryngology (ENT)",
+          "nepali": "नाक-कान-घाँटी विभाग",
+          "page": 257
+        },
+        {
+          "korean": "피부과",
+          "english": "dermatology",
+          "nepali": "छाला विभाग",
+          "page": 257
+        },
+        {
+          "korean": "산부인과",
+          "english": "obstetrics and gynecology",
+          "nepali": "प्रसूति-स्त्रीरोग विभाग",
+          "page": 257
+        },
+        {
+          "korean": "성형외과",
+          "english": "plastic surgery",
+          "nepali": "प्लास्टिक सर्जरी",
+          "page": 257
+        },
+        {
+          "korean": "한의원",
+          "english": "Korean traditional medicine clinics",
+          "nepali": "कोरियाली परम्परागत चिकित्सा क्लिनिक",
+          "page": 257
+        },
+        {
+          "korean": "2024년 5월 20일부터는 의원이나 병원에서 진료를 받을 때 반드시 건강보험증이나 신분증(주민등록증, 운전면허증, 여권, 외국인 등록증 등)을 가지고 가야 합니다. 그래야 건강보험 급여를 적용받을 수 있습니다.",
+          "english": "From May 20, 2024, you must bring your health insurance card or identification card (resident registration card, driver's license, passport, or residence card, etc.) when visiting a clinic or hospital for treatment. This is necessary to receive health insurance benefits.",
+          "nepali": "२०२४ मे २० देखि क्लिनिक वा अस्पतालमा उपचारका लागि जाँदा स्वास्थ्य बिमा कार्ड वा परिचयपत्र (बासिन्दा दर्ता कार्ड, सवारी चालक अनुमतिपत्र, राहदानी वा विदेशी दर्ता कार्ड आदि) अनिवार्य ल्याउनुपर्छ। स्वास्थ्य बिमा सुविधा पाउन यो आवश्यक छ।",
+          "page": 257
+        },
+        {
+          "korean": "병원 접수 시 필요한 표현을 사용할 수 있다.",
+          "english": "I can use the expressions needed for hospital registration.",
+          "nepali": "म अस्पताल दर्ताका लागि आवश्यक अभिव्यक्तिहरू प्रयोग गर्न सक्छु।",
+          "page": 257
+        },
+        {
+          "korean": "증상에 대해 묻고 대답할 수 있다.",
+          "english": "I can ask and answer questions about symptoms.",
+          "nepali": "म लक्षणका बारेमा प्रश्न सोध्न र उत्तर दिन सक्छु।",
+          "page": 257
+        },
+        {
+          "korean": "금지 표현을 사용할 수 있다.",
+          "english": "I can use expressions for prohibiting something.",
+          "nepali": "म कुनै कुरा मनाही गर्ने अभिव्यक्तिहरू प्रयोग गर्न सक्छु।",
+          "page": 257
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

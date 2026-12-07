@@ -1,0 +1,430 @@
+{
+  "chapter": 12,
+  "title_ko": "대중교통",
+  "title_ne": "सार्वजनिक यातायात",
+  "title_en": "Public Transportation",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "대중교통 이용에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about using public transportation.",
+          "nepali": "सार्वजनिक यातायात प्रयोगबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 160
+        },
+        {
+          "korean": "행동의 이유를 말할 수 있다.",
+          "english": "Can express the reason for an action.",
+          "nepali": "कार्यको कारण व्यक्त गर्न सकिन्छ।",
+          "page": 160
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "타다",
+          "english": "to ride",
+          "nepali": "चढ्नु",
+          "page": 161
+        },
+        {
+          "korean": "마을버스",
+          "english": "local bus",
+          "nepali": "स्थानीय बस",
+          "page": 161
+        },
+        {
+          "korean": "시내버스",
+          "english": "city bus",
+          "nepali": "सहरको बस",
+          "page": 161
+        },
+        {
+          "korean": "시외/고속버스",
+          "english": "intercity/express bus",
+          "nepali": "अन्तर-सहर/एक्सप्रेस बस",
+          "page": 161
+        },
+        {
+          "korean": "택시",
+          "english": "taxi",
+          "nepali": "ट्याक्सी",
+          "page": 161
+        },
+        {
+          "korean": "기차",
+          "english": "train",
+          "nepali": "रेल",
+          "page": 161
+        },
+        {
+          "korean": "KTX (고속 열차)",
+          "english": "high-speed train",
+          "nepali": "द्रुत रेल",
+          "page": 161
+        },
+        {
+          "korean": "지하철",
+          "english": "subway",
+          "nepali": "मेट्रो रेल",
+          "page": 161
+        },
+        {
+          "korean": "비행기",
+          "english": "airplane",
+          "nepali": "हवाई जहाज",
+          "page": 161
+        },
+        {
+          "korean": "배",
+          "english": "ship",
+          "nepali": "जहाज",
+          "page": 161
+        },
+        {
+          "korean": "자전거",
+          "english": "bicycle",
+          "nepali": "साइकल",
+          "page": 161
+        },
+        {
+          "korean": "오토바이",
+          "english": "motorcycle",
+          "nepali": "मोटरसाइकल",
+          "page": 161
+        },
+        {
+          "korean": "버스 정류장",
+          "english": "bus stop",
+          "nepali": "बस स्टप",
+          "page": 161
+        },
+        {
+          "korean": "버스 터미널",
+          "english": "bus terminal",
+          "nepali": "बस टर्मिनल",
+          "page": 161
+        },
+        {
+          "korean": "기차역",
+          "english": "train station",
+          "nepali": "रेल स्टेसन",
+          "page": 161
+        },
+        {
+          "korean": "지하철역",
+          "english": "subway station",
+          "nepali": "मेट्रो स्टेसन",
+          "page": 161
+        },
+        {
+          "korean": "공항",
+          "english": "airport",
+          "nepali": "विमानस्थल",
+          "page": 161
+        },
+        {
+          "korean": "어떻게",
+          "english": "how",
+          "nepali": "कसरी",
+          "page": 161
+        },
+        {
+          "korean": "번",
+          "english": "times",
+          "nepali": "पटक",
+          "page": 161
+        },
+        {
+          "korean": "얼마나",
+          "english": "how much",
+          "nepali": "कति",
+          "page": 161
+        },
+        {
+          "korean": "걸리다",
+          "english": "to take (time)",
+          "nepali": "समय लाग्नु",
+          "page": 161
+        },
+        {
+          "korean": "트럭",
+          "english": "truck",
+          "nepali": "ट्रक",
+          "page": 161
+        },
+        {
+          "korean": "쯤",
+          "english": "about/approximately",
+          "nepali": "लगभग",
+          "page": 161
+        },
+        {
+          "korean": "타고 가다",
+          "english": "to go by (mode of transportation)",
+          "nepali": "(यातायातको साधन चढेर) जानु",
+          "page": 164
+        },
+        {
+          "korean": "타고 오다",
+          "english": "to come by (mode of transportation)",
+          "nepali": "(यातायातको साधन चढेर) आउनु",
+          "page": 164
+        },
+        {
+          "korean": "걸어가다",
+          "english": "to go on foot",
+          "nepali": "हिँडेर जानु",
+          "page": 164
+        },
+        {
+          "korean": "걸어오다",
+          "english": "to come on foot",
+          "nepali": "हिँडेर आउनु",
+          "page": 164
+        },
+        {
+          "korean": "내리다",
+          "english": "to get off",
+          "nepali": "(सवारी साधनबाट) ओर्लनु",
+          "page": 164
+        },
+        {
+          "korean": "갈아타다/환승하다",
+          "english": "to transfer (bus/train/subway)",
+          "nepali": "सवारी साधन फेर्नु",
+          "page": 164
+        },
+        {
+          "korean": "지나다",
+          "english": "to pass",
+          "nepali": "पार गर्नु",
+          "page": 164
+        },
+        {
+          "korean": "걷다",
+          "english": "to walk",
+          "nepali": "हिँड्नु",
+          "page": 164
+        },
+        {
+          "korean": "출근 시간",
+          "english": "work start time",
+          "nepali": "काम सुरु हुने समय",
+          "page": 164
+        },
+        {
+          "korean": "퇴근 시간",
+          "english": "work end time",
+          "nepali": "काम सकिने समय",
+          "page": 164
+        },
+        {
+          "korean": "출퇴근 시간",
+          "english": "rush hour",
+          "nepali": "व्यस्त समय",
+          "page": 164
+        },
+        {
+          "korean": "차가 막히다",
+          "english": "to have a traffic jam",
+          "nepali": "यातायात जाम हुनु",
+          "page": 164
+        },
+        {
+          "korean": "가깝다",
+          "english": "to be close",
+          "nepali": "नजिक हुनु",
+          "page": 164
+        },
+        {
+          "korean": "멀다",
+          "english": "to be far",
+          "nepali": "टाढा हुनु",
+          "page": 164
+        },
+        {
+          "korean": "늦다",
+          "english": "to be late",
+          "nepali": "ढिलो हुनु",
+          "page": 164
+        },
+        {
+          "korean": "미안하다",
+          "english": "to be sorry",
+          "nepali": "दुःख लाग्नु",
+          "page": 164
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘(으)로’는 명사와 결합하여 어떤 행위에 대한 수단이나 방법, 또는 사용되는 도구나 재료를 나타낸다.",
+          "english": "‘(으)로’ combines with nouns to show the means or method of an action, or the tool or material used.",
+          "nepali": "‘(으)로’ ले कुनै काम गर्ने माध्यम, तरिका, औजार वा सामाग्री बुझाउन संज्ञासँग जोडिन्छ।",
+          "page": 162
+        },
+        {
+          "korean": "‘~에서 ~까지’는 장소를 나타내는 명사와 결합하여 시작점과 종착점을 나타낸다.",
+          "english": "‘~에서 ~까지’ combines with nouns indicating places that show the starting point and destination.",
+          "nepali": "‘~에서 ~까지’ ले सुरु हुने स्थान र गन्तव्य बुझाउने संज्ञासँग जोडिएर काम गर्छ।",
+          "page": 162
+        },
+        {
+          "korean": "‘-아서/어서’는 동사, 형용사에 붙어 앞의 내용이 뒤의 내용에 대한 이유가 됨을 나타낸다.",
+          "english": "‘-아서/어서’ is attached to verbs and adjectives to show that the preceding content is the reason for the following content.",
+          "nepali": "‘-아서/어서’ ले अघिल्लो कुरा पछिल्लो कुराको कारण हो भन्ने बुझाउन क्रिया र विशेषणमा जोडिन्छ।",
+          "page": 165
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "내일 공항에 가야 돼요. 회사에서 공항까지 어떻게 가요?",
+          "english": "I need to go to the airport tomorrow. How do I get to the airport from the office?",
+          "nepali": "मैले भोलि विमानस्थल जानुपर्छ। कार्यालयबाट विमानस्थल कसरी जाने हो?",
+          "page": 163
+        },
+        {
+          "korean": "버스로 가요.",
+          "english": "You can go by bus.",
+          "nepali": "तपाईं बसबाट जान सक्नुहुन्छ।",
+          "page": 163
+        },
+        {
+          "korean": "몇 번 버스를 타야 돼요?",
+          "english": "Which bus should I take?",
+          "nepali": "मैले कुन बस चढेर जाने?",
+          "page": 163
+        },
+        {
+          "korean": "회사 앞 버스 정류장에서 100번 버스를 타세요.",
+          "english": "Take bus number 100 at the bus stop in front of the office.",
+          "nepali": "कार्यालय अगाडिको बस स्टपबाट १०० नम्बर बस चढ्नुहोस्।",
+          "page": 163
+        },
+        {
+          "korean": "공항까지 버스로 얼마나 걸려요?",
+          "english": "How long does it take to get to the airport by bus?",
+          "nepali": "बसबाट विमानस्थल पुग्न कति समय लाग्छ?",
+          "page": 163
+        },
+        {
+          "korean": "1시간쯤 걸려요.",
+          "english": "It takes about an hour.",
+          "nepali": "लगभग एक घण्टा लाग्छ।",
+          "page": 163
+        },
+        {
+          "korean": "‘ㄷ, ㄸ, ㅌ’는 치조 파열음이다. ‘ㄸ’는 공기의 세기가 가장 약한 자음이고, ‘ㅌ’는 공기의 세기가 가장 센 자음이다. ‘ㄷ’는 평음으로 공기의 세기가 두 자음의 중간 정도이다.",
+          "english": "‘ㄷ, ㄸ, ㅌ’ are alveolar plosive consonants. ‘ㄸ’ is pronounced with the weakest aspiration, ‘ㅌ’ with the strongest, and ‘ㄷ’ with moderate aspiration.",
+          "nepali": "‘ㄷ, ㄸ, ㅌ’ दाँतमा जिब्रो ठोक्किएर उच्चारण हुने व्यञ्जनहरू हुन्। ‘ㄸ’ सबैभन्दा कम हावा निकालेर, ‘ㅌ’ सबैभन्दा बढी र ‘ㄷ’ मध्यम हावा निकालेर उच्चारण गरिन्छ।",
+          "page": 163
+        },
+        {
+          "korean": "늦어서 미안해요. 퇴근 시간이라서 차가 조금 막혔어요.",
+          "english": "Sorry for being late. The traffic was a bit heavy because it was rush hour.",
+          "nepali": "ढिलो भएकोमा माफ गर्नुहोस्। व्यस्त समय भएकाले यातायात केही जाम भएको थियो।",
+          "page": 166
+        },
+        {
+          "korean": "괜찮아요. 여기까지 버스를 타고 왔어요?",
+          "english": "It's okay. Did you come by bus?",
+          "nepali": "ठीक छ। बसमा आउनुभयो?",
+          "page": 166
+        },
+        {
+          "korean": "네. 자하라 씨는 어떻게 왔어요?",
+          "english": "Yes. How did you come, Zahara?",
+          "nepali": "हो। जाहरा, तपाईं कसरी आउनुभयो?",
+          "page": 166
+        },
+        {
+          "korean": "저는 회사가 가까워서 걸어왔어요.",
+          "english": "My workplace is close, so I walked.",
+          "nepali": "मेरो कार्यस्थल नजिकै छ, त्यसैले हिँडेर आएँ।",
+          "page": 166
+        },
+        {
+          "korean": "회사에서 얼마나 걸렸어요?",
+          "english": "How long did it take from work?",
+          "nepali": "काम गर्ने ठाउँबाट कति समय लाग्यो?",
+          "page": 166
+        },
+        {
+          "korean": "20분쯤 걸렸어요.",
+          "english": "It took about 20 minutes.",
+          "nepali": "लगभग २० मिनेट लाग्यो।",
+          "page": 166
+        },
+        {
+          "korean": "좀 천천히 말씀해 주세요.",
+          "english": "Please speak slowly.",
+          "nepali": "कृपया बिस्तारै बोल्नुहोस्।",
+          "page": 166
+        },
+        {
+          "korean": "천오백 원이에요.",
+          "english": "It's 1,500 won.",
+          "nepali": "१,५०० वन हो।",
+          "page": 166
+        },
+        {
+          "korean": "죄송하지만 좀 천천히 말씀해 주세요.",
+          "english": "I'm sorry, but please speak slowly.",
+          "nepali": "माफ गर्नुहोस्, तर कृपया बिस्तारै बोल्नुहोला।",
+          "page": 166
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 대중교통",
+          "english": "Public Transportation in Korea",
+          "nepali": "कोरियाको सार्वजनिक यातायात",
+          "page": 167
+        },
+        {
+          "korean": "한국은 대중교통이 잘 발달되어 있는 나라입니다. 대중교통을 이용하여 가까운 곳뿐만 아니라 먼 곳으로도 편리하게 이동할 수 있습니다.",
+          "english": "Korea has a well-developed public transportation system. It is convenient to travel not only to places nearby but also to places far away using public transportation.",
+          "nepali": "कोरियामा राम्रोसँग विकसित सार्वजनिक यातायात प्रणाली छ। सार्वजनिक यातायात प्रयोग गरेर नजिकका ठाउँहरूमा मात्र नभई टाढाका ठाउँहरूमा पनि यात्रा गर्न सुविधाजनक छ।",
+          "page": 167
+        },
+        {
+          "korean": "도시 간 이동에 가장 널리 이용되는 교통수단은 고속버스입니다. 서울이나 부산 등의 대도시와 중소도시를 연결하는 노선들이 많이 있으며, 주요 노선들은 심야 시간에도 운행됩니다. 가까운 도시 간의 짧은 거리를 이동할 때는 시외버스를 이용하면 됩니다. 그리고 도시 내에서는 시내버스를 이용하면 도시 곳곳을 쉽게 갈 수 있습니다.",
+          "english": "The most widely used transportation for intercity travel is the express bus. There are many routes connecting major cities like Seoul and Busan to smaller cities, and major routes also operate during late night hours. For short distances between nearby cities, you can use an intercity bus. Within cities, you can easily get around using city buses.",
+          "nepali": "अन्तःसहर यात्राको लागि सबैभन्दा बढी प्रयोग हुने यातायात एक्सप्रेस बस हो। सिओल र बुसान जस्ता प्रमुख सहरहरूलाई साना सहरहरूमा जोड्ने धेरै रुटहरू छन्, र प्रमुख रुटहरूमा अबेर रातीको समयमा पनि सेवा सञ्चालन हुन्छन्। नजिकैका सहरहरू बीचको छोटो दूरीको लागि, तपाईं इन्टरसिटी बस प्रयोग गर्न सक्नुहुन्छ। सहरभित्र, तपाईं सहरका बसहरू प्रयोग गरेर सजिलै यताउता गर्न सक्नुहुन्छ।",
+          "page": 167
+        },
+        {
+          "korean": "주요 대도시에는 기차역이 있어 철도를 이용한 도시 간 이동도 가능합니다. 열차에는 KTX, SRT와 같은 고속 열차와 새마을호, 무궁화호 등과 같은 일반 열차가 있습니다. 고속 열차는 요금이 좀 비싸지만 빠르고 편리합니다. 서울에서부터 한국의 최남단 도시인 부산까지 2시간 반쯤 걸립니다. 고속버스나 기차 등의 장거리 대중교통을 이용할 때는 인터넷이나 모바일 앱을 통해 표를 예매하는 것이 좋습니다.",
+          "english": "There are train stations in major cities, making it possible to travel between cities by rail. There are highspeed trains like KTX and SRT, as well as normal trains like Saemaeul and Mugunghwa. Highspeed trains are more expensive but fast and convenient. It takes about 2.5 hours from Seoul to Busan, the southernmost city in Korea. When using long-distance public transportation like express buses or trains, it is better to book tickets online or via mobile apps.",
+          "nepali": "प्रमुख सहरहरूमा रेल स्टेसन छन्, त्यसैले रेलबाट सहर-सहर यात्रा गर्न सकिन्छ। KTX र SRT जस्ता द्रुत रेल र सेमाउल र मुगुङह्वा जस्ता सामान्य रेल छन्। द्रुत रेल महँगो भए पनि छिटो र सुविधाजनक हुन्छ। सिओलबाट कोरियाको सबैभन्दा दक्षिणको सहर बुसान पुग्न करिब २.५ घण्टा लाग्छ। एक्सप्रेस बस वा रेल जस्ता लामो दूरीको यातायात प्रयोग गर्दा अनलाइन वा मोबाइल एपबाट टिकट बुक गर्नु राम्रो हुन्छ।",
+          "page": 167
+        },
+        {
+          "korean": "서울, 부산, 대구, 대전, 광주 등과 같은 대도시에는 지하철이 있습니다. 지하철을 이용하면 도시 안에서는 빨리 이동할 수 있습니다.",
+          "english": "Cities like Seoul, Busan, Daegu, Daejeon, and Gwangju have subway systems. Subways are a quick way to travel within the city.",
+          "nepali": "सिओल, बुसान, देगु, तेजन र ग्वाङजु जस्ता सहरमा मेट्रो रेल छ। मेट्रो रेल सहरभित्र छिटो यात्रा गर्ने तरिका हो।",
+          "page": 167
+        },
+        {
+          "korean": "택시는 24시간 이용할 수 있는 편리한 교통수단입니다. 손을 들어 지나가는 빈 택시를 잡을 수도 있지만 모바일 앱을 통해 편리하게 택시를 부를 수도 있습니다.",
+          "english": "Taxis are a convenient transportation method available 24 hours a day. You can hail an empty taxi on the street or conveniently call a taxi via a mobile app.",
+          "nepali": "ट्याक्सीहरू दिनको २४ घण्टा उपलब्ध हुने सुविधाजनक यातायात साधन हुन्। तपाईं सडकमा खाली ट्याक्सी रोक्न सक्नुहुन्छ या मोबाइल एपमार्फत सजिलै ट्याक्सी बोलाउन सक्नुहुन्छ।",
+          "page": 167
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

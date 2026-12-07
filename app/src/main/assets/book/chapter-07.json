@@ -1,0 +1,388 @@
+{
+  "chapter": 7,
+  "title_ko": "계절과 날씨",
+  "title_ne": "ऋतु र मौसम",
+  "title_en": "Seasons and the Weather",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "좋아하는 계절에 대해 말할 수 있다.",
+          "english": "Can talk about one's favorite season.",
+          "nepali": "मनपर्ने ऋतुबारे कुरा गर्न सकिन्छ।",
+          "page": 110
+        },
+        {
+          "korean": "날씨에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about the weather.",
+          "nepali": "मौसमबारे सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 110
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "계절",
+          "english": "Seasons",
+          "nepali": "ऋतुहरू",
+          "page": 111
+        },
+        {
+          "korean": "계절",
+          "english": "seasons",
+          "nepali": "ऋतुहरू",
+          "page": 111
+        },
+        {
+          "korean": "봄",
+          "english": "spring",
+          "nepali": "वसन्त",
+          "page": 111
+        },
+        {
+          "korean": "여름",
+          "english": "summer",
+          "nepali": "गर्मी याम",
+          "page": 111
+        },
+        {
+          "korean": "가을",
+          "english": "fall/autumn",
+          "nepali": "शरद ऋतु",
+          "page": 111
+        },
+        {
+          "korean": "겨울",
+          "english": "winter",
+          "nepali": "जाडो याम",
+          "page": 111
+        },
+        {
+          "korean": "따뜻하다",
+          "english": "to be warm",
+          "nepali": "न्यानो हुनु",
+          "page": 111
+        },
+        {
+          "korean": "덥다",
+          "english": "to be hot",
+          "nepali": "गर्मी हुनु",
+          "page": 111
+        },
+        {
+          "korean": "시원하다",
+          "english": "to be cool",
+          "nepali": "शीतल हुनु",
+          "page": 111
+        },
+        {
+          "korean": "춥다",
+          "english": "to be cold",
+          "nepali": "जाडो हुनु",
+          "page": 111
+        },
+        {
+          "korean": "쉽다",
+          "english": "to be easy",
+          "nepali": "सजिलो हुनु",
+          "page": 111
+        },
+        {
+          "korean": "어렵다",
+          "english": "to be difficult",
+          "nepali": "गाह्रो हुनु",
+          "page": 111
+        },
+        {
+          "korean": "차갑다",
+          "english": "to be cold (for objects)",
+          "nepali": "चिसो हुनु (वस्तु)",
+          "page": 111
+        },
+        {
+          "korean": "뜨겁다",
+          "english": "to be hot (for objects)",
+          "nepali": "तातो हुनु (वस्तु)",
+          "page": 111
+        },
+        {
+          "korean": "너무",
+          "english": "too (much)",
+          "nepali": "धेरै",
+          "page": 111
+        },
+        {
+          "korean": "조금",
+          "english": "a little",
+          "nepali": "अलिकति",
+          "page": 111
+        },
+        {
+          "korean": "영어",
+          "english": "English",
+          "nepali": "अङ्ग्रेजी",
+          "page": 111
+        },
+        {
+          "korean": "어때요?",
+          "english": "How is it?",
+          "nepali": "कस्तो छ?",
+          "page": 111
+        },
+        {
+          "korean": "날씨",
+          "english": "Weather",
+          "nepali": "मौसम",
+          "page": 114
+        },
+        {
+          "korean": "날씨",
+          "english": "weather",
+          "nepali": "मौसम",
+          "page": 114
+        },
+        {
+          "korean": "날씨가 좋다",
+          "english": "to have good weather",
+          "nepali": "मौसम राम्रो हुनु",
+          "page": 114
+        },
+        {
+          "korean": "날씨가 나쁘다",
+          "english": "to have bad weather",
+          "nepali": "मौसम खराब हुनु",
+          "page": 114
+        },
+        {
+          "korean": "맑다",
+          "english": "to be clear",
+          "nepali": "सफा हुनु",
+          "page": 114
+        },
+        {
+          "korean": "흐리다",
+          "english": "to be cloudy",
+          "nepali": "बादल लाग्नु",
+          "page": 114
+        },
+        {
+          "korean": "바람이 불다",
+          "english": "to be windy",
+          "nepali": "हावा चल्नु",
+          "page": 114
+        },
+        {
+          "korean": "눈이 오다",
+          "english": "to snow",
+          "nepali": "हिउँ पर्नु",
+          "page": 114
+        },
+        {
+          "korean": "눈이 그치다",
+          "english": "to stop snowing",
+          "nepali": "हिउँ रोकिनु",
+          "page": 114
+        },
+        {
+          "korean": "비가 오다",
+          "english": "to rain",
+          "nepali": "पानी पर्नु",
+          "page": 114
+        },
+        {
+          "korean": "비가 그치다",
+          "english": "to stop raining",
+          "nepali": "पानी रोकिनु",
+          "page": 114
+        },
+        {
+          "korean": "많이",
+          "english": "many/much",
+          "nepali": "धेरै",
+          "page": 114
+        },
+        {
+          "korean": "정말",
+          "english": "really/truly",
+          "nepali": "साँच्चै",
+          "page": 114
+        },
+        {
+          "korean": "별로",
+          "english": "not really",
+          "nepali": "खासै होइन",
+          "page": 114
+        },
+        {
+          "korean": "여보세요?",
+          "english": "hello? (on the phone)",
+          "nepali": "हेलो? (फोनमा)",
+          "page": 114
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "용언의 어간이 ‘ㅂ’으로 끝나는 일부 동사나 형용사가 모음으로 시작하는 어미와 결합할 때 용언 어간의 ‘ㅂ’이 ‘우’로 바뀐다.",
+          "english": "In some verbs and adjectives that end with ‘ㅂ’, the ‘ㅂ’ changes to ‘우’ when combined with suffixes that start with a vowel.",
+          "nepali": "‘ㅂ’ मा सकिने केही क्रिया र विशेषणमा स्वरबाट सुरु हुने प्रत्यय जोडिँदा ‘ㅂ’ ‘우’ मा बदलिन्छ।",
+          "page": 112
+        },
+        {
+          "korean": "어간이 ‘ㅂ’으로 끝나는 동사나 형용사 중 ‘잡다, 입다, 좁다’ 등은 규칙 활용을 한다.",
+          "english": "Among verbs and adjectives whose stem ends in ‘ㅂ’, ‘잡다 (to grab)’, ‘입다 (to wear)’, and ‘좁다 (to be narrow)’ follow regular conjugation.",
+          "nepali": "‘잡다 (समात्नु)’, ‘입다 (लगाउनु)’, ‘좁다 (साँघुरो हुनु)’ जस्ता क्रिया र विशेषण नियमित रूपमा रूप बदल्छन्।",
+          "page": 112
+        },
+        {
+          "korean": "‘안’은 동사, 형용사의 앞에 놓여 행위나 상태를 단순히 부정함을 나타내거나 주어가 의지를 가지고 하지 않음을 나타낸다.",
+          "english": "‘안’ is placed before verbs and adjectives to simply negate the action or state or to show the subject does not want to do something.",
+          "nepali": "‘안’ क्रिया र विशेषणअघि राखेर कार्य वा अवस्था नकारिन्छ, वा कर्ताले गर्न नचाहेको जनाइन्छ।",
+          "page": 115
+        },
+        {
+          "korean": "명사와 ‘-하다’가 결합된 동사를 부정할 때는 명사와 ‘하다’ 사이에 ‘안’을 쓴다.",
+          "english": "When negating verbs that combine a noun and ‘-하다’, ‘안’ is placed between the noun and ‘하다’.",
+          "nepali": "नाम र ‘-하다’ मिलेको क्रिया नकार्दा ‘안’ नाम र ‘하다’ को बिचमा राखिन्छ।",
+          "page": 115
+        },
+        {
+          "korean": "‘안’ 대신에 ‘-지 않다’를 동사, 형용사 뒤에 붙여 부정의 뜻을 나타낼 수 있다.",
+          "english": "Instead of ‘안’, ‘-지 않다’ can be attached after verbs and adjectives to show negation.",
+          "nepali": "‘안’ को सट्टा क्रिया र विशेषणपछि ‘-지 않다’ जोडेर पनि नकार जनाउन सकिन्छ।",
+          "page": 115
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "자야 씨는 무슨 계절을 좋아해요?",
+          "english": "Jaya, what season do you like?",
+          "nepali": "जया, तपाईंलाई कुन ऋतु मन पर्छ?",
+          "page": 113
+        },
+        {
+          "korean": "저는 여름을 좋아해요.",
+          "english": "I like summer.",
+          "nepali": "मलाई गर्मी याम मन पर्छ।",
+          "page": 113
+        },
+        {
+          "korean": "몽골의 겨울은 어때요?",
+          "english": "How is winter in Mongolia?",
+          "nepali": "मङ्गोलियामा जाडो याम कस्तो हुन्छ?",
+          "page": 113
+        },
+        {
+          "korean": "몽골의 겨울은 너무 추워요.",
+          "english": "Winter in Mongolia is very cold.",
+          "nepali": "मङ्गोलियामा जाडो याम धेरै जाडो हुन्छ।",
+          "page": 113
+        },
+        {
+          "korean": "‘예, 례’의 ‘ㅖ’는 반드시 이중모음으로 발음한다. 그러나 다른 자음 뒤에 있는 ‘ㅖ’는 [ㅔ]로도 발음할 수 있다.",
+          "english": "The ‘ㅖ’ in ‘예, 례’ must be pronounced as the diphthong [ye]. However, elsewhere ‘ㅖ’ can also be pronounced as [e].",
+          "nepali": "‘예, 례’ को ‘ㅖ’ द्विस्वर [ye] जस्तै उच्चारण गर्नुपर्छ। अन्य ठाउँमा ‘ㅖ’ लाई [e] जस्तै पनि उच्चारण गर्न सकिन्छ।",
+          "page": 113
+        },
+        {
+          "korean": "여보세요? 투이 씨, 하노이는 지금 날씨가 어때요?",
+          "english": "Hello? Thuy, how is the weather in Hanoi now?",
+          "nepali": "हेलो? थुई, अहिले हनोईमा मौसम कस्तो छ?",
+          "page": 116
+        },
+        {
+          "korean": "비가 많이 와요. 서울에도 비가 와요?",
+          "english": "It’s raining a lot. Is it raining in Seoul too?",
+          "nepali": "धेरै पानी परिरहेको छ। सियोलमा पनि पानी परिरहेको छ?",
+          "page": 116
+        },
+        {
+          "korean": "아니요, 비가 안 와요.",
+          "english": "No, it’s not raining.",
+          "nepali": "होइन, पानी परिरहेको छैन।",
+          "page": 116
+        },
+        {
+          "korean": "그럼 많이 더워요?",
+          "english": "Then is it very hot?",
+          "nepali": "त्यसो भए धेरै गर्मी छ?",
+          "page": 116
+        },
+        {
+          "korean": "오늘은 바람이 불어요. 별로 안 더워요.",
+          "english": "It’s windy today. It’s not really hot.",
+          "nepali": "आज हावा चलिरहेको छ। खासै गर्मी छैन।",
+          "page": 116
+        },
+        {
+          "korean": "그게 좋겠어요.",
+          "english": "That sounds good.",
+          "nepali": "राम्रो छ।",
+          "page": 116
+        },
+        {
+          "korean": "점심부터 먹고 일할까요?",
+          "english": "Shall we eat lunch before working?",
+          "nepali": "काम गर्नुअघि खाना खाऔँ?",
+          "page": 116
+        },
+        {
+          "korean": "네, 그게 좋겠어요.",
+          "english": "Yes, that sounds good.",
+          "nepali": "हुन्छ, राम्रो छ।",
+          "page": 116
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "날씨",
+          "english": "Weather",
+          "nepali": "मौसम",
+          "page": 117
+        },
+        {
+          "korean": "한국은 봄, 여름, 가을, 겨울 사계절이 뚜렷한 나라입니다. 봄(3월~5월)은 따뜻하며, 벚꽃, 영산홍과 같은 아름다운 꽃이 많이 핍니다. 사람들은 봄맞이 꽃구경도 가고 아름다운 봄 경치를 즐깁니다.",
+          "english": "Korea has four distinct seasons: spring, summer, fall, and winter. Spring (March~May) is warm with beautiful flowers like cherry blossoms and azaleas. People enjoy spring flower viewing and the beautiful scenery.",
+          "nepali": "कोरियामा वसन्त, गर्मी, शरद र जाडो गरी चार स्पष्ट ऋतु छन्। वसन्त (मार्च~मे) न्यानो हुन्छ र चेरी फूल, गुराँसजस्ता सुन्दर फूल फुल्छन्। मानिसहरू वसन्तका फूल र सुन्दर दृश्य हेरेर रमाउँछन्।",
+          "page": 117
+        },
+        {
+          "korean": "여름(6월~8월)에는 덥고 비가 많이 옵니다. 장마가 끝나고 30도가 넘는 무더위가 시작되면 사람들은 아름다운 해변이나 계곡으로 휴가를 떠납니다. 밤에는 열대야로 잠을 설치기도 합니다.",
+          "english": "Summer (June~August) is hot and rainy. After the monsoon season ends, temperatures soar above 30°C. People go on vacation to beautiful beaches or valleys. Tropical nights can make it hard to sleep.",
+          "nepali": "गर्मी याम (जुन~अगस्ट) तातो र वर्षा हुने हुन्छ। मनसुन सकिएपछि तापक्रम 30°C माथि पुग्छ। मानिसहरू सुन्दर समुद्री किनार वा उपत्यकामा बिदा मनाउन जान्छन्। राति पनि गर्मी भएकाले सुत्न गाह्रो हुन सक्छ।",
+          "page": 117
+        },
+        {
+          "korean": "가을(9월~11월)에는 맑고 시원한 날씨가 이어집니다. 형형색색으로 곱게 물든 단풍을 보기 위해 산으로 여행을 떠나는 사람들이 많습니다. 날씨가 좋아 학교 운동회나 축제 등과 같은 중요한 행사가 많이 열립니다.",
+          "english": "Fall (September~November) has clear, cool weather. Many people travel to the mountains to see the colorful foliage. Important events like school sports days and festivals are often held with the good weather.",
+          "nepali": "शरद ऋतु (सेप्टेम्बर~नोभेम्बर) मा मौसम सफा र शीतल हुन्छ। धेरै मानिस रङ्गीन पात हेर्न पहाडतिर जान्छन्। राम्रो मौसम भएकाले विद्यालयका खेल दिवस र चाडपर्वजस्ता कार्यक्रम प्रायः यसै बेला हुन्छन्।",
+          "page": 117
+        },
+        {
+          "korean": "겨울(12월~2월)은 영하 10도까지 내려갈 정도로 매우 춥고, 강물이 얼기도 합니다. 높은 지대에는 눈이 많이 내려 스키나 스노보드 등 겨울 스포츠를 즐기는 사람들이 많습니다. 3일은 춥고, 4일은 따뜻한 ‘삼한사온’ 현상이 나타나기도 합니다.",
+          "english": "Winter (December~February) is very cold, dropping to -10°C, and rivers may freeze. There is a lot of snow in higher areas, so many enjoy winter sports like skiing and snowboarding. There’s also the phenomenon of ‘3 han 4 on (3 cold 4 warm)’ where it’s cold for three days and warm for four days.",
+          "nepali": "जाडो याम (डिसेम्बर~फेब्रुअरी) धेरै चिसो हुन्छ, तापक्रम -10°C सम्म झर्छ र नदी जम्न सक्छ। अग्ला ठाउँमा धेरै हिउँ पर्ने भएकाले धेरैले स्की, स्नोबोर्डजस्ता जाडो खेल खेल्छन्। तीन दिन जाडो र चार दिन न्यानो हुने ‘삼한사온’ भन्ने अवस्था पनि हुन्छ।",
+          "page": 117
+        },
+        {
+          "korean": "한국 사람들은 너무 더운 여름이나 너무 추운 겨울보다 시원하고 경치가 아름다운 봄과 가을을 좋아합니다. 그러나 요즘은 이상 기온으로 봄과 가을이 짧아진 것 같다고 많은 사람들이 이야기합니다.",
+          "english": "Koreans like the cool and beautiful spring and fall seasons rather than the overly hot summers or the overly cold winters. However, many people say that these days, the spring and fall seasons seem to be getting shorter due to abnormal temperatures.",
+          "nepali": "कोरियालीहरूलाई धेरै गर्मी वा धेरै जाडोभन्दा शीतल र सुन्दर वसन्त र शरद ऋतु मन पर्छ। तर आजकल असामान्य तापक्रमका कारण वसन्त र शरद छोटो हुँदै गएको धेरैले भन्छन्।",
+          "page": 117
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,424 @@
+{
+  "chapter": 2,
+  "title_ko": "생활용품",
+  "title_ne": "दैनिक आवश्यक सामानहरू",
+  "title_en": "Daily Necessities",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "물건의 이름을 묻고 대답할 수 있다.",
+          "english": "Can ask and answer the names of objects.",
+          "nepali": "वस्तुहरूको नाम सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 60
+        },
+        {
+          "korean": "지시어로 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions using demonstratives.",
+          "nepali": "संकेतवाचक शब्द प्रयोग गरेर प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "이것",
+          "english": "this (thing)",
+          "nepali": "यो (चीज)",
+          "page": 61
+        },
+        {
+          "korean": "저것",
+          "english": "that (thing over there)",
+          "nepali": "त्यो (उताको चीज)",
+          "page": 61
+        },
+        {
+          "korean": "그것",
+          "english": "that (thing)",
+          "nepali": "त्यो (चीज)",
+          "page": 61
+        },
+        {
+          "korean": "무엇/뭐",
+          "english": "what",
+          "nepali": "के",
+          "page": 61
+        },
+        {
+          "korean": "연필",
+          "english": "pencil",
+          "nepali": "सिसाकलम",
+          "page": 61
+        },
+        {
+          "korean": "볼펜",
+          "english": "(ballpoint) pen",
+          "nepali": "बलपेन",
+          "page": 61
+        },
+        {
+          "korean": "가위",
+          "english": "scissors",
+          "nepali": "कैँची",
+          "page": 61
+        },
+        {
+          "korean": "칼",
+          "english": "boxcutter",
+          "nepali": "कटर चक्कु",
+          "page": 61
+        },
+        {
+          "korean": "시계",
+          "english": "clock/watch",
+          "nepali": "घडी",
+          "page": 61
+        },
+        {
+          "korean": "달력",
+          "english": "calendar",
+          "nepali": "पात्रो",
+          "page": 61
+        },
+        {
+          "korean": "컴퓨터",
+          "english": "computer",
+          "nepali": "कम्प्युटर",
+          "page": 61
+        },
+        {
+          "korean": "안경",
+          "english": "glasses",
+          "nepali": "चश्मा",
+          "page": 61
+        },
+        {
+          "korean": "휴대폰/휴대전화",
+          "english": "cell phone",
+          "nepali": "मोबाइल फोन",
+          "page": 61
+        },
+        {
+          "korean": "계산기",
+          "english": "calculator",
+          "nepali": "क्याल्कुलेटर",
+          "page": 61
+        },
+        {
+          "korean": "컵",
+          "english": "cup",
+          "nepali": "कप",
+          "page": 61
+        },
+        {
+          "korean": "관계있는 것끼리 연결하세요.",
+          "english": "Connect the related items.",
+          "nepali": "सम्बन्धित कुराहरू जोडा मिलाउनुहोस्।",
+          "page": 61
+        },
+        {
+          "korean": "휴지",
+          "english": "toilet paper",
+          "nepali": "ट्वाइलेट पेपर",
+          "page": 64
+        },
+        {
+          "korean": "가족사진",
+          "english": "family picture",
+          "nepali": "परिवारको फोटो",
+          "page": 64
+        },
+        {
+          "korean": "여권",
+          "english": "passport",
+          "nepali": "राहदानी",
+          "page": 64
+        },
+        {
+          "korean": "지갑",
+          "english": "wallet",
+          "nepali": "वालेट",
+          "page": 64
+        },
+        {
+          "korean": "열쇠",
+          "english": "key",
+          "nepali": "साँचो",
+          "page": 64
+        },
+        {
+          "korean": "가방",
+          "english": "bag",
+          "nepali": "झोला",
+          "page": 64
+        },
+        {
+          "korean": "우산",
+          "english": "umbrella",
+          "nepali": "छाता",
+          "page": 64
+        },
+        {
+          "korean": "화장품",
+          "english": "cosmetics (skin care)",
+          "nepali": "सौन्दर्य सामग्री (छाला हेरचाह)",
+          "page": 64
+        },
+        {
+          "korean": "거울",
+          "english": "mirror",
+          "nepali": "ऐना",
+          "page": 64
+        },
+        {
+          "korean": "빗",
+          "english": "brush",
+          "nepali": "ब्रस",
+          "page": 64
+        },
+        {
+          "korean": "베개",
+          "english": "pillow",
+          "nepali": "सिरानी",
+          "page": 64
+        },
+        {
+          "korean": "이불",
+          "english": "blanket",
+          "nepali": "कम्बल",
+          "page": 64
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै कुराकानी पूरा गर्नुहोस्।",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "'이에요/예요'는 주어의 속성을 나타내는 명사와 결합하여, 비격식적 상황에서 듣는 사람을 높여 말하는 문장의 서술어가 된다. 주어의 속성에 대하여 물을 때는 '이에요/예요?'를 사용하고 문장의 끝부분을 올려 발음한다.",
+          "english": "‘이에요/예요’ is combined with a noun that expresses the attribute of the subject and functions as the predicate in a sentence where the speaker elevates the listener in an informal setting. When asking about the subject's attribute, ‘이에요/예요?’ is used, and the end of the sentence is pronounced with a rising intonation.",
+          "nepali": "‘이에요/예요’ विषयको गुण जनाउने नामसँग जोडिन्छ र अनौपचारिक अवस्थामा श्रोतालाई आदर गर्दै वाक्यको विधेय बन्छ। विषयको गुणबारे सोध्दा ‘이에요/예요?’ प्रयोग गरिन्छ र वाक्यको अन्त्य बढ्दो स्वरमा उच्चारण गरिन्छ।",
+          "page": 62
+        },
+        {
+          "korean": "'이에요/예요'는 격식을 차리지 않아도 되는 상황에서 친근하게 말할 때 사용한다. '입니다'는 회의나 발표와 같이 공식적인 자리에서 예의를 갖추고 말할 때 사용한다.",
+          "english": "‘이에요/예요’ is used in friendly, informal situations. ‘입니다’ is used in formal settings like meetings or presentations.",
+          "nepali": "‘이에요/예요’ आत्मीय, अनौपचारिक अवस्थामा प्रयोग गरिन्छ। ‘입니다’ बैठक वा प्रस्तुति जस्ता औपचारिक अवस्थामा प्रयोग गरिन्छ।",
+          "page": 62
+        },
+        {
+          "korean": "그림을 보고 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations.",
+          "nepali": "चित्र हेरेर संवाद पूरा गर्नुहोस्।",
+          "page": 62
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+          "english": "Look at the pictures and practice speaking as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 62
+        },
+        {
+          "korean": "'이/가 아니에요'는 주어의 속성을 나타내는 명사와 결합하여 그 속성이 사실이 아님을 나타낸다.",
+          "english": "‘이/가 아니에요’ combines with a noun that shows that an attribute of the subject is not true.",
+          "nepali": "‘이/가 아니에요’ नामसँग जोडिन्छ र विषय त्यो नाम होइन भन्ने जनाउँछ।",
+          "page": 65
+        },
+        {
+          "korean": "'아니에요'는 '이에요'의 부정 표현이다. '이/가 아니에요'는 격식적인 상황에서는 '이/가 아닙니다'로 사용된다.",
+          "english": "‘이/가 아니에요’ is the negative form of ‘이에요’. In formal situations ‘이/ 가 아닙니다’ is used.",
+          "nepali": "‘이/가 아니에요’ ‘이에요’ को नकारात्मक रूप हो। औपचारिक अवस्थामा ‘이/가 아닙니다’ प्रयोग गरिन्छ।",
+          "page": 65
+        },
+        {
+          "korean": "[보기]와 같이 문장을 완성하세요.",
+          "english": "Complete the sentences as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै वाक्य पूरा गर्नुहोस्।",
+          "page": 65
+        },
+        {
+          "korean": "그림을 보고 [보기]와 같이 대화해 보세요.",
+          "english": "Look at the pictures and practice speaking as shown in the example.",
+          "nepali": "चित्र हेरेर उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 65
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "유진 씨, 이건 뭐예요?",
+          "english": "Yujin, what is this?",
+          "nepali": "युजिन, यो के हो?",
+          "page": 63
+        },
+        {
+          "korean": "달력이에요.",
+          "english": "It’s a calendar.",
+          "nepali": "यो पात्रो हो।",
+          "page": 63
+        },
+        {
+          "korean": "저건 뭐예요?",
+          "english": "What is that?",
+          "nepali": "त्यो के हो?",
+          "page": 63
+        },
+        {
+          "korean": "아, 저건 시계예요.",
+          "english": "Oh, that’s a clock.",
+          "nepali": "ओहो, त्यो घडी हो।",
+          "page": 63
+        },
+        {
+          "korean": "이건 달력이에요?",
+          "english": "Is this a calendar?",
+          "nepali": "के यो पात्रो हो?",
+          "page": 63
+        },
+        {
+          "korean": "'이것, 그것, 저것'이 '은/는, 이/가'와 결합하는 경우, 쓸 때는 원래 형태로 쓰지만, 말할 때는 아래와 같은 줄임말을 주로 사용한다.",
+          "english": "When ‘이것, 그것, 저것’ combine with ‘은/는, 이/가’, they are written in their original form, but in speech, the following shortened forms are commonly used.",
+          "nepali": "‘이것, 그것, 저것’ लाई ‘은/는, 이/가’ सँग जोड्दा मूल रूपमा लेखिन्छ, तर बोलीचालीमा निम्न संक्षिप्त रूपहरू प्रायः प्रयोग गरिन्छ।",
+          "page": 63
+        },
+        {
+          "korean": "저건 뭐예요?",
+          "english": "What is that?",
+          "nepali": "त्यो के हो?",
+          "page": 63
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 63
+        },
+        {
+          "korean": "'ㅜ'는 입술을 둥글게 하여 발음하고, 'ㅡ'는 입술을 평평하게 펴서 발음한다.",
+          "english": "The vowel ‘ㅜ’ is pronounced with the lips rounded, and ‘ㅡ’ is pronounced with the lips spread flat.",
+          "nepali": "स्वर ‘ㅜ’ ओठ गोलो पारेर र ‘ㅡ’ ओठ फैलाएर उच्चारण गरिन्छ।",
+          "page": 63
+        },
+        {
+          "korean": "아궁 씨, 이건 마두 씨의 가방이에요?",
+          "english": "Agung, is this Madhu’s bag?",
+          "nepali": "आगुङ, के यो मधुको झोला हो?",
+          "page": 66
+        },
+        {
+          "korean": "아니요, 제 가방이에요.",
+          "english": "No, it’s my bag.",
+          "nepali": "होइन, यो मेरो झोला हो।",
+          "page": 66
+        },
+        {
+          "korean": "이건 뭐예요?",
+          "english": "What is this?",
+          "nepali": "यो के हो?",
+          "page": 66
+        },
+        {
+          "korean": "마두 씨의 가족사진이에요.",
+          "english": "It’s Madhu’s family photo.",
+          "nepali": "यो मधुको परिवारको फोटो हो।",
+          "page": 66
+        },
+        {
+          "korean": "'의'는 '명사+의 명사'의 구조로 사용되는데 앞 명사가 뒤 명사의 소유주, 소속 기관임을 나타내거나 두 명사 간에 관계가 있음을 나타낸다. 대명사 '저, 나, 너'에 '의'가 결합하면 '제, 내, 네'의 형태로 주로 쓰인다.",
+          "english": "‘의’ is used in the structure of ‘noun+의 noun’, indicating that the preceding noun is the owner or affiliated organization of the following noun, or that there is a relationship between the two nouns. When the pronouns ‘저, 나, 너’ are combined with ‘의’, they are commonly used in the forms ‘제, 내, 네’.",
+          "nepali": "‘의’ ‘नाम+의 नाम’ संरचनामा प्रयोग हुन्छ र अगाडिको नाम पछाडिको नामको मालिक वा सम्बन्धित संस्था हो, वा दुई नामबीच सम्बन्ध छ भन्ने जनाउँछ। सर्वनाम ‘저, 나, 너’ सँग ‘의’ जोडिँदा प्रायः ‘제, 내, 네’ रूप प्रयोग हुन्छ।",
+          "page": 66
+        },
+        {
+          "korean": "이건 누구의 가방이에요?",
+          "english": "Whose bag is this?",
+          "nepali": "यो कसको झोला हो?",
+          "page": 66
+        },
+        {
+          "korean": "이건 아궁 씨의 가족사진이에요?",
+          "english": "Is this Agung’s family photo?",
+          "nepali": "के यो आगुङको परिवारको फोटो हो?",
+          "page": 66
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 66
+        },
+        {
+          "korean": "가: 지금 퇴근하세요? 조심해서 가요.",
+          "english": "Are you leaving work now? Go safely.",
+          "nepali": "के तपाईं अहिले कामबाट निस्कँदै हुनुहुन्छ? राम्ररी जानुहोस्।",
+          "page": 66
+        },
+        {
+          "korean": "나: 네, 반장님. 내일 뵙겠습니다.",
+          "english": "Yes, Banjangnim. I'll see you tomorrow.",
+          "nepali": "हुन्छ, बान्जाङनिम। भोलि भेटौंला।",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국에서 알뜰하게 생필품을 구입하는 팁",
+          "english": "Tips for Buying Daily Necessities Cheaply in Korea",
+          "nepali": "कोरियामा दैनिक आवश्यक सामानहरू सस्तोमा किन्ने तरिकाहरू",
+          "page": 67
+        },
+        {
+          "korean": "대형 마트에서는 종종 '1+1, 2+1' 또는 '주말 특가'와 같은 할인 행사를 열어 식료품부터 생활용품까지 다양한 상품을 싸게 판매합니다. 마트에서 나누어 주는 전단지를 통해 할인 상품 및 할인 금액, 추천 상품 등 할인 행사에 대한 정보를 얻을 수 있습니다.",
+          "english": "Large supermarkets often have discount events like ‘1+1’, ‘2+1’ or ‘weekend specials’, selling various products from food to daily necessities at lower prices. Information about discount items, discount prices, and product recommendations can be found in flyers at the supermarkets.",
+          "nepali": "ठूला सुपरमार्केटहरूमा प्रायः ‘1+1’, ‘2+1’ वा ‘सप्ताहन्त विशेष’ जस्ता छुट कार्यक्रम हुन्छन्, जहाँ खानादेखि दैनिक आवश्यक सामानसम्म विभिन्न सामान सस्तोमा बेचिन्छ। छुटका सामान, छुट मूल्य र सामान सिफारिसबारे जानकारी सुपरमार्केटका पर्चाहरूमा पाइन्छ।",
+          "page": 67
+        },
+        {
+          "korean": "온라인 쇼핑몰을 통해서도 생필품을 싸게 구매할 수 있습니다. 온라인 쇼핑몰에서는 정기적으로 할인 행사를 하거나 할인 쿠폰을 제공합니다. 이를 활용하여 특정 상품을 싸게 구매하거나 추가 할인을 받을 수 있습니다.",
+          "english": "You can also purchase daily necessities cheaply through online shopping malls. Online shopping malls regularly hold discount events or offer discount coupons. You can use these events or coupons to buy specific items cheaply or get additional discounts.",
+          "nepali": "अनलाइन सपिङ मलमार्फत पनि दैनिक आवश्यक सामान सस्तोमा किन्न सकिन्छ। अनलाइन सपिङ मलहरूले नियमित रूपमा छुट कार्यक्रम राख्छन् वा छुट कुपन दिन्छन्। यी कार्यक्रम वा कुपन प्रयोग गरेर चाहेको सामान सस्तोमा किन्न वा थप छुट पाउन सकिन्छ।",
+          "page": 67
+        },
+        {
+          "korean": "또한 '당근'과 같은 중고 거래 플랫폼을 통해서도 생필품을 싸게 구할 수 있습니다. 다른 사람들이 더 이상 사용하지 않는 생활용품뿐만 아니라 가전제품, 가구에 이르기까지 다양한 물건을 살 수 있습니다. 이러한 중고 거래 플랫폼을 통해 자신이 사용하던 물건을 팔 수도 있습니다. 플랫폼을 통한 중고 거래는 대부분 같은 지역에 사는 사람들 사이에서 직거래로 이루어집니다.",
+          "english": "Moreover, you can buy daily necessities second-hand cheaply through apps like ‘Danggeun/Karrot’. You can find various items, from daily necessities to electronics and furniture that others no longer use. You can also sell items you have used through these second-hand apps. Sales through these apps are mostly made face-to-face between people living in the same area.",
+          "nepali": "यसबाहेक, ‘Danggeun/Karrot’ जस्ता एपमार्फत पुराना दैनिक आवश्यक सामान पनि सस्तोमा किन्न सकिन्छ। अरूले प्रयोग नगर्ने दैनिक सामानदेखि इलेक्ट्रोनिक्स र फर्निचरसम्म विभिन्न सामान पाइन्छ। आफूले प्रयोग गरेको सामान यी पुराना सामान एपमार्फत बेच्न पनि सकिन्छ। यी एपमार्फतको किनबेच प्रायः एउटै क्षेत्रमा बस्ने मानिसबीच प्रत्यक्ष भेटेर हुन्छ।",
+          "page": 67
+        },
+        {
+          "korean": "물건의 이름을 묻고 대답할 수 있다.",
+          "english": "I can ask and answer the names of an object.",
+          "nepali": "म वस्तुको नाम सोध्न र उत्तर दिन सक्छु।",
+          "page": 67
+        },
+        {
+          "korean": "사무실 물건, 생활용품과 관련된 어휘들을 말할 수 있다.",
+          "english": "I can use vocabulary related to office supplies and daily necessities.",
+          "nepali": "म कार्यालय सामग्री र दैनिक आवश्यक सामानसम्बन्धी शब्द प्रयोग गर्न सक्छु।",
+          "page": 67
+        },
+        {
+          "korean": "지시어로 묻고 대답할 수 있다.",
+          "english": "I can ask and answer questions using demonstratives.",
+          "nepali": "म संकेतवाचक शब्द प्रयोग गरेर प्रश्न सोध्न र उत्तर दिन सक्छु।",
+          "page": 67
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

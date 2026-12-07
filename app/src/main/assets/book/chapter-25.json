@@ -1,0 +1,532 @@
+{
+  "chapter": 25,
+  "title_ko": "외국인 근로자 지원기관",
+  "title_ne": "विदेशी कामदार सहायता केन्द्र",
+  "title_en": "Foreign Workers Support Center",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "교육 프로그램에 대해 말할 수 있다.",
+          "english": "Can talk about educational programs.",
+          "nepali": "शैक्षिक कार्यक्रमबारे कुरा गर्न सकिन्छ।",
+          "page": 290
+        },
+        {
+          "korean": "프로그램 신청에 필요한 표현을 사용할 수 있다.",
+          "english": "Can use expressions needed for program applications.",
+          "nepali": "कार्यक्रम आवेदनका लागि आवश्यक अभिव्यक्ति प्रयोग गर्न सकिन्छ।",
+          "page": 290
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "한국어 교육",
+          "english": "Korean Language Education",
+          "nepali": "कोरियाली भाषा शिक्षा",
+          "page": 291
+        },
+        {
+          "korean": "컴퓨터 교육",
+          "english": "computer education",
+          "nepali": "कम्प्युटर शिक्षा",
+          "page": 291
+        },
+        {
+          "korean": "법률 교육",
+          "english": "legal education",
+          "nepali": "कानुनी शिक्षा",
+          "page": 291
+        },
+        {
+          "korean": "직업 훈련",
+          "english": "job training",
+          "nepali": "व्यावसायिक तालिम",
+          "page": 291
+        },
+        {
+          "korean": "안전 교육",
+          "english": "safety education",
+          "nepali": "सुरक्षा शिक्षा",
+          "page": 291
+        },
+        {
+          "korean": "문화 체험",
+          "english": "cultural experience",
+          "nepali": "सांस्कृतिक अनुभव",
+          "page": 291
+        },
+        {
+          "korean": "모집",
+          "english": "recruitment",
+          "nepali": "भर्ना",
+          "page": 291
+        },
+        {
+          "korean": "교육 기간",
+          "english": "education period",
+          "nepali": "शिक्षा अवधि",
+          "page": 291
+        },
+        {
+          "korean": "교육 내용",
+          "english": "course content",
+          "nepali": "पाठ्यक्रम विवरण",
+          "page": 291
+        },
+        {
+          "korean": "초/중/고급 회화",
+          "english": "beginner/intermediate/advanced conversation",
+          "nepali": "प्रारम्भिक/मध्यम/उन्नत कुराकानी",
+          "page": 291
+        },
+        {
+          "korean": "토픽(TOPIK) 준비반",
+          "english": "TOPIK preparation class",
+          "nepali": "TOPIK तयारी कक्षा",
+          "page": 291
+        },
+        {
+          "korean": "모집 기간",
+          "english": "recruitment period",
+          "nepali": "भर्ना अवधि",
+          "page": 291
+        },
+        {
+          "korean": "신청 방법",
+          "english": "application method",
+          "nepali": "आवेदन तरिका",
+          "page": 291
+        },
+        {
+          "korean": "방문 접수",
+          "english": "in-person registration",
+          "nepali": "प्रत्यक्ष रूपमा दर्ता",
+          "page": 291
+        },
+        {
+          "korean": "전화 접수",
+          "english": "phone registration",
+          "nepali": "फोन दर्ता",
+          "page": 291
+        },
+        {
+          "korean": "문의/상담",
+          "english": "inquiries/consultation",
+          "nepali": "सोधपुछ/परामर्श",
+          "page": 291
+        },
+        {
+          "korean": "외국인근로자지원센터",
+          "english": "Foreign Workers Support Center",
+          "nepali": "विदेशी कामदार सहायता केन्द्र",
+          "page": 291
+        },
+        {
+          "korean": "맞다",
+          "english": "to be right/correct",
+          "nepali": "ठीक हुनु",
+          "page": 291
+        },
+        {
+          "korean": "여러",
+          "english": "several",
+          "nepali": "धेरै",
+          "page": 291
+        },
+        {
+          "korean": "다",
+          "english": "all",
+          "nepali": "सबै",
+          "page": 291
+        },
+        {
+          "korean": "그림을 보고 대화를 완성하세요.",
+          "english": "Look at the picture and complete the conversations.",
+          "nepali": "चित्र हेरेर कुराकानी पूरा गर्नुहोस्।",
+          "page": 291
+        },
+        {
+          "korean": "수업을 듣다",
+          "english": "to take a class",
+          "nepali": "कक्षा लिनु",
+          "page": 294
+        },
+        {
+          "korean": "상담을 받다",
+          "english": "to receive counseling",
+          "nepali": "परामर्श लिनु",
+          "page": 294
+        },
+        {
+          "korean": "통역 서비스를 이용하다",
+          "english": "to use interpretation services",
+          "nepali": "दोभासे सेवा प्रयोग गर्नु",
+          "page": 294
+        },
+        {
+          "korean": "행사에 참여하다",
+          "english": "to participate in an event",
+          "nepali": "कार्यक्रममा सहभागी हुनु",
+          "page": 294
+        },
+        {
+          "korean": "무료 진료를 받다",
+          "english": "to receive free medical treatment",
+          "nepali": "निःशुल्क उपचार लिनु",
+          "page": 294
+        },
+        {
+          "korean": "자원봉사를 하다",
+          "english": "to volunteer",
+          "nepali": "स्वयंसेवा गर्नु",
+          "page": 294
+        },
+        {
+          "korean": "외국인 K Talent Show",
+          "english": "Talent Show",
+          "nepali": "Talent Show",
+          "page": 294
+        },
+        {
+          "korean": "참가 대상",
+          "english": "participation eligibility",
+          "nepali": "सहभागी हुन पाउने",
+          "page": 294
+        },
+        {
+          "korean": "접수 기간",
+          "english": "registration period",
+          "nepali": "दर्ता अवधि",
+          "page": 294
+        },
+        {
+          "korean": "접수 방법",
+          "english": "registration method",
+          "nepali": "दर्ता तरिका",
+          "page": 294
+        },
+        {
+          "korean": "시상 내용",
+          "english": "prize details",
+          "nepali": "पुरस्कार विवरण",
+          "page": 294
+        },
+        {
+          "korean": "대상 100만 원/1등 70만 원/2등 50만 원/3등 30만 원",
+          "english": "Grand Prize 1 million won / 1st Place 700,000 won / 2nd Place 500,000 won / 3rd Place 300,000 won",
+          "nepali": "महा पुरस्कार 1,000,000 वोन / १औं स्थान 700,000 वोन / २औं स्थान 500,000 वोन / ३औं स्थान 300,000 वोन",
+          "page": 294
+        },
+        {
+          "korean": "인기상 10만 원/모든 참가자들에게 선물 증정",
+          "english": "Popularity Award 100,000 won / all participants receive gifts",
+          "nepali": "लोकप्रियता पुरस्कार 100,000 वोन / सबै सहभागीलाई उपहार",
+          "page": 294
+        },
+        {
+          "korean": "참가 분야",
+          "english": "competition categories",
+          "nepali": "प्रतियोगिता विधा",
+          "page": 294
+        },
+        {
+          "korean": "문의 안내",
+          "english": "inquiries",
+          "nepali": "सोधपुछ जानकारी",
+          "page": 294
+        },
+        {
+          "korean": "떨리다",
+          "english": "to be nervous",
+          "nepali": "आत्तिनु",
+          "page": 294
+        },
+        {
+          "korean": "걱정하다",
+          "english": "to be worried",
+          "nepali": "चिन्ता गर्नु",
+          "page": 294
+        },
+        {
+          "korean": "갖다주다",
+          "english": "to bring (something to someone)",
+          "nepali": "ल्याइदिनु",
+          "page": 294
+        },
+        {
+          "korean": "그림을 보고 대화를 완성하세요.",
+          "english": "Look at the pictures and complete the conversations.",
+          "nepali": "चित्र हेरेर कुराकानी पूरा गर्नुहोस्।",
+          "page": 294
+        },
+        {
+          "korean": "‘ㄷ’ 불규칙 활용",
+          "english": "‘ㄷ’ irregular conjugation",
+          "nepali": "‘ㄷ’ अनियमित रूप परिवर्तन",
+          "page": 294
+        },
+        {
+          "korean": "용언의 어간이 ‘ㄷ’으로 끝나는 일부 동사는 모음으로 시작하는 어미와 결합할 때 어간의 ‘ㄷ’이 ‘ㄹ’로 바뀐다. 그러나 어간이 ‘ㄷ’으로 끝나는 동사 중 ‘닫다, 받다, (땅에) 묻다’ 등은 규칙 활용을 한다.",
+          "english": "For some verbs whose stem ends with ‘ㄷ’, the ‘ㄷ’ is changed to ‘ㄹ’ when combined with endings that start with a vowel. However, other verbs which also have a stem ending in ‘ㄷ’ follow regular conjugation, such as ‘닫다 (to close)’, ‘받다 (to receive)’, and ‘묻다 (to bury)’.",
+          "nepali": "‘ㄷ’ मा सकिने केही क्रिया वा विशेषणको धातुमा स्वरबाट सुरु हुने अन्त्य जोडिँदा ‘ㄷ’ ‘ㄹ’ मा बदलिन्छ। तर धातु ‘ㄷ’ मा सकिने अन्य क्रिया, जस्तै ‘닫다 (बन्द गर्नु)’, ‘받다 (पाउनु)’, ‘묻다 (गाड्नु)’ ले नियमित रूप परिवर्तन गर्छन्।",
+          "page": 294
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-(으)러’는 동사에 붙어 이동하는 목적을 나타낸다.",
+          "english": "‘-(으)러’ is attached to verbs to indicate the purpose of a movement.",
+          "nepali": "‘-(으)러’ क्रियामा जोडिएर जाने-आउने उद्देश्य जनाउँछ।",
+          "page": 292
+        },
+        {
+          "korean": "‘-(으)러’의 뒤에는 ‘가다, 오다, 다니다’와 같이 이동을 나타내는 동사만 올 수 있는 데 비해 ‘-(으)려고’는 모든 동사와 함께 쓸 수 있다.",
+          "english": "‘-(으)러’ can only be used with verbs that indicate movement like ‘가다 (to go), 오다 (to come), 다니다 (to attend)’, whereas ‘-(으)려고’ can be used with all verbs.",
+          "nepali": "‘-(으)러’ ‘가다 (जानु), 오다 (आउनु), 다니다 (धाउनु)’ जस्ता गति जनाउने क्रियासँग मात्र प्रयोग हुन्छ, तर ‘-(으)려고’ सबै क्रियासँग प्रयोग हुन्छ।",
+          "page": 292
+        },
+        {
+          "korean": "1. 알맞은 것을 골라 문장을 완성하세요.",
+          "english": "Complete the sentences with the correct options.",
+          "nepali": "सही विकल्प छानी वाक्यहरू पूरा गर्नुहोस्।",
+          "page": 292
+        },
+        {
+          "korean": "2. [보기]와 같이 대화해 보세요.",
+          "english": "Practice speaking as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 292
+        },
+        {
+          "korean": "‘-기 때문에’는 동사, 형용사에 붙어 앞의 내용이 뒤의 내용의 이유나 원인임을 나타낸다.",
+          "english": "‘-기 때문에’ is attached to verbs and adjectives to show that the preceding content is the reason or cause for the following content.",
+          "nepali": "‘-기 때문에’ क्रिया वा विशेषणमा जोडिएर अघिल्लो कुरा पछिल्लो कुराको कारण हो भन्ने जनाउँछ।",
+          "page": 295
+        },
+        {
+          "korean": "명사와 함께 사용할 때는 ‘명사 때문에’의 구성으로 사용할 수 있다.",
+          "english": "When used with a noun, it takes the form ‘noun 때문에’.",
+          "nepali": "नामपदसँग प्रयोग गर्दा ‘नामपद 때문에’ को रूप लिन्छ।",
+          "page": 295
+        },
+        {
+          "korean": "1. [보기]와 같이 문장을 완성하세요.",
+          "english": "Complete the sentences as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै वाक्य पूरा गर्नुहोस्।",
+          "page": 295
+        },
+        {
+          "korean": "2. [보기]와 같이 대화해 보세요.",
+          "english": "Practice speaking as shown in the example.",
+          "nepali": "उदाहरणमा जस्तै बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 295
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "안녕하세요? 어떻게 오셨어요?",
+          "english": "Hello! How can I help you?",
+          "nepali": "नमस्कार! कसरी मद्दत गरूँ?",
+          "page": 293
+        },
+        {
+          "korean": "한국어 수업을 신청하러 왔는데요. 지금 신청 기간이지요?",
+          "english": "I'm here to apply for Korean language classes. Is it the application period now?",
+          "nepali": "म कोरियाली भाषा कक्षाका लागि आवेदन दिन आएको हुँ। अहिले आवेदन अवधि हो?",
+          "page": 293
+        },
+        {
+          "korean": "네, 맞습니다. 반이 여러 개 있는데 어느 반에서 공부하고 싶어요?",
+          "english": "Yes, it is. There are several classes available. Which class would you like to study in?",
+          "nepali": "हो। धेरै कक्षाहरू छन्। तपाईं कुन कक्षामा पढ्न चाहनुहुन्छ?",
+          "page": 293
+        },
+        {
+          "korean": "중급반하고 토픽반을 다 신청할 수 있어요?",
+          "english": "Can I apply for both the intermediate class and the TOPIK class?",
+          "nepali": "के म मध्यम तहको कक्षा र TOPIK कक्षा दुवैमा आवेदन दिन सक्छु?",
+          "page": 293
+        },
+        {
+          "korean": "한 반만 신청할 수 있어요. 이번에는 중급반에서 공부하고 다음에 토픽반을 신청하세요.",
+          "english": "You can only apply for one class. Study in the intermediate class this time, and apply for the TOPIK class next time.",
+          "nepali": "एउटा कक्षामा मात्र आवेदन दिन सकिन्छ। यस पटक मध्यम तहको कक्षामा पढ्नुहोस्, अर्को पटक TOPIK कक्षामा आवेदन दिनुहोस्।",
+          "page": 293
+        },
+        {
+          "korean": "그럼 중급반 신청할게요. 감사합니다.",
+          "english": "Then I’ll apply for the intermediate class. Thank you.",
+          "nepali": "त्यसो भए म मध्यम तहको कक्षामा आवेदन दिन्छु। धन्यवाद।",
+          "page": 293
+        },
+        {
+          "korean": "프엉 씨는 왜 여기에 왔어요?",
+          "english": "Why did Phuong come here?",
+          "nepali": "फुओङ किन यहाँ आइन्?",
+          "page": 293
+        },
+        {
+          "korean": "프엉 씨는 어느 반을 신청하려고 해요?",
+          "english": "Which class does Phuong want to apply for?",
+          "nepali": "फुओङ कुन कक्षामा आवेदन दिन चाहन्छिन्?",
+          "page": 293
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 293
+        },
+        {
+          "korean": "한 단어에서 앞 음절의 홑받침은 모음으로 시작된 뒤 음절의 첫소리로 옮겨 발음한다.",
+          "english": "In a word when a preceding syllable has a final consonant and the following syllable does not have an initial consonant, the final consonant of the preceding syllable is pronounced as the initial consonant of the following syllable.",
+          "nepali": "शब्दमा अघिल्लो अक्षरमा अन्तिम व्यञ्जन छ र पछिल्लो अक्षरमा पहिलो व्यञ्जन छैन भने, अघिल्लो अक्षरको अन्तिम व्यञ्जन पछिल्लो अक्षरको पहिलो व्यञ्जनका रूपमा उच्चारण हुन्छ।",
+          "page": 293
+        },
+        {
+          "korean": "디안 씨, 추석 때 외국인 근로자 노래자랑 대회가 있는데 나가 볼래요?",
+          "english": "Dian, there’s a foreign workers’ singing contest during Chuseok. Would you like to participate?",
+          "nepali": "दिआन, Chuseok (चाड) मा विदेशी कामदारहरूको गायन प्रतियोगिता छ। सहभागी हुने?",
+          "page": 296
+        },
+        {
+          "korean": "저는 많은 사람들 앞에서 노래를 안 해 봐서 좀 떨려요.",
+          "english": "I’ve never sung in front of a lot of people before, so I’m a bit nervous.",
+          "nepali": "मैले पहिले धेरै मानिसअगाडि गाएको छैन, त्यसैले अलि आत्तिएको छु।",
+          "page": 296
+        },
+        {
+          "korean": "아직 시간이 많으니까 걱정하지 마세요. 연습하면 괜찮을 거예요.",
+          "english": "Don’t worry, there’s still plenty of time. If you practice, you’ll be fine.",
+          "nepali": "चिन्ता नगर्नुहोस्, अझै धेरै समय छ। अभ्यास गरे ठीक हुन्छ।",
+          "page": 296
+        },
+        {
+          "korean": "좋아요. 한번 해 볼게요.",
+          "english": "Okay, I’ll give it a try.",
+          "nepali": "हुन्छ, म प्रयास गर्छु।",
+          "page": 296
+        },
+        {
+          "korean": "그럼 얼른 신청서 갖다줄게요. 내일까지 신청해야 되기 때문에 시간이 많지 않아요.",
+          "english": "Then I’ll bring you the application form right away. You need to apply by tomorrow, so there’s not much time.",
+          "nepali": "त्यसो भए म आवेदन फारम तुरुन्तै ल्याइदिन्छु। भोलिसम्म आवेदन दिनुपर्छ, त्यसैले धेरै समय छैन।",
+          "page": 296
+        },
+        {
+          "korean": "알겠습니다.",
+          "english": "Got it.",
+          "nepali": "बुझेँ।",
+          "page": 296
+        },
+        {
+          "korean": "두 사람은 무엇에 대해 이야기해요?",
+          "english": "What are the two people talking about?",
+          "nepali": "दुई जना केबारे कुरा गर्दै छन्?",
+          "page": 296
+        },
+        {
+          "korean": "노래자랑 대회 신청은 언제까지예요?",
+          "english": "When is the deadline to apply for the singing contest?",
+          "nepali": "गायन प्रतियोगितामा आवेदन दिने अन्तिम मिति कहिले हो?",
+          "page": 296
+        },
+        {
+          "korean": "제시된 표현을 활용하여 대화해 보세요.",
+          "english": "Practice speaking using the provided expressions.",
+          "nepali": "दिइएका अभिव्यक्तिहरू प्रयोग गरेर बोल्ने अभ्यास गर्नुहोस्।",
+          "page": 296
+        },
+        {
+          "korean": "실례합니다.",
+          "english": "Excuse me.",
+          "nepali": "माफ गर्नुहोस्।",
+          "page": 296
+        },
+        {
+          "korean": "실례합니다. 시내로 가는 버스는 몇 번이에요?",
+          "english": "Excuse me, which bus goes downtown?",
+          "nepali": "माफ गर्नुहोस्, सहर केन्द्र जाने बस कुन हो?",
+          "page": 296
+        },
+        {
+          "korean": "405번 버스예요.",
+          "english": "Bus number 405.",
+          "nepali": "405 नम्बरको बस।",
+          "page": 296
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "외국인인력상담센터는 고용허가제로 입국한 외국인 근로자와 이들을 고용한 사업주를 위한 기관입니다. 외국인 근로자의 언어소통 및 체류와 귀국 등에 관한 상담 서비스를 제공하기 위해 고용노동부와 한국산업인력공단이 함께 설립하였습니다. 한국 생활 적응에 어려움을 겪고 있거나 사업주와의 갈등 시 언어 문제 등으로 어려움을 겪는 외국인 근로자들이 이용할 수 있습니다. 특히 농촌 지역과 중소 도시 등 도시에서 떨어져 있는 지역의 외국인 근로자들에게 체계적이고 효율적인 서비스를 제공합니다. 또한 외국인 근로자의 권익 보호와 사회 안전망 구축에 꾸준히 힘쓰고 있습니다. 그리고 다양한 외국어로 서비스되고 있어 한국어를 잘 모르는 근로자들도 쉽게 도움을 받을 수 있습니다. 전화 상담은 홈페이지(www.hugkorea.or.kr)를 통해서 안내받을 수 있습니다.",
+          "english": "The Foreign Workers Counseling Center is an institution for foreign workers who have entered Korea through the Employment Permit System and the employers who hire them. It was established by the Ministry of Employment and Labor and the Human Resources Development Service of Korea to provide counseling services related to language communication, one's stay in Korea, and return to one's home country for foreign workers. It is available for foreign workers who are struggling to adapt to life in Korea or facing difficulties with their employers due to language issues. The center offers systematic and efficient services to foreign workers in rural areas, small to medium cities, and other areas far from urban centers. Additionally, the center is committed to protecting the rights of foreign workers and building a social safety net. Services are available in various languages, so workers who do not speak Korean well can easily receive help. Phone consultations can be arranged through the website (www.hugkorea.or.kr).",
+          "nepali": "विदेशी जनशक्ति परामर्श केन्द्र रोजगार अनुमति प्रणालीबाट कोरिया आएका विदेशी कामदार र तिनलाई काममा लगाउने रोजगारदाताका लागि संस्था हो। विदेशी कामदारलाई भाषा सञ्चार, कोरियामा बसाइ र स्वदेश फर्कने बारेमा परामर्श सेवा दिन रोजगार तथा श्रम मन्त्रालय र कोरिया मानव संसाधन विकास सेवाले मिलेर स्थापना गरेको हो। कोरियाको जीवनमा घुलमिल हुन गाह्रो भएका वा भाषाका कारण रोजगारदातासँग समस्या भएका विदेशी कामदारले प्रयोग गर्न सक्छन्। केन्द्रले ग्रामीण क्षेत्र, साना-मझौला सहर र सहर केन्द्रबाट टाढाका क्षेत्रका विदेशी कामदारलाई व्यवस्थित र प्रभावकारी सेवा दिन्छ। साथै, केन्द्र विदेशी कामदारको अधिकार संरक्षण र सामाजिक सुरक्षा सञ्जाल निर्माणमा प्रतिबद्ध छ। विभिन्न भाषामा सेवा पाइने भएकाले कोरियाली भाषा राम्रोसँग नबोल्ने कामदारले पनि सजिलै मद्दत पाउन सक्छन्। वेबसाइट (www.hugkorea.or.kr) बाट फोन परामर्शको जानकारी पाउन सकिन्छ।",
+          "page": 297
+        },
+        {
+          "korean": "상담 전화",
+          "english": "Phone Consultation",
+          "nepali": "फोन परामर्श",
+          "page": 297
+        },
+        {
+          "korean": "한국어, 중국어, 베트남어, 타갈로그어(필리핀), 영어, 타이어(태국), 인도네시아어, 싱할라어(스리랑카), 몽골어, 우즈베크어, 크메르어(캄보디아), 벵골어(방글라데시), 우르두어(파키스탄), 네팔어, 미얀마어, 키르기스어, 테툼어(동티모르), 라오어 등 18개 언어 지원(한국어 포함)",
+          "english": "Languages offered (18 including Korean): Korean, Chinese, Vietnamese, Tagalog (the Philippines), English, Thai, Indonesian, Sinhala (Sri Lanka), Mongolian, Uzbek, Khmer (Cambodia), Bengali (Bangladesh), Urdu (Pakistan), Nepali, Burmese, Kyrgyz, Tetem (East Timor), and Lao.",
+          "nepali": "उपलब्ध भाषा (कोरियालीसहित 18): कोरियाली, चिनियाँ, भियतनामी, तागालोग (फिलिपिन्स), अङ्ग्रेजी, थाई, इन्डोनेसियाली, सिंहला (श्रीलङ्का), मङ्गोलियाली, उज्बेक, ख्मेर (कम्बोडिया), बङ्गाली (बङ्गलादेश), उर्दु (पाकिस्तान), नेपाली, बर्मेली, किर्गिज, तेतेम (पूर्वी टिमोर) र लाओ।",
+          "page": 297
+        },
+        {
+          "korean": "상담 시간: 09:00~18:00",
+          "english": "Consultation Hours: 09:00~18:00",
+          "nepali": "परामर्श समय: 09:00~18:00",
+          "page": 297
+        },
+        {
+          "korean": "전화번호: 1577-0071",
+          "english": "Phone Number: 1577-0071",
+          "nepali": "फोन नम्बर: 1577-0071",
+          "page": 297
+        },
+        {
+          "korean": "이용 방법: 매일 오전 9시부터 오후 6시까지 상담 전화를 이용할 수 있습니다. 1577-0071을 누른 후에 국가별 번호와 별표(*)를 누르면 상담을 받을 수 있습니다.",
+          "english": "Usage Guide: Call for a consultation from 9:00 AM to 6:00 PM daily. Dial 1577-0071, then press the country code and the star (*) key to receive a consultation.",
+          "nepali": "प्रयोग तरिका: हरेक दिन बिहान 9:00 देखि साँझ 6:00 सम्म परामर्शका लागि फोन गर्नुहोस्। 1577-0071 डायल गरेर देशको कोड र तारा (*) कुञ्जी थिचेपछि परामर्श पाउन सकिन्छ।",
+          "page": 297
+        },
+        {
+          "korean": "교육 프로그램에 대해 말할 수 있다.",
+          "english": "I can talk about educational programs.",
+          "nepali": "म शैक्षिक कार्यक्रमबारे कुरा गर्न सक्छु।",
+          "page": 297
+        },
+        {
+          "korean": "이동의 목적, 행위의 이유를 말할 수 있다.",
+          "english": "I can express the purpose of a movement or the reason for an action.",
+          "nepali": "म जाने-आउने उद्देश्य वा कामको कारण व्यक्त गर्न सक्छु।",
+          "page": 297
+        },
+        {
+          "korean": "프로그램 신청에 필요한 표현을 사용할 수 있다.",
+          "english": "I can use the expressions needed to apply to a program.",
+          "nepali": "म कार्यक्रममा आवेदन दिन आवश्यक अभिव्यक्ति प्रयोग गर्न सक्छु।",
+          "page": 297
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

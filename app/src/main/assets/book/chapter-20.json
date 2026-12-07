@@ -1,0 +1,370 @@
+{
+  "chapter": 20,
+  "title_ko": "인터넷과 스마트폰",
+  "title_ne": "इन्टरनेट र स्मार्टफोन",
+  "title_en": "The Internet and Smartphones",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "인터넷 생활에 대해 말할 수 있다.",
+          "english": "Can talk about life on the internet.",
+          "nepali": "इन्टरनेट जीवनको बारेमा कुरा गर्न सकिन्छ।",
+          "page": 240
+        },
+        {
+          "korean": "스마트폰 사용에 대해 말할 수 있다.",
+          "english": "Can talk about smartphone use.",
+          "nepali": "स्मार्टफोन प्रयोगको बारेमा कुरा गर्न सकिन्छ।",
+          "page": 240
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "인터넷",
+          "english": "internet",
+          "nepali": "इन्टरनेट",
+          "page": 241
+        },
+        {
+          "korean": "웹사이트",
+          "english": "website",
+          "nepali": "वेबसाइट",
+          "page": 241
+        },
+        {
+          "korean": "홈페이지",
+          "english": "homepage",
+          "nepali": "होमपेज",
+          "page": 241
+        },
+        {
+          "korean": "블로그",
+          "english": "blog",
+          "nepali": "ब्लग",
+          "page": 241
+        },
+        {
+          "korean": "이메일",
+          "english": "e-mail",
+          "nepali": "इमेल",
+          "page": 241
+        },
+        {
+          "korean": "검색",
+          "english": "search",
+          "nepali": "खोज",
+          "page": 241
+        },
+        {
+          "korean": "채팅",
+          "english": "chatting",
+          "nepali": "च्याटिङ",
+          "page": 241
+        },
+        {
+          "korean": "화상 채팅",
+          "english": "video chat",
+          "nepali": "भिडियो च्याट",
+          "page": 241
+        },
+        {
+          "korean": "회원 가입/회원 탈퇴",
+          "english": "sign up/delete one’s account",
+          "nepali": "खाता खोल्नु/हटाउनु",
+          "page": 241
+        },
+        {
+          "korean": "아이디/비밀번호",
+          "english": "ID/password",
+          "nepali": "आईडी/पासवर्ड",
+          "page": 241
+        },
+        {
+          "korean": "로그인/로그아웃",
+          "english": "log in/log out",
+          "nepali": "लग इन/लग आउट",
+          "page": 241
+        },
+        {
+          "korean": "인터넷 카페",
+          "english": "internet cafe",
+          "nepali": "इन्टरनेट क्याफे",
+          "page": 241
+        },
+        {
+          "korean": "글",
+          "english": "post",
+          "nepali": "पोस्ट",
+          "page": 241
+        },
+        {
+          "korean": "쓰다",
+          "english": "to write",
+          "nepali": "लेख्नु",
+          "page": 241
+        },
+        {
+          "korean": "보내다",
+          "english": "to send",
+          "nepali": "पठाउनु",
+          "page": 241
+        },
+        {
+          "korean": "스마트폰",
+          "english": "smartphone",
+          "nepali": "स्मार्टफोन",
+          "page": 244
+        },
+        {
+          "korean": "애플리케이션(앱)",
+          "english": "phone application (app)",
+          "nepali": "फोन एप्लिकेसन (एप)",
+          "page": 244
+        },
+        {
+          "korean": "에스엔에스(SNS)",
+          "english": "social media, social networking service (SNS)",
+          "nepali": "सामाजिक सञ्जाल (SNS)",
+          "page": 244
+        },
+        {
+          "korean": "모바일 메신저",
+          "english": "mobile messenger",
+          "nepali": "मोबाइल म्यासेन्जर",
+          "page": 244
+        },
+        {
+          "korean": "이모티콘",
+          "english": "emoticon",
+          "nepali": "इमोटिकन",
+          "page": 244
+        },
+        {
+          "korean": "와이파이",
+          "english": "wifi",
+          "nepali": "वाइफाइ",
+          "page": 244
+        },
+        {
+          "korean": "메시지를 보내다",
+          "english": "to send a message",
+          "nepali": "सन्देश पठाउनु",
+          "page": 244
+        },
+        {
+          "korean": "메시지를 확인하다",
+          "english": "to check a message",
+          "nepali": "सन्देश हेर्नु",
+          "page": 244
+        },
+        {
+          "korean": "댓글을 달다",
+          "english": "to post a comment",
+          "nepali": "कमेन्ट लेख्नु",
+          "page": 244
+        },
+        {
+          "korean": "올리다/업로드하다",
+          "english": "to upload",
+          "nepali": "अपलोड गर्नु",
+          "page": 244
+        },
+        {
+          "korean": "내려받다/다운로드하다",
+          "english": "to download",
+          "nepali": "डाउनलोड गर्नु",
+          "page": 244
+        },
+        {
+          "korean": "저장하다",
+          "english": "to save",
+          "nepali": "सेभ गर्नु",
+          "page": 244
+        },
+        {
+          "korean": "맛집",
+          "english": "famous restaurant",
+          "nepali": "प्रसिद्ध रेस्टुरेन्ट",
+          "page": 244
+        },
+        {
+          "korean": "가르치다",
+          "english": "to teach",
+          "nepali": "सिकाउनु",
+          "page": 244
+        },
+        {
+          "korean": "보이다",
+          "english": "to show",
+          "nepali": "देखाउनु",
+          "page": 244
+        },
+        {
+          "korean": "이야기하다",
+          "english": "to talk",
+          "nepali": "कुरा गर्नु",
+          "page": 244
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-고 있다’는 동사에 붙어 어떤 행위가 진행 중이거나 계속됨을 나타낸다.",
+          "english": "‘-고 있다' is attached to a verb to show that an action is in progress or is continuing.",
+          "nepali": "‘-고 있다’ क्रियामा जोडिएर कुनै काम भइरहेको वा जारी रहेको देखाउँछ।",
+          "page": 242
+        },
+        {
+          "korean": "어떤 행위가 현재를 포함하여 일정 기간 반복적으로 지속되는 경우에도 사용할 수 있다.",
+          "english": "It can also be used when an action is repeated continuously over a certain period, including the present.",
+          "nepali": "वर्तमानसहित निश्चित अवधिभर कुनै काम बारम्बार दोहोरिँदा पनि यो प्रयोग गर्न सकिन्छ।",
+          "page": 242
+        },
+        {
+          "korean": "‘-(으)ㄹ래요’는 동사에 붙어 의향을 나타낸다. 주로 친한 사람 사이에서 격식 없이 이야기할 때 사용한다.",
+          "english": "‘-(으)ㄹ래요’ is attached to a verb to express one's intention. It is mainly used in informal conversations among close people.",
+          "nepali": "‘-(으)ㄹ래요’ क्रियामा जोडिएर आफ्नो इच्छा वा विचार व्यक्त गर्छ। यो मुख्यतया नजिकका मानिसहरूसँगको अनौपचारिक कुराकानीमा प्रयोग हुन्छ।",
+          "page": 245
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "프엉: 왕민 씨, 지금 뭐 해요?",
+          "english": "Wangmin, what are you doing right now?",
+          "nepali": "वाङमिन, तपाईं अहिले के गरिरहनुभएको छ?",
+          "page": 243
+        },
+        {
+          "korean": "왕민: 블로그에 글을 쓰고 있어요.",
+          "english": "I'm writing a post on my blog.",
+          "nepali": "म मेरो ब्लगमा पोस्ट लेखिरहेको छु।",
+          "page": 243
+        },
+        {
+          "korean": "프엉: 블로그가 있어요? 어떤 블로그예요?",
+          "english": "You have a blog? What kind of blog is it?",
+          "nepali": "तपाईंको ब्लग छ? कस्तो ब्लग हो?",
+          "page": 243
+        },
+        {
+          "korean": "왕민: 한국 생활 소개 블로그예요. 고향 친구들한테 한국 생활을 소개해요.",
+          "english": "It's a blog introducing my life in Korea. I talk about my life in Korea to my friends back home.",
+          "nepali": "यो कोरियामा मेरो जीवनको परिचय दिने ब्लग हो। म घरका साथीहरूलाई कोरियाको मेरो जीवनबारे सुनाउँछु।",
+          "page": 243
+        },
+        {
+          "korean": "프엉: 블로그에 글을 자주 써요?",
+          "english": "Do you often write on your blog?",
+          "nepali": "तपाईं प्रायः ब्लगमा लेख्नुहुन्छ?",
+          "page": 243
+        },
+        {
+          "korean": "왕민: 네, 시간이 있을 때마다 써요.",
+          "english": "Yes, I write whenever I have time.",
+          "nepali": "हो, समय हुँदा म लेख्छु।",
+          "page": 243
+        },
+        {
+          "korean": "‘한테’는 사람이나 동물을 나타내는 명사와 결합하여 그 명사가 어떤 행위의 영향을 받는 대상임을 나타낸다. 주로 구어에서 사용되며, 격식적인 상황이나 문어에서는 ‘에게’가 사용된다.",
+          "english": "‘한테’ combines with nouns referring to people or animals to indicate that the noun is the one affected by an action. It is mainly used in spoken language, while ‘에게’ is used in formal or written contexts.",
+          "nepali": "‘한테’ मानिस वा जनावर जनाउने नामसँग जोडिएर त्यो नाम कामबाट प्रभावित हुने व्यक्ति हो भन्ने देखाउँछ। यो मुख्यतया बोलचालमा प्रयोग हुन्छ, भने ‘에게’ औपचारिक वा लिखित सन्दर्भमा प्रयोग हुन्छ।",
+          "page": 243
+        },
+        {
+          "korean": "진수: 닛차난 씨도 SNS를 해요?",
+          "english": "Do you use social media too, Nitchanan?",
+          "nepali": "निच्चानान, तपाईं पनि सामाजिक सञ्जाल चलाउनुहुन्छ?",
+          "page": 246
+        },
+        {
+          "korean": "닛차난: 네, 저도 SNS를 해요. SNS에 사진을 자주 올려요.",
+          "english": "Yes, I do. I often post photos on social media.",
+          "nepali": "हो, चलाउँछु। म प्रायः सामाजिक सञ्जालमा तस्बिर हाल्छु।",
+          "page": 246
+        },
+        {
+          "korean": "진수: 어떤 사진을 올려요?",
+          "english": "What kind of photos do you post?",
+          "nepali": "तपाईं कस्ता तस्बिर हाल्नुहुन्छ?",
+          "page": 246
+        },
+        {
+          "korean": "닛차난: 저는 주로 맛집 사진을 올려요. 이게 제 SNS예요.",
+          "english": "I mostly post photos of famous restaurants. This is my social media.",
+          "nepali": "म प्रायः प्रसिद्ध रेस्टुरेन्टका तस्बिर हाल्छु। यो मेरो सामाजिक सञ्जाल हो।",
+          "page": 246
+        },
+        {
+          "korean": "진수: 닛차난 씨 아이디 좀 가르쳐 줄래요? 닛차난 씨 사진을 보고 싶어요.",
+          "english": "Can you give me your ID, Nitchanan? I’d like to see your photos.",
+          "nepali": "निच्चानान, तपाईंको आईडी दिन सक्नुहुन्छ? म तपाईंका तस्बिर हेर्न चाहन्छु।",
+          "page": 246
+        },
+        {
+          "korean": "닛차난: 네, 좋아요. 진수 씨 아이디도 가르쳐 주세요.",
+          "english": "Sure! Please give me your ID too.",
+          "nepali": "हुन्छ! तपाईंको आईडी पनि दिनुहोस्।",
+          "page": 246
+        },
+        {
+          "korean": "여기 있습니다.",
+          "english": "Here it is.",
+          "nepali": "यहाँ छ।",
+          "page": 246
+        },
+        {
+          "korean": "가: 고객님, 신분증 좀 보여 주세요.",
+          "english": "May I see your identification card please?",
+          "nepali": "कृपया तपाईंको परिचयपत्र हेर्न सक्छु?",
+          "page": 246
+        },
+        {
+          "korean": "나: 네, 여기 있습니다.",
+          "english": "Yes, here it is.",
+          "nepali": "हुन्छ, यहाँ छ।",
+          "page": 246
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "배달 앱",
+          "english": "Delivery Apps",
+          "nepali": "डेलिभरी एपहरू",
+          "page": 247
+        },
+        {
+          "korean": "한국은 음식 배달 문화가 매우 발달한 나라입니다. 전화나 앱을 통하여 원하는 음식을 원하는 장소로 빠르고 간편하게 배달시킬 수 있습니다. 특히 최근에는 ‘배달 앱’의 등장으로 음식을 배달시키는 것이 더욱 편리해졌습니다.",
+          "english": "In Korea, the culture of food delivery is highly popular. You can easily and quickly order the food you want to be delivered to your desired location via phone or through apps. Recently, with the rise of delivery apps, ordering food has become even more convenient.",
+          "nepali": "कोरियामा खाना डेलिभरीको संस्कृति धेरै लोकप्रिय छ। फोन वा एपमार्फत चाहेको खाना चाहेको ठाउँमा सजिलै र छिटो अर्डर गर्न सकिन्छ। हालै डेलिभरी एपहरूको बढ्दो प्रयोगसँगै खाना अर्डर गर्न अझ सुविधाजनक भएको छ।",
+          "page": 247
+        },
+        {
+          "korean": "배달 앱을 이용하면 식당과 메뉴에 대한 정보를 손쉽게 얻을 수 있습니다. 사용자들은 배달 앱을 통해 한식, 중식, 양식, 분식 등 여러 종류의 음식 중 자신이 원하는 음식을 선택하여 배달시킬 수 있습니다. 주문할 때는 다른 사용자들이 남긴 평점과 리뷰를 참고하여 자신에게 맞는 메뉴를 고를 수도 있습니다.",
+          "english": "By using a delivery app you can easily get information about restaurants and their menus. Users can choose from various types of food such as Korean, Chinese, Western, or bunshik (Korean quick snacks), and have it delivered. When ordering, you can refer to ratings and reviews left by other users to choose the menu that suits you.",
+          "nepali": "डेलिभरी एप प्रयोग गरेर रेस्टुरेन्ट र तिनका मेनुबारे सजिलै जानकारी पाउन सकिन्छ। प्रयोगकर्ताले कोरियाली, चिनियाँ, पश्चिमी वा bunshik (कोरियाली हल्का खाजा) जस्ता विभिन्न प्रकारका खाना छानेर डेलिभरी गराउन सक्छन्। अर्डर गर्दा अरू प्रयोगकर्ताले दिएका मूल्याङ्कन र समीक्षा हेरेर आफूलाई मनपर्ने मेनु छान्न सकिन्छ।",
+          "page": 247
+        },
+        {
+          "korean": "배달 앱은 현금, 신용 카드, 간편 결제, 휴대폰 결제 등 다양한 결제 수단을 지원하기 때문에 사용자들이 편리하게 결제할 수 있습니다. 게다가 배달 앱을 처음 이용하는 사람들에게 할인을 해 주거나 쿠폰을 주는 등 다양한 혜택을 제공하기도 합니다. 또한 주문한 음식이 현재 조리 중인지, 배달 중인지를 실시간으로 확인할 수도 있습니다. 이러한 편리함 때문에 한국 사람들은 ‘배달 앱’을 많이 사용합니다.",
+          "english": "Delivery apps support various payment methods such as cash, credit card, quick payment, and mobile payment, allowing users to pay conveniently. Additionally, they often offer discounts or coupons to first time users. You can also check in real time whether the food is still being prepared or if it's out for delivery. Because of these conveniences, many people in Korea use delivery apps.",
+          "nepali": "डेलिभरी एपहरूमा नगद, क्रेडिट कार्ड, छिटो भुक्तानी र मोबाइल भुक्तानी जस्ता विभिन्न भुक्तानी तरिका हुन्छन्, जसले प्रयोगकर्तालाई सजिलै भुक्तानी गर्न दिन्छ। साथै, पहिलो पटक प्रयोग गर्नेहरूलाई प्रायः छुट वा कुपन पनि दिइन्छ। खाना अझै तयार हुँदैछ वा डेलिभरीका लागि निस्किसक्यो भनेर पनि तत्काल हेर्न सकिन्छ। यी सुविधाहरूका कारण कोरियामा धेरै मानिसहरू डेलिभरी एप प्रयोग गर्छन्।",
+          "page": 247
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}

@@ -1,0 +1,388 @@
+{
+  "chapter": 16,
+  "title_ko": "집 구하기",
+  "title_ne": "घर खोज्ने",
+  "title_en": "Finding a House",
+  "sections": [
+    {
+      "type": "opener",
+      "items": [
+        {
+          "korean": "구하고 있는 집에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about the house I am looking for.",
+          "nepali": "आफूले खोजिरहेको घरको बारेमा प्रश्न सोध्न र उत्तर दिन सकिन्छ।",
+          "page": 200
+        },
+        {
+          "korean": "주거 환경에 대해 말할 수 있다.",
+          "english": "Can talk about a residential environment.",
+          "nepali": "आवासीय वातावरणको बारेमा कुराकानी गर्न सकिन्छ।",
+          "page": 200
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "items": [
+        {
+          "korean": "아파트",
+          "english": "apartment",
+          "nepali": "अपार्टमेन्ट",
+          "page": 201
+        },
+        {
+          "korean": "빌라",
+          "english": "small apartment",
+          "nepali": "सानो अपार्टमेन्ट",
+          "page": 201
+        },
+        {
+          "korean": "주택",
+          "english": "house",
+          "nepali": "घर",
+          "page": 201
+        },
+        {
+          "korean": "오피스텔",
+          "english": "officetel",
+          "nepali": "अफिसटेल",
+          "page": 201
+        },
+        {
+          "korean": "기숙사",
+          "english": "dormitory",
+          "nepali": "छात्रावास",
+          "page": 201
+        },
+        {
+          "korean": "원룸",
+          "english": "studio apartment",
+          "nepali": "वन-रुम",
+          "page": 201
+        },
+        {
+          "korean": "고시원",
+          "english": "goshiwon (a small room typically rented by students)",
+          "nepali": "goshiwon (विद्यार्थीहरूले भाडामा लिने सानो कोठा)",
+          "page": 201
+        },
+        {
+          "korean": "부동산에 가다",
+          "english": "to go to a real estate agency",
+          "nepali": "घरजग्गा एजेन्सीमा जानु",
+          "page": 201
+        },
+        {
+          "korean": "집을 알아보다",
+          "english": "to look for a house",
+          "nepali": "घर खोज्नु",
+          "page": 201
+        },
+        {
+          "korean": "집을 보다",
+          "english": "to view a house",
+          "nepali": "घर हेर्नु",
+          "page": 201
+        },
+        {
+          "korean": "계약하다",
+          "english": "to sign the contract",
+          "nepali": "सम्झौता पत्रमा हस्ताक्षर गर्नु",
+          "page": 201
+        },
+        {
+          "korean": "계약금을 내다",
+          "english": "to pay the holding deposit",
+          "nepali": "बैना रकम तिर्नु",
+          "page": 201
+        },
+        {
+          "korean": "이사하다",
+          "english": "to move",
+          "nepali": "सर्नु",
+          "page": 201
+        },
+        {
+          "korean": "부탁",
+          "english": "favor",
+          "nepali": "अनुरोध",
+          "page": 201
+        },
+        {
+          "korean": "월세",
+          "english": "monthly rent",
+          "nepali": "मासिक भाडा",
+          "page": 201
+        },
+        {
+          "korean": "보증금",
+          "english": "security deposit",
+          "nepali": "धरौटी रकम",
+          "page": 201
+        },
+        {
+          "korean": "구하다",
+          "english": "to find",
+          "nepali": "पाउनु",
+          "page": 201
+        },
+        {
+          "korean": "끝나다",
+          "english": "to expire/end",
+          "nepali": "सकिनु",
+          "page": 201
+        },
+        {
+          "korean": "편하다",
+          "english": "to be comfortable",
+          "nepali": "आरामदायी हुनु",
+          "page": 201
+        },
+        {
+          "korean": "넓다",
+          "english": "to be spacious",
+          "nepali": "फराकिलो हुनु",
+          "page": 204
+        },
+        {
+          "korean": "깨끗하다",
+          "english": "to be clean",
+          "nepali": "सफा हुनु",
+          "page": 204
+        },
+        {
+          "korean": "조용하다",
+          "english": "to be quiet",
+          "nepali": "शान्त हुनु",
+          "page": 204
+        },
+        {
+          "korean": "집",
+          "english": "house",
+          "nepali": "घर",
+          "page": 204
+        },
+        {
+          "korean": "방",
+          "english": "room",
+          "nepali": "कोठा",
+          "page": 204
+        },
+        {
+          "korean": "좁다",
+          "english": "to be narrow/small",
+          "nepali": "साँगुरो हुनु",
+          "page": 204
+        },
+        {
+          "korean": "더럽다",
+          "english": "to be dirty",
+          "nepali": "फोहोर हुनु",
+          "page": 204
+        },
+        {
+          "korean": "시끄럽다",
+          "english": "to be noisy",
+          "nepali": "हल्ला हुनु",
+          "page": 204
+        },
+        {
+          "korean": "편리하다",
+          "english": "to be convenient",
+          "nepali": "सुविधाजनक हुनु",
+          "page": 204
+        },
+        {
+          "korean": "좋다",
+          "english": "to be good",
+          "nepali": "राम्रो हुनु",
+          "page": 204
+        },
+        {
+          "korean": "많다",
+          "english": "to be many",
+          "nepali": "धेरै हुनु",
+          "page": 204
+        },
+        {
+          "korean": "교통",
+          "english": "transportation",
+          "nepali": "यातायात",
+          "page": 204
+        },
+        {
+          "korean": "전망",
+          "english": "view",
+          "nepali": "दृश्य",
+          "page": 204
+        },
+        {
+          "korean": "편의 시설",
+          "english": "facilities",
+          "nepali": "सुविधाहरू",
+          "page": 204
+        },
+        {
+          "korean": "불편하다",
+          "english": "to be inconvenient",
+          "nepali": "असुविधाजनक हुनु",
+          "page": 204
+        },
+        {
+          "korean": "나쁘다",
+          "english": "to be bad",
+          "nepali": "नराम्रो हुनु",
+          "page": 204
+        },
+        {
+          "korean": "부족하다",
+          "english": "to be lacking",
+          "nepali": "अपुग हुनु",
+          "page": 204
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "items": [
+        {
+          "korean": "‘-고 싶다’는 동사에 붙어 희망이나 바람을 나타낸다. 평서문에서는 1인칭 주어와 함께 쓰이고 의문문에서는 2인칭 주어와 함께 쓰인다.",
+          "english": "‘-고 싶다’ combines with verbs to show a wish or desire to do something. It is used with a first person subject in declarative sentences, and with a second person subject in interrogative sentences.",
+          "nepali": "‘-고 싶다’ क्रियापदसँग जोडिएर कुनै काम गर्ने इच्छा देखाउँछ। यो साधारण वाक्यमा प्रथम पुरुष र प्रश्नवाचक वाक्यमा द्वितीय पुरुषसँग प्रयोग गरिन्छ।",
+          "page": 202
+        },
+        {
+          "korean": "3인칭 주어의 희망이나 바람을 나타낼 때는 동사 뒤에 ‘-고 싶어 하다’를 붙인다.",
+          "english": "‘-고 싶어 하다’ is used with verbs to convey the hope or desire of a subject in third person.",
+          "nepali": "‘-고 싶어 하다’ क्रियापदसँग जोडिएर तेस्रो पुरुषको चाहना वा इच्छा व्यक्त गर्न प्रयोग गरिन्छ।",
+          "page": 202
+        },
+        {
+          "korean": "‘-지만’은 동사, 형용사에 붙어 앞의 내용과 뒤의 내용이 서로 반대가 됨을 나타낸다.",
+          "english": "'-지만' is attached to verbs and adjectives to show that the contents before and after are in contrast.",
+          "nepali": "‘-지만’ क्रिया वा विशेषणमा जोडिएर अघि र पछिका विषयवस्तु आपसमा विपरीत छन् भन्ने जनाउँछ।",
+          "page": 205
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "items": [
+        {
+          "korean": "자야: 다라 씨, 부탁이 있어요. 이번 주말에 나하고 같이 부동산에 가 주세요.",
+          "english": "Dara, I have a favor to ask. Can you go to the real estate agency with me this weekend?",
+          "nepali": "दारा, एउटा अनुरोध छ। यो सप्ताहान्तमा मसँग घरजग्गा एजेन्सीमा जान सक्नुहुन्छ?",
+          "page": 203
+        },
+        {
+          "korean": "다라: 알겠어요. 그런데 부동산은 왜 가요?",
+          "english": "Sure. But why are you going to the real estate agency?",
+          "nepali": "हुन्छ। तर घरजग्गा एजेन्सीमा किन जान लाग्नुभएको?",
+          "page": 203
+        },
+        {
+          "korean": "자야: 다음 달에 원룸 계약이 끝나요. 월세가 비싸서 이사하고 싶어요.",
+          "english": "My house contract period ends next month. The rent is expensive, so I want to move.",
+          "nepali": "मेरो घरको सम्झौता अवधि अर्को महिना सकिँदैछ। भाडा महँगो छ, त्यसैले म सर्न चाहन्छु।",
+          "page": 203
+        },
+        {
+          "korean": "다라: 그러면 우리 집 근처 부동산에 가요. 우리 집 근처가 월세가 싸요.",
+          "english": "Then let’s go to the real estate agency near my house. Rentals around my house are affordable.",
+          "nepali": "त्यसो भए मेरो घर नजिकैको घरजग्गा एजेन्सीमा जाऔँ। मेरो घर वरपरको भाडा सस्तो छ।",
+          "page": 203
+        },
+        {
+          "korean": "‘하고 같이/함께’는 명사와 결합하여 그 명사가 지시하는 대상이 어떤 행위를 함께 하는 대상임을 나타낸다. ‘같이/함께’는 생략할 수 있다.",
+          "english": "‘하고 같이/함께’ is combined with nouns to show that the person referred to by the noun is doing something with someone together. ‘같이/함께’ can be omitted.",
+          "nepali": "‘하고 같이/함께’ नामपदसँग जोडिएर कुनै व्यक्तिले अर्को व्यक्तिसँगै मिलेर काम गरेको देखाउँछ। ‘같이/함께’ हटाउन पनि सकिन्छ।",
+          "page": 203
+        },
+        {
+          "korean": "직원: 어서 오세요. 어떻게 오셨어요?",
+          "english": "Welcome. How can I help you?",
+          "nepali": "स्वागत छ। के सहयोग गर्न सक्छु?",
+          "page": 206
+        },
+        {
+          "korean": "칼로: 원룸을 알아보고 싶어서 왔어요.",
+          "english": "I'm here to look for a studio apartment.",
+          "nepali": "म वन-रुम खोज्न आएको हुँ।",
+          "page": 206
+        },
+        {
+          "korean": "직원: 지하철역 근처에 조용한 원룸이 하나 있어요.",
+          "english": "There is a quiet studio apartment near the subway station.",
+          "nepali": "सबवे स्टेशन नजिकै एउटा शान्त वन-रुम छ।",
+          "page": 206
+        },
+        {
+          "korean": "칼로: 월세가 얼마예요?",
+          "english": "How much is the monthly rent?",
+          "nepali": "मासिक भाडा कति हो?",
+          "page": 206
+        },
+        {
+          "korean": "직원: 오십만 원이에요. 조금 비싸지만 깨끗해요. 그리고 근처에 편의 시설이 많아서 좋아요.",
+          "english": "It’s 500,000 won. It’s a bit expensive, but it’s clean. Also, there are many facilities nearby, so it’s nice.",
+          "nepali": "५००,००० वन हो। थोरै महँगो छ, तर सफा छ। साथै, नजिकै धेरै सुविधाहरू भएकाले राम्रो छ।",
+          "page": 206
+        },
+        {
+          "korean": "아무거나 잘 먹어요.",
+          "english": "I can eat anything well.",
+          "nepali": "जे पनि राम्रोसँग खान्छु।",
+          "page": 206
+        },
+        {
+          "korean": "가: 무슨 음식을 좋아해요?",
+          "english": "What food do you like?",
+          "nepali": "कुन खाना मन पर्छ?",
+          "page": 206
+        },
+        {
+          "korean": "나: 저는 특별히 좋아하는 거 없어요. 아무거나 잘 먹어요.",
+          "english": "I don't have anything I especially like. I can eat anything well.",
+          "nepali": "मलाई खासै मन पर्ने केही छैन। म जे पनि मज्जाले खान सक्छु।",
+          "page": 206
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "items": [
+        {
+          "korean": "한국의 주거 형태",
+          "english": "Korea's Housing Types",
+          "nepali": "कोरियाका आवासका प्रकारहरू",
+          "page": 207
+        },
+        {
+          "korean": "한국에서는 어느 도시를 가더라도 아파트를 쉽게 볼 수 있습니다. 대규모 아파트 단지가 많고, 고층 아파트도 빠르게 늘고 있습니다. 국토교통부의 ‘2022년 주거 실태 조사’에 따르면, 아파트 거주 비율은 51.9%로 전체 가구의 절반이 넘습니다. 아파트는 생활이 편리하고 보안 시스템이 잘 갖추어져 있어 많은 사람들이 좋아합니다. 마트, 운동 시설 같은 편의 시설과 각급 학교가 가까운 곳에 있는 것도 아파트를 선호하는 이유 중 하나입니다.",
+          "english": "In Korea, you can easily see apartments in any city. There are many large apartment complexes, and the number of highrise apartments is rapidly increasing. According to the ‘2022 Housing Survey’ by the Ministry of Land, Infrastructure and Transport, the percentage of those living in apartments is 51.9%, accounting for more than half of all households. Apartments are popular because they are convenient for living and have good security systems. Another reason for their popularity is that amenities such as supermarkets, fitness facilities, and all levels of schools are found nearby.",
+          "nepali": "कोरियामा, जुनसुकै शहरमा पनि अपार्टमेन्टहरू सजिलै देख्न सकिन्छ। धेरै ठूला अपार्टमेन्ट कम्प्लेक्सहरू छन्, र अग्ला अपार्टमेन्टहरूको संख्या तीव्र रूपमा बढिरहेको छ। भूमि, पूर्वाधार तथा यातायात मन्त्रालयको ‘२०२२ आवास सर्भे’ अनुसार, अपार्टमेन्टमा बस्नेहरूको प्रतिशत ५१.९% छ, जुन कुल घरपरिवारको आधाभन्दा बढी हो। अपार्टमेन्टहरू बस्नका लागि सुविधाजनक र राम्रो सुरक्षा प्रणाली भएकाले लोकप्रिय छन्। नजिकै सुपरमार्केट, फिटनेस सेन्टर र सबै तहका विद्यालयहरू जस्ता सुविधाहरू पाइनु पनि यसको लोकप्रियताको अर्को कारण हो।",
+          "page": 207
+        },
+        {
+          "korean": "이에 비해 단독 주택에 거주하는 비율은 전체 가구의 30%도 안 됩니다. 이처럼 단독 주택에 사는 가구의 비율은 낮지만 최근 노년층을 중심으로 자연 환경이 좋은 도시 근교에 전원주택을 짓고 생활하는 사람들은 조금씩 늘고 있습니다.",
+          "english": "In contrast, the percentage of people living in single-family houses is less than 30% of all households. While the percentage of households living in single-family houses is low, there has been a slight increase in people, especially the elderly, who build and live in rural houses in the suburbs with good natural environments.",
+          "nepali": "यसको विपरीत, एकल-परिवार घरमा बस्ने मानिसहरूको प्रतिशत कुल घरपरिवारको ३०% भन्दा कम छ। एकल-परिवार घरमा बस्ने घरपरिवारको प्रतिशत कम भए तापनि, विशेष गरी वृद्धवृद्धाहरू राम्रो प्राकृतिक वातावरण भएको उपनगरका ग्रामीण घरहरू बनाएर बस्ने क्रम थोरै बढेको छ।",
+          "page": 207
+        },
+        {
+          "korean": "이외에 보통 ‘빌라’라고 부르는 다세대주택이나 연립주택에 사는 가구도 전체의 약 10%를 차지하고 있습니다.",
+          "english": "In addition, about 10% of households live in multi-family houses or townhouses, commonly called ‘villas.’",
+          "nepali": "यसका साथै, लगभग १०% घरपरिवारहरू सामान्यतया ‘भिल्ला’ भनिने बहु-परिवार घर वा टाउनहाउसमा बस्छन्।",
+          "page": 207
+        },
+        {
+          "korean": "최근에는 1인 가구가 증가하면서 학교나 직장 근처의 원룸이나 오피스텔에 사는 젊은 사람들이 늘고 있습니다. 원룸이나 오피스텔은 침실이나 화장실, 주방이 한 공간에 있어 편리하고, 필수적인 가전제품이 구비되어 있는 경우가 많아 혼자 사는 사람들에게 인기가 좋습니다.",
+          "english": "Recently, as the number of single-person households has increased. More young people are living in studio apartments or officetels near schools and workplaces. Studio apartments and officetels are popular among people living alone because they combine a bedroom, bathroom, and kitchen in one space and often come equipped with essential home appliances, thus making them convenient.",
+          "nepali": "हालै एकल-व्यक्ति घरपरिवारको संख्या बढेसँगै विद्यालय र कार्यस्थल नजिकैका वन-रुम वा अफिसटेलमा बस्ने युवाहरू बढेका छन्। वन-रुम र अफिसटेल एक्लै बस्नेहरूका लागि लोकप्रिय छन् किनभने तिनमा एउटै ठाउँमा सुत्ने कोठा, बाथरुम र भान्सा हुन्छ र प्रायः आवश्यक घरायसी सामानहरू पनि जडान गरिएका हुन्छन्, त्यसैले यी सुविधाजनक हुन्छन्।",
+          "page": 207
+        }
+      ]
+    }
+  ],
+  "pairing_uncertain_units": []
+}
