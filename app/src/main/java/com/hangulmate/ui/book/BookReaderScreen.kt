@@ -1,6 +1,7 @@
 package com.hangulmate.ui.book
 
 import android.graphics.BitmapFactory
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -319,6 +320,7 @@ private fun PageReader(
  * the page instead of scrolling the chapter. At fit scale canPan is
  * false, so normal chapter scrolling is untouched.
  */
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun ZoomablePageImage(
     assetPath: String,
@@ -435,6 +437,7 @@ private fun decodePage(
  * on a gesture being recognised. No scrolling parent here, so the
  * transform detector has no gesture competitor.
  */
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
     val context = LocalContext.current
