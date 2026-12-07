@@ -1,0 +1,467 @@
+{
+ "chapter": 38,
+ "title_ko": "기계 조립",
+ "title_ne": "मेसिन जोडाइ",
+ "title_en": "Machine Assembly",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "조립 공구와 부품에 대해 말할 수 있다.",
+     "english": "Can talk about assembly tools and parts.",
+     "nepali": "जोडाइ औजार र पार्टहरूबारे कुरा गर्न सकिन्छ।",
+     "page": 86
+    },
+    {
+     "korean": "공구 사용법에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about how to use tools.",
+     "nepali": "औजार प्रयोग गर्ने तरिकाबारे सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 86
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "조립 공구와 부품",
+   "title_ne": "जोडाइ औजार र पार्टहरू",
+   "items": [
+    {
+     "korean": "플라이어",
+     "english": "pliers",
+     "nepali": "प्लायर्स",
+     "page": 87
+    },
+    {
+     "korean": "롱 노즈 플라이어",
+     "english": "long-nosed pliers",
+     "nepali": "लामो नाके प्लायर्स",
+     "page": 87
+    },
+    {
+     "korean": "펜치",
+     "english": "pincers",
+     "nepali": "पिन्चर (चिम्टा)",
+     "page": 87
+    },
+    {
+     "korean": "니퍼",
+     "english": "nippers",
+     "nepali": "निपर",
+     "page": 87
+    },
+    {
+     "korean": "스패너",
+     "english": "wrench",
+     "nepali": "रिन्च (स्प्यानर)",
+     "page": 87
+    },
+    {
+     "korean": "멍키 스패너",
+     "english": "adjustable wrench",
+     "nepali": "मिलाउन मिल्ने रिन्च",
+     "page": 87
+    },
+    {
+     "korean": "토크 렌치",
+     "english": "torque wrench",
+     "nepali": "टर्क रिन्च",
+     "page": 87
+    },
+    {
+     "korean": "육각 렌치",
+     "english": "hex key",
+     "nepali": "हेक्स कुञ्जी",
+     "page": 87
+    },
+    {
+     "korean": "파이프 렌치",
+     "english": "pipe wrench",
+     "nepali": "पाइप रिन्च",
+     "page": 87
+    },
+    {
+     "korean": "볼트",
+     "english": "bolt",
+     "nepali": "बोल्ट",
+     "page": 87
+    },
+    {
+     "korean": "너트",
+     "english": "nut",
+     "nepali": "नट",
+     "page": 87
+    },
+    {
+     "korean": "나사못",
+     "english": "screw",
+     "nepali": "स्क्रु",
+     "page": 87
+    },
+    {
+     "korean": "조이다",
+     "english": "to tighten",
+     "nepali": "कस्नु",
+     "page": 87
+    },
+    {
+     "korean": "풀다",
+     "english": "to loosen",
+     "nepali": "खुकुलो पार्नु",
+     "page": 87
+    },
+    {
+     "korean": "상태",
+     "english": "condition",
+     "nepali": "अवस्था",
+     "page": 87
+    },
+    {
+     "korean": "확인하다",
+     "english": "to confirm",
+     "nepali": "पुष्टि गर्नु",
+     "page": 87
+    },
+    {
+     "korean": "조립하다",
+     "english": "to assemble",
+     "nepali": "जोड्नु",
+     "page": 87
+    },
+    {
+     "korean": "단단하다",
+     "english": "to be solid",
+     "nepali": "बलियो हुनु",
+     "page": 87
+    },
+    {
+     "korean": "파손되다",
+     "english": "to be damaged",
+     "nepali": "क्षति हुनु",
+     "page": 87
+    },
+    {
+     "korean": "느슨하다",
+     "english": "to be loose",
+     "nepali": "खुकुलो हुनु",
+     "page": 87
+    },
+    {
+     "korean": "고정하다",
+     "english": "to make something fixed",
+     "nepali": "स्थिर गर्नु",
+     "page": 87
+    },
+    {
+     "korean": "조절하다",
+     "english": "to control",
+     "nepali": "नियन्त्रण/मिलाउनु",
+     "page": 87
+    },
+    {
+     "korean": "철사",
+     "english": "wire",
+     "nepali": "तार",
+     "page": 87
+    },
+    {
+     "korean": "힘",
+     "english": "strength",
+     "nepali": "बल",
+     "page": 87
+    },
+    {
+     "korean": "분해하다",
+     "english": "to disassemble",
+     "nepali": "खोल्नु (छुट्याउनु)",
+     "page": 87
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-(으)면서",
+   "title_ne": "-(으)면서",
+   "items": [
+    {
+     "korean": "-(으)면서",
+     "english": "‘-(으)면서’ is attached to verbs or adjectives to indicate that the actions in the first and second clauses happen simultaneously, or that the states in both clauses are maintained at the same time.",
+     "nepali": "‘-(으)면서’ क्रिया वा विशेषणमा जोडिएर अगाडिको खण्डको कार्य पछाडिको खण्डको कार्यसँगै एकै समयमा हुने, वा अगाडि र पछाडि दुवै खण्डमा भनिएको अवस्था एकै समयमा कायम रहेको जनाउँछ।",
+     "page": 88
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद १",
+   "items": [
+    {
+     "korean": "조립할 때 쓸 부품하고 공구는 준비됐어요?",
+     "english": "Are the parts and tools ready for assembly?",
+     "nepali": "जोड्दा प्रयोग गर्ने पार्ट र औजार तयार भयो?",
+     "page": 89
+    },
+    {
+     "korean": "네, 볼트하고 너트, 토크 렌치를 준비해 놓았습니다. 그리고 이게 오늘 조립할 기계의 도면입니다. 그런데 반장님, 여기 있는 토크 값이 뭐예요?",
+     "english": "Yes, I've prepared the bolts, nuts, and torque wrench, and here is the blueprint for today's machine assembly. By the way, what does the torque value here mean?",
+     "nepali": "हो, बोल्ट, नट, टर्क रिन्च तयार गरेर राखेको छु। अनि यो आज जोड्ने मेसिनको नक्सा हो। तर बान्जाङनिम, यहाँ भएको टर्क मान भनेको के हो?",
+     "page": 89
+    },
+    {
+     "korean": "볼트를 돌릴 때 들어가는 힘을 말해요. 여기 있는 토크 값대로 조여야 볼트가 파손되지 않아요.",
+     "english": "It refers to the amount of force needed to tighten the bolt. You must tighten it according to the torque value to not damage the bolt.",
+     "nepali": "बोल्ट घुमाउँदा लाग्ने बललाई भन्छ। यहाँ भएको टर्क मानअनुसार कस्नुपर्छ, तब बोल्ट क्षति हुँदैन।",
+     "page": 89
+    },
+    {
+     "korean": "아, 그래서 토크 렌치가 있어야 되네요.",
+     "english": "Ah, so that's why the torque wrench is necessary.",
+     "nepali": "आ, त्यसैले टर्क रिन्च चाहिने रहेछ।",
+     "page": 89
+    },
+    {
+     "korean": "네, 맞아요. 토크 렌치가 있으면 토크 값을 미리 설정해서 볼트를 조일 수 있어요.",
+     "english": "Yes, with the torque wrench, you can set the torque value in advance and tighten the bolt accordingly.",
+     "nepali": "हो, ठीक हो। टर्क रिन्च भए टर्क मान पहिले नै सेट गरेर बोल्ट कस्न सकिन्छ।",
+     "page": 89
+    },
+    {
+     "korean": "아, 이제 이해했습니다. 그럼 도면을 보면서 토크 값을 먼저 확인하겠습니다.",
+     "english": "I understand now. I will check the torque value first while reading the blueprint.",
+     "nepali": "आ, अब बुझेँ। त्यसो भए नक्सा हेर्दै टर्क मान पहिले पुष्टि गर्नेछु।",
+     "page": 89
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "조립 및 분해 작업 관련 어휘",
+   "title_ne": "जोडाइ तथा खोलाइ कार्यसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "일자 드라이버",
+     "english": "flat-head screwdriver",
+     "nepali": "सिधा स्क्रुड्राइभर",
+     "page": 90
+    },
+    {
+     "korean": "십자드라이버",
+     "english": "phillips screwdriver",
+     "nepali": "क्रस स्क्रुड्राइभर",
+     "page": 90
+    },
+    {
+     "korean": "베어링",
+     "english": "bearings",
+     "nepali": "बेयरिङ",
+     "page": 90
+    },
+    {
+     "korean": "기어",
+     "english": "gear",
+     "nepali": "गियर",
+     "page": 90
+    },
+    {
+     "korean": "코일 스프링",
+     "english": "coil spring",
+     "nepali": "क्वाइल स्प्रिङ",
+     "page": 90
+    },
+    {
+     "korean": "풀러",
+     "english": "puller",
+     "nepali": "पुलर",
+     "page": 90
+    },
+    {
+     "korean": "수준기",
+     "english": "level instrument",
+     "nepali": "लेभल नाप्ने यन्त्र",
+     "page": 90
+    },
+    {
+     "korean": "육각형",
+     "english": "hexagon",
+     "nepali": "षट्भुज",
+     "page": 90
+    },
+    {
+     "korean": "사각형",
+     "english": "quadrilateral",
+     "nepali": "चतुर्भुज",
+     "page": 90
+    },
+    {
+     "korean": "원형",
+     "english": "circle",
+     "nepali": "गोलो",
+     "page": 90
+    },
+    {
+     "korean": "마모되다",
+     "english": "to be worn down",
+     "nepali": "खिइनु",
+     "page": 90
+    },
+    {
+     "korean": "교체하다",
+     "english": "to substitute",
+     "nepali": "साट्नु",
+     "page": 90
+    },
+    {
+     "korean": "생기다",
+     "english": "to be formed",
+     "nepali": "बन्नु",
+     "page": 90
+    },
+    {
+     "korean": "없어지다",
+     "english": "to disappear",
+     "nepali": "हराउनु",
+     "page": 90
+    },
+    {
+     "korean": "경사",
+     "english": "slope",
+     "nepali": "भिरालो",
+     "page": 90
+    },
+    {
+     "korean": "해결",
+     "english": "solution",
+     "nepali": "समाधान",
+     "page": 90
+    },
+    {
+     "korean": "자석",
+     "english": "magnet",
+     "nepali": "चुम्बक",
+     "page": 90
+    },
+    {
+     "korean": "가져오다",
+     "english": "to bring",
+     "nepali": "ल्याउनु",
+     "page": 90
+    },
+    {
+     "korean": "평평하다",
+     "english": "to be flat",
+     "nepali": "समतल हुनु",
+     "page": 90
+    },
+    {
+     "korean": "축",
+     "english": "shaft",
+     "nepali": "धुरा",
+     "page": 90
+    },
+    {
+     "korean": "돌아가다",
+     "english": "to rotate",
+     "nepali": "घुम्नु",
+     "page": 90
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-는 중이다",
+   "title_ne": "-는 중이다",
+   "items": [
+    {
+     "korean": "-는 중이다",
+     "english": "‘-는 중이다’ is attached to verbs to indicate that an action is currently in progress.",
+     "nepali": "‘-는 중이다’ क्रियामा जोडिएर कुनै कार्य चलिरहेको जनाउँछ।",
+     "page": 91
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद २",
+   "items": [
+    {
+     "korean": "지금 무슨 작업을 하고 있어요?",
+     "english": "What task are you doing right now?",
+     "nepali": "अहिले के काम गरिरहनुभएको छ?",
+     "page": 92
+    },
+    {
+     "korean": "나사못을 조이는 중입니다. 방금 조립이 끝났는데 이 부분이 단단하게 고정이 안 되어 있어서요.",
+     "english": "I'm tightening the screws. I just finished the assembly, but this part isn't fixed tightly enough.",
+     "nepali": "स्क्रु कस्ने क्रममा छु। भर्खर जोडाइ सकियो, तर यो भाग बलियो गरी स्थिर भएको छैन।",
+     "page": 92
+    },
+    {
+     "korean": "여기는 공간이 좁아서 자석식 드라이버로 조립해야 될 거예요. 한 손으로 나사와 드라이버를 다룰 수 있어서 좁은 곳에 있는 나사를 쉽게 조일 수 있어요. 공구함에 있으니까 그걸로 작업해 보세요.",
+     "english": "Since the space here is narrow, you'll need to assemble it with a magnetic screwdriver. You can use one hand for both the screw and the screwdriver, making it easier to tighten screws in tight spaces. It's in the toolbox, so try using it.",
+     "nepali": "यहाँ ठाउँ साँघुरो भएकाले चुम्बकीय स्क्रुड्राइभरले जोड्नुपर्छ। एक हातले स्क्रु र ड्राइभर दुवै समात्न सकिने भएकाले साँघुरो ठाउँमा भएको स्क्रु सजिलै कस्न सकिन्छ। औजार बाकसमा छ, त्यसैले त्यसैले काम गरेर हेर्नुहोस्।",
+     "page": 92
+    },
+    {
+     "korean": "네, 자석식 드라이버로 다시 조립해 보겠습니다.",
+     "english": "Okay, I'll try assembling it again using the magnetic screwdriver.",
+     "nepali": "हुन्छ, चुम्बकीय स्क्रुड्राइभरले फेरि जोडेर हेर्नेछु।",
+     "page": 92
+    },
+    {
+     "korean": "아, 그리고 작업할 때 이물질을 자주 제거해 주세요. 자석에 금속 이물질이 쉽게 붙어요.",
+     "english": "Also, when you are working, please frequently remove any foreign objects. Metal debris tends to stick to the magnet.",
+     "nepali": "आ, अनि काम गर्दा बाहिरी पदार्थ बारम्बार हटाइदिनुहोस्। चुम्बकमा धातुको बाहिरी पदार्थ सजिलै टाँसिन्छ।",
+     "page": 92
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "지금 통화 괜찮으세요?",
+   "title_ne": "अहिले फोन गरे हुन्छ?",
+   "items": [
+    {
+     "korean": "지금 통화 괜찮으세요?",
+     "english": "Is it okay to call right now?",
+     "nepali": "अहिले फोन गरे हुन्छ?",
+     "page": 92
+    },
+    {
+     "korean": "네, 괜찮아요. 무슨 일 있어요?",
+     "english": "Yes, it's fine. What's going on?",
+     "nepali": "हो, हुन्छ। के काम छ?",
+     "page": 92
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "한국의 자동차 산업",
+   "title_ne": "कोरियाको गाडी उद्योग",
+   "items": [
+    {
+     "korean": "자동차 산업은 한국의 주요 성장 동력 산업의 하나입니다. 한국은 수출을 중심으로 자동차 산업을 꾸준히 발전시켜 2023년 기준 세계 5위의 자동차 생산국이 되었습니다. 2023년 세계 자동차 시장의 점유율을 보면 일본이 29.1%로 1위, 유럽이 24.9%로 2위, 3위는 17.9%의 중국이며, 점유율 8.5%의 한국은 15.2%인 미국에 이어 5위를 차지하였습니다.",
+     "english": "The automotive industry is one of Korea's major growth industries. Korea has steadily developed its automotive sector with a focus on exports, becoming the world's fifth-largest car producer as of 2023. In the global automotive market share for 2023, Japan leads with 29.1%, Europe ranks second with 24.9%, China is third with 17.9%, fourth is the United States with 15.2%, and Korea follows with 8.5%.",
+     "nepali": "गाडी उद्योग कोरियाको मुख्य वृद्धि उद्योगमध्ये एक हो। कोरियाले निर्यातलाई केन्द्रमा राखेर गाडी उद्योग निरन्तर विकास गरी सन् २०२३ सम्म विश्व पाँचौं गाडी उत्पादक देश बनेको छ। सन् २०२३ को विश्व गाडी बजार हिस्सेदारी हेर्दा जापान २९.१% ले पहिलो, युरोप २४.९% ले दोस्रो, तेस्रो १७.९% चीन हो, हिस्सा ८.५% भएको कोरियाले १५.२% भएको अमेरिकापछि पाँचौं स्थान ओगटेको छ।",
+     "page": 93
+    },
+    {
+     "korean": "한국의 자동차 기업들은 최근 전기차(EV)나 수소차와 같은 친환경 자동차 분야의 기술 개발에 많은 투자를 하고 있습니다. 친환경 자동차 분야의 기술 혁신을 바탕으로 현대자동차와 기아자동차는 2024년 1분기를 기준으로 전기차 판매 실적에서 세계 4위에 오르기도 했습니다. 또한 미래 자동차 기술의 핵심인 자율주행 기술의 연구와 개발에도 투자를 아끼지 않고 있습니다.",
+     "english": "Korean automotive companies are heavily investing in the development of eco-friendly vehicles like electric vehicles (EVs) and hydrogen vehicles. Hyundai Motor and Kia Motors ranked fourth in global electric vehicle sales in the first quarter of 2024 based on technological innovations in the eco-friendly automotive sector. They are also dedicating substantial resources to researching and developing autonomous driving technology, which is considered to be a key aspect of future automotive advancements.",
+     "nepali": "कोरियाका गाडी कम्पनीहरू हालै विद्युतीय गाडी (EV) वा हाइड्रोजन गाडीजस्ता वातावरणमैत्री गाडी क्षेत्रको प्रविधि विकासमा धेरै लगानी गरिरहेका छन्। वातावरणमैत्री गाडी क्षेत्रको प्रविधि नवीनताका आधारमा हुन्डाई मोटर र किया मोटर्स सन् २०२४ को पहिलो त्रैमासिकलाई आधार मानेर विद्युतीय गाडी बिक्री उपलब्धिमा विश्व चौथो स्थानमा पुगेका छन्। साथै भविष्यको गाडी प्रविधिको मुख्य मानिने स्वचालित ड्राइभिङ प्रविधिको अनुसन्धान र विकासमा पनि लगानी गर्न कन्जुस्याइँ गरिरहेका छैनन्।",
+     "page": 93
+    },
+    {
+     "korean": "한국의 주요 자동차 회사들은 글로벌 경쟁력을 바탕으로 현재 세계 시장에서 선도적인 역할을 하고 있습니다. 한국에는 현대자동차, 기아자동차, KGM, 한국GM, 르노코리아 등 다양한 기업이 있는데 그중 현대자동차는 2023년 자동차 판매량에서 세계 3위를 차지한 글로벌 기업입니다.",
+     "english": "Various Korean companies such as Hyundai Motor, Kia Motors, KGM, GM Korea, and Renault Korea operate in the automotive industry. Among them, Hyundai Motor is a global leader, ranking third in global car sales in 2023.",
+     "nepali": "हुन्डाई मोटर, किया मोटर्स, KGM, GM कोरिया, रेनो कोरियाजस्ता विभिन्न कम्पनीहरू छन्, तीमध्ये हुन्डाई मोटर सन् २०२३ मा विश्व गाडी बिक्रीमा तेस्रो स्थान ओगटेको विश्वव्यापी कम्पनी हो।",
+     "page": 93
+    }
+   ]
+  }
+ ]
+}

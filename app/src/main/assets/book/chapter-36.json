@@ -1,0 +1,455 @@
+{
+ "chapter": 36,
+ "title_ko": "출하 관리",
+ "title_ne": "चालानी व्यवस्थापन",
+ "title_en": "Shipment Management",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "포장 작업 과정에 대해 듣고 이해할 수 있다.",
+     "english": "Can listen to and understand the elements of the packaging process.",
+     "nepali": "प्याकेजिङ प्रक्रियाका तत्वहरू सुनेर बुझ्न सकिन्छ।",
+     "page": 66
+    },
+    {
+     "korean": "출하 작업 진행 상황에 대해 말할 수 있다.",
+     "english": "Can talk about the progress of the shipping process.",
+     "nepali": "चालानी प्रक्रियाको प्रगतिबारे कुरा गर्न सकिन्छ।",
+     "page": 66
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "포장 및 적재 작업 관련 어휘",
+   "title_ne": "प्याकेजिङ र लोडिङ कार्यसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "싸다/포장하다",
+     "english": "to package",
+     "nepali": "प्याक गर्नु",
+     "page": 67
+    },
+    {
+     "korean": "담다/넣다",
+     "english": "to put in",
+     "nepali": "हाल्नु/राख्नु",
+     "page": 67
+    },
+    {
+     "korean": "분류하다",
+     "english": "to sort",
+     "nepali": "छुट्याउनु",
+     "page": 67
+    },
+    {
+     "korean": "묶다",
+     "english": "to tie",
+     "nepali": "बाँध्नु",
+     "page": 67
+    },
+    {
+     "korean": "밀봉하다",
+     "english": "to seal",
+     "nepali": "सिल गर्नु",
+     "page": 67
+    },
+    {
+     "korean": "라벨을 붙이다",
+     "english": "to attach a label",
+     "nepali": "लेबल टाँस्नु",
+     "page": 67
+    },
+    {
+     "korean": "나르다",
+     "english": "to carry",
+     "nepali": "बोक्नु",
+     "page": 67
+    },
+    {
+     "korean": "쌓다",
+     "english": "to stack",
+     "nepali": "थुपार्नु",
+     "page": 67
+    },
+    {
+     "korean": "포장 기준서",
+     "english": "packaging instructions",
+     "nepali": "प्याकेजिङ निर्देशन",
+     "page": 67
+    },
+    {
+     "korean": "완충재",
+     "english": "cushioning material",
+     "nepali": "कुसन सामग्री",
+     "page": 67
+    },
+    {
+     "korean": "방청지",
+     "english": "rust-proof paper",
+     "nepali": "खिया-रोक्ने कागज",
+     "page": 67
+    },
+    {
+     "korean": "파렛트(팰릿)",
+     "english": "pallet",
+     "nepali": "प्यालेट",
+     "page": 67
+    },
+    {
+     "korean": "깨지다",
+     "english": "to break",
+     "nepali": "भाँचिनु",
+     "page": 67
+    },
+    {
+     "korean": "녹슬다",
+     "english": "to rust",
+     "nepali": "खिया लाग्नु",
+     "page": 67
+    },
+    {
+     "korean": "업체",
+     "english": "company",
+     "nepali": "कम्पनी",
+     "page": 67
+    },
+    {
+     "korean": "지시하다",
+     "english": "to instruct",
+     "nepali": "निर्देशन दिनु",
+     "page": 67
+    },
+    {
+     "korean": "갖다 놓다",
+     "english": "to bring and put",
+     "nepali": "ल्याएर राख्नु",
+     "page": 67
+    },
+    {
+     "korean": "꼼꼼하다",
+     "english": "to be meticulous",
+     "nepali": "चिटिक्क/सावधान हुनु",
+     "page": 67
+    },
+    {
+     "korean": "운송하다",
+     "english": "to ship/transport",
+     "nepali": "चालानी/ढुवानी गर्नु",
+     "page": 67
+    },
+    {
+     "korean": "손상되다",
+     "english": "to get damaged",
+     "nepali": "क्षति हुनु",
+     "page": 67
+    },
+    {
+     "korean": "신경을 쓰다",
+     "english": "to pay attention",
+     "nepali": "ध्यान दिनु",
+     "page": 67
+    },
+    {
+     "korean": "크기",
+     "english": "size",
+     "nepali": "आकार",
+     "page": 67
+    },
+    {
+     "korean": "-별",
+     "english": "by (a category)",
+     "nepali": "अनुसार (वर्ग)",
+     "page": 67
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-(으)ㄴ",
+   "title_ne": "-(으)ㄴ",
+   "items": [
+    {
+     "korean": "-(으)ㄴ",
+     "english": "‘-(으)ㄴ’ is attached to a verb to describe the noun that follows and indicates that the action took place in the past or that the result of a completed action is maintained.",
+     "nepali": "‘-(으)ㄴ’ क्रियामा जोडिएर पछाडि आउने नामको वर्णन गर्छ र कार्य विगतमा भएको वा सकिएको कार्यको परिणाम कायम रहेको जनाउँछ।",
+     "page": 68
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद १",
+   "items": [
+    {
+     "korean": "반장님, 이제 포장 작업을 시작하면 될까요?",
+     "english": "Banjangnim, can we start the packaging process now?",
+     "nepali": "बान्जाङनिम, अब प्याकेजिङ कार्य सुरु गरे हुन्छ?",
+     "page": 69
+    },
+    {
+     "korean": "상자하고 포장지, 완충재 모두 갖다 놓았지요?",
+     "english": "You have prepared the boxes, packaging material, and cushioning materials, right?",
+     "nepali": "बाकस, प्याकेजिङ सामग्री र कुसन सामग्री सबै ल्याएर राख्नुभएको छ, हैन?",
+     "page": 69
+    },
+    {
+     "korean": "네, 작업장에 준비해 놓았어요.",
+     "english": "Yes, I have prepared and put everything on the work space.",
+     "nepali": "हो, कार्यस्थलमा तयार गरेर राखेको छु।",
+     "page": 69
+    },
+    {
+     "korean": "포장할 때 완충재로 제품을 꼼꼼하게 싸는 게 중요해요. 그렇게 하지 않으면 운송할 때 제품이 손상될 수 있어요.",
+     "english": "It's important to wrap the product carefully with cushioning materials when packaging. If not, the product might get damaged during transport.",
+     "nepali": "प्याकेजिङ गर्दा कुसन सामग्रीले उत्पादनलाई चिटिक्कसँग बेर्नु महत्त्वपूर्ण छ। नत्र ढुवानी गर्दा उत्पादन क्षति हुन सक्छ।",
+     "page": 69
+    },
+    {
+     "korean": "네, 신경 써서 할게요. 포장 작업은 5시 전까지 끝내면 되지요?",
+     "english": "Yes, I'll make sure to pay attention to that. We should finish the packaging process before 5 o'clock, right?",
+     "nepali": "हुन्छ, ध्यान दिएर गर्छु। प्याकेजिङ कार्य ५ बजेभन्दा अगाडि सक्नुपर्छ, हैन?",
+     "page": 69
+    },
+    {
+     "korean": "맞아요. 포장이 끝난 상자는 크기별로 분류해서 파렛트에 쌓아 놓으세요.",
+     "english": "That's right. Once the packaging is done, sort the boxes by size and stack them on the pallets.",
+     "nepali": "हो। प्याकेजिङ सकिएपछि बाकसहरू आकारअनुसार छुट्याएर प्यालेटमा थुपारेर राख्नुहोस्।",
+     "page": 69
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "출하 관리 관련 어휘",
+   "title_ne": "चालानी व्यवस्थापनसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "입고하다",
+     "english": "to receive (goods)",
+     "nepali": "भित्र्याउनु (सामान)",
+     "page": 70
+    },
+    {
+     "korean": "출고하다",
+     "english": "to take out (goods)",
+     "nepali": "बाहिर निकाल्नु (सामान)",
+     "page": 70
+    },
+    {
+     "korean": "검수하다",
+     "english": "to inspect",
+     "nepali": "जाँच गर्नु",
+     "page": 70
+    },
+    {
+     "korean": "운반하다",
+     "english": "to transport",
+     "nepali": "ढुवानी गर्नु",
+     "page": 70
+    },
+    {
+     "korean": "싣다/적재하다",
+     "english": "to load",
+     "nepali": "लोड गर्नु",
+     "page": 70
+    },
+    {
+     "korean": "내리다",
+     "english": "to unload",
+     "nepali": "झार्नु",
+     "page": 70
+    },
+    {
+     "korean": "출하하다",
+     "english": "to ship",
+     "nepali": "चालानी गर्नु",
+     "page": 70
+    },
+    {
+     "korean": "납품하다",
+     "english": "to deliver",
+     "nepali": "डेलिभरी गर्नु",
+     "page": 70
+    },
+    {
+     "korean": "지게차",
+     "english": "forklift",
+     "nepali": "फोर्कलिफ्ट",
+     "page": 70
+    },
+    {
+     "korean": "핸드 파렛트(핸드 팰릿)",
+     "english": "hand pallet",
+     "nepali": "ह्यान्ड प्यालेट",
+     "page": 70
+    },
+    {
+     "korean": "핸드 카트",
+     "english": "hand trolley",
+     "nepali": "ह्यान्ड ट्रली",
+     "page": 70
+    },
+    {
+     "korean": "대차",
+     "english": "dolly",
+     "nepali": "डली",
+     "page": 70
+    },
+    {
+     "korean": "출하량",
+     "english": "shipment volume",
+     "nepali": "चालानी परिमाण",
+     "page": 70
+    },
+    {
+     "korean": "수량",
+     "english": "quantity",
+     "nepali": "सङ्ख्या",
+     "page": 70
+    },
+    {
+     "korean": "빠짐없이",
+     "english": "without exception, perfectly",
+     "nepali": "नछुटाई, पूर्ण रूपमा",
+     "page": 70
+    },
+    {
+     "korean": "수고하다",
+     "english": "to put in effort",
+     "nepali": "मेहनत गर्नु",
+     "page": 70
+    },
+    {
+     "korean": "맞추다",
+     "english": "to adjust",
+     "nepali": "मिलाउनु",
+     "page": 70
+    },
+    {
+     "korean": "떨어지다",
+     "english": "to fall",
+     "nepali": "खस्नु",
+     "page": 70
+    },
+    {
+     "korean": "밧줄",
+     "english": "rope",
+     "nepali": "डोरी",
+     "page": 70
+    },
+    {
+     "korean": "중량",
+     "english": "weight",
+     "nepali": "तौल",
+     "page": 70
+    },
+    {
+     "korean": "주의하다",
+     "english": "to take caution",
+     "nepali": "सावधानी अपनाउनु",
+     "page": 70
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-겠-",
+   "title_ne": "-겠-",
+   "items": [
+    {
+     "korean": "-겠-",
+     "english": "‘-겠-’ is attached to a verb to express the speaker's intention. The subject must be in the first person.",
+     "nepali": "‘-겠-’ क्रियामा जोडिएर बोल्ने व्यक्तिको इच्छा जनाउँछ। कर्ता प्रथम पुरुष हुनुपर्छ।",
+     "page": 71
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद २",
+   "items": [
+    {
+     "korean": "오늘 납품할 상품은 모두 준비됐지요?",
+     "english": "Are all the products ready for delivery today?",
+     "nepali": "आज डेलिभरी गर्ने सामान सबै तयार भयो?",
+     "page": 72
+    },
+    {
+     "korean": "네, 이쪽에 있는 물건들이 오늘 출하할 상품입니다.",
+     "english": "Yes, the items over here are the products to be shipped today.",
+     "nepali": "हो, यतातिरका सामान आज चालानी गर्ने उत्पादन हुन्।",
+     "page": 72
+    },
+    {
+     "korean": "한번 봅시다. 수량도 맞고 상자에 라벨도 빠짐없이 붙여 놓았네요. 수고했어요.",
+     "english": "Let's have a look. The quantities are correct, and all the labels have been attached to the boxes perfectly. Good job.",
+     "nepali": "एकचोटि हेरौं। सङ्ख्या पनि मिलेको छ र बाकसमा लेबल पनि नछुटाई टाँसेको रहेछ। मेहनत गर्नुभयो।",
+     "page": 72
+    },
+    {
+     "korean": "아닙니다. 그럼, 출하 시간에 맞춰서 상자를 차에 실어 놓겠습니다.",
+     "english": "Thank you. Then, I will load the boxes onto the vehicle in time for the shipping.",
+     "nepali": "धन्यवाद। त्यसो भए चालानी समयमा मिलाएर बाकसहरू गाडीमा लोड गरेर राख्नेछु।",
+     "page": 72
+    },
+    {
+     "korean": "출하량이 많으니까 지게차로 옮기는 게 좋겠어요. 그리고 차에 상자를 실을 때 너무 높게 쌓지 마세요. 운송할 때 위험할 수 있어요.",
+     "english": "Since there is a large quantity to be shipped, it's better to move them with a forklift. Also, don't stack the boxes too high when loading them onto the vehicle. It could be dangerous during transport.",
+     "nepali": "चालानी परिमाण धेरै भएकाले फोर्कलिफ्टले सार्नु राम्रो हुन्छ। अनि गाडीमा बाकस लोड गर्दा धेरै अग्लो थुपार्नुहुँदैन। ढुवानी गर्दा खतरा हुन सक्छ।",
+     "page": 72
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "안부 전해 주세요.",
+   "title_ne": "मेरो हालचाल सुनाइदिनुहोस्।",
+   "items": [
+    {
+     "korean": "안부 전해 주세요.",
+     "english": "Pass my regards.",
+     "nepali": "मेरो हालचाल सुनाइदिनुहोस्।",
+     "page": 72
+    },
+    {
+     "korean": "오랜만에 프엉 씨를 만나기로 했어요.",
+     "english": "I'm going to meet Phuong after not having seen her for a long time.",
+     "nepali": "धेरै समयपछि फुओङलाई भेट्ने भएको छु।",
+     "page": 72
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "한국의 무역 특성",
+   "title_ne": "कोरियाली व्यापारका विशेषताहरू",
+   "items": [
+    {
+     "korean": "한국은 무역 의존도가 높은 국가라고 할 수 있습니다. 천연자원이 부족하고 내수시장이 작은 편이기 때문에 한국 정부는 지속적으로 수출 주도 정책을 펴 왔습니다. 이와 같은 정책에 따라 한국은 국제 무역을 통하여 성장하기 시작하여 2010년대에는 무역 규모가 1조 달러를 돌파하였습니다.",
+     "english": "Korea is a country with a high dependence on trade. Due to its lack of natural resources and its relatively small domestic market, the Korean government has consistently pursued export-driven policies. As a result Korea began to grow through international trade, and by the 2010s, its trade volume surpassed 1 trillion dollars.",
+     "nepali": "कोरिया व्यापारमा धेरै निर्भर देश हो भन्न सकिन्छ। प्राकृतिक स्रोतको कमी र तुलनात्मक रूपमा सानो आन्तरिक बजारका कारण कोरियाली सरकारले निरन्तर निर्यात-केन्द्रित नीति अपनाउँदै आएको छ। यस्तो नीतिअनुसार कोरिया अन्तर्राष्ट्रिय व्यापारबाट वृद्धि हुन थाल्यो र २०१० को दशकमा व्यापार परिमाण १ ट्रिलियन डलर नाघ्यो।",
+     "page": 73
+    },
+    {
+     "korean": "한국의 무역은 부족한 천연자원은 수입하고, 이를 혁신적인 기술로 가공하여 고부가가치 제품을 만들어 수출하는 특성을 보입니다. 주요 수입 품목은 원유, 천연가스, 철강 원자재, 산업 기계 및 장비, 농산물 및 식료품 등이고, 주요 수출 품목은 반도체, 스마트폰, 자동차, 조선, 석유화학 제품, 배터리 등입니다. 한국과 무역을 가장 많이 하는 국가는 중국이며, 미국, 일본, 베트남 등이 그 뒤를 잇고 있습니다.",
+     "english": "Korea's trade is characterized by importing scarce natural resources and processing them with innovative technologies to create high value-added products for export. Major imports include crude oil, natural gas, steel raw materials, industrial machinery and equipment, and agricultural products and food. Its key export items are semiconductors, smartphones, automobiles, shipbuilding, petrochemical products, and batteries. Korea's largest trading partner is China, followed by the United States, Japan, and Vietnam.",
+     "nepali": "कोरियाली व्यापारको विशेषता भनेको कमी भएका प्राकृतिक स्रोत आयात गरी नवीन प्रविधिले प्रशोधन गरेर उच्च मूल्य-वर्धित उत्पादन बनाई निर्यात गर्नु हो। मुख्य आयात वस्तुमा कच्चा तेल, प्राकृतिक ग्यास, इस्पात कच्चा पदार्थ, औद्योगिक मेसिन तथा उपकरण, र कृषि उत्पादन तथा खाद्यान्न आदि छन्। मुख्य निर्यात वस्तुमा सेमिकन्डक्टर, स्मार्टफोन, गाडी, जहाज निर्माण, पेट्रोकेमिकल उत्पादन र ब्याट्री आदि छन्। कोरियासँग सबैभन्दा धेरै व्यापार गर्ने देश चीन हो, त्यसपछि अमेरिका, जापान, भियतनाम आदि छन्।",
+     "page": 73
+    },
+    {
+     "korean": "무역 의존도가 높은 한국은 다양한 국가와 자유무역협정(FTA)을 체결하여 무역의 장벽을 줄이고, 글로벌 시장에서의 경쟁력을 강화하고 있습니다. 아울러 특정 산업에 대한 의존도를 낮추고, 새로운 시장으로 진출하고자 수출 다변화를 위해 지속적으로 노력하고 있습니다.",
+     "english": "As a country with a high dependence on trade, Korea has signed various Free Trade Agreements (FTAs) with other countries to reduce trade barriers and strengthen its competitiveness in the global market. Additionally, Korea is making continuous efforts to diversify its exports, aiming to lower dependence on specific industries and expand into new markets.",
+     "nepali": "व्यापारमा धेरै निर्भर देश कोरियाले विभिन्न देशसँग स्वतन्त्र व्यापार सम्झौता (FTA) गरी व्यापार अवरोध घटाउने र विश्व बजारमा प्रतिस्पर्धात्मक क्षमता बलियो बनाउने काम गरेको छ। साथै, विशेष उद्योगमाथिको निर्भरता घटाउने र निर्यात विविधीकरण गरी नयाँ बजारमा विस्तार गर्ने निरन्तर प्रयास गरिरहेको छ।",
+     "page": 73
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "chapter": 39,
+ "title_ko": "금속 가공",
+ "title_ne": "धातु प्रशोधन",
+ "title_en": "Metal Processing",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "공구의 이름과 사용 방법을 말할 수 있다.",
+     "english": "Can talk about the names and usages of tools.",
+     "nepali": "औजारका नाम र प्रयोग तरिका भन्न सकिन्छ।",
+     "page": 96
+    },
+    {
+     "korean": "절단과 용접 작업에 대해 이야기할 수 있다.",
+     "english": "Can talk about cutting and welding work.",
+     "nepali": "काट्ने र वेल्डिङ कामबारे कुरा गर्न सकिन्छ।",
+     "page": 96
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "작업용 공구 관련 어휘",
+   "title_ne": "कार्यस्थल औजारसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "망치",
+     "english": "hammer",
+     "nepali": "हतौडा",
+     "page": 97
+    },
+    {
+     "korean": "전기 드릴",
+     "english": "electric drill",
+     "nepali": "विद्युतीय ड्रिल",
+     "page": 97
+    },
+    {
+     "korean": "쇠톱",
+     "english": "hacksaw",
+     "nepali": "फलाम काट्ने आरा",
+     "page": 97
+    },
+    {
+     "korean": "줄",
+     "english": "file",
+     "nepali": "रेती",
+     "page": 97
+    },
+    {
+     "korean": "정",
+     "english": "chisel",
+     "nepali": "छिनो",
+     "page": 97
+    },
+    {
+     "korean": "리머",
+     "english": "reamer",
+     "nepali": "रिमर",
+     "page": 97
+    },
+    {
+     "korean": "금 긋기 바늘",
+     "english": "scriber",
+     "nepali": "रेखा कोर्ने सुई",
+     "page": 97
+    },
+    {
+     "korean": "바이스",
+     "english": "vise",
+     "nepali": "भाइस",
+     "page": 97
+    },
+    {
+     "korean": "못을 박다",
+     "english": "to hammer a nail",
+     "nepali": "किला ठोक्नु",
+     "page": 97
+    },
+    {
+     "korean": "구멍을 뚫다",
+     "english": "to drill a hole",
+     "nepali": "प्वाल पार्नु",
+     "page": 97
+    },
+    {
+     "korean": "파이프를 자르다",
+     "english": "to cut a pipe",
+     "nepali": "पाइप काट्नु",
+     "page": 97
+    },
+    {
+     "korean": "금속을 깎다",
+     "english": "to shave metal",
+     "nepali": "धातु खुर्कनु",
+     "page": 97
+    },
+    {
+     "korean": "돌을 쪼다",
+     "english": "to chisel stone",
+     "nepali": "ढुङ्गा छिनोले काट्नु",
+     "page": 97
+    },
+    {
+     "korean": "구멍을 다듬다",
+     "english": "to smooth a hole",
+     "nepali": "प्वाल मिलाउनु",
+     "page": 97
+    },
+    {
+     "korean": "금을 긋다",
+     "english": "to draw a line",
+     "nepali": "रेखा कोर्नु",
+     "page": 97
+    },
+    {
+     "korean": "물체를 고정하다",
+     "english": "to fix/fasten an object",
+     "nepali": "वस्तु स्थिर गर्नु",
+     "page": 97
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-(으)라고 하다",
+   "title_ne": "-(으)라고 하다",
+   "items": [
+    {
+     "korean": "-(으)라고 하다",
+     "english": "‘-(으)라고 하다’ is attached to a verb to relay a command from someone else.",
+     "nepali": "‘-(으)라고 하다’ क्रियामा जोडिएर अरूले आदेश गरेको कुरा सुनाउँदा प्रयोग हुन्छ।",
+     "page": 98
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद १",
+   "items": [
+    {
+     "korean": "아궁 씨, 바쁘지 않으면 나 좀 도와줄래요?",
+     "english": "Agung, can you help me if you're not too busy?",
+     "nepali": "आगुङ, व्यस्त हुनुहुन्न भने मलाई अलि सहयोग गर्नुहुन्छ?",
+     "page": 99
+    },
+    {
+     "korean": "네, 무슨 일이에요?",
+     "english": "Sure, what's up?",
+     "nepali": "हो, के काम छ?",
+     "page": 99
+    },
+    {
+     "korean": "반장님이 여기 있는 파이프를 자르라고 했어요. 그런데 잘 못 자르겠어요.",
+     "english": "Banjangnim told me to cut the pipes here, but I can't seem to do it well.",
+     "nepali": "बान्जाङनिमले यहाँ भएको पाइप काट्न भन्नुभयो। तर राम्रोसँग काट्न सकिनँ।",
+     "page": 99
+    },
+    {
+     "korean": "먼저 파이프를 바이스로 고정하세요. 그러면 움직이지 않아서 자르기 쉬울 거예요.",
+     "english": "First, secure the pipe with a vise. That way, it won't move, and cutting will be easier.",
+     "nepali": "पहिले पाइपलाई भाइसले स्थिर गर्नुहोस्। त्यसो भए हल्लिँदैन र काट्न सजिलो हुन्छ।",
+     "page": 99
+    },
+    {
+     "korean": "아, 그러면 얼른 바이스를 가져올게요. 알려 줘서 고마워요.",
+     "english": "Ah, okay, I'll quickly get the vise. Thanks for telling me.",
+     "nepali": "आ, त्यसो भए छिटो भाइस ल्याउँछु। जानकारी दिनुभएकोमा धन्यवाद।",
+     "page": 99
+    },
+    {
+     "korean": "아니에요. 그런데 쇠톱으로 작업할 때에는 장갑을 꼭 끼고 하세요.",
+     "english": "No problem. Also, make sure to wear gloves when working with the hacksaw.",
+     "nepali": "होइन। तर फलाम काट्ने आराले काम गर्दा पन्जा अवश्य लगाउनुहोस्।",
+     "page": 99
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "절단 및 용접 관련 어휘",
+   "title_ne": "काट्ने तथा वेल्डिङसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "절단하다",
+     "english": "to cut",
+     "nepali": "काट्नु",
+     "page": 100
+    },
+    {
+     "korean": "판금 가위",
+     "english": "sheet metal shears",
+     "nepali": "पाता काट्ने कैंची",
+     "page": 100
+    },
+    {
+     "korean": "절단기",
+     "english": "cutter",
+     "nepali": "कटर",
+     "page": 100
+    },
+    {
+     "korean": "전기 절단기",
+     "english": "chop saw",
+     "nepali": "विद्युतीय काट्ने मेसिन",
+     "page": 100
+    },
+    {
+     "korean": "굵다",
+     "english": "to be thick (in diameter)",
+     "nepali": "मोटो हुनु (व्यासमा)",
+     "page": 100
+    },
+    {
+     "korean": "가늘다",
+     "english": "to be thin (in diameter)",
+     "nepali": "मसिनो हुनु (व्यासमा)",
+     "page": 100
+    },
+    {
+     "korean": "두껍다",
+     "english": "to be thick",
+     "nepali": "बाक्लो हुनु",
+     "page": 100
+    },
+    {
+     "korean": "얇다",
+     "english": "to be thin",
+     "nepali": "पातलो हुनु",
+     "page": 100
+    },
+    {
+     "korean": "용접하다",
+     "english": "to weld",
+     "nepali": "वेल्डिङ गर्नु",
+     "page": 100
+    },
+    {
+     "korean": "토치",
+     "english": "torch",
+     "nepali": "टर्च",
+     "page": 100
+    },
+    {
+     "korean": "용접봉",
+     "english": "welding rod",
+     "nepali": "वेल्डिङ रड",
+     "page": 100
+    },
+    {
+     "korean": "가스 용접기",
+     "english": "gas welder",
+     "nepali": "ग्यास वेल्डर",
+     "page": 100
+    },
+    {
+     "korean": "전기 용접기",
+     "english": "electric welder",
+     "nepali": "विद्युतीय वेल्डर",
+     "page": 100
+    },
+    {
+     "korean": "불꽃을 조절하다",
+     "english": "to adjust the flame",
+     "nepali": "आगोको ज्वाला मिलाउनु",
+     "page": 100
+    },
+    {
+     "korean": "불꽃이 튀다",
+     "english": "to have sparks fly",
+     "nepali": "झिल्का उड्नु",
+     "page": 100
+    },
+    {
+     "korean": "두께",
+     "english": "thickness",
+     "nepali": "मोटाइ",
+     "page": 100
+    },
+    {
+     "korean": "속도가 빠르다/느리다",
+     "english": "to have fast/slow speed",
+     "nepali": "गति छिटो/ढिलो हुनु",
+     "page": 100
+    },
+    {
+     "korean": "소화기",
+     "english": "fire extinguisher",
+     "nepali": "आगो निभाउने यन्त्र",
+     "page": 100
+    },
+    {
+     "korean": "불꽃이 세다/약하다",
+     "english": "to have a strong/weak flame",
+     "nepali": "ज्वाला बलियो/कमजोर हुनु",
+     "page": 100
+    },
+    {
+     "korean": "준비하다",
+     "english": "to prepare",
+     "nepali": "तयार गर्नु",
+     "page": 100
+    },
+    {
+     "korean": "조절기",
+     "english": "regulator",
+     "nepali": "रेगुलेटर",
+     "page": 100
+    },
+    {
+     "korean": "밀리미터",
+     "english": "millimeter (mm)",
+     "nepali": "मिलिमिटर (mm)",
+     "page": 100
+    },
+    {
+     "korean": "가스가 새다",
+     "english": "to leak gas",
+     "nepali": "ग्यास चुहिनु",
+     "page": 100
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-기 전에",
+   "title_ne": "-기 전에",
+   "items": [
+    {
+     "korean": "-기 전에",
+     "english": "‘-기 전에’ attaches to verbs and expresses that the action that follows happened prior to the preceding action.",
+     "nepali": "‘-기 전에’ क्रियामा जोडिएर अगाडिको कार्यभन्दा पछाडिको कार्य पहिले गर्ने जनाउँछ।",
+     "page": 101
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद २",
+   "items": [
+    {
+     "korean": "반장님, 오늘 용접 작업을 해야 되는데요. 전기 용접기와 가스 용접기 중에서 어느 게 좋을까요?",
+     "english": "Banjangnim, I need to do welding today. Should I use the electric welder or the gas welder?",
+     "nepali": "बान्जाङनिम, आज वेल्डिङ काम गर्नुपर्ने छ। विद्युतीय वेल्डर र ग्यास वेल्डरमध्ये कुन राम्रो हुन्छ?",
+     "page": 102
+    },
+    {
+     "korean": "철판 두께가 어떻게 돼요?",
+     "english": "What's the thickness of the metal plate?",
+     "nepali": "फलामे पाताको मोटाइ कति छ?",
+     "page": 102
+    },
+    {
+     "korean": "5밀리미터예요.",
+     "english": "It's 5 millimeters.",
+     "nepali": "५ मिलिमिटर हो।",
+     "page": 102
+    },
+    {
+     "korean": "그러면 가스 용접기로 합시다. 얇은 철판은 가스 용접기로 작업하는 게 더 좋아요.",
+     "english": "Then, let's use the gas welder. It's better to use the gas welder for thin metal plates.",
+     "nepali": "त्यसो भए ग्यास वेल्डरले गरौं। पातलो फलामे पाता ग्यास वेल्डरले काम गर्नु राम्रो हुन्छ।",
+     "page": 102
+    },
+    {
+     "korean": "알겠습니다. 용접 방향은 오른쪽에서 왼쪽으로 해야 되지요?",
+     "english": "Got it. The welding direction should be from right to left, correct?",
+     "nepali": "बुझेँ। वेल्डिङ दिशा दायाँबाट बायाँतिर गर्नुपर्छ, हैन?",
+     "page": 102
+    },
+    {
+     "korean": "맞아요. 얇은 철판은 그렇게 하는 게 좋아요. 그리고 작업을 시작하기 전에 가스가 새는지 꼭 확인하세요.",
+     "english": "Yes, for thin metal plates, that's the best way. Also, make sure to check for gas leaks before you start working.",
+     "nepali": "हो, पातलो फलामे पाता त्यसरी गर्नु राम्रो हुन्छ। अनि काम सुरु गर्नुअघि ग्यास चुहिएको छ कि छैन अवश्य पुष्टि गर्नुहोस्।",
+     "page": 102
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "그게 정말이에요?",
+   "title_ne": "त्यो साँचो हो?",
+   "items": [
+    {
+     "korean": "그게 정말이에요?",
+     "english": "Is that true?",
+     "nepali": "त्यो साँचो हो?",
+     "page": 102
+    },
+    {
+     "korean": "민수 씨가 어제 입원을 했대요.",
+     "english": "I heard that Minsu was hospitalized yesterday.",
+     "nepali": "मिन्सु हिजो अस्पताल भर्ना भएछ।",
+     "page": 102
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "그라인더 사용 시 주의 사항",
+   "title_ne": "ग्राइन्डर प्रयोग गर्दा सावधानीहरू",
+   "items": [
+    {
+     "korean": "그라인더는 빠른 속도로 회전하는 원반 형태의 날을 가진 전동 공구로, 물체를 절단하거나 물체의 표면을 매끄럽게 갈 때 사용합니다. 그라인더를 이용하면 작업을 쉽게 할 수 있지만 작업 시 큰 상해를 입을 수 있으므로 특별히 조심해야 합니다.",
+     "english": "A grinder is a power tool with a disc-shaped blade that rotates at high speeds, used for cutting materials or smoothing surfaces. While a grinder can make tasks easier, it can also cause severe injuries if not used carefully. so it is essential to exercise caution while operating it.",
+     "nepali": "ग्राइन्डर छिटो गतिमा घुम्ने गोलो आकारको धार भएको विद्युतीय औजार हो, वस्तु काट्दा वा वस्तुको सतह चिल्लो गरी घोट्दा प्रयोग हुन्छ। ग्राइन्डर प्रयोग गरे काम सजिलो गर्न सकिन्छ, तर काम गर्दा ठूलो चोट लाग्न सक्ने भएकाले विशेष सावधान हुनुपर्छ।",
+     "page": 103
+    },
+    {
+     "korean": "먼저, 전원을 꽂을 때는 그라인더의 전원 스위치가 꺼진(OFF) 상태인지를 확인해야 합니다. 그라인더의 날을 교체할 때도 반드시 전원을 끈 상태에서 작업해야 합니다. 또한 작업 전에는 보안경이나 방진 마스크 등과 같은 보호구를 착용하고, 그라인더에 안전커버(방호덮개)를 장착해야 합니다. 화재가 발생할 가능성이 있기 때문에 주변을 정리하고 소화기를 비치해야 하는 것도 잊어서는 안 됩니다.",
+     "english": "First, make sure the grinder's power is switched off when plugging it in. When replacing the grinder's disk, also always ensure the power is turned off. Additionally, put on protective gear such as safety goggles or a dust mask, and install the protective shield on the grinder before starting work. Since there is a risk of fire, remember to keep the area tidy and have a fire extinguisher readily available.",
+     "nepali": "पहिले, प्लग हाल्दा ग्राइन्डरको पावर स्विच बन्द (OFF) अवस्थामा छ कि छैन पुष्टि गर्नुपर्छ। ग्राइन्डरको धार साट्दा पनि अवश्य पावर बन्द गरेको अवस्थामा काम गर्नुपर्छ। साथै कामअघि सुरक्षा चस्मा वा धुलो मास्कजस्ता सुरक्षा उपकरण लगाउने र ग्राइन्डरमा सुरक्षा कभर (रक्षक ढक्कन) जडान गर्नुपर्छ। आगलागी हुने सम्भावना भएकाले वरिपरि सफा गर्ने र आगो निभाउने यन्त्र राख्ने कुरा पनि बिर्सनुहुँदैन।",
+     "page": 103
+    },
+    {
+     "korean": "작업 중에 과부하가 걸리면 그라인더가 위로 솟구쳐 오르거나 절단하는 재료가 앞으로 튕겨져 나가는 킥백(Kickback) 현상이 나타날 수 있기 때문에 아주 조심해야 합니다. 바닥에 물체를 놓아두고 절단 작업을 할 때는 그라인더의 날이 안쪽(왼쪽)으로 향하게 잡아야 합니다. 그라인더의 올바른 사용법만 익혀도 위험으로부터 자신을 보호할 수 있습니다.",
+     "english": "While operating a grinder, be very cautious not to overload it. If this happens, kickback can occur, throwing cut materials into the air or at the operator. When cutting objects placed on the floor, hold the grinder with the wheel facing inward to the left. By mastering the correct use of the grinder, you can protect yourself from potential hazards.",
+     "nepali": "काम गर्दा बढी भार लागे ग्राइन्डर माथितिर उफ्रने वा काट्ने सामग्री अगाडि उछिट्टिएर जाने किकब्याक (kickback) घटना देखिन सक्ने भएकाले धेरै सावधान हुनुपर्छ। भुइँमा वस्तु राखेर काट्ने काम गर्दा ग्राइन्डरको धार भित्रतिर (बायाँतिर) फर्कने गरी समात्नुपर्छ। ग्राइन्डरको ठीक प्रयोग तरिका मात्र सिके पनि खतराबाट आफूलाई जोगाउन सकिन्छ।",
+     "page": 103
+    }
+   ]
+  }
+ ]
+}

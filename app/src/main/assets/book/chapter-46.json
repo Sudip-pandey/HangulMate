@@ -1,0 +1,431 @@
+{
+ "chapter": 46,
+ "title_ko": "사육 관리",
+ "title_ne": "पशुपालन व्यवस्थापन",
+ "title_en": "Livestock Management",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "사료 급여 방법에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about the methods of feeding livestock.",
+     "nepali": "पशुलाई दाना खुवाउने तरिकाबारे सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 166
+    },
+    {
+     "korean": "축사 청소 방법 및 순서에 대해 말할 수 있다.",
+     "english": "Can talk about the methods and procedures for cleaning a barn.",
+     "nepali": "गोठ सफा गर्ने तरिका र क्रमबारे कुरा गर्न सकिन्छ।",
+     "page": 166
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "사료 급여 관련 어휘",
+   "title_ne": "दाना खुवाउने सम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "소",
+     "english": "cow",
+     "nepali": "गाई",
+     "page": 167
+    },
+    {
+     "korean": "돼지",
+     "english": "pig",
+     "nepali": "बङ्गुर",
+     "page": 167
+    },
+    {
+     "korean": "닭",
+     "english": "chicken",
+     "nepali": "कुखुरा",
+     "page": 167
+    },
+    {
+     "korean": "양",
+     "english": "sheep",
+     "nepali": "भेडा",
+     "page": 167
+    },
+    {
+     "korean": "오리",
+     "english": "duck",
+     "nepali": "हाँस",
+     "page": 167
+    },
+    {
+     "korean": "말",
+     "english": "horse",
+     "nepali": "घोडा",
+     "page": 167
+    },
+    {
+     "korean": "토끼",
+     "english": "rabbit",
+     "nepali": "खरायो",
+     "page": 167
+    },
+    {
+     "korean": "양우",
+     "english": "cattle farming",
+     "nepali": "गाई पालन",
+     "page": 167
+    },
+    {
+     "korean": "양돈",
+     "english": "pig farming",
+     "nepali": "बङ्गुर पालन",
+     "page": 167
+    },
+    {
+     "korean": "양계",
+     "english": "poultry farming",
+     "nepali": "कुखुरा पालन",
+     "page": 167
+    },
+    {
+     "korean": "사료/먹이",
+     "english": "feed/food",
+     "nepali": "दाना/खाना",
+     "page": 167
+    },
+    {
+     "korean": "짚",
+     "english": "straw",
+     "nepali": "पराल",
+     "page": 167
+    },
+    {
+     "korean": "바가지",
+     "english": "bowl with handle",
+     "nepali": "बिँड भएको बाटा",
+     "page": 167
+    },
+    {
+     "korean": "급이기",
+     "english": "feeder",
+     "nepali": "दाना मेसिन",
+     "page": 167
+    },
+    {
+     "korean": "사료조",
+     "english": "feed bin",
+     "nepali": "दाना बाकस",
+     "page": 167
+    },
+    {
+     "korean": "급수기",
+     "english": "waterer",
+     "nepali": "पानी मेसिन",
+     "page": 167
+    },
+    {
+     "korean": "배합 사료",
+     "english": "compound feed",
+     "nepali": "मिश्रित दाना",
+     "page": 167
+    },
+    {
+     "korean": "조사료",
+     "english": "coarse forage",
+     "nepali": "रुखो आहार",
+     "page": 167
+    },
+    {
+     "korean": "계량컵",
+     "english": "measuring cup",
+     "nepali": "नाप्ने कप",
+     "page": 167
+    },
+    {
+     "korean": "키우다",
+     "english": "to raise",
+     "nepali": "पाल्नु",
+     "page": 167
+    },
+    {
+     "korean": "농장",
+     "english": "farm",
+     "nepali": "फार्म",
+     "page": 167
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "문법",
+   "title_ne": "व्याकरण",
+   "items": [
+    {
+     "korean": "‘-(으)ㄴ 적이 있다, 없다’는 동사에 붙어 어떤 일을 과거에 경험해 보았거나 경험해 보지 못하였음을 나타낸다.",
+     "english": "‘-(으)ㄴ 적이 있다, 없다’ is attached to verbs to indicate whether one has or does not have experience doing something in the past.",
+     "nepali": "‘-(으)ㄴ 적이 있다, 없다’ क्रियामा जोडिएर विगतमा कुनै काम गरेको अनुभव छ वा छैन भन्ने जनाउँछ।",
+     "page": 168
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद 1",
+   "items": [
+    {
+     "korean": "다라 씨, 사료를 줘 본 적이 있어요?",
+     "english": "Dara, have you ever fed animals before?",
+     "nepali": "दारा, तपाईंले पहिले कहिल्यै जनावरलाई दाना खुवाउनुभएको छ?",
+     "page": 169
+    },
+    {
+     "korean": "아니요, 사료를 줘 본 적이 없습니다.",
+     "english": "No. I have never fed them.",
+     "nepali": "छैन। मैले कहिल्यै खुवाएको छैन।",
+     "page": 169
+    },
+    {
+     "korean": "그럼 오늘 한번 해 보세요. 소에게 사료를 줄 때는 저울로 재서 양을 맞추세요. 그리고 바가지로 퍼서 주세요.",
+     "english": "Then give it a try today. When feeding the cows, measure the amount using a scale. Then scoop it with a bowl and give it to them.",
+     "nepali": "त्यसो भए आज प्रयास गर्नुहोस्। गाईलाई दाना दिँदा तराजुले तौलेर मात्रा मिलाउनुहोस्। त्यसपछि बाटाले उघाएर दिनुहोस्।",
+     "page": 169
+    },
+    {
+     "korean": "네, 해 보겠습니다. 그런데 배합 사료랑 조사료를 같이 주면 될까요?",
+     "english": "Alright, I will try. Should I give them both compound feed and coarse forage together?",
+     "nepali": "हुन्छ, प्रयास गर्छु। मिश्रित दाना र रुखो आहार दुवै सँगै दिऊँ?",
+     "page": 169
+    },
+    {
+     "korean": "조사료를 먼저 주고 배합 사료는 나중에 주세요. 두 가지를 같이 주면 배합 사료만 골라 먹거든요.",
+     "english": "Give them the coarse forage first and then the compound feed later. If you give them both together, they will only pick out the compound feed.",
+     "nepali": "पहिले रुखो आहार दिनुहोस्, मिश्रित दाना पछि दिनुहोस्। दुवै सँगै दिए मिश्रित दाना मात्र छानेर खान्छन्।",
+     "page": 169
+    },
+    {
+     "korean": "네. 그럼 조사료를 먼저 준 후에 소가 다 먹으면 배합 사료를 주겠습니다.",
+     "english": "Okay. I will give them the coarse forage first and then after they finish give them the compound feed.",
+     "nepali": "हुन्छ। पहिले रुखो आहार दिन्छु, खाइसकेपछि मिश्रित दाना दिन्छु।",
+     "page": 169
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "축사 청소 관련 어휘",
+   "title_ne": "गोठ सफाइ सम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "소 농장/소 축사",
+     "english": "cow farm/cow barn",
+     "nepali": "गाई फार्म/गोठ",
+     "page": 170
+    },
+    {
+     "korean": "돼지 농장/돼지 축사",
+     "english": "pig farm/pig barn",
+     "nepali": "बङ्गुर फार्म/खोर",
+     "page": 170
+    },
+    {
+     "korean": "닭 농장/양계장",
+     "english": "chicken farm/poultry house",
+     "nepali": "कुखुरा फार्म/खोर",
+     "page": 170
+    },
+    {
+     "korean": "분뇨",
+     "english": "manure",
+     "nepali": "मलमूत्र",
+     "page": 170
+    },
+    {
+     "korean": "분뇨 탱크",
+     "english": "manure tank",
+     "nepali": "मल ट्याङ्की",
+     "page": 170
+    },
+    {
+     "korean": "건초",
+     "english": "hay",
+     "nepali": "सुकेको घाँस",
+     "page": 170
+    },
+    {
+     "korean": "트랙터",
+     "english": "tractor",
+     "nepali": "ट्र्याक्टर",
+     "page": 170
+    },
+    {
+     "korean": "축사 청소는 어떻게 할까요?",
+     "english": "How do we clean a barn?",
+     "nepali": "गोठ कसरी सफा गर्ने?",
+     "page": 170
+    },
+    {
+     "korean": "소를 다른 우방으로 이동시켜요.",
+     "english": "Move the cows to another stall.",
+     "nepali": "गाईलाई अर्को गोठमा सार्नुहोस्।",
+     "page": 170
+    },
+    {
+     "korean": "톱밥과 분뇨를 치워요.",
+     "english": "Remove the sawdust and manure.",
+     "nepali": "काठको धुलो र मल हटाउनुहोस्।",
+     "page": 170
+    },
+    {
+     "korean": "물청소를 해요.",
+     "english": "Wash with water.",
+     "nepali": "पानीले धुनुहोस्।",
+     "page": 170
+    },
+    {
+     "korean": "분무기로 소독약을 뿌려요.",
+     "english": "Spray disinfectant using a sprayer.",
+     "nepali": "स्प्रेयरले कीटाणुनाशक छर्कनुहोस्।",
+     "page": 170
+    },
+    {
+     "korean": "바닥을 말려요.",
+     "english": "Dry the floor.",
+     "nepali": "भुइँ सुकाउनुहोस्।",
+     "page": 170
+    },
+    {
+     "korean": "소를 다시 우방으로 이동시켜요.",
+     "english": "Move the cows back to the stall.",
+     "nepali": "गाईलाई फेरि गोठमा सार्नुहोस्।",
+     "page": 170
+    },
+    {
+     "korean": "톱밥",
+     "english": "sawdust",
+     "nepali": "काठको धुलो",
+     "page": 170
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "문법",
+   "title_ne": "व्याकरण",
+   "items": [
+    {
+     "korean": "‘-게 하다’는 동사에 붙어 다른 사람에게 어떤 일을 시키거나 허락함을 나타낸다.",
+     "english": "‘-게 하다’ is attached to verbs to indicate making or allowing someone to do something.",
+     "nepali": "‘-게 하다’ क्रियामा जोडिएर कसैलाई कुनै काम गराउने वा गर्न दिने जनाउँछ।",
+     "page": 171
+    },
+    {
+     "korean": "‘-게 하다’가 형용사에 붙으면 어떤 상태가 되도록 만듦을 나타낸다.",
+     "english": "When attached to adjectives, ‘-게 하다’ indicates making something into some state.",
+     "nepali": "विशेषणमा जोडिँदा ‘-게 하다’ले कुनै चीजलाई कुनै अवस्थामा बनाउने जनाउँछ।",
+     "page": 171
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद 2",
+   "items": [
+    {
+     "korean": "프엉 씨, 오후에는 축사 청소를 해야 돼요.",
+     "english": "Phuong, we need to clean the barn this afternoon.",
+     "nepali": "फुओङ, आज दिउँसो गोठ सफा गर्नुपर्छ।",
+     "page": 172
+    },
+    {
+     "korean": "그럼 지금 소들을 다른 우방으로 이동시킬까요?",
+     "english": "Then should we move the cows to another stall now?",
+     "nepali": "त्यसो भए अहिले गाईलाई अर्को गोठमा सार्ने?",
+     "page": 172
+    },
+    {
+     "korean": "혼자 하기 힘드니까 다라 씨랑 같이 하세요. 나는 트랙터로 톱밥 좀 가져올게요. 참, 소독도 해야 되는데…….",
+     "english": "It's hard to do alone, so do it with Dara. I'll go get some sawdust with the tractor. Oh, and we need to disinfect as well...",
+     "nepali": "एक्लै गर्न गाह्रो छ, त्यसैले दारासँग मिलेर गर्नुहोस्। म ट्र्याक्टरले काठको धुलो ल्याउँछु। अनि कीटाणुनाशक पनि छर्कनुपर्छ...",
+     "page": 172
+    },
+    {
+     "korean": "소독이요? 지난주에 소독을 했는데요.",
+     "english": "Disinfect? But we disinfected last week.",
+     "nepali": "कीटाणुनाशक? गत हप्ता त छर्केका थियौं।",
+     "page": 172
+    },
+    {
+     "korean": "일주일에 한 번씩 소독해야 소들이 병에 걸리지 않아요. 소 이동시키고 다라 씨한테 청소 도구 좀 가져오게 하고, 프엉 씨는 소독할 준비를 좀 해 주세요. 다라 씨는 소독을 해 본 적이 없거든요.",
+     "english": "We need to disinfect once a week so the cows don't get sick. Move the cows and have Dara bring the cleaning tools. Phuong, please prepare for the disinfecting. Dara has never done the disinfecting before.",
+     "nepali": "गाई बिरामी नहोस् भनेर हप्तामा एक पटक कीटाणुनाशक छर्कनुपर्छ। गाई सार्नुहोस् र दारालाई सफाइका औजार ल्याउन लगाउनुहोस्। फुओङ, तपाईं कीटाणुनाशक छर्कने तयारी गर्नुहोस्। दाराले पहिले कहिल्यै कीटाणुनाशक छर्केको छैन।",
+     "page": 172
+    },
+    {
+     "korean": "네, 사장님. 알겠습니다.",
+     "english": "Yes, Sajangnim. Understood.",
+     "nepali": "हुन्छ, साजाङनिम। बुझें।",
+     "page": 172
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "어제 별일 없었어요?",
+     "english": "Was everything okay yesterday?",
+     "nepali": "हिजो सबै ठीक थियो?",
+     "page": 172
+    },
+    {
+     "korean": "네, 별일 없이 야근 잘했습니다.",
+     "english": "Yes, everything went smoothly, including the overtime.",
+     "nepali": "हो, ओभरटाइमसहित सबै राम्ररी भयो।",
+     "page": 172
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "한국의 육류 소비",
+   "title_ne": "कोरियाको मासु खपत",
+   "items": [
+    {
+     "korean": "한국의 육류 소비",
+     "english": "Korea's Meat Consumption",
+     "nepali": "कोरियाको मासु खपत",
+     "page": 173
+    },
+    {
+     "korean": "한국인의 육류 소비량은 지난 몇십 년 동안 크게 증가했습니다. 2023년에 처음으로 1인당 육류 소비량이 60kg을 넘어섰는데, 1인당 쌀 소비량(56.4kg)보다 많은 것입니다.",
+     "english": "The meat consumption per capita in Korea has significantly increased over the past few decades. In 2023, the per capita meat consumption exceeded 60kg for the first time, surpassing the per capita rice consumption (56.4kg).",
+     "nepali": "कोरियामा प्रतिव्यक्ति मासु खपत पछिल्ला केही दशकमा धेरै बढेको छ। 2023 मा प्रतिव्यक्ति मासु खपत पहिलो पटक 60kg नाघ्यो, जुन प्रतिव्यक्ति चामल खपत (56.4kg) भन्दा बढी हो।",
+     "page": 173
+    },
+    {
+     "korean": "한국인은 소고기, 닭고기, 돼지고기 등 다양한 육류를 즐깁니다. 그중에서도 한국을 대표하는 음식 중 하나로 삼겹살이 꼽힐 정도로 한국인은 돼지고기를 많이 먹습니다.",
+     "english": "Koreans consume a variety of meats, including beef, chicken, and pork. Among them, pork is particularly popular, with dishes like samgyeopsal being one of the representative foods of Korea.",
+     "nepali": "कोरियालीहरू गाईको मासु, कुखुराको मासु र बङ्गुरको मासु लगायत विभिन्न मासु खान्छन्। तीमध्ये बङ्गुरको मासु विशेष लोकप्रिय छ, र samgyeopsal जस्ता परिकार कोरियाका प्रतिनिधि खानामध्ये एक हुन्।",
+     "page": 173
+    },
+    {
+     "korean": "그 뒤를 이어 소비량이 많은 것은 닭고기와 소고기입니다. 닭고기는 삼계탕, 찜닭, 닭갈비, 프라이드치킨 등 다양한 요리의 재료로 사용됩니다. 특히 한국의 프라이드치킨은 세계적으로 매우 인기가 있습니다. 대구에서는 매년 여름 치킨과 맥주를 함께 즐기는 ‘치맥(치킨+맥주) 페스티벌’이 열리는데 많은 한국인들이 찾아와 치킨 축제를 즐깁니다. 소고기는 육류 중에서도 가장 고급의 식재료로 인식되어 한국에서 나고 자란 소를 가리키는 ‘한우(한국의 소)’는 고급 육류의 대명사처럼 쓰이고 있습니다.",
+     "english": "After pork, chicken and beef are the next most consumed meats. Chicken is used in a variety of dishes such as samgyetang, jimdak, dakgalbi, and fried chicken. Korean fried chicken, in particular, is extremely popular worldwide. In Daegu, the annual “Chimaek (chicken + beer) Festival” is held every summer, where many Koreans come to enjoy the chicken festival. Beef is regarded as the premium choice among meats, with hanwoo, cattle raised in Korea, seen as a symbol of high-quality meat.",
+     "nepali": "बङ्गुरको मासुपछि कुखुरा र गाईको मासु सबैभन्दा बढी खाइन्छ। कुखुराको मासु samgyetang, jimdak, dakgalbi र फ्राइड चिकेन जस्ता विभिन्न परिकारमा प्रयोग हुन्छ। विशेष गरी कोरियाली फ्राइड चिकेन विश्वभर अत्यन्त लोकप्रिय छ। देगुमा हरेक गर्मीमा वार्षिक “Chimaek (कुखुरा + बियर) Festival” हुन्छ, जहाँ धेरै कोरियालीहरू कुखुरा महोत्सवको मजा लिन आउँछन्। गाईको मासुलाई मासुमध्ये उत्कृष्ट मानिन्छ, र कोरियामा पालिएको गाई hanwoo लाई उच्च गुणस्तरको मासुको प्रतीक मानिन्छ।",
+     "page": 173
+    },
+    {
+     "korean": "이처럼 한국에서는 육류가 많이 소비되고 있지만, 최근 들어서는 건강과 환경 문제에 대한 관심이 증가하면서 채식주의자나 육류 소비를 줄이는 사람들이 늘고 있습니다. 이에 따라 식물성 고기나 비건 제품에 대한 수요도 증가하고 있습니다.",
+     "english": "Despite the high consumption of meat in Korea, recent concerns about health and environmental issues have led to a rise in the number of vegetarians and people reducing their meat consumption. Consequently, there is also growing demand for plant-based meats and vegan products.",
+     "nepali": "कोरियामा मासुको खपत धेरै भए पनि हाल स्वास्थ्य र वातावरणीय समस्याबारे चिन्ताले शाकाहारी र मासु खपत घटाउने मानिस बढेका छन्। फलस्वरूप वनस्पतिमा आधारित मासु र भेगन उत्पादनको माग पनि बढ्दै छ।",
+     "page": 173
+    }
+   ]
+  }
+ ]
+}

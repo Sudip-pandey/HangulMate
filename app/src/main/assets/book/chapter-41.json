@@ -1,0 +1,473 @@
+{
+  "chapter": 41,
+  "title_ko": "섬유 제조",
+  "title_ne": "फाइबर उत्पादन",
+  "title_en": "Textile Manufacturing",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "원사 보관 및 관리 시 주의해야 할 점에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about precautions for storing and managing yarn.",
+          "nepali": "धागो भण्डारण र व्यवस्थापन गर्दा अपनाउनुपर्ने सावधानीबारे सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 116
+        },
+        {
+          "korean": "염색 가공 공정 관련 어휘를 익혀 활용할 수 있다.",
+          "english": "Can proficiently use vocabulary related to the dyeing process.",
+          "nepali": "रङ्गाउने प्रक्रियासम्बन्धी शब्दावली राम्ररी प्रयोग गर्न सकिन्छ।",
+          "page": 116
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "원사 보관 및 관리 관련 어휘",
+      "title_ne": "धागो भण्डारण र व्यवस्थापन",
+      "items": [
+        {
+          "korean": "원사",
+          "english": "yarn",
+          "nepali": "धागो",
+          "page": 117
+        },
+        {
+          "korean": "습도",
+          "english": "humidity",
+          "nepali": "आर्द्रता",
+          "page": 117
+        },
+        {
+          "korean": "습하다",
+          "english": "to be humid",
+          "nepali": "ओसिलो हुनु",
+          "page": 117
+        },
+        {
+          "korean": "건조하다",
+          "english": "to be dry",
+          "nepali": "सुक्खा हुनु",
+          "page": 117
+        },
+        {
+          "korean": "조절하다",
+          "english": "to adjust",
+          "nepali": "मिलाउनु",
+          "page": 117
+        },
+        {
+          "korean": "측정하다",
+          "english": "to measure",
+          "nepali": "नाप्नु",
+          "page": 117
+        },
+        {
+          "korean": "유지하다",
+          "english": "to maintain",
+          "nepali": "कायम राख्नु",
+          "page": 117
+        },
+        {
+          "korean": "일정하다",
+          "english": "to be consistent",
+          "nepali": "स्थिर हुनु",
+          "page": 117
+        },
+        {
+          "korean": "직사광선을 피하다",
+          "english": "to avoid direct sunlight",
+          "nepali": "प्रत्यक्ष घामबाट जोगाउनु",
+          "page": 117
+        },
+        {
+          "korean": "통풍이 잘되다",
+          "english": "to be well-ventilated",
+          "nepali": "हावा राम्ररी चल्नु",
+          "page": 117
+        },
+        {
+          "korean": "변색되다",
+          "english": "to discolor",
+          "nepali": "रङ बदलिनु",
+          "page": 117
+        },
+        {
+          "korean": "오염되다",
+          "english": "to be contaminated",
+          "nepali": "दूषित हुनु",
+          "page": 117
+        },
+        {
+          "korean": "약해지다",
+          "english": "to weaken",
+          "nepali": "कमजोर हुनु",
+          "page": 117
+        },
+        {
+          "korean": "장마철",
+          "english": "rainy season",
+          "nepali": "वर्षायाम",
+          "page": 117
+        },
+        {
+          "korean": "민감하다",
+          "english": "to be sensitive",
+          "nepali": "संवेदनशील हुनु",
+          "page": 117
+        },
+        {
+          "korean": "주기적",
+          "english": "periodic",
+          "nepali": "आवधिक",
+          "page": 117
+        },
+        {
+          "korean": "관리 대장",
+          "english": "control log",
+          "nepali": "व्यवस्थापन अभिलेख",
+          "page": 117
+        },
+        {
+          "korean": "온습도계",
+          "english": "hygrothermograph",
+          "nepali": "तापक्रम-आर्द्रता मापक",
+          "page": 117
+        },
+        {
+          "korean": "적정",
+          "english": "appropriate",
+          "nepali": "उपयुक्त",
+          "page": 117
+        },
+        {
+          "korean": "벌레",
+          "english": "bug",
+          "nepali": "कीरा",
+          "page": 117
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-거나",
+      "title_ne": "-거나",
+      "items": [
+        {
+          "korean": "‘-거나’는 동사, 형용사에 붙어 나열된 두 가지 이상의 행위나 상태 중에서 하나가 선택됨을 나타내거나 둘 중 어느 것이든지 선택될 수 있음을 나타낸다.",
+          "english": "‘-거나’ is attached to verbs and adjectives to indicate that out of two or more actions or states listed, one of them is chosen or that one of them has the possibility to be chosen.",
+          "nepali": "‘-거나’ क्रिया र विशेषणमा जोडिन्छ र सूचीमा दिइएका दुई वा बढी कार्य वा अवस्थामध्ये एउटा छानिन्छ वा कुनै एउटा छानिन सक्छ भन्ने जनाउँछ।",
+          "page": 118
+        },
+        {
+          "korean": "‘(이)나’는 명사와 결합하여 나열된 두 가지 이상의 것 중 하나가 선택됨을 나타내거나 만족스럽지 않지만 차선의 선택임을 나타낸다.",
+          "english": "‘(이)나’ is combined with nouns to indicate that out of two or more things listed, one is chosen. It can also be used to imply that the option chosen is not ideal, but the next best choice.",
+          "nepali": "‘(이)나’ नामसँग जोडिन्छ र सूचीमा दिइएका दुई वा बढी कुरामध्ये एउटा छानिन्छ भन्ने जनाउँछ। छानिएको विकल्प आदर्श नभए पनि अर्को उत्तम विकल्प हो भन्ने अर्थमा पनि प्रयोग हुन सक्छ।",
+          "page": 118
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "오늘도 비가 오네요. 장마철이라서 정말 습하고 더워요.",
+          "english": "It's raining again today. It's so humid and hot because of the rainy season.",
+          "nepali": "आज फेरि पानी परिरहेको छ। वर्षायामका कारण धेरै ओसिलो र गर्मी छ।",
+          "page": 119
+        },
+        {
+          "korean": "이렇게 덥고 습한 날씨에는 원사 관리에 더 신경을 써 주세요. 잘하고 있지요?",
+          "english": "In such hot and humid weather, please pay extra attention to managing the yarn. Are you doing well?",
+          "nepali": "यस्तो गर्मी र ओसिलो मौसममा धागो व्यवस्थापनमा विशेष ध्यान दिनुहोस्। राम्ररी गर्दै हुनुहुन्छ?",
+          "page": 119
+        },
+        {
+          "korean": "네, 그럼요. 원사는 온도와 습도에 민감해서 변색되거나 오염되기 쉽잖아요.",
+          "english": "Yes, of course. Yarn is sensitive to temperature and humidity, so it's easily discolored or contaminated.",
+          "nepali": "हो, अवश्य। धागो तापक्रम र आर्द्रताप्रति संवेदनशील हुन्छ, त्यसैले सजिलै रङ बदलिन्छ वा दूषित हुन्छ।",
+          "page": 119
+        },
+        {
+          "korean": "맞아요. 창고의 온도와 습도를 일정하게 유지하는 게 중요한데 주기적으로 확인하고 있지요?",
+          "english": "That's right. It's important to keep the temperature and humidity in the storage consistent. You're checking it periodically, right?",
+          "nepali": "ठिक हो। भण्डारणमा तापक्रम र आर्द्रता स्थिर राख्नु महत्त्वपूर्ण छ। तपाईं आवधिक रूपमा जाँच गर्दै हुनुहुन्छ, होइन?",
+          "page": 119
+        },
+        {
+          "korean": "네, 한 시간마다 온도와 습도를 측정해서 관리 대장에 써 놓고 있어요.",
+          "english": "Yes, I'm measuring the temperature and humidity every hour and recording it in the control log.",
+          "nepali": "हो, म हरेक घण्टा तापक्रम र आर्द्रता नापेर व्यवस्थापन अभिलेखमा लेखिरहेको छु।",
+          "page": 119
+        },
+        {
+          "korean": "좋아요. 원사의 종류마다 보관 방법이 다르니까 종류별로 분류해서 관리해 주세요.",
+          "english": "Good. Each type of yarn has a different storage method, so please classify and manage them accordingly.",
+          "nepali": "राम्रो। हरेक प्रकारको धागोको भण्डारण विधि फरक हुन्छ, त्यसैले त्यसअनुसार छुट्याएर व्यवस्थापन गर्नुहोस्।",
+          "page": 119
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "염색 가공 관련 어휘",
+      "title_ne": "रङ्गाउने प्रक्रिया",
+      "items": [
+        {
+          "korean": "천연 섬유",
+          "english": "natural fibers",
+          "nepali": "प्राकृतिक फाइबर",
+          "page": 120
+        },
+        {
+          "korean": "면",
+          "english": "cotton",
+          "nepali": "कपास",
+          "page": 120
+        },
+        {
+          "korean": "모",
+          "english": "wool",
+          "nepali": "ऊन",
+          "page": 120
+        },
+        {
+          "korean": "견",
+          "english": "silk",
+          "nepali": "रेशम",
+          "page": 120
+        },
+        {
+          "korean": "합성 섬유",
+          "english": "synthetic fibers",
+          "nepali": "कृत्रिम फाइबर",
+          "page": 120
+        },
+        {
+          "korean": "나일론",
+          "english": "nylon",
+          "nepali": "नाइलन",
+          "page": 120
+        },
+        {
+          "korean": "아크릴",
+          "english": "acrylic",
+          "nepali": "एक्रिलिक",
+          "page": 120
+        },
+        {
+          "korean": "폴리에스터",
+          "english": "polyester",
+          "nepali": "पोलिएस्टर",
+          "page": 120
+        },
+        {
+          "korean": "원단을 넣다",
+          "english": "to put in the fabric",
+          "nepali": "कपडा हाल्नु",
+          "page": 120
+        },
+        {
+          "korean": "약품을 넣다",
+          "english": "to add chemicals",
+          "nepali": "रसायन हाल्नु",
+          "page": 120
+        },
+        {
+          "korean": "표백하다",
+          "english": "to bleach",
+          "nepali": "ब्लीच गर्नु",
+          "page": 120
+        },
+        {
+          "korean": "원단을 펴다",
+          "english": "to spread the fabric",
+          "nepali": "कपडा फैलाउनु",
+          "page": 120
+        },
+        {
+          "korean": "염료를 섞다",
+          "english": "to mix dyes",
+          "nepali": "रङ मिसाउनु",
+          "page": 120
+        },
+        {
+          "korean": "염색하다",
+          "english": "to dye",
+          "nepali": "रङ्गाउनु",
+          "page": 120
+        },
+        {
+          "korean": "세척하다",
+          "english": "to wash",
+          "nepali": "धुनु",
+          "page": 120
+        },
+        {
+          "korean": "건조하다/말리다",
+          "english": "to dry",
+          "nepali": "सुकाउनु",
+          "page": 120
+        },
+        {
+          "korean": "하얗다",
+          "english": "to be white",
+          "nepali": "सेतो हुनु",
+          "page": 120
+        },
+        {
+          "korean": "불순물",
+          "english": "impurities",
+          "nepali": "अशुद्धि",
+          "page": 120
+        },
+        {
+          "korean": "제거하다",
+          "english": "to remove",
+          "nepali": "हटाउनु",
+          "page": 120
+        },
+        {
+          "korean": "탈수",
+          "english": "water removal",
+          "nepali": "पानी निकाल्ने काम",
+          "page": 120
+        },
+        {
+          "korean": "서두르다",
+          "english": "to hurry",
+          "nepali": "हतार गर्नु",
+          "page": 120
+        },
+        {
+          "korean": "고르다",
+          "english": "to be smooth",
+          "nepali": "समतल हुनु",
+          "page": 120
+        },
+        {
+          "korean": "엉키다",
+          "english": "to tangle",
+          "nepali": "अल्झनु",
+          "page": 120
+        },
+        {
+          "korean": "막대기",
+          "english": "stick",
+          "nepali": "लट्ठी",
+          "page": 120
+        },
+        {
+          "korean": "젓다",
+          "english": "to stir",
+          "nepali": "चलाउनु",
+          "page": 120
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-아야/어야",
+      "title_ne": "-아야/어야",
+      "items": [
+        {
+          "korean": "‘-아야/어야’는 동사, 형용사에 붙어 뒤의 내용을 이루기 위해서는 앞의 내용이 꼭 필요함을 나타낸다.",
+          "english": "‘-아야/어야’ is attached to verbs and adjectives to indicate that the content in the preceding clause is necessary to achieve the content in the following clause.",
+          "nepali": "‘-아야/어야’ क्रिया र विशेषणमा जोडिन्छ र पछिको कुरा पूरा गर्न अगाडिको कुरा आवश्यक छ भन्ने जनाउँछ।",
+          "page": 121
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "민수 씨, 여기 좀 봐 주세요. 원단이 자꾸 엉키는데 어떡하지요?",
+          "english": "Minsu, please take a look at this. The fabric keeps getting tangled. What should I do?",
+          "nepali": "मिन्सु, यो हेर्नुहोस् त। कपडा अल्झिरहेको छ। के गर्नुपर्छ?",
+          "page": 122
+        },
+        {
+          "korean": "마두 씨, 기계 속도를 좀 줄여 보세요. 원단을 펴 줘야 고르게 염색돼요. 막대기로 이렇게 한 번씩 저어서 원단을 펴 주세요.",
+          "english": "Madhu, try reducing the machine's speed. The fabric needs to be spread out to be dyed evenly. Stir it once with a stick like this to spread out the fabric.",
+          "nepali": "मधु, मेसिनको गति घटाएर हेर्नुहोस्। कपडा समान रूपमा रङ्गिन फैलिएको हुनुपर्छ। कपडा फैलाउन यसरी लट्ठीले एक पटक चलाउनुहोस्।",
+          "page": 122
+        },
+        {
+          "korean": "그렇게 할게요. 그런데 민수 씨, 오늘 염색 작업이 지난번보다 더 오래 걸리는 것 같아요.",
+          "english": "I'll do that. By the way Minsu, it seems like today the dyeing process is taking longer than last time.",
+          "nepali": "त्यस्तै गर्छु। अनि मिन्सु, आज रङ्गाउने प्रक्रियामा अघिल्लो पटकभन्दा बढी समय लागिरहेको जस्तो छ।",
+          "page": 122
+        },
+        {
+          "korean": "원단이 합성섬유라서 그래요. 그리고 진한 색깔로 염색하면 시간이 더 걸려요.",
+          "english": "It's because the fabric is a synthetic fiber. And darker colors take longer to dye.",
+          "nepali": "कपडा कृत्रिम फाइबर भएकाले हो। अनि गाढा रङ रङ्गाउन बढी समय लाग्छ।",
+          "page": 122
+        },
+        {
+          "korean": "그렇군요. 염색이 끝나면 세척 작업을 해야 되지요?",
+          "english": "I see. After dyeing, we need to wash the fabric, right?",
+          "nepali": "बुझेँ। रङ्गाइसकेपछि कपडा धुनुपर्छ, होइन?",
+          "page": 122
+        },
+        {
+          "korean": "네. 그럼 저는 가서 세척 작업을 준비하고 있을게요.",
+          "english": "Yes. I'll go then and prepare for the washing.",
+          "nepali": "हो। त्यसो भए म गएर धुने कामको तयारी गर्छु।",
+          "page": 122
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "많이 가르쳐 주십시오.",
+          "english": "Please teach me a lot.",
+          "nepali": "कृपया धेरै सिकाइदिनुहोस्।",
+          "page": 122
+        },
+        {
+          "korean": "같이 일하게 돼서 반갑습니다. 잘해 봅시다.",
+          "english": "I'm glad to be working with you. Let's do our best.",
+          "nepali": "तपाईंसँग काम गर्न पाउँदा खुसी छु। राम्ररी गरौँ।",
+          "page": 122
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "한국의 섬유와 패션 산업",
+      "title_ne": "कोरियाको कपडा तथा फेसन उद्योग",
+      "items": [
+        {
+          "korean": "원료를 가공하여 섬유를 생산하는 섬유 산업과 섬유를 이용하여 원단을 만드는 방직 산업은 한국전쟁 이후 한국의 경제 재건을 위한 산업화 시기에 시작되었습니다. 특히 대구는 방직업을 중심으로 대규모 섬유 공장이 세워지면서 ‘섬유 도시’로 발전하였습니다. 2000년대에 이르러 한국의 섬유 산업에 첨단 기술이 도입되면서 기능성 섬유와 같은 고품질의 소재를 생산할 수 있게 되었습니다. 이러한 결과로 2022년 한국의 섬유 산업은 화학섬유와 편직물을 중심으로 세계 시장 점유율 6위라는 높은 경쟁력을 갖추게 되었습니다.",
+          "english": "The textile industry, which processes raw materials to produce fibers, and the spinning industry, which makes fabrics from these fibers, began during the industrialization period. This was a time period that began with rebuilding Korea's economy after the Korean War. In particular, Daegu developed into a “textile city” as large-scale textile factories were established to focus on the spinning industry. By the 2000s, advanced technologies were introduced into Korea's textile industry, enabling the production of high-quality materials such as functional fibers. As a result, in 2022 Korea's textile industry ranked 6th in the world market share with a focus on synthetic fibers and knitted fabrics, achieving a high level of global competitiveness.",
+          "nepali": "कच्चा पदार्थ प्रशोधन गरेर फाइबर उत्पादन गर्ने कपडा उद्योग र यी फाइबरबाट कपडा बनाउने कताई उद्योग औद्योगिकीकरणको समयमा सुरु भए। यो कोरियाली युद्धपछि कोरियाको अर्थतन्त्र पुनर्निर्माणबाट सुरु भएको समय थियो। विशेष गरी, कताई उद्योगमा केन्द्रित ठूला कपडा कारखाना स्थापना भएपछि देगु “कपडा सहर” का रूपमा विकसित भयो। सन् २००० को दशकसम्म कोरियाको कपडा उद्योगमा उन्नत प्रविधि भित्रिएर कार्यात्मक फाइबरजस्ता उच्च गुणस्तरका सामग्री उत्पादन गर्न सकियो। फलस्वरूप, सन् २०२२ मा कोरियाको कपडा उद्योग कृत्रिम फाइबर र बुनेका कपडामा केन्द्रित हुँदै विश्व बजार हिस्सामा छैटौँ स्थानमा रह्यो र उच्च विश्व प्रतिस्पर्धात्मकता हासिल गर्‍यो।",
+          "page": 123
+        },
+        {
+          "korean": "K-드라마와 K-팝의 세계적인 인기에 힘입어 K-패션이 국제적으로 주목을 받고 있습니다. ‘옷이 날개다’라는 속담이 있을 정도로 한국 사람들은 예로부터 때와 장소에 맞는 옷차림을 중요하게 생각해 왔습니다. 패션에 대한 선조들의 이러한 관심은 한국의 섬유와 패션 산업 발전의 밑거름이 되었습니다.",
+          "english": "Thanks to the global popularity of K-dramas and K-pop, K-fashion is gaining international recognition. There is even a Korean proverb that says, \"Clothes are wings (Clothes make the man)\" reflecting how Koreans have long valued dressing appropriately for different occasions. This interest in fashion from past generations has laid the foundation for the development of Korea's textile and fashion industry.",
+          "nepali": "के-ड्रामा र के-पपको विश्व लोकप्रियताका कारण के-फेसनले अन्तर्राष्ट्रिय मान्यता पाइरहेको छ। “लुगा नै पखेटा हो (लुगाले मानिस बनाउँछ)” भन्ने कोरियाली उखान पनि छ, जसले कोरियालीहरूले लामो समयदेखि अवसरअनुसार उपयुक्त लुगा लगाउन महत्त्व दिएको देखाउँछ। विगत पुस्ताको फेसनप्रतिको यो रुचिले कोरियाको कपडा तथा फेसन उद्योगको विकासको आधार तयार गरेको छ।",
+          "page": 123
+        },
+        {
+          "korean": "섬유 산업의 발전과 함께 K-패션으로 알려진 한국의 패션 산업도 글로벌 트렌드를 주도하며, 창의적이고 혁신적인 디자인으로 주목받고 있습니다. ‘서울 패션 위크’와 같은 국제 패션 이벤트에서 한국 디자이너들의 작품이 많이 소개되고 있으며, K-드라마의 영향으로 의류뿐만 아니라 모자와 신발, 액세서리 등도 해외에서 큰 인기를 얻고 있습니다.",
+          "english": "Along with the development of the textile industry, Korea's fashion industry, known as K-fashion, is also leading global trends as it gains recognition for its creative and innovative designs. Many works by Korean designers are showcased at international fashion events like Seoul Fashion Week. Additionally, due to the influence of K-dramas, not only clothing but also hats, shoes, and accessories have gained immense popularity abroad.",
+          "nepali": "कपडा उद्योगको विकाससँगै के-फेसन भनेर चिनिने कोरियाको फेसन उद्योग पनि सिर्जनात्मक र नवीन डिजाइनका लागि मान्यता पाउँदै विश्व प्रवृत्तिको नेतृत्व गरिरहेको छ। कोरियाली डिजाइनरका धेरै कृति सउल फेसन विकजस्ता अन्तर्राष्ट्रिय फेसन कार्यक्रममा प्रदर्शन गरिन्छन्। साथै, के-ड्रामाको प्रभावका कारण लुगा मात्र होइन, टोपी, जुत्ता र सामानहरू पनि विदेशमा अत्यन्त लोकप्रिय भएका छन्।",
+          "page": 123
+        }
+      ]
+    }
+  ]
+}

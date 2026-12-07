@@ -1,0 +1,497 @@
+{
+  "chapter": 34,
+  "title_ko": "성희롱 및 성추행 예방",
+  "title_ne": "यौन दुर्व्यवहार र यौन उत्पीडन रोकथाम",
+  "title_en": "Sexual Harassment and Assault Prevention",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "성희롱 예방법에 대해 설명할 수 있다.",
+          "english": "Can explain how to prevent sexual harassment.",
+          "nepali": "यौन दुर्व्यवहार रोक्ने तरिका व्याख्या गर्न सकिन्छ।",
+          "page": 46
+        },
+        {
+          "korean": "성희롱 대처 방법에 대해 묻고 대답할 수 있다.",
+          "english": "Can talk about how to handle sexual harassment.",
+          "nepali": "यौन दुर्व्यवहारको सामना गर्ने तरिकाबारे कुरा गर्न सकिन्छ।",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "성희롱 관련 어휘",
+      "title_ne": "यौन दुर्व्यवहारसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "불쾌감",
+          "english": "discomfort",
+          "nepali": "असजिलो भावना",
+          "page": 47
+        },
+        {
+          "korean": "수치심",
+          "english": "shame",
+          "nepali": "लज्जा",
+          "page": 47
+        },
+        {
+          "korean": "거부감",
+          "english": "a sense of repulsion",
+          "nepali": "घृणाको भावना",
+          "page": 47
+        },
+        {
+          "korean": "성적 농담",
+          "english": "sexual joke",
+          "nepali": "यौनजन्य ठट्टा",
+          "page": 47
+        },
+        {
+          "korean": "성차별적 언어",
+          "english": "sexist language",
+          "nepali": "लैङ्गिक विभेदजन्य भाषा",
+          "page": 47
+        },
+        {
+          "korean": "성희롱",
+          "english": "sexual harassment",
+          "nepali": "यौन दुर्व्यवहार",
+          "page": 47
+        },
+        {
+          "korean": "신체 접촉",
+          "english": "physical contact",
+          "nepali": "शारीरिक स्पर्श",
+          "page": 47
+        },
+        {
+          "korean": "음담패설",
+          "english": "lewd comments",
+          "nepali": "अश्लील टिप्पणी",
+          "page": 47
+        },
+        {
+          "korean": "음란물",
+          "english": "pornography",
+          "nepali": "अश्लील सामग्री",
+          "page": 47
+        },
+        {
+          "korean": "느끼다",
+          "english": "to feel",
+          "nepali": "महसुस गर्नु",
+          "page": 47
+        },
+        {
+          "korean": "상대방",
+          "english": "the other person",
+          "nepali": "अर्को व्यक्ति",
+          "page": 47
+        },
+        {
+          "korean": "심하다",
+          "english": "to be severe",
+          "nepali": "गम्भीर हुनु",
+          "page": 47
+        },
+        {
+          "korean": "아까",
+          "english": "earlier",
+          "nepali": "अघि",
+          "page": 47
+        },
+        {
+          "korean": "표정",
+          "english": "facial expression",
+          "nepali": "अनुहारको भाव",
+          "page": 47
+        },
+        {
+          "korean": "깜짝",
+          "english": "with a startle",
+          "nepali": "झस्किएर",
+          "page": 47
+        },
+        {
+          "korean": "놀라다",
+          "english": "to be shocked",
+          "nepali": "चकित हुनु",
+          "page": 47
+        },
+        {
+          "korean": "의도",
+          "english": "intention",
+          "nepali": "मनसाय",
+          "page": 47
+        },
+        {
+          "korean": "예민하다",
+          "english": "to be sensitive",
+          "nepali": "संवेदनशील हुनु",
+          "page": 47
+        },
+        {
+          "korean": "문제",
+          "english": "problem",
+          "nepali": "समस्या",
+          "page": 47
+        },
+        {
+          "korean": "조심하다",
+          "english": "to be careful",
+          "nepali": "सावधान हुनु",
+          "page": 47
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-던데요",
+      "title_ne": "-던데요",
+      "items": [
+        {
+          "korean": "‘-던데요’는 동사, 형용사에 붙어 말하는 사람이 직접 경험한 새로운 사실을 전달하면서 듣는 사람의 반응을 기대할 때 사용한다.",
+          "english": "‘-던데요’ is used with verbs and adjectives to convey a newly discovered fact that the speaker experienced firsthand, while expecting a reaction from the listener.",
+          "nepali": "‘-던데요’ क्रिया र विशेषणसँग प्रयोग हुन्छ र वक्ताले आफैं अनुभव गरेको नयाँ पत्ता लागेको तथ्य सुनाउँदै सुन्नेको प्रतिक्रिया अपेक्षा गर्दा प्रयोग हुन्छ।",
+          "page": 48
+        },
+        {
+          "korean": "어제 본 영화가 재미있던데요.",
+          "english": "The movie I saw yesterday was interesting.",
+          "nepali": "हिजो हेरेको चलचित्र रमाइलो थियो।",
+          "page": 48
+        },
+        {
+          "korean": "오전에 아궁 씨를 봤는데 정장을 입고 있던데요.",
+          "english": "I saw Agung in the morning, and he was wearing a suit.",
+          "nepali": "बिहान आगुङलाई देखेँ, उनले सुट लगाएका थिए।",
+          "page": 48
+        },
+        {
+          "korean": "가: 제주도는 어땠어요? 나: 경치가 정말 아름답던데요.",
+          "english": "A: How was Jeju Island? B: The scenery was really beautiful.",
+          "nepali": "क: जेजु टापु कस्तो थियो? ख: दृश्य साँच्चै सुन्दर थियो।",
+          "page": 48
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "진수: 마두 씨, 아까 유진 씨 표정이 많이 안 좋던데요.",
+          "english": "Madhu, earlier Yujin didn’t look happy.",
+          "nepali": "माधु, अघि युजिनको अनुहार राम्रो देखिएन।",
+          "page": 49
+        },
+        {
+          "korean": "마두: 네, 저는 친하게 생각해서 한 말인데 유진 씨가 화를 내서 깜짝 놀랐어요.",
+          "english": "Yes, I thought we were close so I said what I said, but then Yujin got angry and I was really surprised.",
+          "nepali": "हो, घनिष्ठ छौं भनेर मैले त्यसो भनेँ, तर युजिन रिसाइन् र म साँच्चै चकित भएँ।",
+          "page": 49
+        },
+        {
+          "korean": "진수: 농담이지만 상대방이 불쾌감이나 수치심을 느끼면 성희롱이 될 수 있어요.",
+          "english": "Even if it’s a joke, it can be sexual harassment if the other person feels discomfort or shame.",
+          "nepali": "ठट्टा भए पनि, अर्को व्यक्तिले असजिलो वा लज्जा महसुस गरे यौन दुर्व्यवहार हुन सक्छ।",
+          "page": 49
+        },
+        {
+          "korean": "마두: 그래요? 그런 의도는 아니었는데…….",
+          "english": "Really? That wasn’t my intention...",
+          "nepali": "हो र? मेरो मनसाय त्यस्तो थिएन...",
+          "page": 49
+        },
+        {
+          "korean": "진수: 다른 사람이 오해할 수 있는 농담은 안 하는 게 좋아요. 성적 농담은 아주 예민한 문제거든요.",
+          "english": "It's best not to make jokes that others might misunderstand. Sexual jokes are a very sensitive issue.",
+          "nepali": "अरूले गलत बुझ्न सक्ने ठट्टा नगर्नु नै राम्रो हो। यौनजन्य ठट्टा निकै संवेदनशील विषय हो।",
+          "page": 49
+        },
+        {
+          "korean": "마두: 네, 앞으로는 조심할게요.",
+          "english": "Yes, I’ll be more careful in the future.",
+          "nepali": "हुन्छ, भविष्यमा अझ सावधान हुनेछु।",
+          "page": 49
+        },
+        {
+          "korean": "어떤 경우에 농담이 성희롱이 될 수 있어요?",
+          "english": "In what situation can a joke become sexual harassment?",
+          "nepali": "कुन अवस्थामा ठट्टा यौन दुर्व्यवहार हुन सक्छ?",
+          "page": 49
+        },
+        {
+          "korean": "진수 씨는 마두 씨에게 어떤 조언을 해 줬어요?",
+          "english": "What advice did Jinsu give to Madhu?",
+          "nepali": "जिन्सुले माधुलाई कस्तो सल्लाह दिए?",
+          "page": 49
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "성희롱 예방과 대처 방법 관련 어휘",
+      "title_ne": "यौन दुर्व्यवहारको रोकथाम र सामना गर्ने तरिकासम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "성 인지 감수성",
+          "english": "gender sensitivity",
+          "nepali": "लैङ्गिक संवेदनशीलता",
+          "page": 50
+        },
+        {
+          "korean": "양성평등",
+          "english": "gender equality",
+          "nepali": "लैङ्गिक समानता",
+          "page": 50
+        },
+        {
+          "korean": "성별 차이",
+          "english": "gender difference",
+          "nepali": "लैङ्गिक भिन्नता",
+          "page": 50
+        },
+        {
+          "korean": "가해자",
+          "english": "perpetrator",
+          "nepali": "पीडक",
+          "page": 50
+        },
+        {
+          "korean": "피해자",
+          "english": "victim",
+          "nepali": "पीडित",
+          "page": 50
+        },
+        {
+          "korean": "증거",
+          "english": "evidence",
+          "nepali": "प्रमाण",
+          "page": 50
+        },
+        {
+          "korean": "증인",
+          "english": "witness",
+          "nepali": "साक्षी",
+          "page": 50
+        },
+        {
+          "korean": "의사를 표현하다",
+          "english": "to express one’s intention",
+          "nepali": "आफ्नो मनसाय व्यक्त गर्नु",
+          "page": 50
+        },
+        {
+          "korean": "신고하다",
+          "english": "to report",
+          "nepali": "उजुरी गर्नु",
+          "page": 50
+        },
+        {
+          "korean": "요구하다",
+          "english": "to demand",
+          "nepali": "माग गर्नु",
+          "page": 50
+        },
+        {
+          "korean": "발생하다",
+          "english": "to occur",
+          "nepali": "हुनु/घट्नु",
+          "page": 50
+        },
+        {
+          "korean": "이해하다",
+          "english": "to understand",
+          "nepali": "बुझ्नु",
+          "page": 50
+        },
+        {
+          "korean": "행동하다",
+          "english": "to act",
+          "nepali": "व्यवहार गर्नु",
+          "page": 50
+        },
+        {
+          "korean": "상황",
+          "english": "situation",
+          "nepali": "अवस्था",
+          "page": 50
+        },
+        {
+          "korean": "알아차리다",
+          "english": "to realize",
+          "nepali": "थाहा पाउनु",
+          "page": 50
+        },
+        {
+          "korean": "분명하다",
+          "english": "to be clear",
+          "nepali": "स्पष्ट हुनु",
+          "page": 50
+        },
+        {
+          "korean": "당하다",
+          "english": "to suffer",
+          "nepali": "भोग्नु",
+          "page": 50
+        },
+        {
+          "korean": "확보하다",
+          "english": "to secure",
+          "nepali": "सुरक्षित राख्नु",
+          "page": 50
+        },
+        {
+          "korean": "성범죄",
+          "english": "sex crime",
+          "nepali": "यौन अपराध",
+          "page": 50
+        },
+        {
+          "korean": "성추행",
+          "english": "sexual assault",
+          "nepali": "यौन उत्पीडन",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(느)ㄴ다고/다고 하다",
+      "title_ne": "-(느)ㄴ다고/다고 하다",
+      "items": [
+        {
+          "korean": "‘-(느)ㄴ다고/다고 하다’는 동사, 형용사에 붙어 다른 사람에게서 들은 어떤 사실을 전달할 때 사용한다.",
+          "english": "‘-(느)ㄴ다고/다고 하다’ is used with verbs and adjectives to convey a fact heard from someone else.",
+          "nepali": "‘-(느)ㄴ다고/다고 하다’ क्रिया र विशेषणसँग प्रयोग हुन्छ र अरूबाट सुनेको तथ्य सुनाउँदा प्रयोग हुन्छ।",
+          "page": 51
+        },
+        {
+          "korean": "명사와 함께 사용할 때는 ‘(이)라고 하다’로 형태가 바뀐다.",
+          "english": "When used with nouns, it takes the form ‘(이)라고 하다’.",
+          "nepali": "नामसँग प्रयोग हुँदा ‘(이)라고 하다’ रूप लिन्छ।",
+          "page": 51
+        },
+        {
+          "korean": "내일 모두 성희롱 예방 교육을 받아야 한다고 해요.",
+          "english": "They say everyone must receive sexual harassment prevention training tomorrow.",
+          "nepali": "भोलि सबैले यौन दुर्व्यवहार रोकथाम तालिम लिनुपर्छ भनिन्छ।",
+          "page": 51
+        },
+        {
+          "korean": "출퇴근 시간에는 대중교통을 이용하는 것이 편리하다고 해요.",
+          "english": "They say using public transportation is convenient during commuting hours.",
+          "nepali": "काममा जाने-आउने समयमा सार्वजनिक यातायात प्रयोग गर्नु सुविधाजनक हुन्छ भनिन्छ।",
+          "page": 51
+        },
+        {
+          "korean": "가: 프엉 씨가 피곤해 보였어요. 나: 어제 잠을 못 잤다고 해요.",
+          "english": "A: Phuong looked tired. B: She says she couldn’t sleep yesterday.",
+          "nepali": "क: फुओङ थाकेकी देखिइन्। ख: हिजो सुत्न सकिनँ भन्छिन्।",
+          "page": 51
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "강연자: 우리는 직장에서 성 인지 감수성을 가지고 행동해야 됩니다.",
+          "english": "In the workplace we must act with gender sensitivity.",
+          "nepali": "कार्यस्थलमा हामीले लैङ्गिक संवेदनशीलताका साथ व्यवहार गर्नुपर्छ।",
+          "page": 52
+        },
+        {
+          "korean": "강연자: 성 인지 감수성이란 양성평등과 성별 차이를 이해하고, 일상생활에서 성차별적 언어나 행동을 알아차리는 것을 말합니다. 성 인지 감수성은 직장 내 성희롱을 예방할 수 있습니다.",
+          "english": "Gender sensitivity means understanding gender equality and gender differences, and noticing discriminatory language or behavior in daily life. Gender sensitivity can prevent sexual harassment in the workplace.",
+          "nepali": "लैङ्गिक संवेदनशीलता भनेको लैङ्गिक समानता र लैङ्गिक भिन्नता बुझ्नु र दैनिक जीवनमा विभेदजन्य भाषा वा व्यवहार थाहा पाउनु हो। लैङ्गिक संवेदनशीलताले कार्यस्थलमा यौन दुर्व्यवहार रोक्न सक्छ।",
+          "page": 52
+        },
+        {
+          "korean": "강연자: 상대방의 말이나 행동에 불쾌감을 느끼면 불쾌한 감정을 분명하게 표현하는 것이 중요합니다. 또한 성희롱이나 성추행을 당했을 때는 증거를 확보하고 신고해야 됩니다.",
+          "english": "It is important to clearly express discomfort when another person’s words or actions are unpleasant. Also, when subjected to sexual harassment or a sexual assault, evidence should be secured and reported.",
+          "nepali": "अर्को व्यक्तिको बोली वा व्यवहार असजिलो लागेमा असजिलो भावना स्पष्ट रूपमा व्यक्त गर्नु महत्त्वपूर्ण छ। साथै, यौन दुर्व्यवहार वा यौन उत्पीडन भोगेमा प्रमाण सुरक्षित राखेर उजुरी गर्नुपर्छ।",
+          "page": 52
+        },
+        {
+          "korean": "성 인지 감수성이 뭐예요?",
+          "english": "What is gender sensitivity?",
+          "nepali": "लैङ्गिक संवेदनशीलता भनेको के हो?",
+          "page": 52
+        },
+        {
+          "korean": "성희롱이나 성추행을 당했을 때는 어떻게 해야 돼요?",
+          "english": "What should someone do if they suffer sexual harassment or sexual assault?",
+          "nepali": "यौन दुर्व्यवहार वा यौन उत्पीडन भोगेमा के गर्नुपर्छ?",
+          "page": 52
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "신경 좀 써 주세요.",
+          "english": "Please pay attention",
+          "nepali": "ध्यान दिनुहोस्",
+          "page": 52
+        },
+        {
+          "korean": "가: 포장 박스가 비 안 맞게 신경 좀 써 주세요.",
+          "english": "Please pay attention so that the packaging box doesn’t get wet in the rain.",
+          "nepali": "प्याकिङ बक्स पानीले नभिजोस् भनेर ध्यान दिनुहोस्।",
+          "page": 52
+        },
+        {
+          "korean": "나: 네, 알겠습니다.",
+          "english": "Yes, I understand.",
+          "nepali": "हुन्छ, बुझेँ।",
+          "page": 52
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "직장 내 성희롱",
+      "title_ne": "कार्यस्थलमा यौन दुर्व्यवहार",
+      "items": [
+        {
+          "korean": "직장 내 성희롱",
+          "english": "Workplace Sexual Harassment",
+          "nepali": "कार्यस्थलमा यौन दुर्व्यवहार",
+          "page": 53
+        },
+        {
+          "korean": "직장 내 성희롱은 성에 관련된 말과 행동으로 상대방에게 불쾌감이나 굴욕감 등을 주거나 고용상 불이익을 주는 등의 피해를 입히는 행위를 말합니다. 성희롱에는 음란한 농담, 외모에 대한 비유나 평가 등의 언어적 행위뿐만 아니라 음란한 사진이나 그림, 낙서 등을 게시하거나 보여 주는 등의 시각적 행위, 회식이나 야유회 자리에서 술을 따르도록 강요하는 행위 등이 모두 포함됩니다.",
+          "english": "Sexual harassment in the workplace refers to acts that cause discomfort or humiliation to another person or cause employment disadvantage through words or actions of a sexual nature. Sexual harassment includes not only verbal acts such as making obscene jokes or comparing or commenting about someone’s appearance, but also visual acts such as displaying or showing obscene photos, drawings, or graffiti, or forcing someone to pour alcohol at a company dinner (hoesik) or outing.",
+          "nepali": "कार्यस्थलमा यौन दुर्व्यवहार भनेको यौन प्रकृतिका बोली वा कार्यद्वारा अर्को व्यक्तिलाई असजिलो वा अपमान महसुस गराउने वा रोजगारीमा बेफाइदा पुर्‍याउने कार्य हो। यौन दुर्व्यवहारमा अश्लील ठट्टा गर्ने वा कसैको रूपबारे तुलना वा टिप्पणी गर्ने जस्ता मौखिक कार्य मात्र होइन, अश्लील फोटो, चित्र वा भित्ते लेख देखाउने वा प्रदर्शन गर्ने, वा कम्पनी डिनर (hoesik) वा बाहिर जाँदा कसैलाई मदिरा हाल्न बाध्य पार्ने जस्ता दृश्य कार्य पनि पर्छन्।",
+          "page": 53
+        },
+        {
+          "korean": "직장 내 성희롱이 발생하면, 절차에 따라 신고한 후 피해자는 보호하고 가해자는 적절히 조치해야 합니다. 가해자는 형사 처벌이나 손해배상과 같은 법적 처벌을 받게 될 뿐만 아니라 도덕적 비난이나 명예 손상과 같은 사회적 처벌을 받을 수 있습니다. 또한 직장에서는 경고나 감봉, 직위 해제, 해고 등과 같은 처벌을 받게 됩니다.",
+          "english": "When workplace sexual harassment occurs, the victim should report it according to the relative procedures, and the perpetrator should be appropriately dealt with. The perpetrator may face criminal penalties or may pay compensation for damages, as well as face social punishment such as moral criticism or damage to their reputation. In addition, the workplace may impose punishments such as warnings, pay cuts, demotion, or dismissal.",
+          "nepali": "कार्यस्थलमा यौन दुर्व्यवहार भएमा, पीडितले सम्बन्धित प्रक्रियाअनुसार उजुरी गर्नुपर्छ र अपराधीलाई उपयुक्त रूपमा कारबाही गर्नुपर्छ। अपराधीले फौजदारी सजाय भोग्न वा क्षतिपूर्ति तिर्न सक्ने, साथै नैतिक आलोचना वा प्रतिष्ठामा क्षति जस्तो सामाजिक सजाय पनि भोग्न सक्छ। साथै, कार्यस्थलले चेतावनी, तलब कटौती, पद घटुवा वा बर्खास्ती जस्ता सजाय दिन सक्छ।",
+          "page": 53
+        },
+        {
+          "korean": "직장 내 성희롱을 예방하기 위해서는 서로 존중하고 예의를 지키며, 성적인 언어나 행동을 삼가야 합니다. 상대방의 동의 없이 성적인 언어나 행동으로 모욕하거나 불편하게 만드는 행위를 해서는 안 됩니다. 성희롱은 상대방의 인격과 존엄성을 침해하는 행위이며 이를 예방하는 것은 안전한 근무 환경을 조성하는 데 도움이 됩니다.",
+          "english": "To prevent workplace sexual harassment, mutual respect and courtesy must be maintained, and sexual language or behavior should be avoided. Sexual language or behavior without the consent of others can be insulting or make them uncomfortable, and therefore must not be done. Sexual harassment infringes on the dignity and humanity of others, and preventing it helps create a safe working environment.",
+          "nepali": "कार्यस्थलमा यौन दुर्व्यवहार रोक्न पारस्परिक सम्मान र शिष्टाचार कायम राख्नुपर्छ र यौनजन्य भाषा वा व्यवहारबाट बच्नुपर्छ। अरूको सहमतिबिना यौनजन्य भाषा वा व्यवहार अपमानजनक हुन वा असजिलो बनाउन सक्छ, त्यसैले गर्नु हुँदैन। यौन दुर्व्यवहारले अरूको मर्यादा र मानवतामा आघात पुर्‍याउँछ, र यसलाई रोक्नाले सुरक्षित कार्य वातावरण बनाउन मद्दत गर्छ।",
+          "page": 53
+        }
+      ]
+    }
+  ]
+}

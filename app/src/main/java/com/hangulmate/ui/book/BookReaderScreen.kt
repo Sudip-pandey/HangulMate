@@ -300,13 +300,7 @@ private fun PageImage(assetPath: String, modifier: Modifier = Modifier) {
         assetPath,
     ) {
         value = withContext(Dispatchers.IO) {
-            try {
-                context.assets.open(assetPath).use { input ->
-                    BitmapFactory.decodeStream(input)?.asImageBitmap()
-                }
-            } catch (e: Exception) {
-                null
-            }
+            decodePage(context, assetPath)
         }
     }
     val image = bitmap
@@ -327,6 +321,25 @@ private fun PageImage(assetPath: String, modifier: Modifier = Modifier) {
     }
 }
 
+
+/**
+ * Decodes one page image. [path] is either a bundled asset path or an
+ * absolute file path in the download cache (see BookRepositoryImpl).
+ */
+private fun decodePage(
+    context: android.content.Context,
+    path: String,
+): androidx.compose.ui.graphics.ImageBitmap? = try {
+    val input = if (path.startsWith("/")) {
+        java.io.FileInputStream(path)
+    } else {
+        context.assets.open(path)
+    }
+    input.use { BitmapFactory.decodeStream(it)?.asImageBitmap() }
+} catch (e: Exception) {
+    null
+}
+
 /** Full-screen pinch-to-zoom + pan view of one page. */
 @Composable
 private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
@@ -336,13 +349,7 @@ private fun ZoomPageDialog(assetPath: String, onDismiss: () -> Unit) {
         assetPath,
     ) {
         value = withContext(Dispatchers.IO) {
-            try {
-                context.assets.open(assetPath).use { input ->
-                    BitmapFactory.decodeStream(input)?.asImageBitmap()
-                }
-            } catch (e: Exception) {
-                null
-            }
+            decodePage(context, assetPath)
         }
     }
     var scale by remember { mutableStateOf(1f) }

@@ -1,0 +1,488 @@
+{
+ "chapter": 52,
+ "title_ko": "음식 조리",
+ "title_ne": "खाना तयारी",
+ "title_en": "Food Preparation",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "식재료 관리 방법에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about how to manage ingredients.",
+     "nepali": "सामग्री कसरी व्यवस्थापन गर्ने भन्नेबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 226
+    },
+    {
+     "korean": "음식을 안전하게 보관하는 방법에 대해 설명할 수 있다.",
+     "english": "Can explain how to store food safely.",
+     "nepali": "खाना सुरक्षित रूपमा कसरी भण्डारण गर्ने भनेर व्याख्या गर्न सकिन्छ।",
+     "page": 226
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "식재료 관리 관련 어휘 / 음식 안전 관리 관련 어휘",
+   "title_ne": "सामग्री व्यवस्थापन / खाद्य सुरक्षा शब्दावली",
+   "items": [
+    {
+     "korean": "주문서를 확인하다",
+     "english": "to check the order form",
+     "nepali": "अर्डर फारम जाँच्नु",
+     "page": 227
+    },
+    {
+     "korean": "검수하다",
+     "english": "to inspect",
+     "nepali": "निरीक्षण गर्नु",
+     "page": 227
+    },
+    {
+     "korean": "밀폐용기",
+     "english": "airtight container",
+     "nepali": "हावा नछिर्ने भाँडो",
+     "page": 227
+    },
+    {
+     "korean": "소분하다/나누다",
+     "english": "to divide up/separate",
+     "nepali": "बाँड्नु/छुट्याउनु",
+     "page": 227
+    },
+    {
+     "korean": "냉장 보관",
+     "english": "refrigeration",
+     "nepali": "चिस्याइ",
+     "page": 227
+    },
+    {
+     "korean": "대용량",
+     "english": "bulk",
+     "nepali": "थोक",
+     "page": 227
+    },
+    {
+     "korean": "소스",
+     "english": "sauce",
+     "nepali": "सस",
+     "page": 227
+    },
+    {
+     "korean": "소비 기한",
+     "english": "expiration date",
+     "nepali": "म्याद सकिने मिति",
+     "page": 227
+    },
+    {
+     "korean": "냉동 보관",
+     "english": "freezing",
+     "nepali": "जमाइ",
+     "page": 227
+    },
+    {
+     "korean": "개봉하다",
+     "english": "to open",
+     "nepali": "खोल्नु",
+     "page": 227
+    },
+    {
+     "korean": "통조림",
+     "english": "canned food",
+     "nepali": "डिब्बाबन्द खाना",
+     "page": 227
+    },
+    {
+     "korean": "식자재",
+     "english": "food ingredients",
+     "nepali": "खाद्य सामग्री",
+     "page": 227
+    },
+    {
+     "korean": "주방용품",
+     "english": "kitchen supplies",
+     "nepali": "भान्सा सामग्री",
+     "page": 227
+    },
+    {
+     "korean": "키친타월",
+     "english": "paper towel",
+     "nepali": "कागज तौलिया",
+     "page": 227
+    },
+    {
+     "korean": "지퍼백",
+     "english": "zipper bag",
+     "nepali": "जिपर झोला",
+     "page": 227
+    },
+    {
+     "korean": "비닐랩",
+     "english": "plastic wrap",
+     "nepali": "प्लास्टिक र्‍याप",
+     "page": 227
+    },
+    {
+     "korean": "위생백",
+     "english": "sanitary bag",
+     "nepali": "स्वच्छता झोला",
+     "page": 227
+    },
+    {
+     "korean": "망",
+     "english": "net",
+     "nepali": "जाली",
+     "page": 227
+    },
+    {
+     "korean": "쿠킹호일",
+     "english": "aluminum foil",
+     "nepali": "एल्युमिनियम पन्नी",
+     "page": 227
+    },
+    {
+     "korean": "썩다",
+     "english": "to rot",
+     "nepali": "कुहिनु",
+     "page": 227
+    },
+    {
+     "korean": "시들다",
+     "english": "to wilt",
+     "nepali": "ओइलाउनु",
+     "page": 227
+    },
+    {
+     "korean": "녹다",
+     "english": "to melt",
+     "nepali": "पग्लनु",
+     "page": 227
+    },
+    {
+     "korean": "싹이 나다",
+     "english": "to sprout",
+     "nepali": "टुसा पलाउनु",
+     "page": 227
+    },
+    {
+     "korean": "신문지",
+     "english": "newspaper",
+     "nepali": "समाचारपत्र",
+     "page": 227
+    },
+    {
+     "korean": "곡류",
+     "english": "grains",
+     "nepali": "अन्न",
+     "page": 230
+    },
+    {
+     "korean": "해산물",
+     "english": "seafood",
+     "nepali": "समुद्री खाना",
+     "page": 230
+    },
+    {
+     "korean": "육류",
+     "english": "meats",
+     "nepali": "मासु",
+     "page": 230
+    },
+    {
+     "korean": "유제품",
+     "english": "dairy products",
+     "nepali": "दुग्ध उत्पादन",
+     "page": 230
+    },
+    {
+     "korean": "실온",
+     "english": "room temperature",
+     "nepali": "कोठाको तापक्रम",
+     "page": 230
+    },
+    {
+     "korean": "부패하다/상하다",
+     "english": "to rot/spoil",
+     "nepali": "कुहिनु/बिग्रनु",
+     "page": 230
+    },
+    {
+     "korean": "피가 생기다",
+     "english": "to bleed",
+     "nepali": "रगत बग्नु",
+     "page": 230
+    },
+    {
+     "korean": "냄새가 나다",
+     "english": "to smell",
+     "nepali": "गन्ध आउनु",
+     "page": 230
+    },
+    {
+     "korean": "벌레가 생기다",
+     "english": "to have bugs",
+     "nepali": "कीरा लाग्नु",
+     "page": 230
+    },
+    {
+     "korean": "곰팡이가 피다",
+     "english": "to grow mold",
+     "nepali": "ढुसी लाग्नु",
+     "page": 230
+    },
+    {
+     "korean": "세균이 번식하다",
+     "english": "to produce bacteria",
+     "nepali": "ब्याक्टेरिया बढ्नु",
+     "page": 230
+    },
+    {
+     "korean": "식중독에 걸리다",
+     "english": "to get food poisoning",
+     "nepali": "खाद्य विषाक्तता हुनु",
+     "page": 230
+    },
+    {
+     "korean": "주방 도구",
+     "english": "kitchen utensils",
+     "nepali": "भान्सा भाँडाकुँडा",
+     "page": 230
+    },
+    {
+     "korean": "식칼",
+     "english": "knife",
+     "nepali": "चक्कु",
+     "page": 230
+    },
+    {
+     "korean": "도마",
+     "english": "cutting board",
+     "nepali": "काट्ने बोर्ड",
+     "page": 230
+    },
+    {
+     "korean": "국자",
+     "english": "ladle",
+     "nepali": "डाडु",
+     "page": 230
+    },
+    {
+     "korean": "강판",
+     "english": "grater",
+     "nepali": "किस्ने औजार",
+     "page": 230
+    },
+    {
+     "korean": "깎기(필러)",
+     "english": "peeler",
+     "nepali": "छिल्ने औजार",
+     "page": 230
+    },
+    {
+     "korean": "뒤집개",
+     "english": "spatula",
+     "nepali": "स्प्याचुला",
+     "page": 230
+    },
+    {
+     "korean": "주걱",
+     "english": "rice scoop",
+     "nepali": "भात पस्कने चम्चा",
+     "page": 230
+    },
+    {
+     "korean": "개월",
+     "english": "month",
+     "nepali": "महिना",
+     "page": 230
+    },
+    {
+     "korean": "쌀",
+     "english": "rice",
+     "nepali": "भात",
+     "page": 230
+    },
+    {
+     "korean": "조개",
+     "english": "clam",
+     "nepali": "सिपी",
+     "page": 230
+    },
+    {
+     "korean": "치즈",
+     "english": "cheese",
+     "nepali": "चिज",
+     "page": 230
+    },
+    {
+     "korean": "손질하다",
+     "english": "to trim",
+     "nepali": "छाँट्नु",
+     "page": 230
+    },
+    {
+     "korean": "해동하다/녹이다",
+     "english": "to defrost/melt",
+     "nepali": "पगाल्नु",
+     "page": 230
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-았어야/었어야 했는데, -(으)ㄴ 지",
+   "title_ne": "-았어야/었어야 했는데, -(으)ㄴ 지",
+   "items": [
+    {
+     "korean": "‘-았어야/었어야 했는데’는 동사, 형용사에 붙어 어떤 행위를 하지 못한 후회, 또는 만족하지 못한 아쉬움을 나타낸다.",
+     "english": "‘-았어야/었어야 했는데’ is attached to verbs or adjectives to express regret over not being able to do something or disappointment for something that wasn't satisfactory.",
+     "nepali": "‘-았어야/었어야 했는데’ क्रिया/विशेषणमा जोडिन्छ र गर्न नसकेको पछुतो वा असन्तोष जनाउँछ।",
+     "page": 228
+    },
+    {
+     "korean": "‘-(으)ㄴ 지’는 동사에 붙어 어떤 행위를 한 후의 의미를 나타내며, 그 행위는 경과한 시간의 기준 시점이 된다.",
+     "english": "‘-(으)ㄴ 지’ is attached to verbs to mean ‘since doing something’, and the action becomes the reference point for the time that has passed.",
+     "nepali": "‘-(으)ㄴ 지’ क्रियामा जोडिन्छ र ‘केही गरेदेखि’ भन्ने अर्थ दिन्छ; त्यो काम बितेको समयको सन्दर्भ बिन्दु हुन्छ।",
+     "page": 231
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화",
+   "title_ne": "संवाद",
+   "items": [
+    {
+     "korean": "사장님, 토마토와 당근은 신문지를 덮어서 서늘한 곳에 뒀어요.",
+     "english": "Sajangnim, I covered the tomatoes and carrots with newspaper and put them in a cool place.",
+     "nepali": "साजाङनिम, मैले गोलभेँडा र गाजर अखबारले छोपेर चिसो ठाउँमा राखेँ।",
+     "page": 229
+    },
+    {
+     "korean": "나머지 채소는 씻은 후에 랩에 싸서 냉장고에 넣었어요?",
+     "english": "Did you wrap the remaining vegetables in plastic wrap after washing them and put them in the fridge?",
+     "nepali": "बाँकी तरकारी धोएर प्लास्टिक र्‍यापमा बेरेर फ्रिजमा राख्नुभयो?",
+     "page": 229
+    },
+    {
+     "korean": "네. 다른 식재료들은 선반에 정리할까요?",
+     "english": "Yes. Should I organize the other ingredients on the shelves?",
+     "nepali": "हो। अन्य सामग्री तखतामा मिलाएर राखूँ?",
+     "page": 229
+    },
+    {
+     "korean": "잠깐만요. 여기 소비 기한이 지난 재료들이 있어서 이것부터 버려야 될 것 같아요. 미리 날짜를 확인했어야 했는데…….",
+     "english": "Wait a minute. There are some expired ingredients here, so I think we need to throw these away first. We should have checked the dates earlier...",
+     "nepali": "एकछिन पर्खनुहोस्। यहाँ म्याद सकिएका सामग्री छन्, त्यसैले पहिले यी फाल्नुपर्छ जस्तो छ। मिति पहिले नै जाँच्नुपर्ने रहेछ...",
+     "page": 229
+    },
+    {
+     "korean": "저도 찾아볼게요. 날짜만 확인하면 돼요?",
+     "english": "I'll look too. Should I just check the dates?",
+     "nepali": "म पनि हेर्छु। मिति मात्र जाँचूँ?",
+     "page": 229
+    },
+    {
+     "korean": "맞아요. 소비 기한이 지난 것은 바로 버리세요. 그리고 기한이 얼마 남지 않은 것은 선반 앞쪽에 두고 기한이 많이 남은 것은 뒤쪽에 두세요.",
+     "english": "That's right. Immediately throw away anything past its expiration date. And for items that are close to expiring, put them at the front of the shelf. For items that will still last a long time, put them in the back.",
+     "nepali": "ठीक हो। म्याद सकिएका सबै कुरा तुरुन्त फाल्नुहोस्। म्याद सकिन लागेका वस्तु तखताको अगाडि राख्नुहोस्। लामो समय टिक्ने वस्तु पछाडि राख्नुहोस्।",
+     "page": 229
+    },
+    {
+     "korean": "방금 배달된 해산물을 어떻게 할까요?",
+     "english": "What should we do with the seafood that was just delivered?",
+     "nepali": "भर्खर आइपुगेको समुद्री खाना के गरौँ?",
+     "page": 232
+    },
+    {
+     "korean": "이건 모두 손질이 되어 있네요. 오후에 사용해야 되니까 찬물에 씻은 후에 랩으로 싸서 냉장고에 넣어 두세요. 그리고 냉장고에 있는 고기를 좀 꺼내 주세요.",
+     "english": "It's all been prepared. We'll need it in the afternoon, so rinse it in cold water, wrap it in plastic wrap, and put it in the fridge. Also, could you take out the meat from the fridge?",
+     "nepali": "सबै तयार भइसकेको छ। दिउँसो चाहिन्छ, त्यसैले चिसो पानीले पखालेर प्लास्टिक र्‍यापमा बेरी फ्रिजमा राख्नुहोस्। फ्रिजबाट मासु पनि निकालिदिनुहुन्छ?",
+     "page": 232
+    },
+    {
+     "korean": "네, 알겠습니다. 주방장님, 고기가 덜 녹은 것 같아요.",
+     "english": "Sure, I got it. Chef, the meat seems a bit frozen.",
+     "nepali": "हुन्छ, बुझेँ। सेफ, मासु अलि जमेको जस्तो छ।",
+     "page": 232
+    },
+    {
+     "korean": "해동하기 시작한 지 몇 시간이 지났어요?",
+     "english": "How long has it been since the meat was defrosted?",
+     "nepali": "मासु पगाल्न थालेको कति समय भयो?",
+     "page": 232
+    },
+    {
+     "korean": "오전에 냉장실로 옮겨 두었는데……. 빨리 녹게 밖에 둘까요?",
+     "english": "I moved it to the fridge this morning... Should I take it out so it defrosts faster?",
+     "nepali": "आज बिहान फ्रिजमा सारेकी थिएँ... छिटो पग्लियोस् भनेर बाहिर निकालूँ?",
+     "page": 232
+    },
+    {
+     "korean": "아니요, 고기는 냉장고에서 천천히 녹여야 세균 번식을 막을 수 있어요. 그래야 식중독도 예방이 되고요.",
+     "english": "No, you should let it defrost slowly in the fridge to prevent bacteria from growing. That way you also prevent food poisoning.",
+     "nepali": "होइन, ब्याक्टेरिया बढ्न नदिन फ्रिजमै बिस्तारै पग्लन दिनुपर्छ। त्यसरी खाद्य विषाक्तता पनि रोकिन्छ।",
+     "page": 232
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "K-푸드 산업",
+   "title_ne": "K-खाना उद्योग",
+   "items": [
+    {
+     "korean": "한국 음식에 대한 세계인의 관심이 높아지면서 최근 들어 한국의 식품 산업은 크게 성장하고 있습니다. 김치, 불고기, 비빔밥, 떡볶이 외에도 한국의 라면, 만두, 김 등의 수출이 꾸준히 증가하며 K-푸드 산업이 큰 주목을 받고 있습니다.",
+     "english": "With the increasing global interest in Korean cuisine, Korea's food industry has recently seen significant growth. Beyond traditional dishes like kimchi, bulgogi, bibimbap, and tteokbokki, exports of Korean ramen, dumplings, and dried seaweed are steadily rising, drawing considerable attention to the K-food industry.",
+     "nepali": "कोरियाली खानाप्रति विश्वव्यापी चासो बढ्दै जाँदा कोरियाको खाद्य उद्योगले हालै उल्लेखनीय वृद्धि देखेको छ। किम्ची, बुल्गोगी, बिबिम्बाप र तोक्बोक्कीजस्ता परम्परागत परिकारबाहेक कोरियाली रामेन, मम र सुकेको समुद्री झारको निर्यात निरन्तर बढिरहेको छ, जसले K-खाना उद्योगतर्फ धेरै ध्यान तानेको छ।",
+     "page": 233
+    },
+    {
+     "korean": "한편, 한국의 김도 세계인의 사랑을 받고 있습니다. 2023년에는 수출액이 1조 원을 넘어 단일 수산식품으로는 역대 최대의 성과를 거두었습니다. 한국의 김은 얇고 바삭하여 식감이 좋으며, 건강식으로 인식되고 있습니다. 최근에는 미국, 중국, 일본 외에도 중동, 남미 등으로도 수출되고 있습니다.",
+     "english": "Meanwhile, Korean dried seaweed (kim) is also enjoying global popularity. In 2023, exports exceeded 1 trillion won, marking the highest achievement ever for a single seafood product. Korean kim is known for its thin, crispy texture and has been recognized as a health food. Recently, it has been exported not only to the U.S., China, and Japan but also to the Middle East and South America.",
+     "nepali": "यसैबीच कोरियाली सुकेको समुद्री झार (kim) पनि विश्वभर लोकप्रिय छ। सन् २०२३ मा निर्यात १ खर्ब वन नाघ्यो, जुन एउटै समुद्री उत्पादनका लागि अहिलेसम्मकै ठूलो उपलब्धि हो। कोरियाली kim पातलो, कुरकुरे बनोटका लागि चिनिन्छ र स्वास्थ्यकर खानाका रूपमा मानिएको छ। हाल यो अमेरिका, चीन र जापान मात्र होइन, मध्यपूर्व र दक्षिण अमेरिकामा पनि निर्यात हुन्छ।",
+     "page": 233
+    },
+    {
+     "korean": "한국의 라면은 현지인의 입맛에 맞는 다양한 맛과 종류로 글로벌 인지도를 높이고 있습니다. 2024년에는 수출액이 처음으로 10억 달러를 돌파하였습니다. 영화 ‘기생충’에 나왔던 ‘짜파구리’가 상품으로 출시되기도 하였고, ‘불닭’ 라면 시리즈는 SNS의 ‘불닭 챌린지’의 확산 등에 힘입어 해외 시장에서 입지를 굳혔습니다.",
+     "english": "Korean ramen has been gaining global recognition with its diverse flavors and varieties tailored to local tastes. In 2024, exports surpassed $1 billion for the first time. The ‘ram-don (japaguri)’ featured in the movie ‘Parasite’ even had a product release, while the ‘buldak’ flavor varieties have solidified its presence in international markets, bolstered by the spread of the ‘Fire Noodle Challenge’ on social media.",
+     "nepali": "कोरियाली रामेनले स्थानीय स्वादअनुसारका विविध स्वाद र प्रकारसहित विश्वव्यापी मान्यता पाइरहेको छ। सन् २०२४ मा निर्यात पहिलो पटक १ अर्ब डलर नाघ्यो। चलचित्र ‘Parasite’ मा देखिएको ‘ram-don (japaguri)’ को उत्पादन नै निस्कियो भने ‘buldak’ स्वादका प्रकारले सामाजिक सञ्जालमा ‘Fire Noodle Challenge’ फैलिएसँगै अन्तर्राष्ट्रिय बजारमा आफ्नो स्थान बलियो बनाएका छन्।",
+     "page": 233
+    },
+    {
+     "korean": "한국의 레토르트 식품(retort food)도 큰 관심을 받고 있습니다. 레토르트 식품은 미리 조리된 음식을 오래 보관할 수 있도록 만든 것인데, 몇 분 정도만 데우면 금방 먹을 수 있어 조리 시간을 절약하게 해 줍니다. 한국의 레토르트 식품은 삼계탕, 갈비탕, 찌개 등 종류가 매우 다양하고 한국 음식을 간편하게 맛볼 수 있다는 점 때문에 점점 인기가 높아지고 있습니다.",
+     "english": "Korean 'retort food' is also receiving significant attention. Retort food refers to pre-cooked meals that are designed to be stored for a long time and can be quickly heated up in just a few minutes which saves cooking time. There are a wide variety of Korean retort foods, including ‘samgyetang’ (ginseng chicken soup), 'galbitang' (beef rib soup), and 'jigae' (stew), and their convenience and ability to easily offer authentic Korean flavors are contributing to their growing popularity.",
+     "nepali": "कोरियाली ‘retort food’ ले पनि धेरै ध्यान पाइरहेको छ। Retort food भनेको लामो समय भण्डारण गर्न सकिने र केही मिनेटमै छिटो तताउन सकिने पहिले नै पकाइएका खाना हुन्, जसले पकाउने समय बचाउँछ। ‘samgyetang’ (जिन्सेङ कुखुराको सुप), ‘galbitang’ (गाईको करङको सुप) र ‘jigae’ (झोल तरकारी) लगायत धेरै प्रकारका कोरियाली retort खाना छन्, र तिनको सुविधा तथा सजिलै असली कोरियाली स्वाद दिने क्षमताले लोकप्रियता बढाइरहेको छ।",
+     "page": 233
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "손 좀 봐야 할 것 같아요.",
+     "english": "Seems like it needs to be fixed.",
+     "nepali": "मर्मत गर्नुपर्ने जस्तो छ।",
+     "page": 232
+    },
+    {
+     "korean": "에어컨을 켜도 별로 시원하지 않네요.",
+     "english": "Even with the air conditioning on, it's not getting that cool.",
+     "nepali": "एयर कन्डिसन चलाए पनि त्यति चिसो भएको छैन।",
+     "page": 232
+    },
+    {
+     "korean": "네, 손 좀 봐야 할 것 같아요.",
+     "english": "Yes, it seems like it needs to be fixed.",
+     "nepali": "हो, मर्मत गर्नुपर्ने जस्तो छ।",
+     "page": 232
+    }
+   ]
+  }
+ ]
+}

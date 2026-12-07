@@ -1,0 +1,503 @@
+{
+ "chapter": 48,
+ "title_ko": "선체 건조",
+ "title_ne": "जहाजको ढाँचा निर्माण",
+ "title_en": "Ship Hull Construction",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "선박 도장 작업에 대해 말할 수 있다.",
+     "english": "Can talk about ship painting tasks.",
+     "nepali": "जहाज रङ्गाउने कामबारे कुरा गर्न सकिन्छ।",
+     "page": 186
+    },
+    {
+     "korean": "강관 비계 구조에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about the structure of steel pipe scaffolding.",
+     "nepali": "स्टिल पाइप मचानको संरचनाबारे सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 186
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "선박 도장 관련 어휘",
+   "title_ne": "जहाज रङ्गाउने सम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "선체",
+     "english": "hull",
+     "nepali": "जहाजको ढाँचा",
+     "page": 187
+    },
+    {
+     "korean": "조타실",
+     "english": "wheelhouse",
+     "nepali": "चालक कक्ष",
+     "page": 187
+    },
+    {
+     "korean": "선원실",
+     "english": "crew's quarters",
+     "nepali": "चालकदलको कोठा",
+     "page": 187
+    },
+    {
+     "korean": "갑판",
+     "english": "deck",
+     "nepali": "डेक",
+     "page": 187
+    },
+    {
+     "korean": "프로펠러",
+     "english": "propeller",
+     "nepali": "प्रोपेलर",
+     "page": 187
+    },
+    {
+     "korean": "선수부",
+     "english": "bow section",
+     "nepali": "अगाडिको भाग",
+     "page": 187
+    },
+    {
+     "korean": "중앙부",
+     "english": "midsection",
+     "nepali": "बीचको भाग",
+     "page": 187
+    },
+    {
+     "korean": "선미부",
+     "english": "stern section",
+     "nepali": "पछाडिको भाग",
+     "page": 187
+    },
+    {
+     "korean": "변색",
+     "english": "discoloration",
+     "nepali": "रङ्ग परिवर्तन",
+     "page": 187
+    },
+    {
+     "korean": "분사하다",
+     "english": "to spray",
+     "nepali": "छर्कनु",
+     "page": 187
+    },
+    {
+     "korean": "균열",
+     "english": "crack",
+     "nepali": "चिरा",
+     "page": 187
+    },
+    {
+     "korean": "녹",
+     "english": "rust",
+     "nepali": "खिया",
+     "page": 187
+    },
+    {
+     "korean": "에어 스프레이 건",
+     "english": "air spray gun",
+     "nepali": "एयर स्प्रे गन",
+     "page": 187
+    },
+    {
+     "korean": "에어리스 스프레이 건",
+     "english": "airless spray gun",
+     "nepali": "एयरलेस स्प्रे गन",
+     "page": 187
+    },
+    {
+     "korean": "페인트/도료 호스",
+     "english": "paint hose",
+     "nepali": "रङ्गको होज",
+     "page": 187
+    },
+    {
+     "korean": "에어리스 스프레이 펌프",
+     "english": "airless spray pump",
+     "nepali": "एयरलेस स्प्रे पम्प",
+     "page": 187
+    },
+    {
+     "korean": "물기",
+     "english": "moisture",
+     "nepali": "ओसिलोपन",
+     "page": 187
+    },
+    {
+     "korean": "부식",
+     "english": "corrosion",
+     "nepali": "क्षरण",
+     "page": 187
+    },
+    {
+     "korean": "면적",
+     "english": "area",
+     "nepali": "क्षेत्रफल",
+     "page": 187
+    },
+    {
+     "korean": "매끄럽다",
+     "english": "to be smooth",
+     "nepali": "चिल्लो हुनु",
+     "page": 187
+    },
+    {
+     "korean": "마무리하다",
+     "english": "to finish",
+     "nepali": "टुङ्ग्याउनु",
+     "page": 187
+    },
+    {
+     "korean": "골고루",
+     "english": "evenly",
+     "nepali": "समान रूपमा",
+     "page": 187
+    },
+    {
+     "korean": "금이 가다",
+     "english": "to get cracked",
+     "nepali": "चिरा पर्नु",
+     "page": 187
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "문법",
+   "title_ne": "व्याकरण",
+   "items": [
+    {
+     "korean": "‘-아지다/어지다’는 형용사에 붙어 어떤 상태가 조금씩 변화되어 감을 나타낸다.",
+     "english": "‘-아지다/어지다’ attaches to adjectives to indicate that a state gradually changes.",
+     "nepali": "‘-아지다/어지다’ विशेषणमा जोडिएर अवस्था बिस्तारै परिवर्तन हुँदै जाने जनाउँछ।",
+     "page": 188
+    },
+    {
+     "korean": "‘-아지다/어지다’가 동사에 붙을 경우 어떤 행위가 저절로 또는 외부 요인에 의해 일어나게 됨을 나타낸다.",
+     "english": "When ‘-아지다/어지다’ is attached to a verb, it shows that an action happens either automatically or due to an external factor.",
+     "nepali": "‘-아지다/어지다’ क्रियामा जोडिँदा कुनै कार्य आफैं वा बाहिरी कारणले हुने देखाउँछ।",
+     "page": 188
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद 1",
+   "items": [
+    {
+     "korean": "반장님, 도장 준비를 마쳤습니다.",
+     "english": "Banjangnim, I am done with the preparations for painting.",
+     "nepali": "बान्जाङनिम, मैले रङ्गाउने तयारी सकें।",
+     "page": 189
+    },
+    {
+     "korean": "선체 표면을 물로 깨끗하게 청소했지요?",
+     "english": "Did you clean the hull surface with water?",
+     "nepali": "जहाजको सतह पानीले सफा गर्नुभयो?",
+     "page": 189
+    },
+    {
+     "korean": "네, 물 분사기로 청소한 후에 물기를 완전히 제거해 놓았습니다.",
+     "english": "Yes, I cleaned it with a water sprayer then dried it completely.",
+     "nepali": "हो, पानी स्प्रेयरले सफा गरेर ओसिलोपन पूरै हटाएँ।",
+     "page": 189
+    },
+    {
+     "korean": "어디 봅시다. 표면이 깨끗해졌네요. 바로 도장 작업을 하면 되겠어요.",
+     "english": "Let's see. The surface is clean now. You can start painting the surface right away.",
+     "nepali": "हेरौं। सतह अब सफा भयो। तुरुन्तै सतह रङ्गाउन सुरु गर्न सक्नुहुन्छ।",
+     "page": 189
+    },
+    {
+     "korean": "에어 스프레이 건으로 작업하면 되지요?",
+     "english": "I can use the air spray gun, right?",
+     "nepali": "एयर स्प्रे गन प्रयोग गरे हुन्छ, हैन?",
+     "page": 189
+    },
+    {
+     "korean": "에어 스프레이 건 말고 에어리스 스프레이 건으로 작업하세요. 그래야 짧은 시간에 넓은 면적을 도장할 수 있어요. 분사 작업 끝나면 붓으로 마무리하는 것도 잊지 마시고요.",
+     "english": "Use the airless spray gun instead of the air spray gun. That way, you can paint a large area in a short time. Don't forget to finish with a brush after the spraying is done.",
+     "nepali": "एयर स्प्रे गनको सट्टा एयरलेस स्प्रे गन प्रयोग गर्नुहोस्। त्यसरी छोटो समयमा ठूलो क्षेत्रफल रङ्गाउन सकिन्छ। छर्किसकेपछि ब्रसले अन्तिम रूप दिन नबिर्सनुहोस्।",
+     "page": 189
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "강관 비계 설치 관련 어휘",
+   "title_ne": "स्टिल पाइपको मचान जडान सम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "안전난간",
+     "english": "safety railing",
+     "nepali": "सुरक्षा रेलिङ",
+     "page": 190
+    },
+    {
+     "korean": "장선",
+     "english": "joist",
+     "nepali": "तेर्सो पाइप",
+     "page": 190
+    },
+    {
+     "korean": "작업발판",
+     "english": "work platform",
+     "nepali": "काम गर्ने प्लेटफर्म",
+     "page": 190
+    },
+    {
+     "korean": "띳장",
+     "english": "wale",
+     "nepali": "तेर्सो जोड्ने पाइप",
+     "page": 190
+    },
+    {
+     "korean": "가새",
+     "english": "brace",
+     "nepali": "छड्के पाइप",
+     "page": 190
+    },
+    {
+     "korean": "밑받침 철물",
+     "english": "base metal fitting",
+     "nepali": "आधार धातु फिटिङ",
+     "page": 190
+    },
+    {
+     "korean": "비계기둥",
+     "english": "scaffold pole",
+     "nepali": "मचानको खम्बा",
+     "page": 190
+    },
+    {
+     "korean": "밑동잡이",
+     "english": "base stabilizer",
+     "nepali": "आधार बाँध्ने पाइप",
+     "page": 190
+    },
+    {
+     "korean": "깔판",
+     "english": "floorboard",
+     "nepali": "भुइँको फल्याक",
+     "page": 190
+    },
+    {
+     "korean": "안전 로프",
+     "english": "safety rope",
+     "nepali": "सुरक्षा डोरी",
+     "page": 190
+    },
+    {
+     "korean": "수평",
+     "english": "horizontal",
+     "nepali": "तेर्सो",
+     "page": 190
+    },
+    {
+     "korean": "수직",
+     "english": "vertical",
+     "nepali": "ठाडो",
+     "page": 190
+    },
+    {
+     "korean": "대각선",
+     "english": "diagonal",
+     "nepali": "छड्के",
+     "page": 190
+    },
+    {
+     "korean": "안정성",
+     "english": "stability",
+     "nepali": "स्थिरता",
+     "page": 190
+    },
+    {
+     "korean": "지지대",
+     "english": "support",
+     "nepali": "टेवा",
+     "page": 190
+    },
+    {
+     "korean": "세우다",
+     "english": "to set up",
+     "nepali": "खडा गर्नु",
+     "page": 190
+    },
+    {
+     "korean": "임시로",
+     "english": "temporarily",
+     "nepali": "अस्थायी रूपमा",
+     "page": 190
+    },
+    {
+     "korean": "구조물",
+     "english": "temporary structure",
+     "nepali": "अस्थायी संरचना",
+     "page": 190
+    },
+    {
+     "korean": "능률",
+     "english": "efficiency",
+     "nepali": "दक्षता",
+     "page": 190
+    },
+    {
+     "korean": "고객",
+     "english": "customer",
+     "nepali": "ग्राहक",
+     "page": 190
+    },
+    {
+     "korean": "품질",
+     "english": "quality",
+     "nepali": "गुणस्तर",
+     "page": 190
+    },
+    {
+     "korean": "정기적",
+     "english": "regular",
+     "nepali": "नियमित",
+     "page": 190
+    },
+    {
+     "korean": "고장",
+     "english": "malfunction",
+     "nepali": "खराबी",
+     "page": 190
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "문법",
+   "title_ne": "व्याकरण",
+   "items": [
+    {
+     "korean": "‘-는/(으)ㄴ 덕분에’는 동사에 붙어 앞의 내용이 긍정적인 결과에 대한 이유나 원인임을 나타낸다.",
+     "english": "‘-는/(으)ㄴ 덕분에’ attaches to verbs to indicate that the preceding content is the reason or cause for a positive outcome.",
+     "nepali": "‘-는/(으)ㄴ 덕분에’ क्रियामा जोडिएर अगाडिको कुरा सकारात्मक परिणामको कारण हो भन्ने जनाउँछ।",
+     "page": 191
+    },
+    {
+     "korean": "명사와 함께 사용할 때는 ‘명사 덕분에’의 구성으로 사용한다.",
+     "english": "When used with a noun, it takes the form ‘noun 덕분에’.",
+     "nepali": "नामसँग प्रयोग गर्दा ‘नाम 덕분에’ रूपमा हुन्छ।",
+     "page": 191
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद 2",
+   "items": [
+    {
+     "korean": "칼로 씨, 오늘 작업해야 하는 구역이 어디예요?",
+     "english": "Carlo, where is the area we need to work on today?",
+     "nepali": "कार्लो, आज काम गर्नुपर्ने क्षेत्र कहाँ हो?",
+     "page": 192
+    },
+    {
+     "korean": "조타실 쪽입니다.",
+     "english": "It's near the wheelhouse.",
+     "nepali": "चालक कक्ष नजिकै हो।",
+     "page": 192
+    },
+    {
+     "korean": "비계 기둥은 다 세웠어요?",
+     "english": "Have all the scaffold columns been set up?",
+     "nepali": "मचानका खम्बा सबै खडा गरिए?",
+     "page": 192
+    },
+    {
+     "korean": "네, 비계 기둥은 모두 세웠고, 띳장도 거의 다 붙였습니다.",
+     "english": "Yes, all the scaffold columns have been set up, and we are almost finished attaching the wale.",
+     "nepali": "हो, मचानका खम्बा सबै खडा गरिए, र तेर्सो पाइप जोड्ने काम पनि झन्डै सकियो।",
+     "page": 192
+    },
+    {
+     "korean": "생각보다 많이 진행했네요.",
+     "english": "You have made so much more progress than I thought.",
+     "nepali": "सोचेभन्दा धेरै प्रगति गर्नुभएछ।",
+     "page": 192
+    },
+    {
+     "korean": "잘 가르쳐 주신 덕분이에요. 띳장 작업이 끝나면 밑동잡이를 설치하는 거 맞지요?",
+     "english": "Thanks to you for teaching me well. Once the waling is finished, we will install the base supports, right?",
+     "nepali": "राम्ररी सिकाइदिनुभएकोमा धन्यवाद। तेर्सो पाइपको काम सकिएपछि आधार बाँध्ने पाइप जडान गर्ने, हैन?",
+     "page": 192
+    },
+    {
+     "korean": "네, 맞아요. 내가 수평을 확인하는 동안 칼로 씨는 띳장 작업을 마무리해 주세요. 밑동잡이는 함께 설치합시다. 안전 로프하고 가새도 설치해야 되니까 작업을 서두르죠.",
+     "english": "Yes, that's right. Please finish the waling work while I check the level, Carlo. Let's install the base supports together. We need to install the safety ropes and braces too, so let's hurry up.",
+     "nepali": "हो, ठीक छ। म स्तर जाँच गर्दा कार्लो, तपाईं तेर्सो पाइपको काम सक्नुहोस्। आधार बाँध्ने पाइप सँगै जडान गरौं। सुरक्षा डोरी र छड्के पाइप पनि जडान गर्नुपर्ने भएकाले छिटो गरौं।",
+     "page": 192
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "한턱내세요.",
+     "english": "Please treat us.",
+     "nepali": "हामीलाई खुवाउनुहोस्।",
+     "page": 192
+    },
+    {
+     "korean": "반장님, 승진 축하해요. 한턱내세요.",
+     "english": "Banjangnim, congratulations for the promotion. Please treat us.",
+     "nepali": "बान्जाङनिम, बढुवाका लागि बधाई छ। हामीलाई खुवाउनुहोस्।",
+     "page": 192
+    },
+    {
+     "korean": "고마워요. 그럴게요.",
+     "english": "Thanks. I will.",
+     "nepali": "धन्यवाद। खुवाउँछु।",
+     "page": 192
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "한국의 조선업",
+   "title_ne": "कोरियाको जहाज निर्माण उद्योग",
+   "items": [
+    {
+     "korean": "한국의 조선업",
+     "english": "Korea's Shipbuilding Industry",
+     "nepali": "कोरियाको जहाज निर्माण उद्योग",
+     "page": 193
+    },
+    {
+     "korean": "한국은 세계적으로 유명한 조선업 국가 중 하나로, 대형 선박 및 특수 선박을 건조하는 데 있어 높은 기술을 갖추고 있습니다. 한국의 조선업은 1970년대에 정부 주도의 핵심 산업으로 시작되어, 세계적인 경쟁력을 갖추고 있습니다. 한국에는 현대중공업, 삼성중공업, 대우조선해양 등과 같은 세계적인 조선업체들이 있는데, 이들은 전 세계 대형 선박 건조 분야에서 높은 시장 점유율을 차지하고 있습니다.",
+     "english": "South Korea is one of the world's leading shipbuilding nations and known for its advanced technology in constructing large and specialized vessels. The country's shipbuilding industry began in the 1970s as a key sector pushed by the government, and has since developed significant global competitiveness. Major South Korean shipbuilders such as Hyundai Heavy Industries, Samsung Heavy Industries, and Daewoo Shipbuilding & Marine Engineering hold substantial market shares in the global large vessel construction sector.",
+     "nepali": "दक्षिण कोरिया विश्वका अग्रणी जहाज निर्माण राष्ट्रहरूमध्ये एक हो र ठूला तथा विशेष जहाज निर्माणमा उन्नत प्रविधिका लागि चिनिन्छ। देशको जहाज निर्माण उद्योग 1970 को दशकमा सरकारले अघि बढाएको मुख्य क्षेत्रका रूपमा सुरु भयो, र त्यसपछि उल्लेखनीय विश्वव्यापी प्रतिस्पर्धात्मकता विकास गरेको छ। Hyundai Heavy Industries, Samsung Heavy Industries र Daewoo Shipbuilding & Marine Engineering जस्ता प्रमुख दक्षिण कोरियाली जहाज निर्माताहरूले विश्वव्यापी ठूला जहाज निर्माण क्षेत्रमा ठूलो बजार हिस्सा ओगटेका छन्।",
+     "page": 193
+    },
+    {
+     "korean": "한국의 조선업은 기술력, 생산성, 가격 경쟁력 등에서 높은 평가를 받고 있습니다. 2020년을 기준으로 한국의 조선업은 R&D 및 설계, 생산 부문의 경쟁력을 포함한 종합경쟁력에서 세계 1위를 차지하였습니다. 선종별 경쟁력에 있어서도 가스운반선, 유조선, 컨테이너선 등에서 높은 경쟁력을 확보하고 있습니다.",
+     "english": "South Korea's shipbuilding industry is highly regarded for its technology, productivity, and cost competitiveness. As of 2020, South Korea ranked first in overall competitiveness, including research and development (R&D), design, and production capabilities. The country also maintains high competitiveness in various vessel types, including gas carriers, oil tankers, and container ships.",
+     "nepali": "दक्षिण कोरियाको जहाज निर्माण उद्योग प्रविधि, उत्पादकता र लागत प्रतिस्पर्धात्मकताका लागि उच्च मूल्याङ्कन गरिएको छ। 2020 सम्म, अनुसन्धान तथा विकास (R&D), डिजाइन र उत्पादन क्षमतासहित समग्र प्रतिस्पर्धात्मकतामा दक्षिण कोरिया पहिलो स्थानमा रह्यो। देशले ग्यास वाहक, तेल ट्याङ्कर र कन्टेनर जहाज लगायत विभिन्न जहाज प्रकारमा पनि उच्च प्रतिस्पर्धात्मकता कायम राखेको छ।",
+     "page": 193
+    },
+    {
+     "korean": "그러나 최근 몇 년간 한국의 조선업은 세계적인 경기 침체와 경쟁의 심화로 인해 다소 어려움을 겪고 있습니다. 이를 극복하고자 한국 조선업은 기술 혁신과 구조 개선을 통해 경쟁력을 강화하는 등 조선 선두국의 입지를 유지하기 위한 노력을 끊임없이 하고 있습니다.",
+     "english": "However, in recent years, South Korea's shipbuilding industry has faced some challenges due to the global economic downturn and intensified competition. To overcome these difficulties, South Korea's shipbuilding sector is continuously working to strengthen its competitive edge through technological innovation and structural improvements, striving to maintain its position as a leading shipbuilding nation.",
+     "nepali": "तर हालका वर्षहरूमा विश्वव्यापी आर्थिक मन्दी र बढेको प्रतिस्पर्धाका कारण दक्षिण कोरियाको जहाज निर्माण उद्योगले केही चुनौती सामना गरेको छ। यी कठिनाइ पार गर्न दक्षिण कोरियाको जहाज निर्माण क्षेत्रले प्राविधिक नवीनता र संरचनात्मक सुधारमार्फत प्रतिस्पर्धात्मक क्षमता बलियो बनाउन निरन्तर काम गरिरहेको छ, र अग्रणी जहाज निर्माण राष्ट्रको स्थान कायम राख्न प्रयासरत छ।",
+     "page": 193
+    }
+   ]
+  }
+ ]
+}

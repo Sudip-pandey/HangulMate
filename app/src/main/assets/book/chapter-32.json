@@ -1,0 +1,455 @@
+{
+  "chapter": 32,
+  "title_ko": "회사 시설 이용",
+  "title_ne": "कम्पनी सुविधाको प्रयोग",
+  "title_en": "Use of Company Facilities",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "기숙사 시설과 규칙에 대해 말할 수 있다.",
+          "english": "Can talk about dormitory facilities and rules.",
+          "nepali": "छात्रावासका सुविधा र नियमबारे कुरा गर्न सकिन्छ।",
+          "page": 26
+        },
+        {
+          "korean": "구내식당 이용에 대해 말할 수 있다.",
+          "english": "Can talk about using the cafeteria.",
+          "nepali": "कम्पनी भोजनालयको प्रयोगबारे कुरा गर्न सकिन्छ।",
+          "page": 26
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "기숙사 관련 어휘",
+      "title_ne": "छात्रावाससम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "방",
+          "english": "room",
+          "nepali": "कोठा",
+          "page": 27
+        },
+        {
+          "korean": "복도",
+          "english": "hallway",
+          "nepali": "करिडोर",
+          "page": 27
+        },
+        {
+          "korean": "계단",
+          "english": "stairs",
+          "nepali": "सिँढी",
+          "page": 27
+        },
+        {
+          "korean": "출입문",
+          "english": "entrance",
+          "nepali": "प्रवेशद्वार",
+          "page": 27
+        },
+        {
+          "korean": "세탁실",
+          "english": "laundry room",
+          "nepali": "लुगा धुने कोठा",
+          "page": 27
+        },
+        {
+          "korean": "샤워실",
+          "english": "shower room",
+          "nepali": "नुहाउने कोठा",
+          "page": 27
+        },
+        {
+          "korean": "조리실",
+          "english": "kitchen",
+          "nepali": "भान्सा",
+          "page": 27
+        },
+        {
+          "korean": "공용",
+          "english": "communal",
+          "nepali": "साझा",
+          "page": 27
+        },
+        {
+          "korean": "관리인",
+          "english": "caretaker",
+          "nepali": "हेरचाहकर्ता",
+          "page": 27
+        },
+        {
+          "korean": "규칙을 지키다",
+          "english": "to follow rules and regulations",
+          "nepali": "नियम पालना गर्नु",
+          "page": 27
+        },
+        {
+          "korean": "규칙을 어기다",
+          "english": "to break rules and regulations",
+          "nepali": "नियम तोड्नु",
+          "page": 27
+        },
+        {
+          "korean": "다른",
+          "english": "other/different",
+          "nepali": "अन्य/फरक",
+          "page": 27
+        },
+        {
+          "korean": "데려오다",
+          "english": "to bring (someone)",
+          "nepali": "ल्याउनु (कसैलाई)",
+          "page": 27
+        },
+        {
+          "korean": "혼자",
+          "english": "alone",
+          "nepali": "एक्लै",
+          "page": 27
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-잖아요",
+      "title_ne": "-잖아요",
+      "items": [
+        {
+          "korean": "‘-잖아요’는 동사, 형용사에 붙어 듣는 사람이 당연히 알 것으로 생각하는 내용을 말하는 사람이 확인하듯이 말할 때 사용한다.",
+          "english": "‘-잖아요’ is attached to verbs or adjectives and is used when the speaker is reaffirming something that they think the listener already knows.",
+          "nepali": "‘-잖아요’ क्रिया वा विशेषणमा जोडिन्छ र सुन्नेले पहिल्यै थाहा पाएको ठानेको कुरा वक्ताले पुनः पुष्टि गर्दा प्रयोग हुन्छ।",
+          "page": 28
+        },
+        {
+          "korean": "의문문에 사용되면 말하는 사람의 생각에 대해 듣는 사람이 동조해 줄 것을 바란다는 의미를 나타낸다.",
+          "english": "When used in a question, it conveys the speaker’s expectation that the listener will agree with their thought.",
+          "nepali": "प्रश्नमा प्रयोग हुँदा, सुन्नेले वक्ताको विचारमा सहमत हुनेछ भन्ने वक्ताको अपेक्षा जनाउँछ।",
+          "page": 28
+        },
+        {
+          "korean": "밤에는 세탁기를 돌리지 마세요. 시끄럽잖아요.",
+          "english": "Don’t run the washing machine at night. It’s noisy, you know.",
+          "nepali": "राति लुगा धुने मेसिन नचलाउनुहोस्। हल्ला हुन्छ नि।",
+          "page": 28
+        },
+        {
+          "korean": "좀 이따 나갈까요? 퇴근 시간에는 사람이 많잖아요.",
+          "english": "Shall we go out a little later? There are many people at quitting time, you know.",
+          "nepali": "अलिकति पछि जाऔं? काम सकिने समयमा मानिस धेरै हुन्छन् नि।",
+          "page": 28
+        },
+        {
+          "korean": "가: 반장님이 안 보이시네요. 나: 아까 창고에 가셨잖아요.",
+          "english": "A: I don’t see Banjangnim. B: He went to the warehouse earlier, you know.",
+          "nepali": "क: बान्जाङनिम देखिनुहुन्न। ख: अघि गोदाममा जानुभयो नि।",
+          "page": 28
+        },
+        {
+          "korean": "가: 늦으면 전화해야 되잖아요? 나: 네, 맞아요.",
+          "english": "A: If we’re late, we have to call, right? B: Yes, that’s right.",
+          "nepali": "क: ढिलो भए फोन गर्नुपर्छ, होइन? ख: हो, ठीक हो।",
+          "page": 28
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "아궁: 아미나 씨, 기숙사 생활이 어때요? 저도 기숙사로 이사하고 싶어요.",
+          "english": "Amina, how is dormitory life? I want to move to a dormitory too.",
+          "nepali": "अमिना, छात्रावासको जीवन कस्तो छ? म पनि छात्रावासमा सर्न चाहन्छु।",
+          "page": 29
+        },
+        {
+          "korean": "아미나: 왜요? 원룸에서 사는 게 안 좋아요?",
+          "english": "Why? Don’t you like living in a studio apartment?",
+          "nepali": "किन? स्टुडियो अपार्टमेन्टमा बस्न मन पर्दैन?",
+          "page": 29
+        },
+        {
+          "korean": "아궁: 좋은데 월세가 비싸서요. 그런데 기숙사는 방을 다른 사람과 함께 사용해야 되지요?",
+          "english": "I do, but the rent is expensive. But in the dormitory, you have to share a room with someone else, right?",
+          "nepali": "मन पर्छ, तर भाडा महँगो छ। तर छात्रावासमा अर्को व्यक्तिसँग कोठा साझा गर्नुपर्छ, होइन?",
+          "page": 29
+        },
+        {
+          "korean": "아미나: 아니요. 우리 기숙사는 방을 혼자 써요. 조리실과 세탁실은 공용이고요.",
+          "english": "No, in our dormitory, we use the room alone. The kitchen and laundry room are communal.",
+          "nepali": "होइन, हाम्रो छात्रावासमा कोठा एक्लै प्रयोग गरिन्छ। भान्सा र लुगा धुने कोठा साझा हुन्।",
+          "page": 29
+        },
+        {
+          "korean": "아궁: 기숙사는 좀 불편하지요?",
+          "english": "It’s a bit uncomfortable living in the dormitory, right?",
+          "nepali": "छात्रावासमा बस्न अलिकति असजिलो छ, होइन?",
+          "page": 29
+        },
+        {
+          "korean": "아미나: 불편하지는 않지만 지켜야 되는 규칙이 있어요. 기숙사에서는 여러 사람이 함께 생활하잖아요.",
+          "english": "It’s not uncomfortable, but there are rules to follow. Many people live together in the dormitory, you know.",
+          "nepali": "असजिलो छैन, तर पालना गर्नुपर्ने नियम छन्। छात्रावासमा धेरै मानिस सँगै बस्छन् नि।",
+          "page": 29
+        },
+        {
+          "korean": "아궁 씨는 왜 기숙사로 이사하고 싶어 해요?",
+          "english": "Why does Agung want to move to the dormitory?",
+          "nepali": "आगुङ किन छात्रावासमा सर्न चाहन्छन्?",
+          "page": 29
+        },
+        {
+          "korean": "아미나 씨는 다른 사람과 함께 기숙사 방을 사용해요?",
+          "english": "Does Amina share a dormitory room with someone else?",
+          "nepali": "के अमिनाले अर्को व्यक्तिसँग छात्रावासको कोठा साझा गर्छिन्?",
+          "page": 29
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "구내식당 관련 어휘",
+      "title_ne": "कम्पनी भोजनालयसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "구내식당",
+          "english": "cafeteria",
+          "nepali": "कम्पनी भोजनालय",
+          "page": 30
+        },
+        {
+          "korean": "배식대",
+          "english": "serving station",
+          "nepali": "खाना पस्कने ठाउँ",
+          "page": 30
+        },
+        {
+          "korean": "식수대",
+          "english": "water station",
+          "nepali": "पानी राख्ने ठाउँ",
+          "page": 30
+        },
+        {
+          "korean": "퇴식구",
+          "english": "tray return area",
+          "nepali": "ट्रे फर्काउने ठाउँ",
+          "page": 30
+        },
+        {
+          "korean": "식단표",
+          "english": "menu board",
+          "nepali": "मेनु बोर्ड",
+          "page": 30
+        },
+        {
+          "korean": "식권",
+          "english": "meal ticket",
+          "nepali": "खाना टिकट",
+          "page": 30
+        },
+        {
+          "korean": "식판",
+          "english": "food tray",
+          "nepali": "खाना ट्रे",
+          "page": 30
+        },
+        {
+          "korean": "담다",
+          "english": "to put on (a plate)",
+          "nepali": "हाल्नु (प्लेटमा)",
+          "page": 30
+        },
+        {
+          "korean": "놓다",
+          "english": "to place",
+          "nepali": "राख्नु",
+          "page": 30
+        },
+        {
+          "korean": "도시락",
+          "english": "lunchbox",
+          "nepali": "टिफिन बक्स",
+          "page": 30
+        },
+        {
+          "korean": "미리",
+          "english": "in advance",
+          "nepali": "अग्रिम",
+          "page": 30
+        },
+        {
+          "korean": "할인되다",
+          "english": "to be discounted",
+          "nepali": "छुट हुनु",
+          "page": 30
+        },
+        {
+          "korean": "나오다",
+          "english": "to come out",
+          "nepali": "निस्कनु",
+          "page": 30
+        },
+        {
+          "korean": "쓰다",
+          "english": "to use",
+          "nepali": "प्रयोग गर्नु",
+          "page": 30
+        },
+        {
+          "korean": "끼리",
+          "english": "together (between group members)",
+          "nepali": "सँगै (समूहका सदस्यबीच)",
+          "page": 30
+        },
+        {
+          "korean": "가지다",
+          "english": "to have",
+          "nepali": "हुनु/राख्नु",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-아/어 놓다",
+      "title_ne": "-아/어 놓다",
+      "items": [
+        {
+          "korean": "‘-아/어 놓다’는 타동사에 붙어 어떤 행위를 끝낸 후에 그 결과가 유지되고 있음을 나타낸다.",
+          "english": "‘-아/어 놓다’ is attached to transitive verbs that take an object and shows that a result does not change after completing an action.",
+          "nepali": "‘-아/어 놓다’ कर्म लिने सकर्मक क्रियामा जोडिन्छ र कार्य पूरा गरेपछि त्यसको परिणाम नबदलिई रहने कुरा जनाउँछ।",
+          "page": 31
+        },
+        {
+          "korean": "밥을 먹은 후에 식탁을 닦아 놓았어요.",
+          "english": "After eating, I wiped the table (and left it clean).",
+          "nepali": "खाना खाएपछि टेबल पुछेर राखेँ।",
+          "page": 31
+        },
+        {
+          "korean": "식사 후에는 창문을 좀 열어 놓으세요.",
+          "english": "After the meal, please open the window a little (and leave it open).",
+          "nepali": "खानापछि झ्याल अलिकति खोलेर राख्नुहोस्।",
+          "page": 31
+        },
+        {
+          "korean": "고향에 가려고 비행기 표를 예약해 놓았어요.",
+          "english": "I have booked a plane ticket to go to my hometown.",
+          "nepali": "गाउँ जान विमान टिकट बुक गरेर राखेको छु।",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "반장님: 점심시간인데 밥 먹으러 갈까요?",
+          "english": "It’s lunchtime, shall we go eat?",
+          "nepali": "खाजाको समय भयो, खाना खान जाऔं?",
+          "page": 32
+        },
+        {
+          "korean": "아궁: 반장님, 저는 오늘 도시락을 싸 왔어요. 고향 음식이 먹고 싶어서요.",
+          "english": "Banjangnim, I brought a lunchbox today, since I wanted to eat food from my hometown.",
+          "nepali": "बान्जाङनिम, गाउँको खाना खान मन लागेकाले आज टिफिन बक्स ल्याएको छु।",
+          "page": 32
+        },
+        {
+          "korean": "반장님: 그래요? 그럼 맛있게 드세요. 오늘은 우리끼리 먹고 올게요. 내일은 구내식당에 삼계탕이 나오니까 같이 먹어요.",
+          "english": "Really? Then enjoy your meal. Madhu and I will go and eat together today, but let’s all eat together tomorrow since the cafeteria will have samgyetang.",
+          "nepali": "हो र? त्यसो भए राम्ररी खानुहोस्। आज माधु र म सँगै गएर खान्छौं, तर भोलि भोजनालयमा samgyetang हुने भएकाले सबै सँगै खाऔं।",
+          "page": 32
+        },
+        {
+          "korean": "아궁: 네, 알겠습니다. 저도 삼계탕 좋아해요. 맛있게 드시고 오세요.",
+          "english": "Okay, I understand. I like samgyetang too. Enjoy your meal.",
+          "nepali": "हुन्छ, बुझेँ। मलाई पनि samgyetang मन पर्छ। राम्ररी खानुहोस्।",
+          "page": 32
+        },
+        {
+          "korean": "반장님: 마두 씨, 점심 먹으러 갈까요? 식권은 사 놓았어요?",
+          "english": "Madhu, shall we go eat lunch? Did you buy a meal ticket?",
+          "nepali": "माधु, दिउँसोको खाना खान जाऔं? खाना टिकट किनेर राख्नुभयो?",
+          "page": 32
+        },
+        {
+          "korean": "마두: 아니요, 지금 식당에 가서 사야 돼요.",
+          "english": "No, I have to go buy one at the cafeteria now.",
+          "nepali": "होइन, अहिले भोजनालयमा गएर किन्नुपर्छ।",
+          "page": 32
+        },
+        {
+          "korean": "오늘 아궁 씨는 왜 구내식당에서 점심을 안 먹어요?",
+          "english": "Why isn’t Agung eating lunch at the cafeteria today?",
+          "nepali": "आज आगुङ किन भोजनालयमा दिउँसोको खाना खाँदैनन्?",
+          "page": 32
+        },
+        {
+          "korean": "내일 구내식당에서는 무슨 음식을 먹을 수 있어요?",
+          "english": "What food will be available at the cafeteria tomorrow?",
+          "nepali": "भोलि भोजनालयमा कुन खाना पाइन्छ?",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "속이 시원해요.",
+          "english": "I feel relieved.",
+          "nepali": "मन हलुका भयो।",
+          "page": 32
+        },
+        {
+          "korean": "가: 바쁜 일은 다 끝났어요?",
+          "english": "Are all the pressing tasks finished?",
+          "nepali": "व्यस्त काम सबै सकियो?",
+          "page": 32
+        },
+        {
+          "korean": "나: 네, 다 끝났어요. 속이 시원해요.",
+          "english": "Yes, everything is done. I feel relieved.",
+          "nepali": "हो, सबै सकियो। मन हलुका भयो।",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "사내 공용 시설 사용 수칙",
+      "title_ne": "कम्पनीका साझा सुविधा प्रयोगका नियम",
+      "items": [
+        {
+          "korean": "사내 공용 시설 사용 수칙",
+          "english": "Rules for Using Shared Company Facilities",
+          "nepali": "कम्पनीका साझा सुविधा प्रयोगका नियम",
+          "page": 33
+        },
+        {
+          "korean": "회사에는 휴게실이나 구내식당, 체력단련실 등 여러 사람이 함께 이용하는 편의 시설이 있습니다. 이런 시설을 사용할 때는 다른 사람들에게 불쾌감을 주지 않도록 주의해야 합니다. 혼자서 긴 소파를 차지하고 누워 있거나 발을 의자나 테이블 위에 올려놓는 일, 이어폰을 끼지 않고 스마트폰으로 방송을 보는 것은 예의에 어긋난 행동입니다. 식당 밖에서는 냄새가 많이 나는 음식을 먹지 않도록 하고, 시설을 사용한 후에는 다른 사람들을 위해 깨끗이 치워 놓는 것이 좋습니다. 또 사람이 없을 때는 전등이나 냉·난방기를 켜 두지 말아야 합니다.",
+          "english": "In the workplace, there are various shared facilities such as lounges, cafeterias, and fitness rooms. When using these facilities, it is important to avoid actions that might cause discomfort to others. For example, occupying a long sofa alone and lying down, placing feet on chairs or tables, or watching videos on a smartphone without earphones are considered impolite behaviors. Additionally, avoid eating strong-smelling foods outside the dining area, and be sure to clean up after using the facilities for others' sake. Also, do not leave lights or air conditioning/heating systems on when no one is present.",
+          "nepali": "कार्यस्थलमा विश्राम कक्ष, भोजनालय र व्यायाम कक्ष जस्ता विभिन्न साझा सुविधा हुन्छन्। यी सुविधा प्रयोग गर्दा अरूलाई असजिलो हुने कार्य नगर्नु महत्त्वपूर्ण छ। उदाहरणका लागि, लामो सोफा एक्लै ओगटेर सुत्नु, कुर्सी वा टेबलमा खुट्टा राख्नु, वा इयरफोन नलगाई स्मार्टफोनमा भिडियो हेर्नु अशिष्ट व्यवहार मानिन्छ। साथै, भोजन क्षेत्रबाहिर कडा गन्ध आउने खाना नखानुहोस् र अरूका लागि सुविधा प्रयोग गरेपछि सफा गर्नुहोस्। साथै, कोही नभएको बेला बत्ती वा एयर कन्डिसनिङ/तताउने प्रणाली खुला नराख्नुहोस्।",
+          "page": 33
+        },
+        {
+          "korean": "잠깐씩 사용하는 회사 내 시설과 달리 기숙사는 회사 동료들과 늘 함께 지내는 생활 공간입니다. 기숙사에는 개인 공간 이외에도 세탁실이나 샤워실, 휴게실, 주방 등 공용 시설이 있습니다. 공용 시설을 사용할 때는 사용 규칙을 잘 지키고 항상 청결하게 사용해야 합니다. 또한 늦은 시간에는 텔레비전이나 음악 소리를 작게 하고 세탁실이나 샤워실은 사용하지 않는 것이 좋습니다. 특히 서로 다른 문화적 배경을 가진 사람들과 어울려 살 경우에는 상대방의 문화를 존중하는 태도가 필요합니다.",
+          "english": "Unlike facilities within the workplace that are used only briefly, dormitories are living spaces where you and your colleagues are constantly. Dormitories have shared facilities such as laundry rooms, showers, lounges, and kitchens in addition to private spaces. It is important to follow the rules and to maintain cleanliness when using these communal facilities. Additionally, keep television and music volume low during late hours and avoid using the laundry room or showers late at night. Especially when living with people from diverse cultural backgrounds, it is essential to respect others' cultures.",
+          "nepali": "कार्यस्थलभित्रका छोटो समय मात्र प्रयोग हुने सुविधाभन्दा फरक, छात्रावास तपाईं र तपाईंका सहकर्मीहरू सधैं रहने बसोबासको ठाउँ हो। छात्रावासमा निजी ठाउँका साथै लुगा धुने कोठा, नुहाउने ठाउँ, विश्राम कक्ष र भान्सा जस्ता साझा सुविधा हुन्छन्। यी साझा सुविधा प्रयोग गर्दा नियम पालना गर्नु र सफाइ कायम राख्नु महत्त्वपूर्ण छ। साथै, अबेर राति टेलिभिजन र सङ्गीतको आवाज सानो राख्नुहोस् र राति अबेर लुगा धुने कोठा वा नुहाउने ठाउँ प्रयोग नगर्नुहोस्। विशेष गरी विविध सांस्कृतिक पृष्ठभूमिका मानिससँग बस्दा अरूको संस्कृतिको सम्मान गर्नु अत्यावश्यक छ।",
+          "page": 33
+        }
+      ]
+    }
+  ]
+}

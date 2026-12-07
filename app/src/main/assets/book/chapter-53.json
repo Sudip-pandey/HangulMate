@@ -1,0 +1,716 @@
+{
+ "chapter": 53,
+ "title_ko": "산업 안전 및 보건 표지",
+ "title_ne": "औद्योगिक सुरक्षा र स्वास्थ्य चिह्न",
+ "title_en": "Industrial Safety and Health Signs",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "경고 표지의 의미에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about the meanings of warning signs.",
+     "nepali": "चेतावनी चिह्नको अर्थबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 236
+    },
+    {
+     "korean": "금지 표지의 의미에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about the meanings of prohibition signs.",
+     "nepali": "निषेध चिह्नको अर्थबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 236
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "경고 표지 / 금지 표지 1",
+   "title_ne": "चेतावनी चिह्न / निषेध चिह्न १",
+   "items": [
+    {
+     "korean": "일반 경고표지",
+     "english": "general warning sign",
+     "nepali": "सामान्य चेतावनी चिह्न",
+     "page": 237
+    },
+    {
+     "korean": "위험한 곳이니까 조심하세요.",
+     "english": "Be careful as this place is dangerous.",
+     "nepali": "यो ठाउँ खतरनाक छ, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 방사능 물질 또는 이온화 방사선",
+     "english": "warning: radioactive materials or ionizing radiation",
+     "nepali": "चेतावनी: रेडियोधर्मी पदार्थ वा आयनीकरण विकिरण",
+     "page": 237
+    },
+    {
+     "korean": "방사능이 나오는 물질이 있으니까 조심하세요.",
+     "english": "Be careful as there is radioactive material.",
+     "nepali": "रेडियोधर्मी पदार्थ छ, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 바닥면 장애물",
+     "english": "warning: obstacle on floor",
+     "nepali": "चेतावनी: भुइँमा अवरोध",
+     "page": 237
+    },
+    {
+     "korean": "바닥에 장애물이 있으니까 조심하세요.",
+     "english": "Be careful as there are obstacles on the floor.",
+     "nepali": "भुइँमा अवरोध छन्, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 추락",
+     "english": "warning: fall",
+     "nepali": "चेतावनी: लड्ने खतरा",
+     "page": 237
+    },
+    {
+     "korean": "떨어지면 허리나 머리를 다칠 수 있으니까 조심하세요.",
+     "english": "Be careful as you may hurt your back or head if you fall.",
+     "nepali": "लड्दा ढाड वा टाउकोमा चोट लाग्न सक्छ, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 전기",
+     "english": "warning: electricity",
+     "nepali": "चेतावनी: बिजुली",
+     "page": 237
+    },
+    {
+     "korean": "감전될 수 있으니까 조심하세요.",
+     "english": "Be careful as you can get electrocuted.",
+     "nepali": "बिजुलीको झट्का लाग्न सक्छ, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 미끄러운 표면",
+     "english": "warning: slippery surface",
+     "nepali": "चेतावनी: चिप्लो सतह",
+     "page": 237
+    },
+    {
+     "korean": "바닥이 미끄러우니까 조심하세요.",
+     "english": "Be careful as the floor is slippery.",
+     "nepali": "भुइँ चिप्लो छ, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 생물학적 위해",
+     "english": "warning: biological hazard",
+     "nepali": "चेतावनी: जैविक खतरा",
+     "page": 237
+    },
+    {
+     "korean": "생물에 있는 세균이나 바이러스가 유출될 수 있으니까 조심하세요.",
+     "english": "Be careful as live bacteria or viruses may leak out.",
+     "nepali": "जीवित ब्याक्टेरिया वा भाइरस चुहिन सक्छन्, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 지게차와 산업용 운반 기계",
+     "english": "warning: forklift trucks and other industrial vehicles",
+     "nepali": "चेतावनी: फोर्कलिफ्ट र अन्य औद्योगिक सवारी",
+     "page": 237
+    },
+    {
+     "korean": "지게차와 산업용 운반기계가 다니는 곳이니까 조심하세요.",
+     "english": "Be careful as there are forklifts and industrial equipment moving around.",
+     "nepali": "फोर्कलिफ्ट र औद्योगिक उपकरण चलिरहेका छन्, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 독성 물질",
+     "english": "warning: toxic substances",
+     "nepali": "चेतावनी: विषाक्त पदार्थ",
+     "page": 237
+    },
+    {
+     "korean": "독성이 있는 물질이니까 조심하세요.",
+     "english": "Be careful as there are toxic substances.",
+     "nepali": "विषाक्त पदार्थ छन्, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 뜨거운 표면",
+     "english": "warning: hot surface",
+     "nepali": "चेतावनी: तातो सतह",
+     "page": 237
+    },
+    {
+     "korean": "표면이 뜨거우니까 조심하세요.",
+     "english": "Be careful as the surface is hot.",
+     "nepali": "सतह तातो छ, सावधान हुनुहोस्।",
+     "page": 237
+    },
+    {
+     "korean": "경고: 인화 물질",
+     "english": "warning: flammable materials",
+     "nepali": "चेतावनी: ज्वलनशील पदार्थ",
+     "page": 238
+    },
+    {
+     "korean": "불이 붙을 수 있으니까 조심하세요.",
+     "english": "Be careful as this material could catch fire.",
+     "nepali": "यो पदार्थमा आगो लाग्न सक्छ, सावधान हुनुहोस्।",
+     "page": 238
+    },
+    {
+     "korean": "경고: 낙하물",
+     "english": "warning: falling objects",
+     "nepali": "चेतावनी: खस्ने वस्तु",
+     "page": 238
+    },
+    {
+     "korean": "위에서 물체가 떨어질 수 있으니까 조심하세요.",
+     "english": "Be careful as objects may fall from above.",
+     "nepali": "माथिबाट वस्तु खस्न सक्छन्, सावधान हुनुहोस्।",
+     "page": 238
+    },
+    {
+     "korean": "미끄럽다",
+     "english": "to be slippery",
+     "nepali": "चिप्लो हुनु",
+     "page": 238
+    },
+    {
+     "korean": "그냥",
+     "english": "just",
+     "nepali": "मात्र",
+     "page": 238
+    },
+    {
+     "korean": "위험하다",
+     "english": "to be dangerous",
+     "nepali": "खतरनाक हुनु",
+     "page": 238
+    },
+    {
+     "korean": "상황",
+     "english": "situation",
+     "nepali": "अवस्था",
+     "page": 238
+    },
+    {
+     "korean": "알리다",
+     "english": "to notify",
+     "nepali": "जानकारी दिनु",
+     "page": 238
+    },
+    {
+     "korean": "취급하다",
+     "english": "to handle",
+     "nepali": "चलाउनु/सम्हाल्नु",
+     "page": 238
+    },
+    {
+     "korean": "데다",
+     "english": "to get burned",
+     "nepali": "पोल्नु",
+     "page": 238
+    },
+    {
+     "korean": "일반적인 금지표지",
+     "english": "General prohibition sign",
+     "nepali": "सामान्य निषेध चिह्न",
+     "page": 240
+    },
+    {
+     "korean": "하지 마세요.",
+     "english": "Do not carry out action.",
+     "nepali": "काम नगर्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "금연(담배를 피우지 마시오)",
+     "english": "No smoking",
+     "nepali": "धूम्रपान निषेध",
+     "page": 240
+    },
+    {
+     "korean": "담배를 피우지 마세요.",
+     "english": "Do not smoke.",
+     "nepali": "धूम्रपान नगर्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "화기 금지: 화제, 발화원과 방연 금지",
+     "english": "No ignition; fire, ignition sources, and smoke prohibited",
+     "nepali": "आगो नबाल्नुहोस्; आगो, आगोका स्रोत र धुवाँ निषेध",
+     "page": 240
+    },
+    {
+     "korean": "불을 붙이지 마세요.",
+     "english": "Do not light a fire.",
+     "nepali": "आगो नबाल्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "통행 금지(통행하지 마시오)",
+     "english": "No thoroughfare",
+     "nepali": "आवतजावत निषेध",
+     "page": 240
+    },
+    {
+     "korean": "지나가지 마세요.",
+     "english": "Do not pass through.",
+     "nepali": "बाटो भएर नजानुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "장갑을 착용하지 마시오",
+     "english": "Do not wear gloves",
+     "nepali": "पन्जा नलगाउनुहोस्",
+     "page": 240
+    },
+    {
+     "korean": "장갑을 끼지 마세요.",
+     "english": "Do not wear gloves.",
+     "nepali": "पन्जा नलगाउनुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "물로 불을 끄지 마시오",
+     "english": "Do not extinguish with water",
+     "nepali": "पानीले ननिभाउनुहोस्",
+     "page": 240
+    },
+    {
+     "korean": "물을 사용해서 불을 끄지 마세요.",
+     "english": "Do not use water to put out fire.",
+     "nepali": "आगो निभाउन पानी प्रयोग नगर्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "손을 넣지 마시오(손 삽입 금지)",
+     "english": "Do not insert hand",
+     "nepali": "हात नहाल्नुहोस्",
+     "page": 240
+    },
+    {
+     "korean": "기계나 물건 안에 손을 넣지 마세요.",
+     "english": "Do not reach your hand inside the machine or object.",
+     "nepali": "मेसिन वा वस्तुभित्र हात नहाल्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "지게차, 산업용 차량 접근 금지",
+     "english": "Forklift truck and other industrial vehicle access prohibited",
+     "nepali": "फोर्कलिफ्ट र अन्य औद्योगिक सवारी प्रवेश निषेध",
+     "page": 240
+    },
+    {
+     "korean": "지게차나 산업용 차량을 타지 마세요.",
+     "english": "Do not ride around on forklifts or industrial vehicles.",
+     "nepali": "फोर्कलिफ्ट वा औद्योगिक सवारीमा चढेर नघुम्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "스위치의 상태를 바꾸지 마시오",
+     "english": "Do not move the switch",
+     "nepali": "स्विच नचलाउनुहोस्",
+     "page": 240
+    },
+    {
+     "korean": "스위치의 현재 상태를 바꾸지 마세요.",
+     "english": "Do not change the current state of the switch.",
+     "nepali": "स्विचको हालको अवस्था नबदल्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "휴대용 그라인더에 사용하지 마시오",
+     "english": "Do not use with hand-held grinding machine",
+     "nepali": "हातले समात्ने ग्राइन्डिङ मेसिनसँग प्रयोग नगर्नुहोस्",
+     "page": 240
+    },
+    {
+     "korean": "휴대용 그라인더를 사용해서 작업하지 마세요.",
+     "english": "Do not use a portable grinder to work with this product.",
+     "nepali": "यो उत्पादनमा काम गर्न पोर्टेबल ग्राइन्डर प्रयोग नगर्नुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "이 승강기를 승객용으로 사용하지 마시오",
+     "english": "Do not use this lift for people",
+     "nepali": "यो लिफ्ट मानिसका लागि प्रयोग नगर्नुहोस्",
+     "page": 240
+    },
+    {
+     "korean": "이 승강기에 타지 마세요.",
+     "english": "Do not get on and ride this lift.",
+     "nepali": "यो लिफ्टमा चढेर नसवार हुनुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "야외용 신발 금지",
+     "english": "Outdoor footwear prohibited",
+     "nepali": "बाहिरका जुत्ता निषेध",
+     "page": 240
+    },
+    {
+     "korean": "밖에서 신는 신발을 신지 마세요.",
+     "english": "Do not wear shoes that you wear outside.",
+     "nepali": "बाहिर लगाउने जुत्ता नलगाउनुहोस्।",
+     "page": 240
+    },
+    {
+     "korean": "만지지 마시오",
+     "english": "Do not touch",
+     "nepali": "नछुनुहोस्",
+     "page": 241
+    },
+    {
+     "korean": "만지지 마세요.",
+     "english": "Do not touch.",
+     "nepali": "नछुनुहोस्।",
+     "page": 241
+    },
+    {
+     "korean": "기대지 마시오",
+     "english": "No leaning",
+     "nepali": "अडेस निषेध",
+     "page": 241
+    },
+    {
+     "korean": "기대지 마세요.",
+     "english": "Do not lean",
+     "nepali": "अडेस नलाग्नुहोस्",
+     "page": 241
+    },
+    {
+     "korean": "통로",
+     "english": "passage",
+     "nepali": "बाटो",
+     "page": 241
+    },
+    {
+     "korean": "지나가다",
+     "english": "to pass through",
+     "nepali": "बाटो भएर जानु",
+     "page": 241
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-았더니/었더니, -아/어 있다",
+   "title_ne": "-았더니/었더니, -아/어 있다",
+   "items": [
+    {
+     "korean": "‘-았더니/었더니’는 동사에 붙어 화자 자신이 직접 한 행위가 배경이나 원인이 되어 뒤의 상황이 펼쳐짐을 나타낸다.",
+     "english": "‘-았더니/었더니’ is attached to verbs to indicate that something the speaker did is the background or cause for the following situation.",
+     "nepali": "‘-았더니/었더니’ क्रियामा जोडिन्छ र वक्ताले गरेको काम पछिको अवस्थाको पृष्ठभूमि वा कारण भएको जनाउँछ।",
+     "page": 238
+    },
+    {
+     "korean": "‘-아/어 있다’는 자동사에 붙어 어떤 행위의 결과가 지속되고 있음을 나타낸다.",
+     "english": "‘-아/어 있다’ is attached to intransitive verbs that don't take an object to indicate that the result of an action continues.",
+     "nepali": "‘-아/어 있다’ कर्म नलिने अकर्मक क्रियामा जोडिन्छ र कामको परिणाम जारी रहेको जनाउँछ।",
+     "page": 241
+    },
+    {
+     "korean": "타동사와는 결합하지 않는다.",
+     "english": "‘-아/어 있다’ is not combined with transitive verbs that do take an object.",
+     "nepali": "‘-아/어 있다’ कर्म लिने सकर्मक क्रियासँग जोडिँदैन।",
+     "page": 241
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화",
+   "title_ne": "संवाद",
+   "items": [
+    {
+     "korean": "다린두 씨, 이 그림은 뭐예요?",
+     "english": "Thalindu, what is this picture?",
+     "nepali": "थालिन्दु, यो तस्बिर के हो?",
+     "page": 239
+    },
+    {
+     "korean": "이건 그냥 그림이 아니라 경고 표지예요.",
+     "english": "This is not just a picture, it's a warning sign.",
+     "nepali": "यो तस्बिर मात्र होइन, चेतावनी चिह्न हो।",
+     "page": 239
+    },
+    {
+     "korean": "경고 표지요? 그게 뭐예요?",
+     "english": "A warning sign? What's that?",
+     "nepali": "चेतावनी चिह्न? त्यो के हो?",
+     "page": 239
+    },
+    {
+     "korean": "위험할 수 있으니까 조심하라고 알려 주는 표지예요. 이 경고 표지는 독성 물질 경고 표지예요. 독성이 있는 물질이 있을 때는 이 경고 표지를 붙여요.",
+     "english": "It's a sign that tells you to be careful because something could be dangerous. This warning sign means toxic substances. It's posted when there are toxic materials.",
+     "nepali": "केही कुरा खतरनाक हुन सक्ने भएकाले सावधान हुन भन्ने चिह्न हो। यो चेतावनी चिह्नको अर्थ विषाक्त पदार्थ हो। विषाक्त पदार्थ हुँदा यो टाँसिन्छ।",
+     "page": 239
+    },
+    {
+     "korean": "아, 위험한 물질이 있으니까 취급할 때 조심하라는 뜻이군요. 다린두 씨는 이런 걸 어떻게 알아요?",
+     "english": "Ah, so it means to be careful when handling dangerous materials. How do you know about this, Thalindu?",
+     "nepali": "ए, खतरनाक पदार्थ चलाउँदा सावधान हुनुपर्छ भन्ने रहेछ। थालिन्दु, तपाईंलाई यो कसरी थाहा भयो?",
+     "page": 239
+    },
+    {
+     "korean": "예전에 외국인 근로자 교육을 받으러 갔더니 책을 주더라고요. 그 책에서 봤어요.",
+     "english": "I went to foreign worker training before, and they gave us a book. I saw it in the book.",
+     "nepali": "म पहिले विदेशी कामदार तालिममा गएको थिएँ, उनीहरूले किताब दिए। किताबमा देखेँ।",
+     "page": 239
+    },
+    {
+     "korean": "투안 씨, 잠깐만요. 여기는 지게차가 다닐 수 없는 곳이에요.",
+     "english": "Tuan, hold on. Forklifts can't go into this place.",
+     "nepali": "तुआन, पर्खनुहोस्। यो ठाउँमा फोर्कलिफ्ट जान सक्दैन।",
+     "page": 242
+    },
+    {
+     "korean": "네? 반장님이 제품 상자를 모두 옮기라고 하셔서 지게차에 다 싣고 왔는데요.",
+     "english": "What? Banjangnim told me to move all the product boxes, so I loaded them all onto the forklift.",
+     "nepali": "के? बान्जाङनिमले उत्पादनका सबै बाकस सार्न भन्नुभयो, त्यसैले सबै फोर्कलिफ्टमा लादेँ।",
+     "page": 242
+    },
+    {
+     "korean": "저기 붙어 있는 표지판을 보세요. 여기는 지게차를 타고 지나가면 안 돼요.",
+     "english": "Look at the sign posted there. You can't drive a forklift through here.",
+     "nepali": "त्यहाँ टाँसिएको चिह्न हेर्नुहोस्। यहाँबाट फोर्कलिफ्ट चलाएर जान सकिँदैन।",
+     "page": 242
+    },
+    {
+     "korean": "아, 안전 표지를 못 봤어요. 그런데 왜 지게차를 타고 갈 수 없어요? 충분히 지나갈 수 있을 정도로 통로가 넓은데요.",
+     "english": "Ah, I didn't see the safety sign. But why can't forklifts go through? The passage is wide enough to pass through.",
+     "nepali": "ए, मैले सुरक्षा चिह्न देखिनँ। तर फोर्कलिफ्ट किन जान सक्दैन? बाटो जान पुग्ने गरी फराकिलो छ।",
+     "page": 242
+    },
+    {
+     "korean": "여기는 사람들이 많이 지나다니는 곳이라서 사고가 나기 쉽거든요.",
+     "english": "Many people pass through here, so it's easy for accidents to happen.",
+     "nepali": "यहाँ धेरै मानिस हिँड्छन्, त्यसैले दुर्घटना सजिलै हुन सक्छ।",
+     "page": 242
+    },
+    {
+     "korean": "아, 그렇군요. 죄송합니다. 핸드카로 상자를 옮겨야겠네요.",
+     "english": "Ah, I see. I'm sorry. I'll move the boxes with a handcart.",
+     "nepali": "ए, बुझेँ। माफ गर्नुहोस्। बाकस ह्यान्डकार्टले सार्छु।",
+     "page": 242
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "금지 표지 2",
+   "title_ne": "निषेध चिह्न २",
+   "items": [
+    {
+     "korean": "휴대전화 전원을 끄시오",
+     "english": "Turn off your cell phone",
+     "nepali": "मोबाइल फोन बन्द गर्नुहोस्",
+     "page": 243
+    },
+    {
+     "korean": "휴대폰 사용 금지",
+     "english": "No cell phone use",
+     "nepali": "मोबाइल फोन प्रयोग निषेध",
+     "page": 243
+    },
+    {
+     "korean": "물을 마시지 마시오",
+     "english": "Do not drink",
+     "nepali": "नपिउनुहोस्",
+     "page": 243
+    },
+    {
+     "korean": "마시기에 안전하지 않은 물",
+     "english": "Water not safe for drinking",
+     "nepali": "पिउन सुरक्षित नभएको पानी",
+     "page": 243
+    },
+    {
+     "korean": "올라가지 마시오",
+     "english": "No climbing",
+     "nepali": "चढ्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "오르기 금지",
+     "english": "Climbing prohibited",
+     "nepali": "चढ्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "밀지 마시오",
+     "english": "No pushing",
+     "nepali": "धकेल्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "밀기 금지",
+     "english": "Pushing prohibited",
+     "nepali": "धकेल्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "앉지 마시오",
+     "english": "No sitting",
+     "nepali": "बस्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "앉기 금지",
+     "english": "Sitting prohibited",
+     "nepali": "बस्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "애견 금지",
+     "english": "No dogs",
+     "nepali": "कुकुर निषेध",
+     "page": 243
+    },
+    {
+     "korean": "애완견을 데리고 들어가지 마세요.",
+     "english": "Do not bring in dogs.",
+     "nepali": "कुकुर भित्र नल्याउनुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "식음물 금지",
+     "english": "No eating or drinking",
+     "nepali": "खानपिन निषेध",
+     "page": 243
+    },
+    {
+     "korean": "음식이나 음료를 먹지 마세요.",
+     "english": "Do not eat or drink anything.",
+     "nepali": "केही पनि नखानुहोस्, नपिउनुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "사진 촬영 금지",
+     "english": "No photography",
+     "nepali": "फोटो खिच्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "사진을 찍지 마세요.",
+     "english": "Do not take pictures.",
+     "nepali": "फोटो नखिच्नुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "달리기 금지",
+     "english": "No running",
+     "nepali": "दौडन निषेध",
+     "page": 243
+    },
+    {
+     "korean": "달리지 마세요.",
+     "english": "Do not run.",
+     "nepali": "नदौडनुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "수영금지",
+     "english": "No swimming",
+     "nepali": "पौडी खेल्न निषेध",
+     "page": 243
+    },
+    {
+     "korean": "수영하지 마세요.",
+     "english": "Do not swim.",
+     "nepali": "पौडी नखेल्नुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "의자를 흔들지 마시오",
+     "english": "Do not swing the chair",
+     "nepali": "कुर्सी नहल्लाउनुहोस्",
+     "page": 243
+    },
+    {
+     "korean": "의자를 앞뒤로 흔들지 마세요.",
+     "english": "Do not rock the chair back and forth.",
+     "nepali": "कुर्सी अगाडि-पछाडि नहल्लाउनुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "임신부 출입 금지",
+     "english": "Pregnant women prohibited",
+     "nepali": "गर्भवती महिला प्रवेश निषेध",
+     "page": 243
+    },
+    {
+     "korean": "임신부는 들어가지 마시오",
+     "english": "Do not enter here if pregnant.",
+     "nepali": "गर्भवती हुनुहुन्छ भने यहाँ प्रवेश नगर्नुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "중독자 출입 금지",
+     "english": "Intoxicated persons prohibited",
+     "nepali": "नशामा रहेका व्यक्ति प्रवेश निषेध",
+     "page": 243
+    },
+    {
+     "korean": "술이나 약의 영향 아래에서는 들어가지 마시오",
+     "english": "Do not enter if under the influence of alcohol or drugs.",
+     "nepali": "रक्सी वा लागूपदार्थको असरमा हुनुहुन्छ भने प्रवेश नगर्नुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "로프에 매듭을 짓지 마시오",
+     "english": "Do not tie knots in the rope",
+     "nepali": "डोरीमा गाँठो नबाँध्नुहोस्",
+     "page": 243
+    },
+    {
+     "korean": "줄에 매듭을 짓지 마시오",
+     "english": "Do not tie a knot in the string.",
+     "nepali": "धागोमा गाँठो नबाँध्नुहोस्।",
+     "page": 243
+    },
+    {
+     "korean": "토우트랙을 벗어나지 마시오",
+     "english": "Do not leave the tow-track",
+     "nepali": "टो-ट्र्याक नछाड्नुहोस्",
+     "page": 243
+    },
+    {
+     "korean": "토우트랙을 이탈하지 마시오",
+     "english": "Do not stray from the tow-track.",
+     "nepali": "टो-ट्र्याकबाट नभड्किनुहोस्।",
+     "page": 243
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "익숙해졌어요.",
+     "english": "I've gotten used to it.",
+     "nepali": "बानी परिसकेको छ।",
+     "page": 242
+    },
+    {
+     "korean": "한국에서 생활하는 게 힘들지요?",
+     "english": "Isn't living in Korea difficult?",
+     "nepali": "कोरियामा बस्न गाह्रो छैन?",
+     "page": 242
+    },
+    {
+     "korean": "아니요, 처음에는 힘들었는데 이제 익숙해졌어요.",
+     "english": "No, it was hard at first, but now I've gotten used to it",
+     "nepali": "होइन, सुरुमा गाह्रो थियो, तर अहिले बानी परिसकेको छ।",
+     "page": 242
+    }
+   ]
+  }
+ ]
+}

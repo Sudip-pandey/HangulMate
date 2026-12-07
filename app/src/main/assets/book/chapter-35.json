@@ -1,0 +1,503 @@
+{
+  "chapter": 35,
+  "title_ko": "작업장 관리",
+  "title_ne": "कार्यस्थल व्यवस्थापन",
+  "title_en": "Workplace Management",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "작업장의 환경 관리에 대해 말할 수 있다.",
+          "english": "Can talk about managing the workplace environment.",
+          "nepali": "कार्यस्थलको वातावरण व्यवस्थापनबारे कुरा गर्न सकिन्छ।",
+          "page": 56
+        },
+        {
+          "korean": "자재 창고 관리 시 주의점에 대해 설명할 수 있다.",
+          "english": "Can explain precautions for managing a materials warehouse.",
+          "nepali": "सामग्री गोदाम व्यवस्थापन गर्दा ध्यान दिनुपर्ने कुरा व्याख्या गर्न सकिन्छ।",
+          "page": 56
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "작업장 환경 관리 관련 어휘",
+      "title_ne": "कार्यस्थल वातावरण व्यवस्थापनसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "더럽다",
+          "english": "to be dirty",
+          "nepali": "फोहोर हुनु",
+          "page": 57
+        },
+        {
+          "korean": "엉망이다",
+          "english": "to be a mess",
+          "nepali": "अस्तव्यस्त हुनु",
+          "page": 57
+        },
+        {
+          "korean": "깨끗하다",
+          "english": "to be clean",
+          "nepali": "सफा हुनु",
+          "page": 57
+        },
+        {
+          "korean": "정리하다",
+          "english": "to arrange/organize",
+          "nepali": "मिलाउनु/व्यवस्थित गर्नु",
+          "page": 57
+        },
+        {
+          "korean": "냄새가 심하다",
+          "english": "to smell bad",
+          "nepali": "नराम्रो गन्ध आउनु",
+          "page": 57
+        },
+        {
+          "korean": "소음이 심하다",
+          "english": "to be noisy",
+          "nepali": "हल्ला हुनु",
+          "page": 57
+        },
+        {
+          "korean": "쾌적하다",
+          "english": "to be pleasant",
+          "nepali": "सुखद हुनु",
+          "page": 57
+        },
+        {
+          "korean": "치우다",
+          "english": "to clear up",
+          "nepali": "सफा गर्नु/हटाउनु",
+          "page": 57
+        },
+        {
+          "korean": "쓸다",
+          "english": "to sweep",
+          "nepali": "बढार्नु",
+          "page": 57
+        },
+        {
+          "korean": "닦다",
+          "english": "to wipe/mop",
+          "nepali": "पुछ्नु",
+          "page": 57
+        },
+        {
+          "korean": "환기하다",
+          "english": "to ventilate",
+          "nepali": "हावा खेलाउनु",
+          "page": 57
+        },
+        {
+          "korean": "버리다",
+          "english": "to throw away",
+          "nepali": "फाल्नु",
+          "page": 57
+        },
+        {
+          "korean": "작업장",
+          "english": "workplace",
+          "nepali": "कार्यस्थल",
+          "page": 57
+        },
+        {
+          "korean": "작업대",
+          "english": "workbench",
+          "nepali": "काम गर्ने टेबल",
+          "page": 57
+        },
+        {
+          "korean": "열다",
+          "english": "to open",
+          "nepali": "खोल्नु",
+          "page": 57
+        },
+        {
+          "korean": "먼저",
+          "english": "first",
+          "nepali": "पहिले",
+          "page": 57
+        },
+        {
+          "korean": "도구",
+          "english": "tool",
+          "nepali": "औजार",
+          "page": 57
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)ㅂ시다",
+      "title_ne": "-(으)ㅂ시다",
+      "items": [
+        {
+          "korean": "‘-(으)ㅂ시다’는 동사에 붙어 격식적 상황에서 어떤 일을 함께 하자고 제안할 때 사용한다.",
+          "english": "‘-(으)ㅂ시다’ is attached to verbs and is used when suggesting doing something together in formal situations.",
+          "nepali": "‘-(으)ㅂ시다’ क्रियामा जोडिन्छ र औपचारिक अवस्थामा सँगै केही गर्न प्रस्ताव गर्दा प्रयोग हुन्छ।",
+          "page": 58
+        },
+        {
+          "korean": "자신보다 윗사람이나 나이가 많은 사람에게 예의를 갖추어 말하는 상황에서는 사용할 수 없다.",
+          "english": "It cannot be used when speaking politely to a superior or an older person.",
+          "nepali": "माथिल्लो अधिकारी वा जेठो व्यक्तिसँग आदरपूर्वक बोल्दा प्रयोग गर्न सकिँदैन।",
+          "page": 58
+        },
+        {
+          "korean": "‘-(으)ㄹ까요?’가 사용된 질문에 대한 대답으로 ‘-(으)ㅂ시다’가 사용되기도 한다.",
+          "english": "In response to questions using ‘-(으)ㄹ까요?’, ‘-(으)ㅂ시다’ can also be used.",
+          "nepali": "‘-(으)ㄹ까요?’ प्रयोग भएका प्रश्नको जवाफमा ‘-(으)ㅂ시다’ पनि प्रयोग गर्न सकिन्छ।",
+          "page": 58
+        },
+        {
+          "korean": "작업할 때는 반드시 작업복을 입읍시다.",
+          "english": "When working, let’s be sure to wear work clothes.",
+          "nepali": "काम गर्दा अवश्य कामको पोसाक लगाऔं।",
+          "page": 58
+        },
+        {
+          "korean": "작업이 끝나면 작업장을 정리합시다.",
+          "english": "When the work is finished, let’s organize the workplace.",
+          "nepali": "काम सकिएपछि कार्यस्थल मिलाऔं।",
+          "page": 58
+        },
+        {
+          "korean": "주말에 다 같이 고향 음식을 만들어 먹읍시다.",
+          "english": "Let’s all make and eat hometown food together on the weekend.",
+          "nepali": "सप्ताहन्तमा सबै सँगै गाउँको खाना बनाएर खाऔं।",
+          "page": 58
+        },
+        {
+          "korean": "가: 이제 퇴근해도 될까요? 나: 네, 이제 그만 퇴근합시다.",
+          "english": "A: Can we leave work now? B: Yes, let’s leave work now.",
+          "nepali": "क: अब कामबाट जान हुन्छ? ख: हुन्छ, अब कामबाट जाऔं।",
+          "page": 58
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "자하라: 작업장이 너무 엉망이네요. 냄새도 심하고요.",
+          "english": "The workplace is such a mess, and it smells bad too.",
+          "nepali": "कार्यस्थल निकै अस्तव्यस्त छ, गन्ध पनि नराम्रो छ।",
+          "page": 59
+        },
+        {
+          "korean": "마두: 어제 늦게까지 작업을 했어요. 너무 피곤해서 정리를 하나도 못 하고 퇴근했어요.",
+          "english": "We worked late last night. We were too tired to clean up before leaving.",
+          "nepali": "हिजो राति अबेरसम्म काम गर्‍यौं। धेरै थाकेकाले जानुअघि सफा गर्न सकेनौं।",
+          "page": 59
+        },
+        {
+          "korean": "자하라: 일하기 전에 먼저 청소부터 합시다.",
+          "english": "Let’s clean up first before we start working.",
+          "nepali": "काम सुरु गर्नुअघि पहिले सफा गरौं।",
+          "page": 59
+        },
+        {
+          "korean": "마두: 네, 제가 얼른 가서 걸레를 가져올게요.",
+          "english": "Okay. I’ll go get a rag right away.",
+          "nepali": "हुन्छ। म अहिले नै पुछ्ने कपडा लिन जान्छु।",
+          "page": 59
+        },
+        {
+          "korean": "자하라: 그럼 저는 작업장을 쓸고 있을게요.",
+          "english": "Then I’ll start sweeping the workplace.",
+          "nepali": "त्यसो भए म कार्यस्थल बढार्न सुरु गर्छु।",
+          "page": 59
+        },
+        {
+          "korean": "작업장은 지금 어때요?",
+          "english": "What is the condition of the workplace right now?",
+          "nepali": "अहिले कार्यस्थलको अवस्था कस्तो छ?",
+          "page": 59
+        },
+        {
+          "korean": "자하라 씨와 마두 씨는 무엇을 할 거예요?",
+          "english": "What are Zahara and Madhu going to do?",
+          "nepali": "जाहारा र माधु के गर्नेछन्?",
+          "page": 59
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "자재 창고 관리 관련 어휘",
+      "title_ne": "गोदाम व्यवस्थापनसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "창고",
+          "english": "warehouse",
+          "nepali": "गोदाम",
+          "page": 60
+        },
+        {
+          "korean": "물류 창고",
+          "english": "logistics warehouse",
+          "nepali": "लजिस्टिक्स गोदाम",
+          "page": 60
+        },
+        {
+          "korean": "냉장 창고",
+          "english": "refrigerated warehouse",
+          "nepali": "चिस्यान गोदाम",
+          "page": 60
+        },
+        {
+          "korean": "냉동 창고",
+          "english": "freezer warehouse",
+          "nepali": "फ्रिजर गोदाम",
+          "page": 60
+        },
+        {
+          "korean": "컨테이너",
+          "english": "container",
+          "nepali": "कन्टेनर",
+          "page": 60
+        },
+        {
+          "korean": "창고 관리",
+          "english": "warehouse management",
+          "nepali": "गोदाम व्यवस्थापन",
+          "page": 60
+        },
+        {
+          "korean": "자재",
+          "english": "materials",
+          "nepali": "सामग्री",
+          "page": 60
+        },
+        {
+          "korean": "관리하다",
+          "english": "to manage",
+          "nepali": "व्यवस्थापन गर्नु",
+          "page": 60
+        },
+        {
+          "korean": "재고를 파악하다",
+          "english": "to check inventory",
+          "nepali": "मौज्दात जाँच गर्नु",
+          "page": 60
+        },
+        {
+          "korean": "보관하다/저장하다",
+          "english": "to store",
+          "nepali": "भण्डारण गर्नु",
+          "page": 60
+        },
+        {
+          "korean": "온도를 유지하다",
+          "english": "to maintain the temperature",
+          "nepali": "तापक्रम कायम राख्नु",
+          "page": 60
+        },
+        {
+          "korean": "덮개를 덮다",
+          "english": "to cover",
+          "nepali": "ढाक्नु",
+          "page": 60
+        },
+        {
+          "korean": "중요하다",
+          "english": "to be important",
+          "nepali": "महत्त्वपूर्ण हुनु",
+          "page": 60
+        },
+        {
+          "korean": "두다",
+          "english": "to place",
+          "nepali": "राख्नु",
+          "page": 60
+        },
+        {
+          "korean": "담당자",
+          "english": "person in charge",
+          "nepali": "जिम्मेवार व्यक्ति",
+          "page": 60
+        },
+        {
+          "korean": "옮기다",
+          "english": "to move",
+          "nepali": "सार्नु",
+          "page": 60
+        },
+        {
+          "korean": "특히",
+          "english": "especially",
+          "nepali": "विशेष गरी",
+          "page": 60
+        },
+        {
+          "korean": "적정 온도",
+          "english": "proper temperature",
+          "nepali": "उपयुक्त तापक्रम",
+          "page": 60
+        },
+        {
+          "korean": "곧",
+          "english": "soon",
+          "nepali": "छिट्टै",
+          "page": 60
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)ㄹ",
+      "title_ne": "-(으)ㄹ",
+      "items": [
+        {
+          "korean": "‘-(으)ㄹ’은 동사, 형용사에 붙어 뒤에 오는 명사를 꾸며 주면서 어떤 일이 앞으로 일어날 일임을 나타내거나 일어나지 않은 일에 대한 추측, 의도의 의미를 나타낸다.",
+          "english": "‘-(으)ㄹ’ is attached to verbs and adjectives to modify the following noun. It indicates that the action or event will happen in the future, or suggests speculation or intention about an event that has not yet occurred.",
+          "nepali": "‘-(으)ㄹ’ क्रिया र विशेषणमा जोडिएर पछि आउने नामलाई विशेषण बनाउँछ। यसले कार्य वा घटना भविष्यमा हुने, वा अझै नभएको घटनाबारे अनुमान वा मनसाय जनाउँछ।",
+          "page": 61
+        },
+        {
+          "korean": "제품을 담을 상자가 필요해요.",
+          "english": "I need a box to put the products in.",
+          "nepali": "उत्पादन हाल्ने बक्स चाहिन्छ।",
+          "page": 61
+        },
+        {
+          "korean": "작업에 사용할 공구를 가져오세요.",
+          "english": "Please bring the tools to use for the work.",
+          "nepali": "काममा प्रयोग गर्ने औजार ल्याउनुहोस्।",
+          "page": 61
+        },
+        {
+          "korean": "동생과 같이 살 집을 찾고 있어요.",
+          "english": "I am looking for a house to live in with my younger sibling.",
+          "nepali": "भाइ/बहिनीसँग बस्ने घर खोजिरहेको छु।",
+          "page": 61
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "아궁: 안녕하세요? 내일부터 창고 관리를 담당할 아궁이라고 합니다.",
+          "english": "Hello, I’m Agung, and I will be in charge of managing the warehouse starting tomorrow.",
+          "nepali": "नमस्ते, म आगुङ हुँ, र भोलिदेखि गोदाम व्यवस्थापनको जिम्मा लिनेछु।",
+          "page": 62
+        },
+        {
+          "korean": "부장님: 반갑습니다. 창고 관리를 해 봤어요?",
+          "english": "Nice to meet you. Have you ever managed a warehouse before?",
+          "nepali": "भेटेर खुसी लाग्यो। के तपाईंले पहिले कहिल्यै गोदाम व्यवस्थापन गर्नुभएको छ?",
+          "page": 62
+        },
+        {
+          "korean": "아궁: 아니요, 안 해 봤지만 열심히 하겠습니다.",
+          "english": "No, I haven’t, but I’ll work hard.",
+          "nepali": "छैन, तर म मेहनत गर्नेछु।",
+          "page": 62
+        },
+        {
+          "korean": "부장님: 창고 관리에서는 재고를 파악하는 게 중요해요. 그리고 냉동 창고는 적정 온도를 유지하는 게 아주 중요하고요.",
+          "english": "Checking inventory is important in warehouse management. And maintaining the proper temperature in the freezer warehouse is also very important.",
+          "nepali": "गोदाम व्यवस्थापनमा मौज्दात जाँच गर्नु महत्त्वपूर्ण छ। र फ्रिजर गोदाममा उपयुक्त तापक्रम कायम राख्नु पनि निकै महत्त्वपूर्ण छ।",
+          "page": 62
+        },
+        {
+          "korean": "아궁: 네, 알겠습니다.",
+          "english": "Yes, understood.",
+          "nepali": "हुन्छ, बुझेँ।",
+          "page": 62
+        },
+        {
+          "korean": "부장님: 내일 창고로 들어올 물건이 많아요. 잘 정리해 주세요. 앞으로 잘 부탁해요.",
+          "english": "There will be a lot of goods arriving at the warehouse tomorrow. Please organize them well. I look forward to working with you.",
+          "nepali": "भोलि गोदाममा धेरै सामान आउनेछ। राम्ररी मिलाउनुहोस्। तपाईंसँग काम गर्न पाउँदा खुसी लाग्नेछ।",
+          "page": 62
+        },
+        {
+          "korean": "아궁 씨는 내일부터 무슨 일을 할 거예요?",
+          "english": "What will Agung do starting tomorrow?",
+          "nepali": "आगुङ भोलिदेखि के गर्नेछन्?",
+          "page": 62
+        },
+        {
+          "korean": "냉동 창고를 관리할 때 중요한 것이 뭐예요?",
+          "english": "What is important when managing the freezer warehouse?",
+          "nepali": "फ्रिजर गोदाम व्यवस्थापन गर्दा के महत्त्वपूर्ण छ?",
+          "page": 62
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "제 생각에도 그래요.",
+          "english": "I think so too.",
+          "nepali": "मलाई पनि त्यस्तै लाग्छ।",
+          "page": 62
+        },
+        {
+          "korean": "가: 회식도 회사 생활에서 중요한 일인 것 같아요.",
+          "english": "Company dinners seem to be an important part of work life.",
+          "nepali": "कम्पनी डिनर कार्य जीवनको महत्त्वपूर्ण भाग जस्तो लाग्छ।",
+          "page": 62
+        },
+        {
+          "korean": "나: 제 생각에도 그래요.",
+          "english": "I think so too.",
+          "nepali": "मलाई पनि त्यस्तै लाग्छ।",
+          "page": 62
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "한국의 산업 구조",
+      "title_ne": "कोरियाको उद्योग संरचना",
+      "items": [
+        {
+          "korean": "한국의 산업 구조",
+          "english": "Korea’s Industry Structure",
+          "nepali": "कोरियाको उद्योग संरचना",
+          "page": 63
+        },
+        {
+          "korean": "한국의 산업 구조는 기술 혁신과 글로벌화에 따라 지속적으로 변화하고 있습니다. 과거에는 농업과 경공업 중심의 산업 구조였지만, 현재는 제조업과 서비스업 등 고부가가치 산업의 비중이 높아졌습니다.",
+          "english": "Korea’s industrial structure has been continuously changing with technological innovation and globalization. In the past, it was centered around agriculture and light industries, but now the proportion of high value-added industries such as manufacturing and services has increased.",
+          "nepali": "कोरियाको उद्योग संरचना प्राविधिक नवीनता र विश्वव्यापीकरणसँगै निरन्तर परिवर्तन भइरहेको छ। पहिले यो कृषि र हलुका उद्योगमा केन्द्रित थियो, तर अहिले उत्पादन र सेवा जस्ता उच्च मूल्य-वर्धित उद्योगको अनुपात बढेको छ।",
+          "page": 63
+        },
+        {
+          "korean": "농업, 어업, 임업 등의 1차 산업은 한국의 전체 GDP에서 차지하는 비중이 상대적으로 낮지만, 국민의 기본생활에 필요한 농산물, 수산물, 임산물 등의 생산에서 여전히 중요한 역할을 하고 있습니다.",
+          "english": "Primary industries such as agriculture, fishing, and forestry account for a relatively small portion of Korea’s total GDP, but they still play an important role in the production of agricultural, marine, and forestry products essential for people’s basic livelihoods.",
+          "nepali": "कृषि, माछा मार्ने र वन जस्ता प्राथमिक उद्योग कोरियाको कुल GDP को तुलनात्मक रूपमा सानो भाग हुन्, तर तिनीहरूले मानिसको आधारभूत जीविकाका लागि आवश्यक कृषि, समुद्री र वन उत्पादनको उत्पादनमा अझै महत्त्वपूर्ण भूमिका खेल्छन्।",
+          "page": 63
+        },
+        {
+          "korean": "현재 한국은 전자, 자동차, 조선, 화학 산업 등에서 세계적인 경쟁력을 가지고 있습니다. 특히 삼성, 현대, LG와 같은 대기업들이 글로벌 시장에서 중요한 위치를 차지하고 있습니다. 또한 IT와 소프트웨어 산업의 발전을 바탕으로 금융, 교육, 의료, 관광 등의 서비스 산업이 한국의 디지털 경제 발전을 이끌고 있습니다. 그리고 한국의 K-pop, 영화, 드라마 등의 세계적 인기에 힘입어 문화 콘텐츠 산업도 큰 주목을 받고 있습니다.",
+          "english": "Currently, Korea has global competitiveness in industries such as electronics, automobiles, shipbuilding, and chemicals. In particular, large corporations like Samsung, Hyundai, and LG hold significant positions in the global market. Additionally, based on the development of the IT and software industries, service industries such as finance, education, healthcare, and tourism are driving the growth of Korea’s digital economy. Moreover, the cultural content industry is gaining great attention, fueled by the worldwide popularity of K-pop, dramas, and films.",
+          "nepali": "हाल कोरियासँग इलेक्ट्रोनिक्स, अटोमोबाइल, जहाज निर्माण र रसायन जस्ता उद्योगमा विश्वव्यापी प्रतिस्पर्धात्मकता छ। विशेष गरी, Samsung, Hyundai र LG जस्ता ठूला निगमहरूको विश्व बजारमा महत्त्वपूर्ण स्थान छ। साथै, IT र सफ्टवेयर उद्योगको विकासका आधारमा, वित्त, शिक्षा, स्वास्थ्य सेवा र पर्यटन जस्ता सेवा उद्योगले कोरियाको डिजिटल अर्थतन्त्रको वृद्धिलाई अगाडि बढाइरहेका छन्। यसबाहेक, K-pop, नाटक र चलचित्रको विश्वव्यापी लोकप्रियताले सांस्कृतिक सामग्री उद्योगले ठूलो ध्यान पाइरहेको छ।",
+          "page": 63
+        },
+        {
+          "korean": "최근에는 4차 산업 혁명 시대를 대비하여 인공지능, 빅데이터, 자율주행차, 로봇 등의 기술 개발에 많은 투자를 하고 있으며, 이를 통해 새로운 성장 동력을 찾고자 노력하고 있습니다. 이러한 산업 구조의 변화는 한국 경제의 국제 경쟁력을 높이는 데 기여하고 있습니다.",
+          "english": "Recently, significant investments have been made in the development of technologies such as artificial intelligence, big data, autonomous vehicles, and robotics in preparation for the Fourth Industrial Revolution. Through these efforts, Korea is making efforts to find new growth engines. These changes in the industrial structure are contributing to enhancing the international competitiveness of the Korean economy.",
+          "nepali": "हालै, चौथो औद्योगिक क्रान्तिको तयारीमा कृत्रिम बुद्धिमत्ता, बिग डाटा, स्वचालित सवारी साधन र रोबोटिक्स जस्ता प्रविधिको विकासमा महत्त्वपूर्ण लगानी गरिएको छ। यी प्रयासमार्फत कोरिया नयाँ वृद्धि इन्जिन खोज्ने प्रयास गरिरहेको छ। उद्योग संरचनामा यी परिवर्तनले कोरियाली अर्थतन्त्रको अन्तर्राष्ट्रिय प्रतिस्पर्धात्मकता बढाउन योगदान पुर्‍याइरहेका छन्।",
+          "page": 63
+        }
+      ]
+    }
+  ]
+}

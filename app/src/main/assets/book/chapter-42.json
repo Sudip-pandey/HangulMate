@@ -1,0 +1,425 @@
+{
+  "chapter": 42,
+  "title_ko": "가구 제작",
+  "title_ne": "फर्निचर निर्माण",
+  "title_en": "Furniture Making",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "가구 제작 준비에 대해 말할 수 있다.",
+          "english": "Can talk about preparing for furniture making tasks.",
+          "nepali": "फर्निचर निर्माण कार्यको तयारीबारे कुरा गर्न सकिन्छ।",
+          "page": 126
+        },
+        {
+          "korean": "가구 연마 및 도장 작업에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about sanding and painting furniture.",
+          "nepali": "फर्निचर घोट्ने र रङ लगाउने कामबारे सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 126
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "가구 제작 준비 관련 어휘",
+      "title_ne": "फर्निचर निर्माण तयारी",
+      "items": [
+        {
+          "korean": "원목/목재",
+          "english": "hardwood",
+          "nepali": "कडा काठ",
+          "page": 127
+        },
+        {
+          "korean": "길이",
+          "english": "length",
+          "nepali": "लम्बाइ",
+          "page": 127
+        },
+        {
+          "korean": "폭",
+          "english": "width",
+          "nepali": "चौडाइ",
+          "page": 127
+        },
+        {
+          "korean": "두께",
+          "english": "thickness",
+          "nepali": "मोटाइ",
+          "page": 127
+        },
+        {
+          "korean": "센티미터",
+          "english": "centimeters",
+          "nepali": "सेन्टिमिटर",
+          "page": 127
+        },
+        {
+          "korean": "밀리미터",
+          "english": "millimeters",
+          "nepali": "मिलिमिटर",
+          "page": 127
+        },
+        {
+          "korean": "인치",
+          "english": "inch",
+          "nepali": "इन्च",
+          "page": 127
+        },
+        {
+          "korean": "테이블톱과 날물",
+          "english": "table saw and saw blade",
+          "nepali": "टेबल आरा र आराको ब्लेड",
+          "page": 127
+        },
+        {
+          "korean": "그라인더",
+          "english": "grinder",
+          "nepali": "ग्राइन्डर",
+          "page": 127
+        },
+        {
+          "korean": "대패",
+          "english": "plane",
+          "nepali": "रन्दा",
+          "page": 127
+        },
+        {
+          "korean": "끌",
+          "english": "chisel",
+          "nepali": "छिनो",
+          "page": 127
+        },
+        {
+          "korean": "클램프",
+          "english": "clamp",
+          "nepali": "क्ल्याम्प",
+          "page": 127
+        },
+        {
+          "korean": "-짜리",
+          "english": "worth (money, time, etc)",
+          "nepali": "बराबरको (पैसा, समय आदि)",
+          "page": 127
+        },
+        {
+          "korean": "메모하다",
+          "english": "to take notes",
+          "nepali": "टिपोट गर्नु",
+          "page": 127
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)ㄹ까 봐",
+      "title_ne": "-(으)ㄹ까 봐",
+      "items": [
+        {
+          "korean": "‘-(으)ㄹ까 봐’는 동사, 형용사에 붙어 앞 절에서 말하는 상황이 될 것 같아 걱정하면서 그 상황에 대비하거나 그 상황이 일어나지 않기를 바랄 때 사용한다.",
+          "english": "‘-(으)ㄹ까 봐’ is used with verbs or adjectives to express concern that the situation mentioned in the first clause might happen, and to prepare for or hope that it doesn't.",
+          "nepali": "‘-(으)ㄹ까 봐’ क्रिया वा विशेषणसँग प्रयोग हुन्छ र पहिलो वाक्यांशमा भनिएको अवस्था हुन सक्छ भन्ने चिन्ता व्यक्त गर्दै त्यसका लागि तयारी गर्न वा त्यो नहोस् भन्ने आशा गर्न प्रयोग हुन्छ।",
+          "page": 128
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "반장님, 원목 준비해 뒀습니다. 이제 재단하면 되지요?",
+          "english": "Banjangnim, the wood is ready. Shall we start cutting now?",
+          "nepali": "टोली प्रमुखज्यू, काठ तयार छ। अब काट्न सुरु गरौँ?",
+          "page": 129
+        },
+        {
+          "korean": "잠깐만요. 이건 우리가 작업할 원목이 아닌 것 같아요. 25밀리미터 두께가 필요한데 이건 35밀리미터짜리인데요.",
+          "english": "Wait a minute. This doesn't look like the wood we're supposed to use. We need wood with a thickness of 25 millimeters, but this is 35 millimeters.",
+          "nepali": "एकछिन पर्खनुहोस्। यो हामीले प्रयोग गर्नुपर्ने काठ जस्तो देखिँदैन। हामीलाई २५ मिलिमिटर मोटाइको काठ चाहिन्छ, तर यो ३५ मिलिमिटर छ।",
+          "page": 129
+        },
+        {
+          "korean": "그래요? 실수할까 봐 메모를 해 뒀는데 제가 메모를 잘못 한 것 같습니다. 죄송합니다.",
+          "english": "Really? I took down notes because I was worried I'd make a mistake, but it looks like I wrote it down wrong. I'm sorry.",
+          "nepali": "हो र? गल्ती गर्छु कि भनेर टिपोट गरेको थिएँ, तर गलत लेखेछु जस्तो छ। माफ गर्नुहोस्।",
+          "page": 129
+        },
+        {
+          "korean": "괜찮아요. 이거 갖다 놓고 다시 가져오세요. 그사이에 내가 작업 준비를 하고 있을게요.",
+          "english": "It's okay. Put this one back and bring the correct one. In the meantime, I'll get the workspace ready.",
+          "nepali": "ठिक छ। यो फिर्ता राखेर सही काठ ल्याउनुहोस्। त्यसबीच म कार्यस्थल तयार गर्छु।",
+          "page": 129
+        },
+        {
+          "korean": "알겠습니다. 얼른 다시 가져올게요.",
+          "english": "Understood. I'll bring it right away.",
+          "nepali": "बुझेँ। तुरुन्तै ल्याउँछु।",
+          "page": 129
+        },
+        {
+          "korean": "그래도 작업 전에 확인했으니까 다행이에요. 원목 두께가 다른 걸 쓰면 큰일 나거든요.",
+          "english": "Luckily we checked before we started working. If we use the wrong thickness, it could be a big problem.",
+          "nepali": "धन्न काम सुरु गर्नुअघि जाँच गर्‍यौँ। गलत मोटाइ प्रयोग गरियो भने ठूलो समस्या हुन सक्छ।",
+          "page": 129
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "가구 연마 및 도장 작업 관련 어휘",
+      "title_ne": "फर्निचर घोट्ने र रङ लगाउने काम",
+      "items": [
+        {
+          "korean": "분무기",
+          "english": "sprayer",
+          "nepali": "स्प्रेयर",
+          "page": 130
+        },
+        {
+          "korean": "물을 뿌리다",
+          "english": "to sprinkle water",
+          "nepali": "पानी छर्कनु",
+          "page": 130
+        },
+        {
+          "korean": "사포",
+          "english": "sandpaper",
+          "nepali": "स्यान्डपेपर (घोट्ने कागज)",
+          "page": 130
+        },
+        {
+          "korean": "샌딩을 하다/사포질을 하다",
+          "english": "to sand",
+          "nepali": "घोट्नु",
+          "page": 130
+        },
+        {
+          "korean": "퍼티헤라",
+          "english": "puttyhera",
+          "nepali": "पुट्टी हेरा",
+          "page": 130
+        },
+        {
+          "korean": "홈",
+          "english": "groove",
+          "nepali": "खाल्डो",
+          "page": 130
+        },
+        {
+          "korean": "퍼티",
+          "english": "putty",
+          "nepali": "पुट्टी",
+          "page": 130
+        },
+        {
+          "korean": "홈을 메우다",
+          "english": "to fill up grooves",
+          "nepali": "खाल्डो भर्नु",
+          "page": 130
+        },
+        {
+          "korean": "젯소",
+          "english": "gesso",
+          "nepali": "जेसो (प्राइमर)",
+          "page": 130
+        },
+        {
+          "korean": "롤러",
+          "english": "roller",
+          "nepali": "रोलर",
+          "page": 130
+        },
+        {
+          "korean": "초벌재를 칠하다/바르다",
+          "english": "to apply a base coat",
+          "nepali": "आधार तह लगाउनु",
+          "page": 130
+        },
+        {
+          "korean": "페인트",
+          "english": "paint",
+          "nepali": "रङ",
+          "page": 130
+        },
+        {
+          "korean": "붓",
+          "english": "brush",
+          "nepali": "ब्रस",
+          "page": 130
+        },
+        {
+          "korean": "페인트를 칠하다",
+          "english": "to paint",
+          "nepali": "रङ लगाउनु",
+          "page": 130
+        },
+        {
+          "korean": "바니시",
+          "english": "varnish",
+          "nepali": "बार्निस",
+          "page": 130
+        },
+        {
+          "korean": "마감재를 칠하다/바르다",
+          "english": "to apply a finish (coating)",
+          "nepali": "अन्तिम तह लगाउनु",
+          "page": 130
+        },
+        {
+          "korean": "페인트를 섞다/혼합하다",
+          "english": "to mix paint",
+          "nepali": "रङ मिसाउनु",
+          "page": 130
+        },
+        {
+          "korean": "스프레이 건",
+          "english": "spray gun",
+          "nepali": "स्प्रे गन",
+          "page": 130
+        },
+        {
+          "korean": "스프레이를 뿌리다",
+          "english": "to spray",
+          "nepali": "स्प्रे गर्नु",
+          "page": 130
+        },
+        {
+          "korean": "열풍기",
+          "english": "hot air fan",
+          "nepali": "तातो हावाको पङ्खा",
+          "page": 130
+        },
+        {
+          "korean": "말리다/건조시키다",
+          "english": "to dry",
+          "nepali": "सुकाउनु",
+          "page": 130
+        },
+        {
+          "korean": "도색",
+          "english": "painting",
+          "nepali": "रङ लगाउने काम",
+          "page": 130
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-느냐고/(으)냐고 하다",
+      "title_ne": "-느냐고/(으)냐고 하다",
+      "items": [
+        {
+          "korean": "‘-느냐고/(으)냐고 하다’는 동사, 형용사에 붙어 다른 사람이 질문한 내용을 전달할 때 사용한다.",
+          "english": "‘-느냐고/(으)냐고 하다’ is used with verbs or adjectives to relay a question asked by someone else.",
+          "nepali": "‘-느냐고/(으)냐고 하다’ क्रिया वा विशेषणसँग प्रयोग हुन्छ र अरूले सोधेको प्रश्न सुनाउन प्रयोग हुन्छ।",
+          "page": 131
+        },
+        {
+          "korean": "말할 때는 ‘-느냐고’, ‘-으냐고’ 대신에 ‘-냐고’를 사용하기도 한다.",
+          "english": "In speech, ‘-냐고’ is sometimes used instead of ‘-느냐고’ or ‘-으냐고’.",
+          "nepali": "बोलचालमा कहिलेकाहीँ ‘-느냐고’ वा ‘-으냐고’ को सट्टा ‘-냐고’ प्रयोग गरिन्छ।",
+          "page": 131
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "마두 씨, 반장님께서 뭐라고 하셨어요?",
+          "english": "Madhu, what did the banjangnim say?",
+          "nepali": "मधु, टोली प्रमुखज्यूले के भन्नुभयो?",
+          "page": 132
+        },
+        {
+          "korean": "오늘까지 도색 작업을 끝낼 수 있느냐고 물으셨어요. 야근을 해야 될 것 같아요.",
+          "english": "He asked if we could finish the painting work by today. I think we'll need to work overtime.",
+          "nepali": "आजसम्म रङ लगाउने काम सक्न सक्छौँ कि भनेर सोध्नुभयो। ओभरटाइम गर्नुपर्छ जस्तो छ।",
+          "page": 132
+        },
+        {
+          "korean": "이건 스프레이로 도색하는 거라서 오래 안 걸릴 거예요.",
+          "english": "This is spray painting, so it won't take too long.",
+          "nepali": "यो स्प्रे रङ लगाउने काम हो, त्यसैले धेरै समय लाग्दैन।",
+          "page": 132
+        },
+        {
+          "korean": "그거 말고 의자도 있잖아요. 그것도 도색까지 하려면 시간이 꽤 걸릴 것 같은데요.",
+          "english": "But we also have the chairs. It might take some time to finish painting those too.",
+          "nepali": "तर कुर्सीहरू पनि छन्। तीमा पनि रङ लगाइसक्न केही समय लाग्न सक्छ।",
+          "page": 132
+        },
+        {
+          "korean": "그건 바니시로 마감재만 바르면 되는 거라서 젯소나 페인트 작업을 할 필요가 없어요.",
+          "english": "For those we just need to apply varnish for the finish, so there's no need for primer or paint.",
+          "nepali": "तीका लागि अन्तिम तहका रूपमा बार्निस मात्र लगाए पुग्छ, त्यसैले प्राइमर वा रङ आवश्यक छैन।",
+          "page": 132
+        },
+        {
+          "korean": "그럼 퇴근 시간 전에 다 끝낼 수 있겠네요. 어서 시작합시다.",
+          "english": "Then we can finish everything before the end of the day. Let's quickly get started.",
+          "nepali": "त्यसो भए काम सकिने समयअघि सबै सक्न सक्छौँ। छिटो सुरु गरौँ।",
+          "page": 132
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "눈코 뜰 새 없이 바빠요.",
+          "english": "I'm extremely busy.",
+          "nepali": "म अत्यन्त व्यस्त छु।",
+          "page": 132
+        },
+        {
+          "korean": "요즘도 일이 많아요?",
+          "english": "Are you still busy these days?",
+          "nepali": "आजभोलि पनि व्यस्त हुनुहुन्छ?",
+          "page": 132
+        },
+        {
+          "korean": "네, 눈코 뜰 새 없이 바빠요.",
+          "english": "Yes, I'm extremely busy.",
+          "nepali": "हो, म अत्यन्त व्यस्त छु।",
+          "page": 132
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "빌트인 가구",
+      "title_ne": "बिल्ट-इन फर्निचर",
+      "items": [
+        {
+          "korean": "빌트인 가구는 주택이나 건물의 특정한 실내 공간에 딱 맞게 제작되어 내장되는 ‘붙박이 가구’를 말합니다. 옷장, 수납장, 장식장, 책장 등이 주로 빌트인으로 설치됩니다. 빌트인 가구는 사용자의 취향 및 공간의 특성에 맞추어 설계되기 때문에 공간을 효율적으로 활용할 수 있게 해 준다는 장점이 있습니다. 또한 벽이나 바닥에 고정되어 있어 일반 가구보다 견고하고 안정적입니다.",
+          "english": "Built-in furniture refers to custom-fit furniture that is designed to be installed and integrated into specific indoor spaces within a house or building. Examples include closets, storage cabinets, display cabinets, and bookshelves. Built-in furniture is tailored to match the user's preferences and the characteristics of the space, offering the advantage of efficient space utilization. Additionally, as it is fixed to the walls or floors it is generally more robust and stable than freestanding furniture.",
+          "nepali": "बिल्ट-इन फर्निचर भनेको घर वा भवनभित्रका निश्चित भित्री ठाउँमा ठ्याक्कै मिल्ने गरी जडान र समाहित हुने गरी बनाइएको फर्निचर हो। उदाहरणका लागि दराज, भण्डारण क्याबिनेट, प्रदर्शन क्याबिनेट र किताब राख्ने दराज पर्छन्। बिल्ट-इन फर्निचर प्रयोगकर्ताको रुचि र ठाउँको विशेषताअनुसार बनाइने भएकाले ठाउँको कुशल उपयोग गर्ने फाइदा दिन्छ। साथै, भित्ता वा भुइँमाजडान हुने भएकाले यो सामान्यतया छुट्टै राखिने फर्निचरभन्दा बढी बलियो र स्थिर हुन्छ।",
+          "page": 133
+        },
+        {
+          "korean": "그러나 빌트인 가구는 설치와 철거에 비용이 많이 들고, 디자인 트렌드가 바뀌거나 더 이상 필요하지 않아도 쉽게 교체하거나 철거하기 어렵다는 단점이 있습니다.",
+          "english": "However, built-in furniture has the drawback of being costly to install and remove. Additionally, it is not easy to replace or dismantle if design trends change or if it is no longer needed.",
+          "nepali": "तर बिल्ट-इन फर्निचर जडान गर्न र हटाउन महँगो पर्ने बेफाइदा छ। साथै, डिजाइन प्रवृत्ति बदलिए वा अब आवश्यक नपरे यसलाई बदल्न वा खोल्न सजिलो छैन।",
+          "page": 133
+        },
+        {
+          "korean": "이러한 단점에도 불구하고 고품질의 빌트인 가구는 실내 인테리어와 조화를 이루며 깔끔하고 현대적인 느낌을 주기 때문에 더욱 인기가 많아지고 있습니다. 최근에 지은 아파트에 고급스럽고 실용적인 빌트인 가구가 많이 설치되고 있는 것도 이 때문입니다. 또한, 최근에는 가구뿐만 아니라 에어컨, 전기 오븐, 식기 세척기 등의 가전제품도 빌트인으로 제공되어 더욱 편리하고 세련된 공간을 제공하고 있습니다.",
+          "english": "Despite these drawbacks, high-quality built-in furniture is becoming increasingly popular because it harmonizes with interior design and provides a clean and modern look. This is why many newly-built apartments feature luxurious and practical built-in furniture. Not just furniture, but also appliances like air conditioners, electric ovens, and dishwashers are being offered as built-in options, providing even more convenience and sophistication to a space.",
+          "nepali": "यी बेफाइदाका बाबजुद उच्च गुणस्तरको बिल्ट-इन फर्निचर भित्री डिजाइनसँग मिल्ने र सफा तथा आधुनिक देखिने भएकाले झन् लोकप्रिय हुँदै गएको छ। त्यसैले धेरै नयाँ बनेका अपार्टमेन्टमा विलासी र उपयोगी बिल्ट-इन फर्निचर राखिन्छ। फर्निचर मात्र होइन, एयर कन्डिसनर, विद्युतीय ओभन र भाँडा धुने मेसिनजस्ता उपकरण पनि बिल्ट-इन विकल्पका रूपमा दिइँदै छन्, जसले ठाउँलाई अझ सुविधा र परिष्कार दिन्छ।",
+          "page": 133
+        }
+      ]
+    }
+  ]
+}

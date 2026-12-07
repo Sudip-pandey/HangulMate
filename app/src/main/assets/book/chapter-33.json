@@ -1,0 +1,429 @@
+{
+  "chapter": 33,
+  "title_ko": "동료와의 관계",
+  "title_ne": "सहकर्मीसँगको सम्बन्ध",
+  "title_en": "Colleague Relationships",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "직장의 분위기에 대해 말할 수 있다.",
+          "english": "Can talk about the atmosphere at the workplace.",
+          "nepali": "कार्यस्थलको वातावरणबारे कुरा गर्न सकिन्छ।",
+          "page": 36
+        },
+        {
+          "korean": "동료와의 관계에 대해 말할 수 있다.",
+          "english": "Can talk about colleague relationships.",
+          "nepali": "सहकर्मी सम्बन्धबारे कुरा गर्न सकिन्छ।",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "직장의 분위기 관련 어휘",
+      "title_ne": "कार्यस्थलको वातावरणसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "동료",
+          "english": "colleague",
+          "nepali": "सहकर्मी",
+          "page": 37
+        },
+        {
+          "korean": "상사",
+          "english": "boss",
+          "nepali": "हाकिम",
+          "page": 37
+        },
+        {
+          "korean": "부하",
+          "english": "subordinate",
+          "nepali": "कनिष्ठ कर्मचारी",
+          "page": 37
+        },
+        {
+          "korean": "사이가 좋다",
+          "english": "to have a good relationship",
+          "nepali": "राम्रो सम्बन्ध हुनु",
+          "page": 37
+        },
+        {
+          "korean": "사이가 나쁘다",
+          "english": "to have a bad relationship",
+          "nepali": "नराम्रो सम्बन्ध हुनु",
+          "page": 37
+        },
+        {
+          "korean": "가깝다",
+          "english": "to be close",
+          "nepali": "नजिक हुनु",
+          "page": 37
+        },
+        {
+          "korean": "친하다",
+          "english": "to be close (friends)",
+          "nepali": "घनिष्ठ हुनु (साथी)",
+          "page": 37
+        },
+        {
+          "korean": "격려하다",
+          "english": "to encourage",
+          "nepali": "हौसला दिनु",
+          "page": 37
+        },
+        {
+          "korean": "서로 위해 주다",
+          "english": "to care for each other",
+          "nepali": "एक-अर्काको ख्याल गर्नु",
+          "page": 37
+        },
+        {
+          "korean": "분위기가 좋다",
+          "english": "to have a good atmosphere",
+          "nepali": "राम्रो वातावरण हुनु",
+          "page": 37
+        },
+        {
+          "korean": "분위기가 나쁘다",
+          "english": "to have a bad atmosphere",
+          "nepali": "नराम्रो वातावरण हुनु",
+          "page": 37
+        },
+        {
+          "korean": "자유롭다",
+          "english": "to be free/lenient",
+          "nepali": "स्वतन्त्र/खुकुलो हुनु",
+          "page": 37
+        },
+        {
+          "korean": "규율이 엄격하다",
+          "english": "to have strict rules",
+          "nepali": "कडा नियम हुनु",
+          "page": 37
+        },
+        {
+          "korean": "잘하다",
+          "english": "to do well",
+          "nepali": "राम्ररी गर्नु",
+          "page": 37
+        },
+        {
+          "korean": "힘내다",
+          "english": "to stay strong",
+          "nepali": "हिम्मत राख्नु",
+          "page": 37
+        },
+        {
+          "korean": "정도",
+          "english": "degree",
+          "nepali": "मात्रा/हद",
+          "page": 37
+        },
+        {
+          "korean": "지내다",
+          "english": "to spend time",
+          "nepali": "समय बिताउनु",
+          "page": 37
+        },
+        {
+          "korean": "모두",
+          "english": "everyone",
+          "nepali": "सबैजना",
+          "page": 37
+        },
+        {
+          "korean": "윗분",
+          "english": "superior",
+          "nepali": "माथिल्लो अधिकारी",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-는/(으)ㄴ 편이다",
+      "title_ne": "-는/(으)ㄴ 편이다",
+      "items": [
+        {
+          "korean": "‘-는/(으)ㄴ 편이다’는 동사, 형용사에 붙어 어떤 사실을 단정적으로 말하기보다 대체로 어느 쪽에 가깝거나 어느 부류에 속함을 나타낸다.",
+          "english": "‘-는/(으)ㄴ 편이다’ is attached to verbs or adjectives and shows that generally something is some way or usually in some category, rather than stating it more definitively.",
+          "nepali": "‘-는/(으)ㄴ 편이다’ क्रिया वा विशेषणमा जोडिन्छ र कुनै कुरा निश्चित रूपमा भन्नुभन्दा सामान्यतया त्यस्तो हुने वा प्रायः कुनै वर्गमा पर्ने कुरा जनाउँछ।",
+          "page": 38
+        },
+        {
+          "korean": "저는 고향에 자주 가는 편이에요.",
+          "english": "I tend to go to my hometown often.",
+          "nepali": "म प्रायः गाउँ जाने गर्छु।",
+          "page": 38
+        },
+        {
+          "korean": "우리 회사는 분위기가 좋은 편이에요.",
+          "english": "Our company tends to have a good atmosphere.",
+          "nepali": "हाम्रो कम्पनीको वातावरण राम्रै छ।",
+          "page": 38
+        },
+        {
+          "korean": "가: 이 식당은 값이 비싼 편이네요. 나: 네, 좋은 재료를 써서 좀 비싼 것 같아요.",
+          "english": "A: This restaurant is rather expensive. B: Yes, I think it is a bit expensive because they use good ingredients.",
+          "nepali": "क: यो भोजनालय अलिकति महँगो रहेछ। ख: हो, राम्रा सामग्री प्रयोग गर्ने भएकाले अलिकति महँगो जस्तो लाग्छ।",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "아궁: 유수프 씨 회사는 분위기가 어때요?",
+          "english": "Yusuf, how is the atmosphere at your company?",
+          "nepali": "युसुफ, तपाईंको कम्पनीको वातावरण कस्तो छ?",
+          "page": 39
+        },
+        {
+          "korean": "유수프: 좋은 편이에요. 서로 생일도 챙겨 주고 같이 맛있는 것도 자주 먹으러 가요.",
+          "english": "It’s pretty good. We celebrate each other’s birthdays and often go out to eat together.",
+          "nepali": "राम्रै छ। हामी एक-अर्काको जन्मदिन मनाउँछौं र प्रायः सँगै खान बाहिर जान्छौं।",
+          "page": 39
+        },
+        {
+          "korean": "아궁: 윗분들은 어떠세요?",
+          "english": "How are your superiors?",
+          "nepali": "माथिल्ला अधिकारीहरू कस्ता हुनुहुन्छ?",
+          "page": 39
+        },
+        {
+          "korean": "유수프: 모두 친절하세요. 아궁 씨 회사는 어때요?",
+          "english": "They’re all kind. How is your company, Agung?",
+          "nepali": "सबै दयालु हुनुहुन्छ। आगुङ, तपाईंको कम्पनी कस्तो छ?",
+          "page": 39
+        },
+        {
+          "korean": "아궁: 우리 회사는 모임이 별로 없어요. 그런데 회사에서 외국인 근로자들을 많이 격려하고 배려해 줘요. 아플 때는 반장님이 병원에 같이 가 주세요.",
+          "english": "There aren’t many gatherings at our company. But the company is very supportive and considerate towards foreign workers. When I’m sick, my banjangnim even goes to the hospital with me.",
+          "nepali": "हाम्रो कम्पनीमा भेला धेरै हुँदैन। तर कम्पनी विदेशी कामदारप्रति निकै सहयोगी र विचारशील छ। बिरामी हुँदा बान्जाङनिम मसँग अस्पताल पनि जानुहुन्छ।",
+          "page": 39
+        },
+        {
+          "korean": "유수프 씨 회사 분위기는 어때요?",
+          "english": "How is the atmosphere at Yusuf’s company?",
+          "nepali": "युसुफको कम्पनीको वातावरण कस्तो छ?",
+          "page": 39
+        },
+        {
+          "korean": "아궁 씨 회사는 모임이 많아요?",
+          "english": "Does Agung’s company have many gatherings?",
+          "nepali": "आगुङको कम्पनीमा भेला धेरै हुन्छ?",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "동료와의 관계 관련 어휘",
+      "title_ne": "सहकर्मी सम्बन्धसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "믿다",
+          "english": "to trust",
+          "nepali": "विश्वास गर्नु",
+          "page": 40
+        },
+        {
+          "korean": "의지하다",
+          "english": "to rely on",
+          "nepali": "भर पर्नु",
+          "page": 40
+        },
+        {
+          "korean": "아끼다",
+          "english": "to cherish",
+          "nepali": "माया गर्नु/जतन गर्नु",
+          "page": 40
+        },
+        {
+          "korean": "따르다",
+          "english": "to follow",
+          "nepali": "पछ्याउनु",
+          "page": 40
+        },
+        {
+          "korean": "화를 내다",
+          "english": "to get angry",
+          "nepali": "रिसाउनु",
+          "page": 40
+        },
+        {
+          "korean": "짜증을 내다",
+          "english": "to get irritated",
+          "nepali": "झर्को मान्नु",
+          "page": 40
+        },
+        {
+          "korean": "말다툼을 하다",
+          "english": "to argue",
+          "nepali": "झगडा गर्नु",
+          "page": 40
+        },
+        {
+          "korean": "소리를 지르다",
+          "english": "to yell",
+          "nepali": "कराउनु",
+          "page": 40
+        },
+        {
+          "korean": "오해하다",
+          "english": "to misunderstand",
+          "nepali": "गलत बुझ्नु",
+          "page": 40
+        },
+        {
+          "korean": "사과하다",
+          "english": "to apologize",
+          "nepali": "माफी माग्नु",
+          "page": 40
+        },
+        {
+          "korean": "화해하다",
+          "english": "to reconcile",
+          "nepali": "मेलमिलाप गर्नु",
+          "page": 40
+        },
+        {
+          "korean": "에게/한테",
+          "english": "to (someone)",
+          "nepali": "लाई (कसैलाई)",
+          "page": 40
+        },
+        {
+          "korean": "자꾸",
+          "english": "repeatedly",
+          "nepali": "बारम्बार",
+          "page": 40
+        },
+        {
+          "korean": "부장",
+          "english": "bujang (department head)",
+          "nepali": "bujang (विभाग प्रमुख)",
+          "page": 40
+        },
+        {
+          "korean": "생각하다",
+          "english": "to think",
+          "nepali": "सोच्नु",
+          "page": 40
+        },
+        {
+          "korean": "놀리다",
+          "english": "to tease",
+          "nepali": "जिस्काउनु",
+          "page": 40
+        },
+        {
+          "korean": "잔소리하다",
+          "english": "to nag",
+          "nepali": "कचकच गर्नु",
+          "page": 40
+        },
+        {
+          "korean": "그래도",
+          "english": "still, even then",
+          "nepali": "तैपनि",
+          "page": 40
+        },
+        {
+          "korean": "가끔",
+          "english": "sometimes",
+          "nepali": "कहिलेकाहीँ",
+          "page": 40
+        },
+        {
+          "korean": "무섭다",
+          "english": "to be scary",
+          "nepali": "डरलाग्दो हुनु",
+          "page": 40
+        },
+        {
+          "korean": "사고가 나다",
+          "english": "to have an accident",
+          "nepali": "दुर्घटना हुनु",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-거든요",
+      "title_ne": "-거든요",
+      "items": [
+        {
+          "korean": "‘-거든요’는 동사, 형용사에 붙어 앞서 나온 내용에 대한 이유나 말하는 사람만이 알고 있는 어떤 사실을 듣는 사람이 잘 모른다고 생각하고 가르쳐 주듯이 말할 때 사용한다.",
+          "english": "‘-거든요’ is attached to verbs or adjectives and is used when explaining a reason or when the speaker provides information they believe the listener doesn’t know.",
+          "nepali": "‘-거든요’ क्रिया वा विशेषणमा जोडिन्छ र कारण व्याख्या गर्दा वा सुन्नेले थाहा नपाएको ठानेको जानकारी वक्ताले दिँदा प्रयोग हुन्छ।",
+          "page": 41
+        },
+        {
+          "korean": "이 식당은 인기가 많아요. 음식이 싸고 맛있거든요.",
+          "english": "This restaurant is popular. The food is cheap and delicious, you see.",
+          "nepali": "यो भोजनालय लोकप्रिय छ। खाना सस्तो र मिठो छ नि।",
+          "page": 41
+        },
+        {
+          "korean": "회사 동료들이 모두 아궁 씨를 좋아해요. 아궁 씨가 성격이 좋거든요.",
+          "english": "All the company colleagues like Agung. Agung has a good personality, you see.",
+          "nepali": "कम्पनीका सबै सहकर्मी आगुङलाई मन पराउँछन्। आगुङको स्वभाव राम्रो छ नि।",
+          "page": 41
+        },
+        {
+          "korean": "가: 방이 정말 깨끗하네요. 나: 네, 아침에 청소를 했거든요.",
+          "english": "A: The room is really clean. B: Yes, I cleaned it in the morning, you see.",
+          "nepali": "क: कोठा साँच्चै सफा रहेछ। ख: हो, बिहान सफा गरेको थिएँ नि।",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "한국의 회식 문화",
+      "title_ne": "कोरियाको hoesik (कम्पनी डिनर) संस्कृति",
+      "items": [
+        {
+          "korean": "한국의 회식 문화",
+          "english": "Korea’s Hoesik (Company Dinner) Culture",
+          "nepali": "कोरियाको hoesik (कम्पनी डिनर) संस्कृति",
+          "page": 43
+        },
+        {
+          "korean": "회식은 직장에서 동료들 간에 유대감을 형성하고 친목을 도모하기 위해 갖는 식사 모임으로 보통 하루 업무가 끝난 저녁 시간에 진행됩니다. 회식에서는 참석한 회사 사람들과 함께 음식을 먹으며 즐겁게 시간을 보냅니다.",
+          "english": "Hoesik (company dinner) is a social gathering held to build camaraderie and strengthen bonds among colleagues, typically taking place after work in the evening. During a Hoesik, workers spend an enjoyable time with their colleagues eating a meal together.",
+          "nepali": "hoesik (कम्पनी डिनर) सहकर्मीबीच घनिष्ठता बढाउन र सम्बन्ध बलियो बनाउन गरिने सामाजिक भेला हो, जुन सामान्यतया कामपछि साँझ हुन्छ। hoesik मा कामदारहरू सहकर्मीसँग सँगै खाना खाँदै रमाइलो समय बिताउँछन्।",
+          "page": 43
+        },
+        {
+          "korean": "회식 자리에서는 보통 업무와 관련된 대화보다는 개인적인 이야기나 취미, 일상생활에 관한 대화를 나눕니다. 이러한 한국의 회식 문화는 직장 내에서 구성원 간의 관계를 강화하고 팀워크를 다지는 중요한 사회적 활동입니다.",
+          "english": "At a hoesik, conversations typically revolve around personal topics, hobbies, and everyday life rather than work-related matters. This aspect of Korean dining culture is an important social activity that helps strengthen relationships among colleagues and builds teamwork within the workplace.",
+          "nepali": "hoesik मा कुराकानी सामान्यतया कामसम्बन्धी विषयभन्दा व्यक्तिगत विषय, शौक र दैनिक जीवनबारे हुन्छ। कोरियाली भोजन संस्कृतिको यो पक्ष कार्यस्थलमा सम्बन्ध बलियो बनाउन र टोली कार्य निर्माण गर्न मद्दत गर्ने महत्त्वपूर्ण सामाजिक गतिविधि हो।",
+          "page": 43
+        },
+        {
+          "korean": "회식에서는 대개 식사와 함께 술이 제공되며, 상사나 동료의 권유로 술잔을 함께 나누는 것이 예의로 여겨지기도 합니다. 그러나 종교적인 이유 등으로 술을 마시지 않는 경우에는 예의를 지켜 거절해도 됩니다. 요즘 들어서는 회식을 점심시간에 하기도 하고, 음주보다는 다양한 활동이나 식사 중심의 회식으로 변화하는 추세이며, 개인적인 상황이나 선호도에 따라 회식에 참여하는 정도가 다르기도 합니다.",
+          "english": "During a hoesik, it is common for meals to be accompanied by alcohol, and it is considered polite to share a drink with superiors or colleagues when offered one. However, if you do not drink for religious beliefs or other reasons, it is acceptable to politely decline. Recently, there has been a trend toward holding hoesik during lunch hours and focusing more on various activities or meals rather than alcohol. Participation in hoesik can vary depending on personal circumstances and preferences.",
+          "nepali": "hoesik मा खाना प्रायः मदिरासँगै हुन्छ, र प्रस्ताव गर्दा माथिल्ला अधिकारी वा सहकर्मीसँग पेय साझा गर्नु शिष्ट मानिन्छ। तर धार्मिक विश्वास वा अन्य कारणले मदिरा नपिउने भए, शिष्ट रूपमा अस्वीकार गर्न सकिन्छ। हालै दिउँसोको खाजाको समयमा hoesik गर्ने र मदिराभन्दा विभिन्न गतिविधि वा खानामा बढी ध्यान दिने प्रवृत्ति आएको छ। hoesik मा सहभागिता व्यक्तिगत परिस्थिति र रुचिअनुसार फरक हुन सक्छ।",
+          "page": 43
+        },
+        {
+          "korean": "술과 함께하는 한국의 회식 문화에 익숙하지 않은 외국인 근로자들은 비슷한 문화권에서 온 근로자들끼리 별도의 모임을 열어서 음식과 차를 나누며 즐거운 회식을 하기도 합니다.",
+          "english": "Foreign workers who are not accustomed to the Korean drinking culture at company dinners sometimes organize separate gatherings with colleagues from similar cultural backgrounds. At these gatherings they may eat a meal or drink tea together, making it like a hoesik itself.",
+          "nepali": "कम्पनी डिनरमा कोरियाली मदिरा संस्कृतिसँग अभ्यस्त नभएका विदेशी कामदारहरू कहिलेकाहीँ उस्तै सांस्कृतिक पृष्ठभूमिका सहकर्मीसँग छुट्टै भेला आयोजना गर्छन्। यी भेलामा उनीहरू सँगै खाना खान वा चिया पिउन सक्छन्, जसले यसलाई hoesik जस्तै बनाउँछ।",
+          "page": 43
+        }
+      ]
+    }
+  ]
+}

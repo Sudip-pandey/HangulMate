@@ -1,0 +1,479 @@
+{
+  "chapter": 43,
+  "title_ko": "건축 시공",
+  "title_ne": "भवन निर्माण",
+  "title_en": "Building Construction",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "철근을 결속하는 방법과 이유에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about the methods and reasons for binding rebar.",
+          "nepali": "फलामे छड बाँध्ने तरिका र कारणबारे सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 136
+        },
+        {
+          "korean": "거푸집 설치 방법에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about how to assemble formwork.",
+          "nepali": "फर्मवर्क कसरी जडान गर्ने भनेर सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 136
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "철근 결속 관련 어휘",
+      "title_ne": "फलामे छड बाँध्ने काम",
+      "items": [
+        {
+          "korean": "철근",
+          "english": "rebar",
+          "nepali": "फलामे छड",
+          "page": 137
+        },
+        {
+          "korean": "배근하다",
+          "english": "to arrange rebar",
+          "nepali": "फलामे छड मिलाउनु",
+          "page": 137
+        },
+        {
+          "korean": "물",
+          "english": "water",
+          "nepali": "पानी",
+          "page": 137
+        },
+        {
+          "korean": "모래",
+          "english": "sand",
+          "nepali": "बालुवा",
+          "page": 137
+        },
+        {
+          "korean": "결속선",
+          "english": "binding wire",
+          "nepali": "बाँध्ने तार",
+          "page": 137
+        },
+        {
+          "korean": "결속하다",
+          "english": "to bind/tie",
+          "nepali": "बाँध्नु",
+          "page": 137
+        },
+        {
+          "korean": "시멘트",
+          "english": "cement",
+          "nepali": "सिमेन्ट",
+          "page": 137
+        },
+        {
+          "korean": "자갈",
+          "english": "gravel",
+          "nepali": "गिटी",
+          "page": 137
+        },
+        {
+          "korean": "결속 핸들",
+          "english": "rebar tying handle",
+          "nepali": "छड बाँध्ने ह्यान्डल",
+          "page": 137
+        },
+        {
+          "korean": "콘크리트",
+          "english": "concrete",
+          "nepali": "कंक्रिट",
+          "page": 137
+        },
+        {
+          "korean": "콘크리트 믹서 트럭",
+          "english": "concrete mixer truck",
+          "nepali": "कंक्रिट मिक्सर ट्रक",
+          "page": 137
+        },
+        {
+          "korean": "타설하다",
+          "english": "to pour concrete",
+          "nepali": "कंक्रिट खन्याउनु",
+          "page": 137
+        },
+        {
+          "korean": "필요하다",
+          "english": "to be necessary",
+          "nepali": "आवश्यक हुनु",
+          "page": 137
+        },
+        {
+          "korean": "완료하다",
+          "english": "to complete",
+          "nepali": "पूरा गर्नु",
+          "page": 137
+        },
+        {
+          "korean": "가져가다",
+          "english": "to take",
+          "nepali": "लैजानु",
+          "page": 137
+        },
+        {
+          "korean": "손전등",
+          "english": "flashlight",
+          "nepali": "टर्च",
+          "page": 137
+        },
+        {
+          "korean": "움직이다",
+          "english": "to move",
+          "nepali": "सर्नु",
+          "page": 137
+        },
+        {
+          "korean": "교차점",
+          "english": "intersection",
+          "nepali": "काटिने ठाउँ",
+          "page": 137
+        },
+        {
+          "korean": "꽉",
+          "english": "tightly",
+          "nepali": "कसिलो गरी",
+          "page": 137
+        },
+        {
+          "korean": "부탁하다",
+          "english": "to request",
+          "nepali": "अनुरोध गर्नु",
+          "page": 137
+        },
+        {
+          "korean": "복잡하다",
+          "english": "to be messy/complicated",
+          "nepali": "अव्यवस्थित/जटिल हुनु",
+          "page": 137
+        },
+        {
+          "korean": "다녀오다",
+          "english": "to go and come back",
+          "nepali": "गएर फर्कनु",
+          "page": 137
+        },
+        {
+          "korean": "충분히",
+          "english": "sufficiently",
+          "nepali": "पर्याप्त रूपमा",
+          "page": 137
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)ㄹ 텐데",
+      "title_ne": "-(으)ㄹ 텐데",
+      "items": [
+        {
+          "korean": "‘-(으)ㄹ 텐데’는 동사, 형용사에 붙어 앞 절에서 말하는 상황일 것으로 미루어 짐작하면서 그 짐작이 뒤 내용의 배경이 됨을 나타낸다.",
+          "english": "‘-(으)ㄹ 텐데’ is used to infer a situation in the first clause that then provides background for the following clause.",
+          "nepali": "‘-(으)ㄹ 텐데’ पहिलो वाक्यांशको अवस्था अनुमान गर्न प्रयोग हुन्छ, र त्यो अनुमान पछिको कुराको पृष्ठभूमि बन्छ।",
+          "page": 138
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "유수프 씨, 지금부터 철근을 결속해야 되는데 결속하는 방법은 알고 있죠?",
+          "english": "Yusuf, we will need to tie the rebar now. You know how to do it, right?",
+          "nepali": "युसुफ, अब फलामे छड बाँध्नुपर्छ। कसरी गर्ने थाहा छ, होइन?",
+          "page": 139
+        },
+        {
+          "korean": "네, 지난번에 해 봤습니다. 가로 철근과 세로 철근이 만나는 교차점에 결속선을 묶으면 되죠?",
+          "english": "Yes, I've done it before. I just need to tie the binding wire at the intersections of the horizontal and vertical rebar, right?",
+          "nepali": "हो, पहिले गरेको छु। तेर्सो र ठाडो फलामे छड काटिने ठाउँमा बाँध्ने तार बाँध्नुपर्छ, होइन?",
+          "page": 139
+        },
+        {
+          "korean": "맞아요. 철근이 움직이지 않게 결속선을 꽉 묶어야 돼요. 잘못 묶으면 콘크리트 무게 때문에 철근이 움직여요. 결속 핸들하고 결속선은 가져왔죠?",
+          "english": "Exactly. You need to tie the wire tightly so the rebar doesn't move. If you tie it wrong, the rebar will shift due to the weight of the concrete. You brought the rebar tying handle and binding wire, right?",
+          "nepali": "ठिक हो। फलामे छड नसरोस् भनेर तार कसिलो गरी बाँध्नुपर्छ। गलत बाँधियो भने कंक्रिटको तौलका कारण छड सर्छ। छड बाँध्ने ह्यान्डल र बाँध्ने तार ल्याउनुभयो, होइन?",
+          "page": 139
+        },
+        {
+          "korean": "아, 아직 안 들고 왔습니다. 지금 바로 가지러 가겠습니다.",
+          "english": "Oh, I didn't bring them yet. I'll go get them right now.",
+          "nepali": "ए, अझै ल्याएको छैन। अहिले नै गएर ल्याउँछु।",
+          "page": 139
+        },
+        {
+          "korean": "창고 안이 복잡해서 찾기 힘들 텐데 내가 다녀올게요.",
+          "english": "The warehouse is so cluttered it might be hard to find them. I'll go and look for it myself.",
+          "nepali": "गोदाम यति अव्यवस्थित छ कि भेट्टाउन गाह्रो हुन सक्छ। म आफै गएर खोज्छु।",
+          "page": 139
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "거푸집 설치 관련 어휘",
+      "title_ne": "फर्मवर्क जडान",
+      "items": [
+        {
+          "korean": "건물을 짓다",
+          "english": "to build a building",
+          "nepali": "भवन बनाउनु",
+          "page": 140
+        },
+        {
+          "korean": "공사장",
+          "english": "construction site",
+          "nepali": "निर्माण स्थल",
+          "page": 140
+        },
+        {
+          "korean": "거푸집",
+          "english": "formwork",
+          "nepali": "फर्मवर्क",
+          "page": 140
+        },
+        {
+          "korean": "거푸집을 설치하다",
+          "english": "to assemble formwork",
+          "nepali": "फर्मवर्क जडान गर्नु",
+          "page": 140
+        },
+        {
+          "korean": "플랫 타이",
+          "english": "flat tie",
+          "nepali": "फ्ल्याट टाई",
+          "page": 140
+        },
+        {
+          "korean": "웨지 핀",
+          "english": "wedge pin",
+          "nepali": "वेज पिन",
+          "page": 140
+        },
+        {
+          "korean": "체결하다",
+          "english": "to bind/fasten",
+          "nepali": "बाँध्नु/कस्नु",
+          "page": 140
+        },
+        {
+          "korean": "하중을 받다",
+          "english": "to get under pressure",
+          "nepali": "चाप पर्नु",
+          "page": 140
+        },
+        {
+          "korean": "기둥",
+          "english": "column",
+          "nepali": "खम्बा",
+          "page": 140
+        },
+        {
+          "korean": "사라지다",
+          "english": "to disappear",
+          "nepali": "हराउनु",
+          "page": 140
+        },
+        {
+          "korean": "철거하다",
+          "english": "to remove",
+          "nepali": "हटाउनु",
+          "page": 140
+        },
+        {
+          "korean": "마주",
+          "english": "face to face",
+          "nepali": "आमनेसामने",
+          "page": 140
+        },
+        {
+          "korean": "양",
+          "english": "bi-",
+          "nepali": "दुई-",
+          "page": 140
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)ㄹ걸요",
+      "title_ne": "-(으)ㄹ걸요",
+      "items": [
+        {
+          "korean": "‘-(으)ㄹ걸요’는 동사, 형용사에 붙어 말하는 사람이 어떤 일이나 상황을 추측할 때 사용한다. 주로 말할 때 사용하며 문장의 끝부분을 올려 발음한다.",
+          "english": "‘-(으)ㄹ걸요’ is used to express a guess or assumption about a situation or event. It is mostly used in conversation with a rising intonation at the end of the sentence.",
+          "nepali": "‘-(으)ㄹ걸요’ कुनै अवस्था वा घटनाबारे अनुमान व्यक्त गर्न प्रयोग हुन्छ। यो प्रायः कुराकानीमा वाक्यको अन्त्यमा बढ्दो स्वरका साथ प्रयोग हुन्छ।",
+          "page": 141
+        },
+        {
+          "korean": "‘요’가 없는 ‘-(으)ㄹ걸’은 추측의 의미 이외에 혼잣말에 쓰여 가벼운 후회의 의미를 나타낸다.",
+          "english": "Without ‘요’, ‘-(으)ㄹ걸’ can also imply light regret when spoken to oneself.",
+          "nepali": "‘요’ बिना ‘-(으)ㄹ걸’ आफैसँग बोल्दा हल्का पछुतो पनि जनाउन सक्छ।",
+          "page": 141
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "오늘은 거푸집을 설치해야 할 텐데 웨지핀하고 플랫타이는 가져왔죠?",
+          "english": "Today we need to assemble the formwork. Did you bring the wedge pins and flat ties?",
+          "nepali": "आज फर्मवर्क जडान गर्नुपर्छ। वेज पिन र फ्ल्याट टाई ल्याउनुभयो?",
+          "page": 142
+        },
+        {
+          "korean": "네, 가져왔습니다. 그런데 웨지핀하고 플랫타이를 어떻게 사용해야 돼요?",
+          "english": "Yes, I brought them. But how do I use the wedge pins and flat ties?",
+          "nepali": "हो, ल्याएँ। तर वेज पिन र फ्ल्याट टाई कसरी प्रयोग गर्ने?",
+          "page": 142
+        },
+        {
+          "korean": "양 옆의 거푸집은 웨지핀으로 고정하고 마주보는 거푸집은 플랫타이로 고정하면 돼요. 그리고 가장 아래에 있는 거푸집은 콘크리트를 타설할 때 하중을 많이 받으니까 플랫타이를 두 개씩 쓰세요.",
+          "english": "Use the wedge pins to fasten the formwork on both sides and the flat ties for the facing formwork. And for the lowest formwork use two flat ties since it gets a lot of pressure when pouring concrete.",
+          "nepali": "दुवै छेउको फर्मवर्क वेज पिनले कस्नुहोस् र आमनेसामनेको फर्मवर्कका लागि फ्ल्याट टाई प्रयोग गर्नुहोस्। अनि सबैभन्दा तलको फर्मवर्कका लागि दुईवटा फ्ल्याट टाई प्रयोग गर्नुहोस्, किनभने कंक्रिट खन्याउँदा धेरै चाप पर्छ।",
+          "page": 142
+        },
+        {
+          "korean": "알겠습니다. 그런데 거푸집을 설치하고 나면 바로 콘크리트를 타설해요?",
+          "english": "Got it. After fastening the formwork, do we pour the concrete right away?",
+          "nepali": "बुझेँ। फर्मवर्क कसेपछि तुरुन्तै कंक्रिट खन्याउने हो?",
+          "page": 142
+        },
+        {
+          "korean": "체결 상태도 확인하고 타설 준비도 해야 되니까 하루이틀 정도는 기다려야 할걸요.",
+          "english": "We need to check the fastening and prepare to pour the concrete, so we'll probably need to wait a day or two.",
+          "nepali": "कसेको अवस्था जाँच गर्नुपर्छ र कंक्रिट खन्याउने तयारी पनि गर्नुपर्छ, त्यसैले एक-दुई दिन पर्खनुपर्छ होला।",
+          "page": 142
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "잘 보고 따라 해 봐요.",
+          "english": "Watch closely and try to follow along.",
+          "nepali": "राम्ररी हेरेर त्यसै गर्न प्रयास गर्नुहोस्।",
+          "page": 142
+        },
+        {
+          "korean": "반장님, 어떻게 하는지 한 번만 더 보여 주세요.",
+          "english": "Banjangnim, could you show me one more time how to do it?",
+          "nepali": "टोली प्रमुखज्यू, कसरी गर्ने भनेर एक पटक फेरि देखाइदिनुहुन्छ?",
+          "page": 142
+        },
+        {
+          "korean": "알았어요. 다시 한번 잘 보고 따라 해 봐요.",
+          "english": "Okay. Watch closely again and try to follow along.",
+          "nepali": "हुन्छ। फेरि राम्ररी हेरेर त्यसै गर्न प्रयास गर्नुहोस्।",
+          "page": 142
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "건설 현장의 중장비",
+      "title_ne": "निर्माण स्थलमा भारी मेसिनरी",
+      "items": [
+        {
+          "korean": "교량이나 도로, 큰 건물을 짓는 대규모의 공사 현장에서는 다양한 중장비가 사용됩니다. 건설 중장비는 사용 목적에 따라 아래와 같이 토목 장비, 운반 장비, 포장 장비 등으로 분류되는데 무엇보다 안전하게 사용하는 것이 중요합니다.",
+          "english": "In large-scale construction sites, such as those for bridges, roads, or large buildings, a variety of heavy equipment is used. Construction machinery is classified based on its purpose into categories such as civil engineering equipment, transportation equipment, and paving equipment. Ensuring safety with the use of these machines is of utmost importance.",
+          "nepali": "पुल, सडक वा ठूला भवनजस्ता ठूला निर्माण स्थलमा विभिन्न भारी उपकरण प्रयोग गरिन्छन्। निर्माण मेसिनरीलाई उद्देश्यअनुसार सिभिल इन्जिनियरिङ उपकरण, यातायात उपकरण र सडक बनाउने उपकरणजस्ता वर्गमा बाँडिन्छ। यी मेसिन प्रयोग गर्दा सुरक्षा सुनिश्चित गर्नु सबैभन्दा महत्त्वपूर्ण छ।",
+          "page": 143
+        },
+        {
+          "korean": "불도저",
+          "english": "bulldozer",
+          "nepali": "बुलडोजर",
+          "page": 143
+        },
+        {
+          "korean": "크레인",
+          "english": "crane",
+          "nepali": "क्रेन",
+          "page": 143
+        },
+        {
+          "korean": "굴착기",
+          "english": "excavator",
+          "nepali": "एक्स्काभेटर",
+          "page": 143
+        },
+        {
+          "korean": "스크레이퍼",
+          "english": "scraper",
+          "nepali": "स्क्रेपर",
+          "page": 143
+        },
+        {
+          "korean": "로더",
+          "english": "loader",
+          "nepali": "लोडर",
+          "page": 143
+        },
+        {
+          "korean": "덤프트럭",
+          "english": "dump truck",
+          "nepali": "डम्प ट्रक",
+          "page": 143
+        },
+        {
+          "korean": "콘크리트 믹서 트럭",
+          "english": "concrete mixer truck",
+          "nepali": "कंक्रिट मिक्सर ट्रक",
+          "page": 143
+        },
+        {
+          "korean": "트랙터",
+          "english": "tractor",
+          "nepali": "ट्र्याक्टर",
+          "page": 143
+        },
+        {
+          "korean": "지게차",
+          "english": "forklift",
+          "nepali": "फोर्कलिफ्ट",
+          "page": 143
+        },
+        {
+          "korean": "그레이더",
+          "english": "grader",
+          "nepali": "ग्रेडर",
+          "page": 143
+        },
+        {
+          "korean": "롤러",
+          "english": "roller",
+          "nepali": "रोलर",
+          "page": 143
+        },
+        {
+          "korean": "콘크리트 펌프 트럭",
+          "english": "concrete pump truck",
+          "nepali": "कंक्रिट पम्प ट्रक",
+          "page": 143
+        },
+        {
+          "korean": "아스팔트 살포기",
+          "english": "asphalt spreader",
+          "nepali": "एस्फाल्ट फैलाउने मेसिन",
+          "page": 143
+        }
+      ]
+    }
+  ]
+}

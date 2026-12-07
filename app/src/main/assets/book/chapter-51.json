@@ -1,0 +1,470 @@
+{
+ "chapter": 51,
+ "title_ko": "숙박 서비스",
+ "title_ne": "आवास सेवा",
+ "title_en": "Accomodation Services",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "객실 정비 업무와 관련된 대화를 할 수 있다.",
+     "english": "Can engage in conversations related to room cleaning tasks.",
+     "nepali": "कोठा सरसफाइ कामबारे कुराकानी गर्न सकिन्छ।",
+     "page": 216
+    },
+    {
+     "korean": "객실 정비 중 발생한 문제에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about problems encountered during room cleaning.",
+     "nepali": "कोठा सरसफाइमा आउने समस्याबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 216
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "호텔 비품실 물품 관련 어휘 / 객실 정비 관련 어휘",
+   "title_ne": "होटेलका सामान कोठाका वस्तु / कोठा सरसफाइ शब्दावली",
+   "items": [
+    {
+     "korean": "비품실/린넨실(리넨실)",
+     "english": "supply room/linen room",
+     "nepali": "सामान कोठा/लिनेन कोठा",
+     "page": 217
+    },
+    {
+     "korean": "청소도구함",
+     "english": "cleaning tool box",
+     "nepali": "सरसफाइ औजार बाकस",
+     "page": 217
+    },
+    {
+     "korean": "방향제",
+     "english": "air freshener",
+     "nepali": "एयर फ्रेसनर",
+     "page": 217
+    },
+    {
+     "korean": "마른걸레",
+     "english": "dry cloth",
+     "nepali": "सुक्खा कपडा",
+     "page": 217
+    },
+    {
+     "korean": "목욕 가운",
+     "english": "bathrobe",
+     "nepali": "बाथरोब",
+     "page": 217
+    },
+    {
+     "korean": "플러그를 꽂다/빼다",
+     "english": "to plug in/ unplug a plug",
+     "nepali": "प्लग जोड्नु/खोल्नु",
+     "page": 217
+    },
+    {
+     "korean": "수건",
+     "english": "towel",
+     "nepali": "तौलिया",
+     "page": 217
+    },
+    {
+     "korean": "대걸레",
+     "english": "mop",
+     "nepali": "मप",
+     "page": 217
+    },
+    {
+     "korean": "시트",
+     "english": "bed sheet",
+     "nepali": "बिछ्यौना चादर",
+     "page": 217
+    },
+    {
+     "korean": "하우스키핑 카트",
+     "english": "housekeeping cart",
+     "nepali": "हाउसकिपिङ कार्ट",
+     "page": 217
+    },
+    {
+     "korean": "소모품/어메니티",
+     "english": "consumable/amenity",
+     "nepali": "उपभोग्य वस्तु/सुविधा सामग्री",
+     "page": 217
+    },
+    {
+     "korean": "마스터키를 대다/빼다",
+     "english": "to tap/remove a master key",
+     "nepali": "मास्टर कुञ्जी छुवाउनु/निकाल्नु",
+     "page": 217
+    },
+    {
+     "korean": "손잡이",
+     "english": "handle",
+     "nepali": "ह्यान्डल",
+     "page": 217
+    },
+    {
+     "korean": "샴푸",
+     "english": "shampoo",
+     "nepali": "स्याम्पु",
+     "page": 217
+    },
+    {
+     "korean": "린스",
+     "english": "(hair) conditioner",
+     "nepali": "(कपाल) कन्डिसनर",
+     "page": 217
+    },
+    {
+     "korean": "바디워시",
+     "english": "body wash",
+     "nepali": "बडी वास",
+     "page": 217
+    },
+    {
+     "korean": "비누",
+     "english": "soap",
+     "nepali": "साबुन",
+     "page": 217
+    },
+    {
+     "korean": "치약",
+     "english": "toothpaste",
+     "nepali": "दन्तमञ्जन",
+     "page": 217
+    },
+    {
+     "korean": "칫솔",
+     "english": "toothbrush",
+     "nepali": "दाँत ब्रस",
+     "page": 217
+    },
+    {
+     "korean": "생수",
+     "english": "bottled water",
+     "nepali": "बोतलको पानी",
+     "page": 217
+    },
+    {
+     "korean": "수거함",
+     "english": "collection bin",
+     "nepali": "सङ्कलन बाकस",
+     "page": 217
+    },
+    {
+     "korean": "전화선",
+     "english": "phone cord",
+     "nepali": "फोन तार",
+     "page": 217
+    },
+    {
+     "korean": "객실",
+     "english": "guest room",
+     "nepali": "अतिथि कोठा",
+     "page": 217
+    },
+    {
+     "korean": "전동식",
+     "english": "motor operated",
+     "nepali": "मोटरचालित",
+     "page": 217
+    },
+    {
+     "korean": "커튼을 치다",
+     "english": "to draw the curtains",
+     "nepali": "पर्दा तान्नु",
+     "page": 217
+    },
+    {
+     "korean": "전등",
+     "english": "light",
+     "nepali": "बत्ती",
+     "page": 220
+    },
+    {
+     "korean": "스위치를 켜다/끄다",
+     "english": "to turn on/off the switch",
+     "nepali": "स्विच खोल्नु/बन्द गर्नु",
+     "page": 220
+    },
+    {
+     "korean": "화장대",
+     "english": "dressing table",
+     "nepali": "ड्रेसिङ टेबल",
+     "page": 220
+    },
+    {
+     "korean": "시트를 교체하다",
+     "english": "to change the sheets",
+     "nepali": "चादर फेर्नु",
+     "page": 220
+    },
+    {
+     "korean": "객실 전화기",
+     "english": "room phone",
+     "nepali": "कोठाको फोन",
+     "page": 220
+    },
+    {
+     "korean": "이불보",
+     "english": "duvet cover",
+     "nepali": "डुभेट कभर",
+     "page": 220
+    },
+    {
+     "korean": "얼룩",
+     "english": "stain",
+     "nepali": "दाग",
+     "page": 220
+    },
+    {
+     "korean": "침대보",
+     "english": "bed sheet",
+     "nepali": "बिछ्यौना चादर",
+     "page": 220
+    },
+    {
+     "korean": "쓰레기를 줍다",
+     "english": "to pick up trash",
+     "nepali": "फोहोर टिप्नु",
+     "page": 220
+    },
+    {
+     "korean": "미니바",
+     "english": "mini bar",
+     "nepali": "मिनी बार",
+     "page": 220
+    },
+    {
+     "korean": "객실 용품",
+     "english": "room amenities",
+     "nepali": "कोठाका सुविधा सामग्री",
+     "page": 220
+    },
+    {
+     "korean": "스낵",
+     "english": "snacks",
+     "nepali": "खाजा",
+     "page": 220
+    },
+    {
+     "korean": "DND 카드",
+     "english": "do not disturb card",
+     "nepali": "‘बाधा नदिनुहोस्’ कार्ड",
+     "page": 220
+    },
+    {
+     "korean": "메이드 보고서",
+     "english": "maid report",
+     "nepali": "मेड रिपोर्ट",
+     "page": 220
+    },
+    {
+     "korean": "메이크업 카드",
+     "english": "makeup card",
+     "nepali": "मेकअप कार्ड",
+     "page": 220
+    },
+    {
+     "korean": "가져다 놓다",
+     "english": "to place/put down",
+     "nepali": "राख्नु/थन्क्याउनु",
+     "page": 220
+    },
+    {
+     "korean": "리모컨",
+     "english": "remote control",
+     "nepali": "रिमोट कन्ट्रोल",
+     "page": 220
+    },
+    {
+     "korean": "헤어드라이어",
+     "english": "hair dryer",
+     "nepali": "हेयर ड्रायर",
+     "page": 220
+    },
+    {
+     "korean": "슬리퍼",
+     "english": "slippers",
+     "nepali": "चप्पल",
+     "page": 220
+    },
+    {
+     "korean": "옷걸이",
+     "english": "hanger",
+     "nepali": "ह्याङ्गर",
+     "page": 220
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-았다가/었다가, 반말",
+   "title_ne": "-았다가/었다가, अनादर बोली",
+   "items": [
+    {
+     "korean": "‘-았다가/었다가’는 동사에 붙어 어떤 행위가 끝난 후에 다른 행위가 이루어졌음을 나타낸다.",
+     "english": "‘-았다가/었다가’ is attached to a verb to indicate that after one action is completed, another action occurs.",
+     "nepali": "‘-았다가/었다가’ क्रियामा जोडिन्छ र एउटा काम सकिएपछि अर्को काम भएको जनाउँछ।",
+     "page": 218
+    },
+    {
+     "korean": "반말은 비격식적 상황에서 아랫사람이나 친근한 관계의 사람에게 높이려는 의도가 없이 쓰는 말로, 일반적으로 종결어미에 의해 구별된다. ‘-아/어, -느냐/(으)냐, -니/(으)니, -자, -아/어(라)’ 등이 반말 종결어미이다.",
+     "english": "Non-honorific speech (banmal) is used in informal situations, usually between close acquaintances or when addressing someone younger or of lower status without the intention of elevating them. It is generally distinguished by sentence endings, such as ‘-아/어, -느냐/(으)냐, -니/(으)니, -자, -아/어(라)’.",
+     "nepali": "अनादर बोली (banmal) अनौपचारिक अवस्थामा, प्रायः नजिकका चिनजानका मानिसबीच वा आफूभन्दा कान्छो वा तल्लो दर्जाका व्यक्तिलाई आदर गर्ने मनसायबिना सम्बोधन गर्दा प्रयोग हुन्छ। यो सामान्यतया ‘-아/어, -느냐/(으)냐, -니/(으)니, -자, -아/어(라)’ जस्ता वाक्य अन्त्यबाट छुट्टिन्छ।",
+     "page": 221
+    },
+    {
+     "korean": "격식체에서 사용하는 ‘예/아니요’에 대응한다. 상대방이 묻는 말에 긍정적으로 대답할 때는 ‘응’, 부정적으로 대답할 때는 ‘아니’를 사용한다.",
+     "english": "‘응/아니’ correspond to the formal expressions ‘예/아니요’. When responding affirmatively, use ‘응’, and when responding negatively, use ‘아니’.",
+     "nepali": "‘응/아니’ औपचारिक अभिव्यक्ति ‘예/아니요’ सँग मिल्छन्। सकारात्मक जवाफ दिँदा ‘응’, नकारात्मक जवाफ दिँदा ‘아니’ प्रयोग गर्नुहोस्।",
+     "page": 221
+    },
+    {
+     "korean": "명사와 함께 사용될 때는 ‘(이)야’의 형태가 된다.",
+     "english": "When used with a noun, formal ‘이에요/예요’ takes the form ‘(이)야’.",
+     "nepali": "नामसँग प्रयोग हुँदा औपचारिक ‘이에요/예요’ ले ‘(이)야’ रूप लिन्छ।",
+     "page": 221
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화",
+   "title_ne": "संवाद",
+   "items": [
+    {
+     "korean": "오늘부터 연휴 시작이라서 예약한 손님이 많아요. 객실 청소에 신경 써 주세요. 그럼 청소 시작하세요.",
+     "english": "Starting today we have a lot of guests checking in for the holidays, so please pay extra attention when cleaning the rooms. Now, let's begin cleaning.",
+     "nepali": "आजदेखि बिदाका लागि धेरै अतिथि आउँदै हुनुहुन्छ, त्यसैले कोठा सफा गर्दा विशेष ध्यान दिनुहोस्। अब सरसफाइ सुरु गरौँ।",
+     "page": 219
+    },
+    {
+     "korean": "네, 알겠습니다.",
+     "english": "Yes, understood.",
+     "nepali": "हुन्छ, बुझेँ।",
+     "page": 219
+    },
+    {
+     "korean": "자야 씨, 무슨 문제가 있어요? 왜 청소하러 안 가요?",
+     "english": "Jaya, is there a problem? Why aren't you going to clean?",
+     "nepali": "जया, के समस्या छ? किन सरसफाइमा नगएको?",
+     "page": 219
+    },
+    {
+     "korean": "하우스키핑 카트가 안 움직여서요.",
+     "english": "The housekeeping cart isn't moving.",
+     "nepali": "हाउसकिपिङ कार्ट चलिरहेको छैन।",
+     "page": 219
+    },
+    {
+     "korean": "아, 이번에 바뀐 하우스키핑 카트는 전동식이에요. 그래서 이 버튼을 눌렀다가 떼어야 작동해요. 한번 해 보세요.",
+     "english": "Oh, the new housekeeping carts are motor operated. So you need to press this button and then release it for it to work. Try it.",
+     "nepali": "ए, नयाँ हाउसकिपिङ कार्ट मोटरचालित छन्। त्यसैले यो बटन थिचेर छाडेपछि मात्र चल्छ। गरेर हेर्नुहोस्।",
+     "page": 219
+    },
+    {
+     "korean": "네, 그렇게 하니까 되네요. 감사합니다. 그럼 청소하러 가겠습니다.",
+     "english": "Yes, it works now. Thank you. I'll start cleaning now.",
+     "nepali": "हुन्छ, अब चल्यो। धन्यवाद। अब म सरसफाइ सुरु गर्छु।",
+     "page": 219
+    },
+    {
+     "korean": "자야, 지금 손님 물건을 옮기고 있어?",
+     "english": "Jaya, are you moving the guest's belongings?",
+     "nepali": "जया, अतिथिका सामान सार्दै हुनुहुन्छ?",
+     "page": 222
+    },
+    {
+     "korean": "네, 테이블 위가 더러워서 청소하려고요. 청소하는 동안 잠시 옮겨 놓으면 안 될까요?",
+     "english": "Yes, I was going to clean the table because it's dirty. Can't I just move them temporarily while I clean?",
+     "nepali": "हो, टेबल फोहोर भएकाले सफा गर्न लागेकी थिएँ। सफा गर्दा केही बेर मात्र सार्न मिल्दैन र?",
+     "page": 222
+    },
+    {
+     "korean": "손님들 물건은 함부로 만지거나 옮기면 안 돼. 손님들이 방에 들어왔을 때 물건이 제자리에 없으면 오해하실 수 있거든.",
+     "english": "You must never move or touch a guest's belongings without permission. If guests find their belongings out of place when they return, there might be a misunderstanding.",
+     "nepali": "अनुमतिबिना अतिथिका सामान कहिल्यै सार्न वा छुनु हुँदैन। अतिथि फर्कँदा सामान ठाउँमा नभेटे गलत बुझाइ हुन सक्छ।",
+     "page": 222
+    },
+    {
+     "korean": "네, 알겠습니다. 그럼 테이블 위는 어떻게 청소할까요?",
+     "english": "I understand. Then how should I clean the table top?",
+     "nepali": "बुझेँ। त्यसो भए टेबलको सतह कसरी सफा गरूँ?",
+     "page": 222
+    },
+    {
+     "korean": "테이블 위에 있는 휴지를 버리고 바닥은 손걸레로 깨끗이 닦으면 돼. 안내 책자하고 잡지는 제자리에 놓고.",
+     "english": "Throw away the tissues on the table, and wipe the surface clean with a cloth. Make sure the guidebook and magazines are placed where they belong.",
+     "nepali": "टेबलमाथिका टिस्यु फाल्नुहोस् र सतह कपडाले सफासँग पुछ्नुहोस्। गाइडबुक र पत्रिका आफ्नै ठाउँमा राख्नुहोस्।",
+     "page": 222
+    },
+    {
+     "korean": "네, 그렇게 할게요. 다음부터는 조심하겠습니다.",
+     "english": "Alright, I'll do that. I'll be more careful from now on.",
+     "nepali": "हुन्छ, त्यसै गर्छु। अबदेखि बढी सावधान हुन्छु।",
+     "page": 222
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "한국의 관광지",
+   "title_ne": "कोरियाका पर्यटकीय आकर्षण",
+   "items": [
+    {
+     "korean": "한국은 풍부한 문화유산과 다양한 관광 명소를 지닌 매력적인 나라입니다. 역사적인 유적지, 아름다운 자연 경관, 맛있는 음식을 즐길 수 있어 많은 외국인 관광객들이 한국을 찾고 있습니다. 코로나19가 유행하기 이전인 2019년에는 1,750만 명이 넘는 외국인 관광객이 한국을 찾았습니다.",
+     "english": "Korea is a beautiful country with a rich cultural heritage and a variety of tourist destinations. Visitors can enjoy historical sites, beautiful natural scenery, and delicious food, making Korea a popular destination for many foreign tourists. In 2019 more than 17.5 million foreign tourists visited Korea before the COVID-19 pandemic.",
+     "nepali": "कोरिया समृद्ध सांस्कृतिक सम्पदा र विविध पर्यटकीय गन्तव्य भएको सुन्दर देश हो। आगन्तुकले ऐतिहासिक स्थल, सुन्दर प्राकृतिक दृश्य र स्वादिलो खानाको आनन्द लिन सक्छन्, त्यसैले कोरिया धेरै विदेशी पर्यटकको लोकप्रिय गन्तव्य हो। सन् २०१९ मा COVID-19 महामारीअघि १ करोड ७५ लाखभन्दा बढी विदेशी पर्यटक कोरिया आए।",
+     "page": 223
+    },
+    {
+     "korean": "아름다운 자연 경관을 즐기기에 좋은 곳으로는 제주도와 설악산이 있습니다. 제주도는 한국에서 가장 큰 섬으로 멋진 해변과 한국에서 가장 높은 한라산의 위엄이 한데 어우러져 독특한 아름다움을 선사합니다. 설악산은 계절에 따라 다양한 모습을 보여 주는 웅장한 산으로 다양한 등산로가 있어 등산객들에게 인기가 있습니다.",
+     "english": "Jejudo Island and Seoraksan Mountain are great places to enjoy beautiful natural scenery. Jeju Island, the largest island in Korea, offers unique beauty with its stunning beaches and the majestic Hallasan, the highest mountain in Korea. Seoraksan Mountain is another great mountain that displays diverse scenery that changes each season. It is popular among hikers for its various trails.",
+     "nepali": "जेजुदो टापु र सोराक्सान हिमाल सुन्दर प्राकृतिक दृश्यको आनन्द लिने राम्रा ठाउँ हुन्। कोरियाको सबैभन्दा ठूलो टापु जेजुले मनमोहक समुद्र तट र कोरियाकै अग्लो हिमाल भव्य हाल्लासानसहित अनौठो सौन्दर्य दिन्छ। सोराक्सान हिमाल अर्को ठूलो हिमाल हो, जहाँ हरेक मौसममा बदलिने विविध दृश्य देखिन्छ। विभिन्न पदमार्गका कारण यो पदयात्रीबीच लोकप्रिय छ।",
+     "page": 223
+    },
+    {
+     "korean": "한국의 역사와 전통문화를 즐길 수 있는 도시로는 경주, 안동, 전주가 있습니다. 경주는 신라의 역사와 문화를 한눈에 볼 수 있을 만큼 다양한 유산이 산재해 있는 곳입니다. 불국사와 석굴암은 한국의 불교문화를 대표하는 사찰입니다. 안동은 한국의 전통적인 건축물과 유교문화를 체험할 수 있는 하회마을, 도산서원 등이 있는 곳입니다. 전주는 한국의 전통 가옥인 한옥이 모여 있는 한옥마을이 있어 한국의 전통 문화와 역사를 체험할 수 있습니다.",
+     "english": "Cities where visitors can enjoy Korea's history and traditional culture include Gyeongju, Andong, and Jeonju. Gyeongju is filled with various heritage sites that showcase the history and culture of the Silla Dynasty. The Bulguksa Temple and Seokguram Grotto are iconic examples of Korean Buddhist culture. Andong offers experiences of traditional Korean architecture and Confucian culture, with sites like Hahoe Village and Dosan Seowon. And Jeonju has its Hanok Village, a collection of traditional Korean houses where visitors can experience Korea's traditional culture and history.",
+     "nepali": "आगन्तुकले कोरियाको इतिहास र परम्परागत संस्कृतिको आनन्द लिन सक्ने सहरमा ग्योङ्जु, आन्दोङ र जोन्जु पर्छन्। ग्योङ्जु सिल्ला वंशको इतिहास र संस्कृति देखाउने विविध सम्पदा स्थलले भरिएको छ। बुल्गुक्सा मन्दिर र सोक्गुराम गुफा कोरियाली बौद्ध संस्कृतिका प्रतीकात्मक उदाहरण हुन्। आन्दोङले हाहोए गाउँ र दोसान सोवनजस्ता स्थलसहित परम्परागत कोरियाली वास्तुकला र कन्फ्युसियस संस्कृतिको अनुभव दिन्छ। जोन्जुमा हानोक गाउँ छ, जहाँ परम्परागत कोरियाली घरको सङ्ग्रहमा आगन्तुकले कोरियाको परम्परागत संस्कृति र इतिहास अनुभव गर्न सक्छन्।",
+     "page": 223
+    },
+    {
+     "korean": "서울, 부산, 대구 등의 대도시에서는 쇼핑, 음식, 한류 문화를 즐길 수 있습니다. 특히 한국의 수도인 서울은 과거와 현재가 공존하는 곳으로, 경복궁, 명동, 남산타워 등이 유명합니다. 바다에 인접한 부산은 맛집 여행으로 인기가 많고, 근대사의 흔적이 남아 있는 대구는 골목을 따라 걷는 근대골목투어가 관광객들로부터 사랑을 받습니다.",
+     "english": "In major cities like Seoul, Busan, and Daegu, visitors can enjoy shopping, food, and Korean Wave culture (Hallyu). Seoul, the capital of Korea, is a place where the past and present coexist, with famous sites such as Gyeongbokgung Palace, Myeongdong, and Namsan Tower. Located by the sea, Busan is popular for food tours, while Daegu, with its remnants of modern history, is loved for its Daegu Alleyway History Tour, where tourists can stroll through historic neighborhoods.",
+     "nepali": "सउल, बुसान र देगुजस्ता ठूला सहरमा आगन्तुकले किनमेल, खाना र कोरियाली लहर संस्कृति (Hallyu) को आनन्द लिन सक्छन्। कोरियाको राजधानी सउल विगत र वर्तमान सँगै रहेको ठाउँ हो, जहाँ ग्योङबोक्गुङ दरबार, म्योङदोङ र नामसान टावरजस्ता प्रसिद्ध स्थल छन्। समुद्र किनारको बुसान खानाका भ्रमणका लागि लोकप्रिय छ भने आधुनिक इतिहासका अवशेष भएको देगु ‘देगु गल्ली इतिहास भ्रमण’का लागि मन पराइन्छ, जहाँ पर्यटक ऐतिहासिक बस्तीमा घुम्न सक्छन्।",
+     "page": 223
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "다음부터 주의하겠습니다.",
+     "english": "I'll be more careful next time.",
+     "nepali": "अर्को पटक बढी सावधान हुन्छु।",
+     "page": 222
+    },
+    {
+     "korean": "기계를 사용한 다음에는 전원을 꺼야 돼요.",
+     "english": "You need to turn off the power after using the machine.",
+     "nepali": "मेसिन प्रयोग गरेपछि बिजुली बन्द गर्नुपर्छ।",
+     "page": 222
+    },
+    {
+     "korean": "네, 다음부터 주의하겠습니다.",
+     "english": "Ok, I'll be more careful next time.",
+     "nepali": "हुन्छ, अर्को पटक बढी सावधान हुन्छु।",
+     "page": 222
+    }
+   ]
+  }
+ ]
+}

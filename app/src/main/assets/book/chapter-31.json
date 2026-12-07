@@ -1,0 +1,515 @@
+{
+  "chapter": 31,
+  "title_ko": "복장과 근무 태도",
+  "title_ne": "पोसाक र कार्य मनोवृत्ति",
+  "title_en": "Attire and Work Attitude",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "근무 복장에 대해 말할 수 있다.",
+          "english": "Can talk about work attire.",
+          "nepali": "कार्य पोसाकबारे कुरा गर्न सकिन्छ।",
+          "page": 16
+        },
+        {
+          "korean": "근무 태도에 대해 말할 수 있다.",
+          "english": "Can talk about work attitude.",
+          "nepali": "कार्य मनोवृत्तिबारे कुरा गर्न सकिन्छ।",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "복장 관련 어휘",
+      "title_ne": "पोसाकसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "작업복",
+          "english": "work clothes",
+          "nepali": "कामको पोसाक",
+          "page": 17
+        },
+        {
+          "korean": "유니폼",
+          "english": "uniform",
+          "nepali": "युनिफर्म",
+          "page": 17
+        },
+        {
+          "korean": "정장",
+          "english": "formal wear",
+          "nepali": "औपचारिक पोसाक",
+          "page": 17
+        },
+        {
+          "korean": "양복",
+          "english": "business suit",
+          "nepali": "व्यावसायिक सुट",
+          "page": 17
+        },
+        {
+          "korean": "갈아입다",
+          "english": "to change one’s clothes",
+          "nepali": "लुगा फेर्नु",
+          "page": 17
+        },
+        {
+          "korean": "벗다",
+          "english": "to take off",
+          "nepali": "फुकाल्नु",
+          "page": 17
+        },
+        {
+          "korean": "단추를 잠그다",
+          "english": "to button up",
+          "nepali": "टाँक लगाउनु",
+          "page": 17
+        },
+        {
+          "korean": "단추를 풀다",
+          "english": "to unbutton",
+          "nepali": "टाँक खोल्नु",
+          "page": 17
+        },
+        {
+          "korean": "지퍼를 올리다",
+          "english": "to zip up",
+          "nepali": "जिपर लगाउनु",
+          "page": 17
+        },
+        {
+          "korean": "지퍼를 내리다",
+          "english": "to unzip",
+          "nepali": "जिपर खोल्नु",
+          "page": 17
+        },
+        {
+          "korean": "넥타이를 매다",
+          "english": "to tie a tie",
+          "nepali": "टाई लगाउनु",
+          "page": 17
+        },
+        {
+          "korean": "넥타이를 풀다",
+          "english": "to untie a tie",
+          "nepali": "टाई खोल्नु",
+          "page": 17
+        },
+        {
+          "korean": "단정하다",
+          "english": "to be neat",
+          "nepali": "चिटिक्क हुनु",
+          "page": 17
+        },
+        {
+          "korean": "새",
+          "english": "new",
+          "nepali": "नयाँ",
+          "page": 17
+        },
+        {
+          "korean": "예전",
+          "english": "old",
+          "nepali": "पुरानो",
+          "page": 17
+        },
+        {
+          "korean": "그렇다",
+          "english": "to be like that",
+          "nepali": "त्यस्तो हुनु",
+          "page": 17
+        },
+        {
+          "korean": "작업하다",
+          "english": "to work",
+          "nepali": "काम गर्नु",
+          "page": 17
+        },
+        {
+          "korean": "안전하다",
+          "english": "to be safe",
+          "nepali": "सुरक्षित हुनु",
+          "page": 17
+        },
+        {
+          "korean": "익숙해지다",
+          "english": "to become accustomed to",
+          "nepali": "अभ्यस्त हुनु",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-아/어 보이다",
+      "title_ne": "-아/어 보이다",
+      "items": [
+        {
+          "korean": "‘-아/어 보이다’는 주로 형용사에 붙어 어떤 상태로 느껴지거나 짐작됨을 나타낸다.",
+          "english": "‘-아/어 보이다’ is mainly attached to adjectives to express that something appears or seems to be in a certain state.",
+          "nepali": "‘-아/어 보이다’ मुख्यतः विशेषणमा जोडिएर कुनै अवस्था देखिने वा त्यस्तो लाग्ने कुरा जनाउँछ।",
+          "page": 18
+        },
+        {
+          "korean": "작업복이 좀 작아 보이는데 불편하지 않아요?",
+          "english": "The work clothes look a bit small. Aren’t they uncomfortable?",
+          "nepali": "कामको पोसाक अलिकति सानो देखिन्छ, असजिलो छैन?",
+          "page": 18
+        },
+        {
+          "korean": "필요 없는 물건을 치우니까 방이 넓어 보여요.",
+          "english": "After removing unnecessary items, the room looks spacious.",
+          "nepali": "अनावश्यक सामान हटाएपछि कोठा फराकिलो देखिन्छ।",
+          "page": 18
+        },
+        {
+          "korean": "단추를 잠그니까 단정해 보이네요.",
+          "english": "Buttoning up makes you look neat.",
+          "nepali": "टाँक लगाउँदा चिटिक्क देखिनुहुन्छ।",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "반장님: 칼로 씨, 새 작업복이 마음에 들어요?",
+          "english": "Carlo, do you like the new work clothes?",
+          "nepali": "कार्लो, नयाँ कामको पोसाक मन पर्छ?",
+          "page": 19
+        },
+        {
+          "korean": "칼로: 네, 반장님. 새 작업복이 예전 작업복보다 가벼워서 좋네요.",
+          "english": "Yes, Banjangnim. I like the new work clothes because they’re lighter than the old ones.",
+          "nepali": "हो, बान्जाङनिम। पुरानोभन्दा हलुका भएकाले नयाँ कामको पोसाक मन पर्छ।",
+          "page": 19
+        },
+        {
+          "korean": "반장님: 그렇지요? 그리고 지퍼를 목까지 올릴 수 있어서 작업할 때 안전해요.",
+          "english": "Right? And you can zip it up to the neck, so it's safe when working.",
+          "nepali": "हो नि? घाँटीसम्म जिपर लगाउन सकिने भएकाले काम गर्दा सुरक्षित हुन्छ।",
+          "page": 19
+        },
+        {
+          "korean": "칼로: 그런데 지퍼를 조금만 내리고 작업해도 돼요? 좀 불편해서요.",
+          "english": "But can I unzip it a little while working? It’s a bit uncomfortable.",
+          "nepali": "तर काम गर्दा जिपर अलिकति खोलेर काम गरे हुन्छ? अलिकति असजिलो भएर।",
+          "page": 19
+        },
+        {
+          "korean": "반장님: 지퍼를 올리는 게 안전하고 단정해 보여요. 익숙해지면 괜찮을 거예요.",
+          "english": "Zipping it up looks safe and neat. When you get used to it, it will be okay.",
+          "nepali": "जिपर लगाउँदा सुरक्षित र चिटिक्क देखिन्छ। अभ्यस्त भएपछि ठीक हुन्छ।",
+          "page": 19
+        },
+        {
+          "korean": "칼로: 네, 알겠습니다.",
+          "english": "Yes, I understand.",
+          "nepali": "हजुर, बुझेँ।",
+          "page": 19
+        },
+        {
+          "korean": "새 작업복이 어때요?",
+          "english": "How are the new work clothes?",
+          "nepali": "नयाँ कामको पोसाक कस्तो छ?",
+          "page": 19
+        },
+        {
+          "korean": "왜 작업복의 지퍼를 올려야 해요?",
+          "english": "Why do they need to zip up the work clothes?",
+          "nepali": "कामको पोसाकको जिपर किन लगाउनुपर्छ?",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "태도 관련 어휘",
+      "title_ne": "मनोवृत्तिसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "예의가 있다",
+          "english": "to be polite",
+          "nepali": "शिष्ट हुनु",
+          "page": 20
+        },
+        {
+          "korean": "예의가 없다",
+          "english": "to be rude",
+          "nepali": "अशिष्ट हुनु",
+          "page": 20
+        },
+        {
+          "korean": "반말을 하다",
+          "english": "to speak in non-honorifics",
+          "nepali": "अनौपचारिक शैलीमा बोल्नु",
+          "page": 20
+        },
+        {
+          "korean": "존댓말을 하다",
+          "english": "to speak in honorifics",
+          "nepali": "आदरार्थी शैलीमा बोल्नु",
+          "page": 20
+        },
+        {
+          "korean": "칭찬하다",
+          "english": "to compliment",
+          "nepali": "प्रशंसा गर्नु",
+          "page": 20
+        },
+        {
+          "korean": "존중하다",
+          "english": "to respect",
+          "nepali": "सम्मान गर्नु",
+          "page": 20
+        },
+        {
+          "korean": "배려하다",
+          "english": "to act considerately",
+          "nepali": "विचार पुर्‍याएर व्यवहार गर्नु",
+          "page": 20
+        },
+        {
+          "korean": "성실하다",
+          "english": "to be diligent",
+          "nepali": "मेहनती हुनु",
+          "page": 20
+        },
+        {
+          "korean": "긍정적이다",
+          "english": "to be positive",
+          "nepali": "सकारात्मक हुनु",
+          "page": 20
+        },
+        {
+          "korean": "부정적이다",
+          "english": "to be negative",
+          "nepali": "नकारात्मक हुनु",
+          "page": 20
+        },
+        {
+          "korean": "함부로 하다",
+          "english": "to act carelessly",
+          "nepali": "लापरवाही गर्नु",
+          "page": 20
+        },
+        {
+          "korean": "피해를 주다",
+          "english": "to cause harm",
+          "nepali": "हानि पुर्‍याउनु",
+          "page": 20
+        },
+        {
+          "korean": "무시하다",
+          "english": "to ignore",
+          "nepali": "वास्ता नगर्नु",
+          "page": 20
+        },
+        {
+          "korean": "불쾌하다",
+          "english": "to be displeased",
+          "nepali": "अप्रसन्न हुनु",
+          "page": 20
+        },
+        {
+          "korean": "서로",
+          "english": "each other",
+          "nepali": "एक-अर्का",
+          "page": 20
+        },
+        {
+          "korean": "의견",
+          "english": "opinion",
+          "nepali": "विचार",
+          "page": 20
+        },
+        {
+          "korean": "사용하다",
+          "english": "to use",
+          "nepali": "प्रयोग गर्नु",
+          "page": 20
+        },
+        {
+          "korean": "공장",
+          "english": "factory",
+          "nepali": "कारखाना",
+          "page": 20
+        },
+        {
+          "korean": "공장장",
+          "english": "factory manager",
+          "nepali": "कारखाना प्रमुख",
+          "page": 20
+        },
+        {
+          "korean": "다행",
+          "english": "fortunate thing",
+          "nepali": "सौभाग्यको कुरा",
+          "page": 20
+        },
+        {
+          "korean": "참",
+          "english": "really",
+          "nepali": "साँच्चै",
+          "page": 20
+        },
+        {
+          "korean": "항상",
+          "english": "always",
+          "nepali": "सधैं",
+          "page": 20
+        },
+        {
+          "korean": "앞으로",
+          "english": "in the future",
+          "nepali": "भविष्यमा",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-게",
+      "title_ne": "-게",
+      "items": [
+        {
+          "korean": "‘-게’는 주로 형용사에 붙어 뒤에 오는 행위의 정도나 방식을 나타낸다.",
+          "english": "‘-게’ is mainly attached to adjectives to indicate the degree or manner of the following verb’s action.",
+          "nepali": "‘-게’ मुख्यतः विशेषणमा जोडिएर पछि आउने क्रियाको कार्यको मात्रा वा तरिका जनाउँछ।",
+          "page": 21
+        },
+        {
+          "korean": "칼로 씨는 항상 성실하게 일하네요.",
+          "english": "Carlo always works diligently.",
+          "nepali": "कार्लो सधैं मेहनतका साथ काम गर्नुहुन्छ।",
+          "page": 21
+        },
+        {
+          "korean": "배가 고파서 점심을 아주 맛있게 먹었어요.",
+          "english": "I was hungry, so I ate lunch very deliciously.",
+          "nepali": "भोक लागेकाले दिउँसोको खाना निकै मिठो गरी खाएँ।",
+          "page": 21
+        },
+        {
+          "korean": "가: 머리를 너무 짧게 잘랐지요? 나: 단정해 보여서 좋은데요.",
+          "english": "A: You cut your hair too short, didn’t you? B: It looks neat, so it’s good.",
+          "nepali": "क: कपाल धेरै छोटो काट्नुभयो, होइन? ख: चिटिक्क देखिएकाले राम्रो छ।",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "공장장님: 마두 씨, 요즘 우리 공장이 일이 많은데 힘들지 않아요?",
+          "english": "Madhu, isn’t it tough with all the work our factory has these days?",
+          "nepali": "माधु, आजकाल हाम्रो कारखानामा काम धेरै भएकाले गाह्रो छैन?",
+          "page": 22
+        },
+        {
+          "korean": "마두: 네, 공장장님. 괜찮습니다.",
+          "english": "No, Gongjangjangnim. I’m fine.",
+          "nepali": "होइन, गोङजाङजाङनिम। म ठीक छु।",
+          "page": 22
+        },
+        {
+          "korean": "공장장님: 다행이네요. 마두 씨는 항상 성실하게 일해서 참 좋아요. 너무 힘들면 말해요.",
+          "english": "That's fortunate. Madhu, I really like how you always work so diligently. Let me know if it gets too hard.",
+          "nepali": "त्यो सौभाग्यको कुरा हो। माधु, तपाईं सधैं यति मेहनतका साथ काम गर्नुहुन्छ, मलाई साँच्चै मन पर्छ। धेरै गाह्रो भए भन्नुहोस्।",
+          "page": 22
+        },
+        {
+          "korean": "마두: 감사합니다. 앞으로도 열심히 하겠습니다.",
+          "english": "Thank you. I will continue to do my best.",
+          "nepali": "धन्यवाद। भविष्यमा पनि सक्दो प्रयास गर्नेछु।",
+          "page": 22
+        },
+        {
+          "korean": "공장장님: 마두 씨의 긍정적인 태도가 참 좋아요. 마두 씨가 우리하고 오래 같이 일하면 좋겠어요.",
+          "english": "I really appreciate your positive attitude, Madhu. I hope you can stay with us for a long time.",
+          "nepali": "माधु, तपाईंको सकारात्मक मनोवृत्ति मलाई साँच्चै मन पर्छ। तपाईं लामो समय हामीसँगै काम गर्नुभए हुन्थ्यो।",
+          "page": 22
+        },
+        {
+          "korean": "마두 씨는 공장 일이 힘들어요?",
+          "english": "Is Madhu having a hard time with the factory work?",
+          "nepali": "माधुलाई कारखानाको काम गाह्रो छ?",
+          "page": 22
+        },
+        {
+          "korean": "공장장님은 마두 씨의 어떤 태도를 칭찬했어요?",
+          "english": "What attitude of Madhu did the gongjangajang compliment?",
+          "nepali": "गोङजाङजाङले माधुको कुन मनोवृत्तिको प्रशंसा गर्नुभयो?",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "덕분이에요.",
+          "english": "Thanks to you.",
+          "nepali": "तपाईंको कृपाले।",
+          "page": 22
+        },
+        {
+          "korean": "가: 일을 아주 잘하시네요.",
+          "english": "You’re doing a great job.",
+          "nepali": "तपाईंले काम निकै राम्ररी गर्नुहुन्छ।",
+          "page": 22
+        },
+        {
+          "korean": "나: 과장님이 잘 가르쳐 주신 덕분이에요.",
+          "english": "It’s all thanks to Gwajangnim’s good guidance.",
+          "nepali": "ग्वाजाङनिमले राम्ररी सिकाउनुभएकै कृपाले हो।",
+          "page": 22
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "직장 내 언어 예절",
+      "title_ne": "कार्यस्थलमा भाषा शिष्टाचार",
+      "items": [
+        {
+          "korean": "직장 내 언어 예절",
+          "english": "Language Etiquette in the Workplace",
+          "nepali": "कार्यस्थलमा भाषा शिष्टाचार",
+          "page": 23
+        },
+        {
+          "korean": "한국의 직장에서는 상대방의 직위나 직책에 따라 호칭을 구별하여 사용합니다. 윗사람에게는 ‘부장님’, ‘과장님’, ‘팀장님’, ‘반장님’처럼 직위나 직책 다음에 ‘-님’을 붙여 부르는 것이 좋습니다. 만일 여러 명의 ‘과장님’이 있다면 구분을 위해 과장님 앞에 이름이나 성을 붙여 ‘김진수 과장님’ 혹은 ‘김 과장님’처럼 부르면 됩니다.",
+          "english": "In Korean workplaces, titles are used to address individuals based on their position or rank. It is appropriate to use honorifics such as ‘bujangnim (department head)’, ‘gwajangnim (general manager)’, ‘timjangnim (team leader)’, or ‘banjangnim (group leader)’, attaching ‘-nim’ to the title. If there are multiple people with the same title, it is customary to add their name or surname before the title to distinguish between them, such as ‘Kim Jinsu gwajangnim’ or ‘Kim gwajangnim’.",
+          "nepali": "कोरियाली कार्यस्थलमा व्यक्तिलाई उसको पद वा दर्जाअनुसार पदवीले सम्बोधन गरिन्छ। पदवीमा ‘-nim’ जोडेर ‘bujangnim (विभाग प्रमुख)’, ‘gwajangnim (महाप्रबन्धक)’, ‘timjangnim (टोली नेता)’ वा ‘banjangnim (समूह नेता)’ जस्ता आदरार्थी प्रयोग गर्नु उपयुक्त हुन्छ। एउटै पदवीका धेरै व्यक्ति भए, छुट्याउन पदवीअघि नाम वा थर जोड्ने चलन छ, जस्तै ‘Kim Jinsu gwajangnim’ वा ‘Kim gwajangnim’।",
+          "page": 23
+        },
+        {
+          "korean": "비슷한 직급의 동료나 후배를 부를 때는 이름 뒤에 ‘씨’를 붙여 ‘김진수 씨’, ‘이유진 씨’처럼 부릅니다. ‘진수 씨’나 ‘유진 씨’처럼 성을 빼고 이름만 부르기도 하는데 이는 상대방에 대한 친근함의 표현입니다. 이때 만일 상대방이 자신보다 나이가 많은 경우 이름 대신 ‘선배님’이나 ‘형’, ‘누나’와 같은 가족 호칭 등으로 부르기도 합니다.",
+          "english": "When addressing colleagues or juniors of similar rank, you use ‘-ssi’ after their name, such as ‘Kim Jinsu ssi’ or ‘Lee Yujin ssi’. It is also common to omit the surname and address them by their given name alone, such as ‘Jinsu ssi’ or ‘Yujin ssi’, which expresses a sense of familiarity. However, if the person is older than you, you might use family-like terms instead, such as ‘sunbae-nim’, ‘hyung’, or ‘noona’.",
+          "nepali": "उस्तै दर्जाका सहकर्मी वा कनिष्ठलाई सम्बोधन गर्दा नामपछि ‘-ssi’ प्रयोग गरिन्छ, जस्तै ‘Kim Jinsu ssi’ वा ‘Lee Yujin ssi’। थर छाडेर नाम मात्रले सम्बोधन गर्नु पनि सामान्य छ, जस्तै ‘Jinsu ssi’ वा ‘Yujin ssi’, जसले घनिष्ठता जनाउँछ। तर ती व्यक्ति तपाईंभन्दा जेठा भए, त्यसको सट्टा ‘sunbae-nim’, ‘hyung’ वा ‘noona’ जस्ता पारिवारिक सम्बोधन प्रयोग गर्न सकिन्छ।",
+          "page": 23
+        },
+        {
+          "korean": "직장에서는 올바른 호칭과 함께 존댓말을 사용하는 것이 좋습니다. 윗사람이나 나이가 많은 사람들에게는 물론이고, 동료나 후배에게도 존댓말을 사용하는 것이 바람직합니다. 또한 언제나 정중한 표현을 사용하고 ‘감사합니다’, ‘죄송합니다’, ‘부탁드립니다’ 등의 표현을 자주 사용하여 자신의 마음을 표현하는 것이 중요합니다.",
+          "english": "In the workplace, it is advisable to use appropriate titles along with honorific language. It is important to use respectful language not only with superiors and older individuals but also with colleagues and juniors. Additionally, always using polite expressions and saying phrases like ‘kamsahamnida (thank you)’, ‘joesonghamnida (sorry)’, and ‘butakdeurimnida (please)’ to express your intentions is important.",
+          "nepali": "कार्यस्थलमा आदरार्थी भाषासँगै उपयुक्त पदवी प्रयोग गर्नु उचित हुन्छ। माथिल्ला अधिकारी र जेठाहरूसँग मात्र होइन, सहकर्मी र कनिष्ठहरूसँग पनि सम्मानजनक भाषा प्रयोग गर्नु महत्त्वपूर्ण छ। साथै, सधैं शिष्ट अभिव्यक्ति प्रयोग गर्नु र आफ्नो मनसाय व्यक्त गर्न ‘kamsahamnida (धन्यवाद)’, ‘joesonghamnida (माफ गर्नुहोस्)’ र ‘butakdeurimnida (कृपया)’ जस्ता वाक्यांश भन्नु महत्त्वपूर्ण छ।",
+          "page": 23
+        }
+      ]
+    }
+  ]
+}

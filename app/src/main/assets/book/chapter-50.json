@@ -1,0 +1,437 @@
+{
+ "chapter": 50,
+ "title_ko": "산림 자원 조성",
+ "title_ne": "वन स्रोत व्यवस्थापन",
+ "title_en": "Forest Resource Management",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "분 감기 작업의 절차에 대해 말할 수 있다.",
+     "english": "Can talk about the procedures for root-ball wrapping.",
+     "nepali": "जरा बाँध्ने कामको प्रक्रियाबारे कुरा गर्न सकिन्छ।",
+     "page": 206
+    },
+    {
+     "korean": "조재 작업에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about bucking tasks.",
+     "nepali": "मुढा काट्ने कामबारे सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 206
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "굴취 및 분 감기 관련 어휘",
+   "title_ne": "खाडल खन्ने र जरा बाँध्ने सम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "나무",
+     "english": "tree",
+     "nepali": "रुख",
+     "page": 207
+    },
+    {
+     "korean": "잎",
+     "english": "leaf",
+     "nepali": "पात",
+     "page": 207
+    },
+    {
+     "korean": "가지",
+     "english": "branch",
+     "nepali": "हाँगा",
+     "page": 207
+    },
+    {
+     "korean": "줄기",
+     "english": "trunk",
+     "nepali": "काण्ड",
+     "page": 207
+    },
+    {
+     "korean": "뿌리",
+     "english": "root",
+     "nepali": "जरा",
+     "page": 207
+    },
+    {
+     "korean": "톱",
+     "english": "saw",
+     "nepali": "आरी",
+     "page": 207
+    },
+    {
+     "korean": "뿌리 가위",
+     "english": "root shears",
+     "nepali": "जरा काट्ने कैंची",
+     "page": 207
+    },
+    {
+     "korean": "마대",
+     "english": "burlap bag",
+     "nepali": "जुटको बोरा",
+     "page": 207
+    },
+    {
+     "korean": "소형 굴착기",
+     "english": "small excavator",
+     "nepali": "सानो एक्स्काभेटर",
+     "page": 207
+    },
+    {
+     "korean": "나무 밑동 지름의 2~3배 정도 거리에 원을 그려요.",
+     "english": "Draw a circle about 2-3 times the diameter of the tree base.",
+     "nepali": "रुखको फेदको व्यासभन्दा करिब 2-3 गुणा टाढा गोलो घेरा कोर्नुहोस्।",
+     "page": 207
+    },
+    {
+     "korean": "삽으로 원을 따라 땅을 파요.",
+     "english": "Dig around the circle with a shovel.",
+     "nepali": "बेल्चाले घेराको वरिपरि खन्नुहोस्।",
+     "page": 207
+    },
+    {
+     "korean": "뿌리 가위로 잔뿌리를 정리해요.",
+     "english": "Trim the fine roots with root shears.",
+     "nepali": "जरा काट्ने कैंचीले मसिना जरा काट्नुहोस्।",
+     "page": 207
+    },
+    {
+     "korean": "분(뿌리의 덩어리)을 동글게 만들어요.",
+     "english": "Shape the root ball into a round form.",
+     "nepali": "जराको डल्लोलाई गोलो आकार दिनुहोस्।",
+     "page": 207
+    },
+    {
+     "korean": "분을 마대로 한 번 감아요.",
+     "english": "Wrap the ball once with burlap.",
+     "nepali": "जुटले डल्लोलाई एक पटक बेर्नुहोस्।",
+     "page": 207
+    },
+    {
+     "korean": "밴드로 분(뿌리의 덩어리)을 여러 번 감아요.",
+     "english": "Wrap the ball several times with a band.",
+     "nepali": "ब्यान्डले डल्लोलाई धेरै पटक बेर्नुहोस्।",
+     "page": 207
+    },
+    {
+     "korean": "아랫부분",
+     "english": "lower part",
+     "nepali": "तल्लो भाग",
+     "page": 207
+    },
+    {
+     "korean": "표시하다",
+     "english": "to mark",
+     "nepali": "चिन्ह लगाउनु",
+     "page": 207
+    },
+    {
+     "korean": "잔뿌리",
+     "english": "fine roots",
+     "nepali": "मसिना जरा",
+     "page": 207
+    },
+    {
+     "korean": "분",
+     "english": "root ball",
+     "nepali": "जराको डल्लो",
+     "page": 207
+    },
+    {
+     "korean": "동글다",
+     "english": "to be round",
+     "nepali": "गोलो हुनु",
+     "page": 207
+    },
+    {
+     "korean": "감다",
+     "english": "to wrap",
+     "nepali": "बेर्नु",
+     "page": 207
+    },
+    {
+     "korean": "밴드",
+     "english": "band",
+     "nepali": "ब्यान्ड",
+     "page": 207
+    },
+    {
+     "korean": "쏟다",
+     "english": "to spill",
+     "nepali": "पोखिनु",
+     "page": 207
+    },
+    {
+     "korean": "풀리다",
+     "english": "to loosen",
+     "nepali": "खुकुलो हुनु",
+     "page": 207
+    },
+    {
+     "korean": "부러뜨리다",
+     "english": "to break",
+     "nepali": "भाँच्नु",
+     "page": 207
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "문법",
+   "title_ne": "व्याकरण",
+   "items": [
+    {
+     "korean": "‘-다가’는 동사, 형용사에 붙어 어떤 행위나 상태가 도중에 중단되고 다른 행위나 상태로 바뀌거나 어떤 상황이 이루어지는 동안 다른 상황이 나타남을 나타낸다.",
+     "english": "‘-다가’ is attached to verbs and adjectives to indicate that one action or state is interrupted and changed to another action or state, or that one situation occurs during another.",
+     "nepali": "‘-다가’ क्रिया र विशेषणमा जोडिएर एउटा कार्य वा अवस्था बीचमा रोकिएर अर्को कार्य वा अवस्थामा परिवर्तन हुने, वा एउटा अवस्था चलिरहँदा अर्को अवस्था आउने जनाउँछ।",
+     "page": 208
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद 1",
+   "items": [
+    {
+     "korean": "오늘은 분 감기 작업을 합시다. 해 본 적 있어요?",
+     "english": "Let's do the root ball wrapping work today. Have you done it before?",
+     "nepali": "आज जरा बाँध्ने काम गरौं। पहिले गर्नुभएको छ?",
+     "page": 209
+    },
+    {
+     "korean": "아니요, 분 감기는 해 본 적이 없습니다.",
+     "english": "No, I've never done root ball wrapping before.",
+     "nepali": "छैन, मैले पहिले कहिल्यै जरा बाँध्ने काम गरेको छैन।",
+     "page": 209
+    },
+    {
+     "korean": "그럼 내가 보여 줄 테니까 잘 보세요. 먼저 나무의 아랫부분에 있는 가지는 이렇게 위로 올려서 밴드로 묶어야 돼요.",
+     "english": "Then I'll show you, so watch closely. First, raise the branches at the lower part of the tree like this and tie them up with a band.",
+     "nepali": "त्यसो भए म देखाउँछु, राम्ररी हेर्नुहोस्। पहिले रुखको तल्लो भागका हाँगाहरू यसरी माथि उठाएर ब्यान्डले बाँध्नुहोस्।",
+     "page": 209
+    },
+    {
+     "korean": "아, 네. 그다음에는 뭘 해야 돼요?",
+     "english": "Oh, okay. What should I do next?",
+     "nepali": "अहो, हुन्छ। त्यसपछि के गर्ने?",
+     "page": 209
+    },
+    {
+     "korean": "밴드로 묶었으면 삽으로 나무 주변을 동글게 파다가 잔뿌리가 나오면 뿌리 가위로 잘라요. 그리고 마대로 한 번 감은 후에 밴드로 다시 감아야 하는데요. 내가 밴드를 당길 테니까 민민아웅 씨가 한번 감아 볼래요?",
+     "english": "After tying with the band, dig around the tree in a circular shape with a shovel. When you encounter fine roots, cut them with root shears. Then wrap the root ball once with a burlap bag and then again with a band. I'll pull the band, so will you try wrapping it?",
+     "nepali": "ब्यान्डले बाँधिसकेपछि बेल्चाले रुखको वरिपरि गोलो आकारमा खन्नुहोस्। मसिना जरा भेटिए जरा काट्ने कैंचीले काट्नुहोस्। त्यसपछि जराको डल्लोलाई जुटको बोराले एक पटक बेरेर फेरि ब्यान्डले बेर्नुहोस्। म ब्यान्ड तान्छु, तपाईं बेर्ने प्रयास गर्नुहुन्छ?",
+     "page": 209
+    },
+    {
+     "korean": "네, 반장님. 알겠습니다.",
+     "english": "Yes, Banjangnim. Understood.",
+     "nepali": "हुन्छ, बान्जाङनिम। बुझें।",
+     "page": 209
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "벌목 작업 관련 어휘",
+   "title_ne": "रुख काट्ने कामसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "벌목",
+     "english": "felling",
+     "nepali": "रुख काट्ने",
+     "page": 210
+    },
+    {
+     "korean": "조재",
+     "english": "bucking",
+     "nepali": "मुढा काट्ने",
+     "page": 210
+    },
+    {
+     "korean": "집재",
+     "english": "log gathering",
+     "nepali": "मुढा जम्मा गर्ने",
+     "page": 210
+    },
+    {
+     "korean": "운재",
+     "english": "log transporting",
+     "nepali": "मुढा ढुवानी",
+     "page": 210
+    },
+    {
+     "korean": "체인톱",
+     "english": "chainsaw",
+     "nepali": "चेन आरी",
+     "page": 210
+    },
+    {
+     "korean": "하베스터",
+     "english": "harvester",
+     "nepali": "हार्भेस्टर",
+     "page": 210
+    },
+    {
+     "korean": "가지를 치다",
+     "english": "to trim branches",
+     "nepali": "हाँगा काट्नु",
+     "page": 210
+    },
+    {
+     "korean": "토막을 내다",
+     "english": "to cut into pieces",
+     "nepali": "टुक्रा पार्नु",
+     "page": 210
+    },
+    {
+     "korean": "챙기다",
+     "english": "to pack",
+     "nepali": "तयार राख्नु",
+     "page": 210
+    },
+    {
+     "korean": "말뚝",
+     "english": "stake",
+     "nepali": "किलो",
+     "page": 210
+    },
+    {
+     "korean": "톱질하다",
+     "english": "to saw",
+     "nepali": "आरीले काट्नु",
+     "page": 210
+    },
+    {
+     "korean": "벌채지",
+     "english": "logging site",
+     "nepali": "रुख काट्ने ठाउँ",
+     "page": 210
+    },
+    {
+     "korean": "집재장",
+     "english": "log yard",
+     "nepali": "मुढा राख्ने ठाउँ",
+     "page": 210
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "간접 인용의 축약형",
+   "title_ne": "अप्रत्यक्ष उद्धरणको छोटो रूप",
+   "items": [
+    {
+     "korean": "간접 인용에 쓰이는 ‘-(는)ㄴ다고/다고 해요’, ‘-느냐고/(으)냐고 해요’, ‘-(으)라고 해요’, ‘-자고 해요’는 구어에서 각각 ‘-(는)ㄴ대요/대요’, ‘-내요/(으)내요’, ‘-(으)래요’, ‘-재요’로 줄여 사용할 수 있다.",
+     "english": "The forms used for indirect quotation, ‘-(는)ㄴ다고/다고 해요’, ‘-느냐고/(으)냐고 해요’, ‘-(으)라고 해요’, ‘-자고 해요’, can be shortened in spoken language to ‘-(는)ㄴ대요/대요’, ‘-내요/(으)내요’, ‘-(으)래요’, ‘-재요’.",
+     "nepali": "अप्रत्यक्ष उद्धरणमा प्रयोग हुने रूपहरू ‘-(는)ㄴ다고/다고 해요’, ‘-느냐고/(으)냐고 해요’, ‘-(으)라고 해요’, ‘-자고 해요’ बोलचालमा क्रमशः ‘-(는)ㄴ대요/대요’, ‘-내요/(으)내요’, ‘-(으)래요’, ‘-재요’ भनेर छोट्याउन सकिन्छ।",
+     "page": 211
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद 2",
+   "items": [
+    {
+     "korean": "벌채지에서 연락이 왔어요. 벌목이 끝났대요.",
+     "english": "We got a call from the logging site. They said the felling is finished.",
+     "nepali": "रुख काट्ने ठाउँबाट फोन आयो। रुख काट्ने काम सकियो रे।",
+     "page": 212
+    },
+    {
+     "korean": "그럼 조재 작업을 하러 가야겠네요.",
+     "english": "Then we should go to do the bucking work.",
+     "nepali": "त्यसो भए मुढा काट्ने काम गर्न जानुपर्छ।",
+     "page": 212
+    },
+    {
+     "korean": "네. 체인톱을 챙겼지요? 참, 말뚝도 가져가야 돼요. 톱질을 하다 보면 나무가 움직일 수 있으니까요.",
+     "english": "Yes. Did you pack the chainsaw? Oh, and you need to bring stakes too. The trees could sway while sawing.",
+     "nepali": "हो। चेन आरी तयार राख्नुभयो? अनि किलो पनि ल्याउनुपर्छ। आरीले काट्दा रुख हल्लिन सक्छ।",
+     "page": 212
+    },
+    {
+     "korean": "네, 체인톱이랑 말뚝을 챙기겠습니다. 토막 내기도 벌채지에서 해요?",
+     "english": "Yes, I'll pack the chainsaw and stakes. Do we also cut them into pieces at the logging site?",
+     "nepali": "हुन्छ, चेन आरी र किलो तयार राख्छु। रुख काट्ने ठाउँमा टुक्रा पनि पार्ने हो?",
+     "page": 212
+    },
+    {
+     "korean": "아니요, 반장님이 벌채지에서는 가지치기만 하고 집재장에서 나머지 작업을 하랬어요. 그렇게 해야 빨리 끝낼 수 있대요.",
+     "english": "No, the banjangnim said to only do the branch trimming at the logging site and do the rest at the log yard. He said we can finish quickly if we do it that way.",
+     "nepali": "होइन, बान्जाङनिमले रुख काट्ने ठाउँमा हाँगा काट्ने मात्र गरेर बाँकी काम मुढा राख्ने ठाउँमा गर्न भन्नुभयो। त्यसरी गरे छिटो सकिन्छ रे।",
+     "page": 212
+    },
+    {
+     "korean": "아, 네. 알겠습니다. 얼른 가서 체인톱이랑 말뚝 챙겨 오겠습니다.",
+     "english": "Oh, okay. I'll go grab the chainsaw and stakes right away.",
+     "nepali": "अहो, हुन्छ। म अहिले नै चेन आरी र किलो ल्याउँछु।",
+     "page": 212
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "일할 맛이 나요.",
+     "english": "I feel motivated to work.",
+     "nepali": "काम गर्ने जाँगर लाग्छ।",
+     "page": 212
+    },
+    {
+     "korean": "상여금을 받아서 기분이 좋네요.",
+     "english": "I'm in a good mood because I got my bonus.",
+     "nepali": "बोनस पाएर मेरो मन खुसी छ।",
+     "page": 212
+    },
+    {
+     "korean": "맞아요. 일할 맛이 나요.",
+     "english": "That's right. I feel motivated to work.",
+     "nepali": "हो नि। काम गर्ने जाँगर लाग्छ।",
+     "page": 212
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "한국의 산림 자원",
+   "title_ne": "कोरियाको वन स्रोत",
+   "items": [
+    {
+     "korean": "한국의 산림 자원",
+     "english": "Korea's Forest Resources",
+     "nepali": "कोरियाको वन स्रोत",
+     "page": 213
+    },
+    {
+     "korean": "한국은 국토의 60% 이상이 산이지만 과거에는 산림 자원이 풍부하지 못했습니다. 한국 정부에서는 식목일(4월 5일)을 제정하여 나무 심기를 장려하는 한편 그린벨트와 산림보호구역을 지정하고 산림청을 설립하는 등 산림 자원의 보호와 육성을 위해 다양한 정책을 추진하였습니다. 그 결과 현재는 울창한 숲을 자랑하고 있습니다.",
+     "english": "Korea is more than 60% covered by mountains, but in the past, it did not have abundant forest resources. The Korean government has implemented various policies in order to protect and cultivate forest resources, such as establishing Arbor Day (April 5th) to encourage tree planting, designating green belts and forest protection areas, and establishing the Korea Forest Service. As a result, Korea now boasts lush forests.",
+     "nepali": "कोरियाको 60% भन्दा बढी भाग पहाडले ढाकिएको छ, तर विगतमा वन स्रोत प्रशस्त थिएन। कोरियाली सरकारले वन स्रोतको संरक्षण र विकासका लागि रुख रोप्न प्रोत्साहन गर्न वृक्षारोपण दिवस (अप्रिल 5) तोक्ने, हरित क्षेत्र र वन संरक्षण क्षेत्र तोक्ने, र कोरिया वन सेवा स्थापना गर्ने जस्ता विभिन्न नीति लागू गरेको छ। फलस्वरूप, कोरियामा अहिले हराभरा वन छन्।",
+     "page": 213
+    },
+    {
+     "korean": "새롭게 조성된 울창한 산림은 목재와 임산물을 제공해 줄 뿐만 아니라 다양한 동식물의 서식지가 되어 생물 다양성을 풍부하게 하고 있습니다. 또한 이산화탄소를 흡수하여 대기의 질을 개선하는 역할을 하기 때문에 기후 변화에 대처하는 데도 도움을 줍니다. 최근에는 휴양, 관광, 스포츠, 레크리에이션 등의 공간으로도 활용되고 있습니다.",
+     "english": "The newly established lush forests not only provide timber and forest products but also enrich biodiversity by serving as habitats for a variety of plants and animals. Additionally, by absorbing carbon dioxide, they play a role in improving air quality and help mitigate climate change. Recently, these forests are also being utilized for leisure, tourism, sports, and recreation activities.",
+     "nepali": "नयाँ बनेका हराभरा वनले काठ र वन उत्पादन मात्र दिँदैनन्, विभिन्न बिरुवा र जनावरको बासस्थान बनेर जैविक विविधता पनि बढाउँछन्। साथै, कार्बन डाइअक्साइड सोसेर हावाको गुणस्तर सुधार्न भूमिका खेल्छन् र जलवायु परिवर्तन कम गर्न मद्दत गर्छन्। हाल यी वन फुर्सद, पर्यटन, खेलकुद र मनोरञ्जनका गतिविधिका लागि पनि प्रयोग भइरहेका छन्।",
+     "page": 213
+    },
+    {
+     "korean": "인간에게 다양한 혜택을 주는 산림을 보호하기 위해서는 불법 벌목을 방지하고, 산불 안전 수칙을 준수하여 산불을 예방하는 것이 중요합니다. 그럼에도 산불이 나면 피해를 최소화할 수 있도록 신속하게 대응하는 것도 잊어서는 안 됩니다. 이러한 노력이 있어야만 산림의 다양한 가치와 기능을 유지할 수 있고 미래 세대에 건강한 산림을 남길 수 있습니다.",
+     "english": "Forests provide a wide variety of benefits to humans, and in order to protect them it is crucial to prevent illegal logging and avoid forest fires by adhering to fire safety rules. Along with this, it is also important to respond quickly to minimize damage in the event of a fire. Only through these efforts can the diverse value and functions of forests be maintained, ensuring that healthy forests are preserved for future generations.",
+     "nepali": "वनले मानिसलाई विभिन्न फाइदा दिन्छ, र तिनको संरक्षणका लागि अवैध रुख कटानी रोक्नु र आगो सुरक्षा नियम पालना गरेर वन डढेलोबाट जोगिनु महत्त्वपूर्ण छ। साथै, आगो लागेमा क्षति कम गर्न छिटो प्रतिक्रिया दिनु पनि महत्त्वपूर्ण छ। यस्ता प्रयासबाट मात्र वनको विविध मूल्य र कार्य कायम राख्न सकिन्छ, र भावी पुस्ताका लागि स्वस्थ वन संरक्षण हुन्छ।",
+     "page": 213
+    }
+   ]
+  }
+ ]
+}

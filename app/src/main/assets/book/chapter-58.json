@@ -1,0 +1,479 @@
+{
+  "chapter": 58,
+  "title_ko": "근로기준법",
+  "title_ne": "श्रम मापदण्ड ऐन",
+  "title_en": "Labor Standards Act",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "표준근로계약서의 근로 조건에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions related to working conditions of the standard labor contract.",
+          "nepali": "मानक श्रम सम्झौताको काम गर्ने अवस्थाबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 286
+        },
+        {
+          "korean": "급여 명세서를 보고 이해할 수 있다.",
+          "english": "Can read and understand pay stubs.",
+          "nepali": "तलब विवरण पढेर बुझ्न सकिन्छ।",
+          "page": 286
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "근로 조건 관련 어휘",
+      "title_ne": "काम गर्ने अवस्थासम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "근로 조건",
+          "english": "working conditions",
+          "nepali": "काम गर्ने अवस्था",
+          "page": 287
+        },
+        {
+          "korean": "근로 계약 기간",
+          "english": "period of employment",
+          "nepali": "रोजगार अवधि",
+          "page": 287
+        },
+        {
+          "korean": "수습 기간",
+          "english": "probationary period",
+          "nepali": "परीक्षण अवधि",
+          "page": 287
+        },
+        {
+          "korean": "근로 시간",
+          "english": "working hours",
+          "nepali": "काम गर्ने समय",
+          "page": 287
+        },
+        {
+          "korean": "휴게 시간",
+          "english": "recess hours",
+          "nepali": "विश्राम समय",
+          "page": 287
+        },
+        {
+          "korean": "임금",
+          "english": "payment",
+          "nepali": "तलब",
+          "page": 287
+        },
+        {
+          "korean": "임금 지급일",
+          "english": "payday",
+          "nepali": "तलब दिने दिन",
+          "page": 287
+        },
+        {
+          "korean": "지급 방법",
+          "english": "payment method",
+          "nepali": "भुक्तानी विधि",
+          "page": 287
+        },
+        {
+          "korean": "업무 내용",
+          "english": "job duties",
+          "nepali": "कामको विवरण",
+          "page": 287
+        },
+        {
+          "korean": "숙식",
+          "english": "room and board",
+          "nepali": "बास र खाना",
+          "page": 287
+        },
+        {
+          "korean": "제공하다",
+          "english": "to provide",
+          "nepali": "उपलब्ध गराउनु",
+          "page": 287
+        },
+        {
+          "korean": "부담하다",
+          "english": "to bear a responsibility",
+          "nepali": "खर्च बेहोर्नु",
+          "page": 287
+        },
+        {
+          "korean": "월급이 들어오다",
+          "english": "to receive one's monthly salary",
+          "nepali": "मासिक तलब आउनु",
+          "page": 287
+        },
+        {
+          "korean": "야간",
+          "english": "night-time",
+          "nepali": "रातको समय",
+          "page": 287
+        },
+        {
+          "korean": "휴일",
+          "english": "holiday",
+          "nepali": "बिदा",
+          "page": 287
+        },
+        {
+          "korean": "궁금하다",
+          "english": "to be curious",
+          "nepali": "जान्न चाहनु",
+          "page": 287
+        },
+        {
+          "korean": "기본",
+          "english": "basic",
+          "nepali": "आधारभूत",
+          "page": 287
+        },
+        {
+          "korean": "수당",
+          "english": "extra pay",
+          "nepali": "थप भत्ता",
+          "page": 287
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "뿐만 아니라",
+      "title_ne": "मात्र होइन",
+      "items": [
+        {
+          "korean": "뿐만 아니라",
+          "english": "‘뿐만 아니라’ is combined with a noun to indicate that something isn't limited to that single noun, but also goes beyond to include other things.",
+          "nepali": "‘뿐만 아니라’ नामसँग जोडिन्छ र कुनै कुरा त्यही नाममा मात्र सीमित नभई त्यसभन्दा बाहिर अरू कुरा पनि समावेश हुन्छ भन्ने जनाउँछ।",
+          "page": 288
+        },
+        {
+          "korean": "-(으)ㄹ 뿐만 아니라",
+          "english": "When used with verbs and adjectives it takes the form ‘-(으)ㄹ 뿐만 아니라’.",
+          "nepali": "क्रिया र विशेषणसँग प्रयोग गर्दा ‘-(으)ㄹ 뿐만 아니라’ रूप लिन्छ।",
+          "page": 288
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "여보세요? 제가 어제 표준근로계약서를 받았는데 궁금한 게 있어요. ‘수습 기간’이 뭐예요?",
+          "english": "Hello? I received the standard labor contract yesterday, but I have some questions. What is the probationary period?",
+          "nepali": "हेलो? मैले हिजो मानक श्रम सम्झौता पाएँ, तर केही प्रश्न छन्। परीक्षण अवधि भनेको के हो?",
+          "page": 289
+        },
+        {
+          "korean": "수습 기간은 일이 익숙해질 때까지 일을 배우는 기간이에요. 그 기간 동안에는 월급의 90%를 받게 돼요.",
+          "english": "The probationary period is the time in which you are learning how to do your job until you become accustomed to it. During this time, you'll receive 90% of your salary.",
+          "nepali": "परीक्षण अवधि भनेको काममा अभ्यस्त नहुँदासम्म काम सिक्ने समय हो। यस अवधिमा तपाईंले तलबको 90% पाउनुहुन्छ।",
+          "page": 289
+        },
+        {
+          "korean": "그렇군요. 궁금한 게 하나 더 있는데요. 표준근로계약서에 있는 근로 시간에만 일을 하면 되는 거예요?",
+          "english": "I see. I have another question. Do I only need to work during the hours specified in the standard labor contract?",
+          "nepali": "बुझेँ। अर्को प्रश्न छ। मानक श्रम सम्झौतामा तोकिएको समयमा मात्र काम गरे पुग्छ?",
+          "page": 289
+        },
+        {
+          "korean": "네. 그런데 일이 많으면 기본 근로 시간뿐만 아니라 야간이나 휴일에도 일할 수 있어요.",
+          "english": "Yes, but if there's a lot of work, you may have to work not only during regular working hours but also at night or on holidays.",
+          "nepali": "हो, तर काम धेरै भए नियमित काम गर्ने समयमा मात्र होइन, राति वा बिदामा पनि काम गर्नुपर्न सक्छ।",
+          "page": 289
+        },
+        {
+          "korean": "아, 그래요? 야간 근무나 휴일 근무가 많아요?",
+          "english": "Oh, really? Is there often work at nights or on holidays?",
+          "nepali": "ओहो, हो र? राति वा बिदामा प्रायः काम हुन्छ?",
+          "page": 289
+        },
+        {
+          "korean": "그건 사업장마다 달라요. 야간이나 휴일에 일하면 추가로 수당을 받을 수 있어요.",
+          "english": "That depends on the workplace. If you work at night or on holidays, you'll receive extra pay.",
+          "nepali": "त्यो कार्यस्थलमा भर पर्छ। राति वा बिदामा काम गरे थप भत्ता पाउनुहुन्छ।",
+          "page": 289
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "급여 명세서 관련 어휘",
+      "title_ne": "तलब विवरणसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "급여 명세서",
+          "english": "pay stub",
+          "nepali": "तलब विवरण",
+          "page": 290
+        },
+        {
+          "korean": "지급 내역",
+          "english": "details of payment",
+          "nepali": "भुक्तानी विवरण",
+          "page": 290
+        },
+        {
+          "korean": "지급액",
+          "english": "payment amount",
+          "nepali": "भुक्तानी रकम",
+          "page": 290
+        },
+        {
+          "korean": "공제 내역",
+          "english": "deduction details",
+          "nepali": "कटौती विवरण",
+          "page": 290
+        },
+        {
+          "korean": "공제액",
+          "english": "deduction amount",
+          "nepali": "कटौती रकम",
+          "page": 290
+        },
+        {
+          "korean": "기본급",
+          "english": "base pay",
+          "nepali": "आधारभूत तलब",
+          "page": 290
+        },
+        {
+          "korean": "소득세",
+          "english": "income tax",
+          "nepali": "आयकर",
+          "page": 290
+        },
+        {
+          "korean": "연장 근로 수당",
+          "english": "overtime pay",
+          "nepali": "अतिरिक्त समय भत्ता",
+          "page": 290
+        },
+        {
+          "korean": "주민세",
+          "english": "resident tax",
+          "nepali": "बासिन्दा कर",
+          "page": 290
+        },
+        {
+          "korean": "야간 근로 수당",
+          "english": "night work allowance",
+          "nepali": "रात्रि काम भत्ता",
+          "page": 290
+        },
+        {
+          "korean": "국민연금",
+          "english": "national pension",
+          "nepali": "राष्ट्रिय पेन्सन",
+          "page": 290
+        },
+        {
+          "korean": "휴일 근로 수당",
+          "english": "holiday pay",
+          "nepali": "बिदा काम भत्ता",
+          "page": 290
+        },
+        {
+          "korean": "건강보험",
+          "english": "health insurance",
+          "nepali": "स्वास्थ्य बीमा",
+          "page": 290
+        },
+        {
+          "korean": "식대",
+          "english": "meal expense",
+          "nepali": "खाना खर्च",
+          "page": 290
+        },
+        {
+          "korean": "고용보험",
+          "english": "employment insurance",
+          "nepali": "रोजगार बीमा",
+          "page": 290
+        },
+        {
+          "korean": "상여금",
+          "english": "bonus",
+          "nepali": "बोनस",
+          "page": 290
+        },
+        {
+          "korean": "연말정산 환급",
+          "english": "year-end tax refund",
+          "nepali": "वर्षान्त कर फिर्ता",
+          "page": 290
+        },
+        {
+          "korean": "지급액 합계",
+          "english": "total payment",
+          "nepali": "कुल भुक्तानी",
+          "page": 290
+        },
+        {
+          "korean": "공제액 합계",
+          "english": "total deductible",
+          "nepali": "कुल कटौती",
+          "page": 290
+        },
+        {
+          "korean": "실수령액",
+          "english": "net pay",
+          "nepali": "खुद तलब",
+          "page": 290
+        },
+        {
+          "korean": "실제로",
+          "english": "in reality",
+          "nepali": "वास्तवमा",
+          "page": 290
+        },
+        {
+          "korean": "세금",
+          "english": "tax",
+          "nepali": "कर",
+          "page": 290
+        },
+        {
+          "korean": "보험",
+          "english": "insurance",
+          "nepali": "बीमा",
+          "page": 290
+        },
+        {
+          "korean": "금액",
+          "english": "amount",
+          "nepali": "रकम",
+          "page": 290
+        },
+        {
+          "korean": "떨어지다",
+          "english": "to run out (of)",
+          "nepali": "सकिनु",
+          "page": 290
+        },
+        {
+          "korean": "에 대해서",
+          "english": "‘에 대해서’ is used with a noun to indicate that the noun refers to an action is being done similar to 'about'.",
+          "nepali": "‘에 대해서’ नामसँग प्रयोग हुन्छ र त्यो नामले जनाएको विषयबारे काम भइरहेको जनाउँछ, ‘बारेमा’ जस्तै।",
+          "page": 290
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)면 좋겠다",
+      "title_ne": "भए हुन्थ्यो",
+      "items": [
+        {
+          "korean": "-(으)면 좋겠다",
+          "english": "‘-(으)면 좋겠다’ is attached to verbs and adjectives to express a hope or wish for something to happen or for a state to occur.",
+          "nepali": "‘-(으)면 좋겠다’ क्रिया र विशेषणमा जोडिन्छ र कुनै कुरा होस् वा कुनै अवस्था आओस् भन्ने आशा वा इच्छा व्यक्त गर्छ।",
+          "page": 291
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "마두 씨, 통장 확인해 봤어요? 저는 이번 달 월급이 조금 많이 들어온 것 같아요.",
+          "english": "Madhu, did you check your bank account? It seems I got a bit more salary this month.",
+          "nepali": "मधु, तपाईंले बैंक खाता हेर्नुभयो? यस महिना मेरो तलब अलि बढी आएको जस्तो छ।",
+          "page": 292
+        },
+        {
+          "korean": "표준근로계약서에서 본 금액과 달랐지요? 곧 설날이라서 상여금이 나와서 그래요.",
+          "english": "Was the amount different from what you saw in the standard labor contract? It's because you received a holiday bonus with the Lunar New Year coming up.",
+          "nepali": "मानक श्रम सम्झौतामा देखेको रकमभन्दा फरक थियो? चन्द्र नयाँ वर्ष आउन लागेकाले बिदा बोनस पाएर हो।",
+          "page": 292
+        },
+        {
+          "korean": "아, 그렇군요. 전 갑자기 월급이 많이 들어와서 놀랐어요.",
+          "english": "Oh, I see. I was surprised because my salary suddenly increased.",
+          "nepali": "ओहो, बुझेँ। तलब अचानक बढेकाले म छक्क परेँ।",
+          "page": 292
+        },
+        {
+          "korean": "그리고 다음 달에도 월급이 많을 거예요. 보통 2월에 연말정산 환급금이 들어오거든요.",
+          "english": "And next month, your salary will also be higher. We usually get the year-end tax refund in February.",
+          "nepali": "अर्को महिना पनि तपाईंको तलब बढी हुन्छ। हामी प्रायः फेब्रुअरीमा वर्षान्त कर फिर्ता पाउँछौँ।",
+          "page": 292
+        },
+        {
+          "korean": "그래요? 그럼 고향에 돈을 더 많이 보낼 수 있겠네요. 항상 월급이 많이 들어오면 좋겠어요.",
+          "english": "Really? Then I'll be able to send more money back home. I wish my salary was always this high.",
+          "nepali": "हो र? त्यसो भए घरमा बढी पैसा पठाउन सक्छु। मेरो तलब सधैं यति धेरै भए हुन्थ्यो।",
+          "page": 292
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "정신 바짝 차려야 돼요.",
+          "english": "You need to stay alert.",
+          "nepali": "सतर्क हुनुपर्छ।",
+          "page": 292
+        },
+        {
+          "korean": "이 기계 사용할 때는 정신 바짝 차려야 돼요. 안 그러면 큰일 나요.",
+          "english": "You need to stay alert when using this machine. If you're not careful, there could be serious trouble.",
+          "nepali": "यो मेसिन प्रयोग गर्दा सतर्क हुनुपर्छ। सावधान नभए ठूलो समस्या हुन सक्छ।",
+          "page": 292
+        },
+        {
+          "korean": "네, 조심하겠습니다.",
+          "english": "Yes, I'll be careful.",
+          "nepali": "हुन्छ, म सावधान हुन्छु।",
+          "page": 292
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "표준근로계약서",
+      "title_ne": "मानक श्रम सम्झौता",
+      "items": [
+        {
+          "korean": "표준근로계약서는 한국에서 고용허가제로 일하는 외국인 근로자와 고용주 모두의 권리를 보호하기 위한 법적 계약서입니다. 이 계약서는 근로기준법에 따라 작성되며 사용자(고용주)와 근로자(외국인)에 대한 정보와 근로 계약 기간, 근로 장소, 업무 내용, 근로 및 휴게 시간, 휴일, 임금, 숙식 제공 여부 등 근로 조건에 대한 정보를 포함합니다.",
+          "english": "The standard labor contract is a legal document designed to protect the rights of both foreign workers in Korea employed under the Employment Permit System and their employers. This contract is drafted in accordance with the Labor Standards Act and includes information about the employer and the foreign worker, as well as details on the employment period, workplace, job duties, working hours and recess hours, holidays, payment, and whether accommodation and meals are provided.",
+          "nepali": "मानक श्रम सम्झौता कोरियामा रोजगार अनुमति प्रणाली अन्तर्गत काम गर्ने विदेशी कामदार र उनीहरूका रोजगारदाता दुवैको अधिकार जोगाउन बनाइएको कानुनी कागजात हो। यो सम्झौता श्रम मापदण्ड ऐन अनुसार तयार गरिन्छ र यसमा रोजगारदाता र विदेशी कामदारबारे जानकारीका साथै रोजगार अवधि, कार्यस्थल, कामको विवरण, काम गर्ने समय र विश्राम समय, बिदा, तलब, तथा बास र खाना उपलब्ध गराइन्छ कि गराइँदैन भन्ने विवरण हुन्छ।",
+          "page": 293
+        },
+        {
+          "korean": "근로 계약 기간은 개월 수로 나타내며, 수습 기간의 적용 여부도 표시해야 합니다. 또한 근로 장소와 함께 업종, 사업 내용, 직무 내용 등 외국인 근로자가 해야 할 구체적인 업무 내용을 명시합니다. 1일 근로 시간과 함께 1일 평균 시간 외 근로 시간이 얼마인지도 표시합니다. 또한 휴게 시간이 하루에 몇 분인지도 적어야 합니다. 일요일과 공휴일의 휴무 여부와 함께 휴무일의 임금 지급 여부, 토요일의 근무 여부도 표시해야 합니다.",
+          "english": "The employment contract period is stated in months, and it must also indicate whether a probation period applies to the contract. Additionally it should specify in-depth job details including the place of work, industry, the business description, and a description of what duties the foreign worker must do. Along with daily working hours, the average daily overtime hours must be indicated. The recess time per day should also be noted in minutes. Furthermore, the contract should indicate whether there is time off on Sundays and holidays, whether wages will be paid for those days off, and whether there is work on Saturdays.",
+          "nepali": "रोजगार सम्झौता अवधि महिनामा उल्लेख गरिन्छ र सम्झौतामा परीक्षण अवधि लागू हुन्छ कि हुँदैन भन्ने पनि जनाउनुपर्छ। साथै काम गर्ने ठाउँ, उद्योग, व्यवसायको विवरण र विदेशी कामदारले गर्नुपर्ने कामको विवरणसहित विस्तृत काम विवरण तोक्नुपर्छ। दैनिक काम गर्ने समयसँगै दैनिक औसत अतिरिक्त समय पनि जनाउनुपर्छ। प्रतिदिन विश्राम समय पनि मिनेटमा उल्लेख गर्नुपर्छ। यसका साथै आइतबार र बिदामा छुट्टी हुन्छ कि हुँदैन, ती बिदाका दिनको तलब दिइन्छ कि दिइँदैन, र शनिबार काम हुन्छ कि हुँदैन भन्ने पनि सम्झौतामा जनाउनुपर्छ।",
+          "page": 293
+        },
+        {
+          "korean": "임금은 월 통상 임금을 적되 기본급, 고정적 수당, 상여금의 세부 내역을 포함해야 합니다. 임금 지급일을 적어야 하고, 임금을 직접 지급할지 통장으로 입금할지도 적어야 합니다.",
+          "english": "Payment should specify the typical monthly wage, including details of the base pay, fixed extra pay, and bonuses. The payment date of the salary must be stated, as well as whether the salary will be given in cash or paid through direct-deposit into a bank account.",
+          "nepali": "तलबमा आधारभूत तलब, निश्चित थप भत्ता र बोनसको विवरणसहित सामान्य मासिक तलब तोक्नुपर्छ। तलब दिने मिति उल्लेख गर्नुपर्छ, साथै तलब नगद दिइन्छ कि बैंक खातामा सिधै जम्मा गरिन्छ भन्ने पनि जनाउनुपर्छ।",
+          "page": 293
+        },
+        {
+          "korean": "숙식 제공 여부도 중요한 기재 사항입니다. 숙박을 제공하는 경우 숙박 시설의 유형과 근로자의 부담액을 기재해야 합니다. 식사를 제공하는 경우에는 조식, 중식, 석식으로 나누어 표시하고, 근로자의 부담액을 적습니다.",
+          "english": "Another important detail that is included is whether accommodation and meals are provided. If accommodation is provided, the type of accommodation and the worker's share of the cost must be stated. If meals are provided, it should be specified separately as breakfast, lunch, and dinner, along with the worker's share of the cost for each.",
+          "nepali": "समावेश हुने अर्को महत्त्वपूर्ण विवरण बास र खाना उपलब्ध गराइन्छ कि गराइँदैन भन्ने हो। बास उपलब्ध गराइए बासको प्रकार र कामदारले बेहोर्ने खर्च उल्लेख गर्नुपर्छ। खाना उपलब्ध गराइए बिहानको खाजा, दिउँसोको खाना र बेलुकाको खाना छुट्टाछुट्टै तोक्नुपर्छ, साथै प्रत्येकका लागि कामदारले बेहोर्ने खर्च पनि जनाउनुपर्छ।",
+          "page": 293
+        },
+        {
+          "korean": "사용자와 근로자는 표준근로계약서를 작성한 후 마지막으로 계약일을 적고 서명합니다.",
+          "english": "After the employer and the employee complete the standard labor contract, the contract date is set, and both parties sign.",
+          "nepali": "रोजगारदाता र कर्मचारीले मानक श्रम सम्झौता पूरा गरेपछि सम्झौता मिति तोकिन्छ र दुवै पक्षले हस्ताक्षर गर्छन्।",
+          "page": 293
+        }
+      ]
+    }
+  ]
+}

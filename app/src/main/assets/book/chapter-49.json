@@ -1,0 +1,425 @@
+{
+ "chapter": 49,
+ "title_ko": "광물 자원 개발 생산",
+ "title_ne": "खनिज स्रोत विकास र उत्पादन",
+ "title_en": "Mineral Resource Development and Production",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "갱도 시설에 대해 말할 수 있다.",
+     "english": "Can talk about tunnel facilities.",
+     "nepali": "सुरुङ सुविधाबारे कुरा गर्न सकिन्छ।",
+     "page": 196
+    },
+    {
+     "korean": "채광 및 광석 운반 작업에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about mining and ore transport operations.",
+     "nepali": "खानी र खनिज ढुवानी कार्यबारे सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 196
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "갱도 시설 관련 어휘",
+   "title_ne": "सुरुङ सुविधासम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "갱구",
+     "english": "tunnel entrance",
+     "nepali": "सुरुङको प्रवेशद्वार",
+     "page": 197
+    },
+    {
+     "korean": "선탄장",
+     "english": "coal washery",
+     "nepali": "कोइला धुने ठाउँ",
+     "page": 197
+    },
+    {
+     "korean": "갱도",
+     "english": "tunnel",
+     "nepali": "सुरुङ",
+     "page": 197
+    },
+    {
+     "korean": "사갱",
+     "english": "shaft",
+     "nepali": "छड्के सुरुङ",
+     "page": 197
+    },
+    {
+     "korean": "수평갱",
+     "english": "horizontal shaft",
+     "nepali": "तेर्सो सुरुङ",
+     "page": 197
+    },
+    {
+     "korean": "수갱",
+     "english": "drainage shaft",
+     "nepali": "ठाडो सुरुङ",
+     "page": 197
+    },
+    {
+     "korean": "막장/채광장",
+     "english": "mine/mining site",
+     "nepali": "खानी/खनन स्थल",
+     "page": 197
+    },
+    {
+     "korean": "티플링실",
+     "english": "tippling room",
+     "nepali": "टिप्लिङ कोठा",
+     "page": 197
+    },
+    {
+     "korean": "인차",
+     "english": "mantrip",
+     "nepali": "कामदार बोक्ने गाडी",
+     "page": 197
+    },
+    {
+     "korean": "광부",
+     "english": "miner",
+     "nepali": "खानी मजदुर",
+     "page": 197
+    },
+    {
+     "korean": "권양기",
+     "english": "winch",
+     "nepali": "तान्ने मेसिन",
+     "page": 197
+    },
+    {
+     "korean": "광차",
+     "english": "mine cart",
+     "nepali": "खानी गाडी",
+     "page": 197
+    },
+    {
+     "korean": "일손",
+     "english": "worker",
+     "nepali": "कामदार",
+     "page": 197
+    },
+    {
+     "korean": "탄광",
+     "english": "coal mining",
+     "nepali": "कोइला खानी",
+     "page": 197
+    },
+    {
+     "korean": "석탄",
+     "english": "coal",
+     "nepali": "कोइला",
+     "page": 197
+    },
+    {
+     "korean": "석회석",
+     "english": "limestone",
+     "nepali": "चुनढुङ्गा",
+     "page": 197
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "문법",
+   "title_ne": "व्याकरण",
+   "items": [
+    {
+     "korean": "‘-던’은 동사, 형용사에 붙어 뒤에 오는 명사를 꾸며 주면서 과거의 어떤 일이나 상태를 다시 떠올림을 나타낸다. 동사에 붙으면 과거의 어떤 일이 완료되지 않았음을 나타내고, 형용사에 붙으면 과거의 어떤 상태를 나타낸다.",
+     "english": "‘-던’ is attached to verbs and adjectives to modify the following noun that indicates recollection about a past event or state. When attached to a verb, it indicates that a past event was not completed, and when attached to an adjective, it indicates a past state.",
+     "nepali": "‘-던’ क्रिया र विशेषणमा जोडिएर पछाडिको नामलाई विशेषण बनाउँदै विगतको कुनै घटना वा अवस्थाको सम्झना जनाउँछ। क्रियामा जोडिँदा विगतको घटना पूरा नभएको जनाउँछ, र विशेषणमा जोडिँदा विगतको अवस्था जनाउँछ।",
+     "page": 198
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद 1",
+   "items": [
+    {
+     "korean": "반장님, 오늘도 4번 막장에서 작업하면 돼요?",
+     "english": "Banjangnim, can we work in section 4 today again?",
+     "nepali": "बान्जाङनिम, आज पनि 4 नम्बर खण्डमा काम गरे हुन्छ?",
+     "page": 199
+    },
+    {
+     "korean": "아니요, 왕민 씨하고 장웨이 씨는 선탄장으로 가세요. 내일 석탄 출하를 해야 돼서 일손이 더 필요하대요.",
+     "english": "No, could you and Zhangwei please go to the coal washery? They said they need more workers because they have to ship the coal tomorrow.",
+     "nepali": "हुँदैन, तपाईं र झाङवेई कोइला धुने ठाउँमा जानुहोस्। भोलि कोइला पठाउनुपर्ने भएकाले कामदार अझ चाहियो रे।",
+     "page": 199
+    },
+    {
+     "korean": "선탄장이요? 거기서는 뭘 하면 돼요?",
+     "english": "The coal washery? What shall we do there?",
+     "nepali": "कोइला धुने ठाउँ? त्यहाँ के गर्ने?",
+     "page": 199
+    },
+    {
+     "korean": "선탄장에서는 큰 석탄을 부수고 불순물을 골라내야 돼요. 세척도 하고요. 내일까지 거기서 일하고 모레부터는 다시 4번 막장으로 오세요.",
+     "english": "In the coal washery we need to break up the large coal and pick out the impurities. We'll also need to clean it. Work there until tomorrow and come back to section 4 the day after.",
+     "nepali": "कोइला धुने ठाउँमा ठूलो कोइला फुटाएर फोहोर छान्नुपर्छ। सफा पनि गर्नुपर्छ। भोलिसम्म त्यहाँ काम गरेर पर्सि 4 नम्बर खण्डमा फर्कनुहोस्।",
+     "page": 199
+    },
+    {
+     "korean": "알겠습니다. 그런데 선탄장은 어디 있어요?",
+     "english": "Got it. But where is the coal washery?",
+     "nepali": "बुझें। तर कोइला धुने ठाउँ कहाँ छ?",
+     "page": 199
+    },
+    {
+     "korean": "갱구 오른쪽에 있어요.",
+     "english": "It's on the right side of the tunnel entrance.",
+     "nepali": "सुरुङको प्रवेशद्वारको दायाँतिर छ।",
+     "page": 199
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "채광 및 광석 운반 작업 관련 어휘",
+   "title_ne": "खानी र खनिज ढुवानी कार्यसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "바위에 구멍을 뚫다",
+     "english": "to drill a hole in the rock",
+     "nepali": "चट्टानमा प्वाल पार्नु",
+     "page": 200
+    },
+    {
+     "korean": "폭약을 설치하다",
+     "english": "to install explosives",
+     "nepali": "विस्फोटक पदार्थ राख्नु",
+     "page": 200
+    },
+    {
+     "korean": "발파하다/폭파하다",
+     "english": "to blast",
+     "nepali": "विस्फोट गर्नु",
+     "page": 200
+    },
+    {
+     "korean": "버럭을 골라내다",
+     "english": "to pick out impurities",
+     "nepali": "फोहोर छान्नु",
+     "page": 200
+    },
+    {
+     "korean": "지주를 세우다",
+     "english": "to set up supports",
+     "nepali": "टेवा खडा गर्नु",
+     "page": 200
+    },
+    {
+     "korean": "레일을 깔다",
+     "english": "to lay rails",
+     "nepali": "रेल बिछ्याउनु",
+     "page": 200
+    },
+    {
+     "korean": "석탄을 부수다/깨다",
+     "english": "to break up coal",
+     "nepali": "कोइला फुटाउनु",
+     "page": 200
+    },
+    {
+     "korean": "석탄을 퍼 올리다",
+     "english": "to scoop up coal",
+     "nepali": "कोइला उघाउनु",
+     "page": 200
+    },
+    {
+     "korean": "착암기",
+     "english": "rock drill",
+     "nepali": "चट्टान छेड्ने मेसिन",
+     "page": 200
+    },
+    {
+     "korean": "함마(해머)",
+     "english": "sledgehammer",
+     "nepali": "ठूलो हथौडा",
+     "page": 200
+    },
+    {
+     "korean": "컨베이어",
+     "english": "conveyor belt",
+     "nepali": "कन्भेयर बेल्ट",
+     "page": 200
+    },
+    {
+     "korean": "스크레이퍼",
+     "english": "scraper",
+     "nepali": "स्क्रेपर",
+     "page": 200
+    },
+    {
+     "korean": "덩어리",
+     "english": "lump",
+     "nepali": "डल्लो",
+     "page": 200
+    },
+    {
+     "korean": "채탄",
+     "english": "coal mining",
+     "nepali": "कोइला खनन",
+     "page": 200
+    },
+    {
+     "korean": "간격",
+     "english": "space, interval",
+     "nepali": "अन्तराल",
+     "page": 200
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "문법",
+   "title_ne": "व्याकरण",
+   "items": [
+    {
+     "korean": "‘-느라고’는 동사에 붙어 앞의 내용이 부정적인 결과에 대한 이유나 원인임을 나타낸다.",
+     "english": "‘-느라고’ is attached to a verb to indicate that the preceding content is the reason or cause for a negative result.",
+     "nepali": "‘-느라고’ क्रियामा जोडिएर अगाडिको कुरा नकारात्मक परिणामको कारण हो भन्ने जनाउँछ।",
+     "page": 201
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद 2",
+   "items": [
+    {
+     "korean": "왕민 씨, 이제 폭약을 설치해도 되겠지요?",
+     "english": "Wangmin, is it okay to install the explosives now?",
+     "nepali": "वाङमिन, अब विस्फोटक पदार्थ राखे हुन्छ?",
+     "page": 202
+    },
+    {
+     "korean": "네, 석탄이 거의 다 나온 것 같아요. 오늘은 석탄 덩어리가 크네요. 버럭도 많고요.",
+     "english": "Yes, it looks like we've gotten almost all of the coal out. The coal lumps are quite large today, and there are many impurities too.",
+     "nepali": "हुन्छ, कोइला झन्डै सबै निकालिसकेजस्तो छ। आज कोइलाका डल्ला निकै ठूला छन्, र फोहोर पनि धेरै छ।",
+     "page": 202
+    },
+    {
+     "korean": "그렇죠? 그러면 이번에는 폭약 설치 간격을 좀 좁게 해야 될 것 같네요.",
+     "english": "Yeah, right? Then this time I think we need to shorten the space between each explosive when we install them.",
+     "nepali": "हो र? त्यसो भए यस पटक विस्फोटक राख्दा प्रत्येक विस्फोटकबीचको अन्तराल छोटो बनाउनुपर्ला।",
+     "page": 202
+    },
+    {
+     "korean": "과장님이 폭약을 설치하시죠? 과장님 모시고 올까요?",
+     "english": "Shouldn't the gwajangnim install the explosives? Should I bring him here?",
+     "nepali": "ग्वाजाङनिमले विस्फोटक राख्नुपर्ने होइन? म उहाँलाई बोलाएर ल्याऊँ?",
+     "page": 202
+    },
+    {
+     "korean": "과장님은 지금 식사 중이세요. 다른 막장의 지주가 흔들려서 다시 설치하느라고 점심을 못 드셨대요. 식사 끝나면 이쪽으로 오실 거예요.",
+     "english": "The gwajangnim is currently having lunch. He said he couldn't eat because he had to reinstall the supports in another section since it was shaking. He will come here once he finishes eating.",
+     "nepali": "ग्वाजाङनिम अहिले खाना खाँदै हुनुहुन्छ। अर्को खण्डमा टेवा हल्लिएकाले फेरि राख्नुपरेर खाना खान पाउनुभएन रे। खाइसकेपछि यता आउनुहुन्छ।",
+     "page": 202
+    },
+    {
+     "korean": "그럼 기다리는 동안 버럭을 좀 골라내고 있을게요.",
+     "english": "Then I'll pick out some impurities while we wait.",
+     "nepali": "त्यसो भए पर्खंदा म केही फोहोर छान्छु।",
+     "page": 202
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "손발이 잘 맞아요.",
+     "english": "We work well together.",
+     "nepali": "हामी राम्ररी मिलेर काम गर्छौं।",
+     "page": 202
+    },
+    {
+     "korean": "투안 씨 팀은 항상 분위기가 좋은 것 같아요.",
+     "english": "I feel like Tuan's team always has a good atmosphere.",
+     "nepali": "तुआनको टोलीको वातावरण सधैं राम्रो लाग्छ।",
+     "page": 202
+    },
+    {
+     "korean": "네, 팀원들끼리 손발이 잘 맞아요.",
+     "english": "Yes, the team members work well together.",
+     "nepali": "हो, टोलीका सदस्यहरू राम्ररी मिलेर काम गर्छन्।",
+     "page": 202
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "전선 접속 방법",
+   "title_ne": "बिजुलीको तार जोड्ने तरिका",
+   "items": [
+    {
+     "korean": "전선 접속 방법",
+     "english": "Method of Connecting Electric Wires",
+     "nepali": "बिजुलीको तार जोड्ने तरिका",
+     "page": 203
+    },
+    {
+     "korean": "전선",
+     "english": "electrical wires",
+     "nepali": "बिजुलीको तार",
+     "page": 203
+    },
+    {
+     "korean": "안전장갑",
+     "english": "safety gloves",
+     "nepali": "सुरक्षा पन्जा",
+     "page": 203
+    },
+    {
+     "korean": "롱 노즈 플라이어",
+     "english": "long-nosed pliers",
+     "nepali": "लामो चुच्चे प्लास",
+     "page": 203
+    },
+    {
+     "korean": "자",
+     "english": "ruler",
+     "nepali": "रुलर",
+     "page": 203
+    },
+    {
+     "korean": "전선을 접속할 때는 먼저 안전장갑, 롱 노즈 플라이어, 자를 준비합니다.",
+     "english": "When connecting electrical wires, first prepare safety gloves, long-nose pliers, and a ruler.",
+     "nepali": "बिजुलीको तार जोड्दा पहिले सुरक्षा पन्जा, लामो चुच्चे प्लास र रुलर तयार गर्नुहोस्।",
+     "page": 203
+    },
+    {
+     "korean": "전선을 접속하기 전에 안전을 위하여 안전장갑을 착용하고 전원에서 전선을 분리합니다. 전선이 전원에 연결된 상태에서 작업을 하거나 젖은 손으로 작업을 하면 감전 사고가 발생할 수 있기 때문에 위험합니다.",
+     "english": "Before connecting the electrical wires, put on safety gloves and disconnect the wires from the power source for safety. It can be dangerous to work with wires still connected to the power source or with wet hands, as this may cause electrical shock.",
+     "nepali": "बिजुलीको तार जोड्नुअघि सुरक्षाका लागि सुरक्षा पन्जा लगाउनुहोस् र तारलाई बिजुलीको स्रोतबाट छुटाउनुहोस्। तार बिजुलीको स्रोतमा जोडिएकै अवस्थामा वा भिजेको हातले काम गर्नु खतरनाक हुन सक्छ, किनभने यसले बिजुलीको झट्का लाग्न सक्छ।",
+     "page": 203
+    },
+    {
+     "korean": "그다음 자를 이용하여 한쪽 전선의 끝부분에서 6cm 정도 되는 위치를 재고, 롱 노즈 플라이어를 사용하여 전선 피복을 벗깁니다. 그리고 다른 전선도 동일한 방법으로 피복을 벗깁니다.",
+     "english": "Next, use a ruler to measure approximately 6 cm from the end of one wire and strip the insulation using the long-nose pliers. Repeat the same process for the other wire.",
+     "nepali": "त्यसपछि रुलरले एउटा तारको छेउबाट लगभग 6 cm नापेर लामो चुच्चे प्लासले इन्सुलेसन ताछ्नुहोस्। अर्को तारमा पनि उही प्रक्रिया दोहोर्याउनुहोस्।",
+     "page": 203
+    },
+    {
+     "korean": "다음으로 롱 노즈 플라이어를 사용하여 피복을 벗겨낸 두 개의 구리선을 트위스트 방식으로 묶습니다. 두 구리선은 간격이 생기지 않도록 촘촘하게 묶어야 하고, 다 묶은 뒤에는 구리선의 끝부분은 롱 노즈 플라이어를 사용하여 깔끔하게 고정시켜야 합니다.",
+     "english": "Next, use long-nose pliers to twist the two stripped copper wires together. The wires should be twisted tightly to avoid any gaps, and once twisted, the ends of the copper wires should be neatly secured with the long-nose pliers.",
+     "nepali": "त्यसपछि लामो चुच्चे प्लासले इन्सुलेसन ताछिएका दुई तामाका तार सँगै बटार्नुहोस्। खाली ठाउँ नहोस् भनेर तार कसिलो बटार्नुपर्छ, र बटारिसकेपछि तामाका तारका छेउ लामो चुच्चे प्लासले सफासँग कस्नुपर्छ।",
+     "page": 203
+    }
+   ]
+  }
+ ]
+}

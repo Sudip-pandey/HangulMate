@@ -1,0 +1,467 @@
+{
+ "chapter": 37,
+ "title_ko": "기계 가공",
+ "title_ne": "मेसिन प्रशोधन",
+ "title_en": "Machine Processing",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "기계 작동 방법에 대해 말할 수 있다.",
+     "english": "Can talk about how to operate a machine.",
+     "nepali": "मेसिन सञ्चालन गर्ने तरिकाबारे कुरा गर्न सकिन्छ।",
+     "page": 76
+    },
+    {
+     "korean": "기구와 작업에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about tools and tasks.",
+     "nepali": "औजार र कामबारे सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 76
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "기계 작동 관련 어휘",
+   "title_ne": "मेसिन सञ्चालनसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "작동하다",
+     "english": "to operate",
+     "nepali": "सञ्चालन हुनु",
+     "page": 77
+    },
+    {
+     "korean": "멈추다",
+     "english": "to stop",
+     "nepali": "रोकिनु",
+     "page": 77
+    },
+    {
+     "korean": "전원을 켜다",
+     "english": "to turn on the power",
+     "nepali": "पावर खोल्नु",
+     "page": 77
+    },
+    {
+     "korean": "전원을 끄다",
+     "english": "to turn off the power",
+     "nepali": "पावर बन्द गर्नु",
+     "page": 77
+    },
+    {
+     "korean": "스위치를 올리다",
+     "english": "to turn on the switch",
+     "nepali": "स्विच खोल्नु",
+     "page": 77
+    },
+    {
+     "korean": "스위치를 내리다",
+     "english": "to turn off the switch",
+     "nepali": "स्विच बन्द गर्नु",
+     "page": 77
+    },
+    {
+     "korean": "레버를 당기다",
+     "english": "to pull the lever",
+     "nepali": "लिभर तान्नु",
+     "page": 77
+    },
+    {
+     "korean": "레버를 밀다",
+     "english": "to push the lever",
+     "nepali": "लिभर धकेल्नु",
+     "page": 77
+    },
+    {
+     "korean": "부품을 장착하다/끼우다",
+     "english": "to install/insert a part",
+     "nepali": "पार्ट जडान गर्नु/घुसाउनु",
+     "page": 77
+    },
+    {
+     "korean": "부품을 해체하다/빼다",
+     "english": "to disassemble/remove a part",
+     "nepali": "पार्ट खोल्नु/झिक्नु",
+     "page": 77
+    },
+    {
+     "korean": "(버튼을) 누르다",
+     "english": "to press (a button)",
+     "nepali": "थिच्नु (बटन)",
+     "page": 77
+    },
+    {
+     "korean": "(핸들을) 돌리다",
+     "english": "to turn (a handle)",
+     "nepali": "घुमाउनु (ह्यान्डल)",
+     "page": 77
+    },
+    {
+     "korean": "좌",
+     "english": "left",
+     "nepali": "बायाँ",
+     "page": 77
+    },
+    {
+     "korean": "우",
+     "english": "right",
+     "nepali": "दायाँ",
+     "page": 77
+    },
+    {
+     "korean": "상",
+     "english": "up",
+     "nepali": "माथि",
+     "page": 77
+    },
+    {
+     "korean": "하",
+     "english": "down",
+     "nepali": "तल",
+     "page": 77
+    },
+    {
+     "korean": "회전",
+     "english": "rotation",
+     "nepali": "घुमाइ",
+     "page": 77
+    },
+    {
+     "korean": "밀리다",
+     "english": "to be delayed",
+     "nepali": "ढिलो हुनु",
+     "page": 77
+    },
+    {
+     "korean": "우선",
+     "english": "first of all",
+     "nepali": "सबैभन्दा पहिले",
+     "page": 77
+    },
+    {
+     "korean": "이물질",
+     "english": "foreign substance",
+     "nepali": "बाहिरी पदार्थ",
+     "page": 77
+    },
+    {
+     "korean": "끼다",
+     "english": "to get stuck",
+     "nepali": "अड्किनु",
+     "page": 77
+    },
+    {
+     "korean": "제대로",
+     "english": "properly",
+     "nepali": "राम्रोसँग",
+     "page": 77
+    },
+    {
+     "korean": "점검하다",
+     "english": "to inspect",
+     "nepali": "जाँच गर्नु",
+     "page": 77
+    },
+    {
+     "korean": "아무리",
+     "english": "no matter how",
+     "nepali": "जतिसुकै भए पनि",
+     "page": 77
+    },
+    {
+     "korean": "환풍기",
+     "english": "ventilator",
+     "nepali": "भेन्टिलेटर",
+     "page": 77
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-아도/어도",
+   "title_ne": "-아도/어도",
+   "items": [
+    {
+     "korean": "-아도/어도",
+     "english": "‘-아도/어도’ is attached to a verb or adjective to express that the following content goes against the expectations of the preceding content.",
+     "nepali": "‘-아도/어도’ क्रिया वा विशेषणमा जोडिएर पछाडिको कुरा अगाडिको कुरामा आधारित अपेक्षाविपरीत भएको जनाउँछ।",
+     "page": 78
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद १",
+   "items": [
+    {
+     "korean": "반장님, 기계가 자꾸 멈춰서 작업이 많이 밀렸어요.",
+     "english": "Banjangnim, the machine keeps stopping, so it's delaying the work a lot.",
+     "nepali": "बान्जाङनिम, मेसिन बारम्बार रोकिएर काम धेरै ढिलो भएको छ।",
+     "page": 79
+    },
+    {
+     "korean": "어제까지는 괜찮았는데 갑자기 왜요? 우선 전원부터 끄세요.",
+     "english": "It was fine only yesterday. What happened? First, turn off the power.",
+     "nepali": "हिजोसम्म ठीक थियो, अचानक के भयो? पहिले पावर बन्द गर्नुहोस्।",
+     "page": 79
+    },
+    {
+     "korean": "오전에는 문제가 없었는데 오후 작업 때부터 작동이 잘 안 돼요.",
+     "english": "There was no problem in the morning, but since the afternoon, the machine hasn't been working well.",
+     "nepali": "बिहान समस्या थिएन, तर दिउँसोको कामदेखि सञ्चालन राम्रो भएको छैन।",
+     "page": 79
+    },
+    {
+     "korean": "아, 여기에 이물질이 껴 있네요. 작업 전에 점검 안 했어요?",
+     "english": "Ah, there's some foreign substance stuck here. Didn't you inspect it before starting work?",
+     "nepali": "आ, यहाँ बाहिरी पदार्थ अड्किएको रहेछ। कामअघि जाँच गर्नुभएन?",
+     "page": 79
+    },
+    {
+     "korean": "죄송합니다. 오늘은 작업할 게 많아서 제대로 점검을 못 했어요.",
+     "english": "Sorry. There's so much work today that I couldn't inspect it properly.",
+     "nepali": "माफ गर्नुहोस्। आज काम धेरै भएकाले राम्रोसँग जाँच गर्न सकिनँ।",
+     "page": 79
+    },
+    {
+     "korean": "아무리 바빠도 작업 전에 꼼꼼하게 점검해야 돼요. 잘못하면 사고가 날 수 있어요.",
+     "english": "No matter how busy you are, you need to inspect the machine thoroughly before starting. Otherwise, it could lead to an accident.",
+     "nepali": "जतिसुकै व्यस्त भए पनि कामअघि चिटिक्कसँग जाँच गर्नुपर्छ। नत्र दुर्घटना हुन सक्छ।",
+     "page": 79
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "기구와 용도 관련 어휘",
+   "title_ne": "औजार र तिनका प्रयोगसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "공작물을 갈다",
+     "english": "to grind a workpiece",
+     "nepali": "कार्यवस्तु घोट्नु",
+     "page": 80
+    },
+    {
+     "korean": "도려내다",
+     "english": "to carve",
+     "nepali": "कुँद्नु",
+     "page": 80
+    },
+    {
+     "korean": "철판을 구부리다",
+     "english": "to bend a metal plate",
+     "nepali": "फलामे पाता बङ्ग्याउनु",
+     "page": 80
+    },
+    {
+     "korean": "철판을 찍어 내다",
+     "english": "to stamp a metal plate",
+     "nepali": "फलामे पाता छाप्नु",
+     "page": 80
+    },
+    {
+     "korean": "밀링 머신",
+     "english": "milling machine",
+     "nepali": "मिलिङ मेसिन",
+     "page": 80
+    },
+    {
+     "korean": "선반 기계",
+     "english": "lathe machine",
+     "nepali": "लेथ मेसिन",
+     "page": 80
+    },
+    {
+     "korean": "프레스 기계",
+     "english": "press machine",
+     "nepali": "प्रेस मेसिन",
+     "page": 80
+    },
+    {
+     "korean": "깎다",
+     "english": "to trim",
+     "nepali": "काटेर मिलाउनु",
+     "page": 80
+    },
+    {
+     "korean": "압축하다",
+     "english": "to compress",
+     "nepali": "थिचेर खुम्च्याउनु",
+     "page": 80
+    },
+    {
+     "korean": "자르다",
+     "english": "to cut",
+     "nepali": "काट्नु",
+     "page": 80
+    },
+    {
+     "korean": "구멍을 내다/뚫다",
+     "english": "to drill holes",
+     "nepali": "प्वाल पार्नु",
+     "page": 80
+    },
+    {
+     "korean": "드릴링머신",
+     "english": "drilling machine",
+     "nepali": "ड्रिलिङ मेसिन",
+     "page": 80
+    },
+    {
+     "korean": "전동커터기",
+     "english": "electric cutter",
+     "nepali": "विद्युतीय कटर",
+     "page": 80
+    },
+    {
+     "korean": "에어컴프레서",
+     "english": "air compressor",
+     "nepali": "एयर कम्प्रेसर",
+     "page": 80
+    },
+    {
+     "korean": "먼지를 떨다",
+     "english": "to dust off",
+     "nepali": "धुलो झार्नु",
+     "page": 80
+    },
+    {
+     "korean": "칩",
+     "english": "chip",
+     "nepali": "चिप्स",
+     "page": 80
+    },
+    {
+     "korean": "도면",
+     "english": "blueprint",
+     "nepali": "नक्सा (ब्लुप्रिन्ट)",
+     "page": 80
+    },
+    {
+     "korean": "정확하다",
+     "english": "to be accurate",
+     "nepali": "ठीक/सटीक हुनु",
+     "page": 80
+    },
+    {
+     "korean": "양",
+     "english": "quantity",
+     "nepali": "परिमाण",
+     "page": 80
+    },
+    {
+     "korean": "낫다",
+     "english": "to be better",
+     "nepali": "राम्रो हुनु",
+     "page": 80
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-자고 하다",
+   "title_ne": "-자고 하다",
+   "items": [
+    {
+     "korean": "-자고 하다",
+     "english": "‘-자고 하다’ is attached to a verb when relaying a suggestion made by someone else to do something together.",
+     "nepali": "‘-자고 하다’ क्रियामा जोडिएर अरूले सँगै गरौं भनेर गरेको अनुरोध सुनाउँदा प्रयोग हुन्छ।",
+     "page": 81
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद २",
+   "items": [
+    {
+     "korean": "아궁 씨, 반장님이 오후에 철판에 구멍 뚫는 작업을 하자고 하셨어요. 여기 이 도면을 보고 구멍 좀 뚫어 주세요.",
+     "english": "Agung, the banjangnim said we should work on drilling holes in the metal plate this afternoon. Could you look at this blueprint and drill the holes?",
+     "nepali": "आगुङ, बान्जाङनिमले दिउँसो फलामे पातामा प्वाल पार्ने काम गरौं भन्नुभयो। यो नक्सा हेरेर प्वाल पारिदिनुहोस्।",
+     "page": 82
+    },
+    {
+     "korean": "네, 알겠습니다. 밀링 머신으로 하면 되지요?",
+     "english": "Yes, understood. I should use the milling machine, right?",
+     "nepali": "हुन्छ, बुझेँ। मिलिङ मेसिनले गरे हुन्छ?",
+     "page": 82
+    },
+    {
+     "korean": "이건 밀링 머신보다 드릴링머신으로 하는 게 좋을 거예요.",
+     "english": "It's better to use the drilling machine for this job than the milling machine.",
+     "nepali": "यो मिलिङ मेसिनभन्दा ड्रिलिङ मेसिनले गर्नु राम्रो हुन्छ।",
+     "page": 82
+    },
+    {
+     "korean": "그래요? 밀링 머신이 정확하지 않아요?",
+     "english": "Really? Isn't the milling machine accurate?",
+     "nepali": "हो र? मिलिङ मेसिन सटीक हुँदैन र?",
+     "page": 82
+    },
+    {
+     "korean": "네, 맞아요. 그런데 오늘은 양이 많고 구멍을 뚫기만 하면 되니까 드릴링머신으로 하는 게 나아요.",
+     "english": "Yes, it is, but since we have a large quantity today and just need to drill holes, the drilling machine is better.",
+     "nepali": "हो, तर आज परिमाण धेरै छ र प्वाल मात्र पार्नुपर्ने भएकाले ड्रिलिङ मेसिनले गर्नु राम्रो हुन्छ।",
+     "page": 82
+    },
+    {
+     "korean": "아, 밀링 머신은 꼼꼼하게 작업할 때 쓰는 게 좋다고 하셨지요? 알겠습니다. 드릴링머신으로 작업할게요.",
+     "english": "Ah, you said the milling machine is better for detailed work, right? Understood. I'll use the drilling machine for this job.",
+     "nepali": "आ, मिलिङ मेसिन चिटिक्कसँग काम गर्दा प्रयोग गर्नु राम्रो हुन्छ भन्नुभएको हो? बुझेँ। ड्रिलिङ मेसिनले काम गर्नेछु।",
+     "page": 82
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "부족한 게 많습니다.",
+   "title_ne": "अझै धेरै कमी छ।",
+   "items": [
+    {
+     "korean": "부족한 게 많습니다.",
+     "english": "I still have much to learn.",
+     "nepali": "अझै धेरै कमी छ।",
+     "page": 82
+    },
+    {
+     "korean": "일을 참 잘하네요. 이제 내가 배워야겠어요.",
+     "english": "You're really good at your work. Now I must learn from you.",
+     "nepali": "काम साँच्चै राम्रो गर्नुहुँदो रहेछ। अब मैले सिक्नुपर्छ।",
+     "page": 82
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "한국의 가전제품",
+   "title_ne": "कोरियाका घरायसी उपकरणहरू",
+   "items": [
+    {
+     "korean": "한국의 가전제품은 최신 기능과 세련된 디자인을 바탕으로 세계인들의 사랑을 받고 있습니다. 삼성과 LG가 한국 가전제품의 대표적인 브랜드인데, 텔레비전(TV), 냉장고, 세탁기, 에어컨, 청소기, 전자레인지 등과 같은 다양한 가전제품이 전 세계 가전제품 시장을 휩쓸고 있습니다. 2023년 미국 가전제품 시장 점유율을 보면 이 두 회사의 점유율이 40%를 차지할 정도로 한국의 가전제품은 인기가 많습니다.",
+     "english": "Korean home appliances are loved by people around the world for their latest functions and sophisticated design. Samsung and LG are the leading brands in Korean home appliances, with a range of products such as televisions, refrigerators, washing machines, air conditioners, vacuum cleaners, and microwaves dominating the global market. In 2023, Korean home appliances were so popular that Samsung and LG together held a 40% share of the U.S. home appliance market.",
+     "nepali": "कोरियाका घरायसी उपकरणहरू नवीनतम कार्य र परिष्कृत डिजाइनका कारण विश्वभरका मानिसले मन पराउँछन्। सामसुङ र LG कोरियाली घरायसी उपकरणका प्रतिनिधि ब्रान्ड हुन्, टेलिभिजन (TV), फ्रिज, वासिङ मेसिन, एयर कन्डिसनर, भ्याकुम क्लिनर, माइक्रोवेभजस्ता विभिन्न घरायसी उपकरणले विश्व घरायसी उपकरण बजारमा कब्जा गरेका छन्। सन् २०२३ मा अमेरिकी घरायसी उपकरण बजार हिस्सेदारी हेर्दा यी दुई कम्पनीको हिस्सा ४०% पुग्ने गरी कोरियाली घरायसी उपकरण लोकप्रिय छन्।",
+     "page": 83
+    },
+    {
+     "korean": "한국의 가전제품은 IoT(Internet of Things, 사물인터넷) 등의 첨단 기술을 활용한 스마트 기능도 잘 갖추고 있어 사용자가 더욱 편리하게 사용할 수 있습니다. 예를 들어, 사용자가 집 근처에 오면 에어컨이 자동으로 켜져서 더운 날 집에 들어가서 바로 땀을 식힐 수 있습니다. 냉장고에는 원격 제어 기능뿐만 아니라 식품의 재고를 관리하고 유통 기한을 알려 주며 레시피를 추천하는 등의 스마트 기능이 탑재되어 있습니다.",
+     "english": "Korean home appliances are well-equipped with smart features that utilize advanced technologies such as the Internet of Things (IoT), enhancing user convenience. For example, air conditioners can automatically turn on when a user approaches their home, allowing them to enter a cool environment on a hot day. Refrigerators come with remote control capabilities and smart features that manage food inventory, notify users of expiration dates, and even recommend recipes.",
+     "nepali": "कोरियाका घरायसी उपकरणहरूमा IoT (Internet of Things, इन्टरनेट अफ थिङ्स) जस्ता उन्नत प्रविधि प्रयोग गरिएको स्मार्ट कार्य राम्रोसँग सुसज्जित छ, जसले प्रयोगकर्ता अझ सुविधाजनक रूपमा प्रयोग गर्न सक्छन्। उदाहरणका लागि, प्रयोगकर्ता घर नजिक आउँदा एयर कन्डिसनर स्वतः खोलिएर गर्मी दिनमा भित्र पसेर तुरुन्तै चिसो हुन सकिन्छ। फ्रिजमा रिमोट नियन्त्रण कार्यका साथै खानाको मौज्दात व्यवस्थापन गर्ने, म्याद सकिने मिति जानकारी दिने र रेसिपी सिफारिस गर्नेसम्मका स्मार्ट कार्यहरू जडान गरिएका छन्।",
+     "page": 83
+    },
+    {
+     "korean": "한편 최근에는 디자인과 기능을 소비자의 취향에 맞춘 비스포크(bespoke) 가전제품들이 출시되어, 한국 제품의 인지도를 더욱 높이고 있습니다. 비스포크 냉장고는 색상과 소재뿐만 아니라 냉동실과 냉장실의 위치를 소비자가 선택할 수 있고, 제균 및 탈취 기능이나 쇼케이스(홈바)의 탑재 여부도 소비자가 결정할 수 있습니다.",
+     "english": "Lately, Bespoke home appliances have been introduced, catering to consumers' preferences in both design and functionality, further enhancing the recognition of Korean products. Bespoke refrigerators allow consumers to choose not only the color and material but also the placement of the freezer and refrigerator compartments. Additionally, users can decide whether to include features such as sterilization and deodorization functions or a home bar.",
+     "nepali": "अर्कोतर्फ, हालै डिजाइन र कार्य उपभोक्ताको रुचिअनुसार मिलाइएका बिस्पोक (bespoke) घरायसी उपकरणहरू बजारमा आएर कोरियाली उत्पादनको पहिचान अझ बढाइरहेका छन्। बिस्पोक फ्रिजमा रङ र सामग्री मात्र होइन, फ्रिजर र फ्रिज कोठाको स्थान पनि उपभोक्ताले छनोट गर्न सक्छन्। साथै, कीटाणुनाशक र दुर्गन्ध हटाउने कार्य वा सोकेस (होमबार) जडान गर्ने वा नगर्ने पनि उपभोक्ताले निर्णय गर्न सक्छन्।",
+     "page": 83
+    }
+   ]
+  }
+ ]
+}

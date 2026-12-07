@@ -1,0 +1,407 @@
+{
+  "chapter": 57,
+  "title_ko": "고용허가제",
+  "title_ne": "रोजगार अनुमति प्रणाली",
+  "title_en": "Employment Permit System",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "고용허가제의 업종에 대해 말할 수 있다.",
+          "english": "Can talk about the industries under the employment permit system.",
+          "nepali": "रोजगार अनुमति प्रणाली अन्तर्गतका उद्योगहरूबारे कुरा गर्न सकिन्छ।",
+          "page": 276
+        },
+        {
+          "korean": "고용허가제 취업 절차에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about the employment permit system job procedures.",
+          "nepali": "रोजगार अनुमति प्रणालीको रोजगार प्रक्रियाबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 276
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "고용허가제의 업종",
+      "title_ne": "रोजगार अनुमति प्रणालीका उद्योगहरू",
+      "items": [
+        {
+          "korean": "제조업",
+          "english": "manufacturing",
+          "nepali": "उत्पादन उद्योग",
+          "page": 277
+        },
+        {
+          "korean": "건설업",
+          "english": "construction",
+          "nepali": "निर्माण उद्योग",
+          "page": 277
+        },
+        {
+          "korean": "농업",
+          "english": "agriculture",
+          "nepali": "कृषि",
+          "page": 277
+        },
+        {
+          "korean": "축산업",
+          "english": "livestock",
+          "nepali": "पशुपालन",
+          "page": 277
+        },
+        {
+          "korean": "어업",
+          "english": "fishery",
+          "nepali": "माछापालन",
+          "page": 277
+        },
+        {
+          "korean": "조선업",
+          "english": "shipbuilding",
+          "nepali": "जहाज निर्माण",
+          "page": 277
+        },
+        {
+          "korean": "임업",
+          "english": "forestry",
+          "nepali": "वन उद्योग",
+          "page": 277
+        },
+        {
+          "korean": "광업",
+          "english": "mining",
+          "nepali": "खानी उद्योग",
+          "page": 277
+        },
+        {
+          "korean": "서비스업",
+          "english": "service",
+          "nepali": "सेवा उद्योग",
+          "page": 277
+        },
+        {
+          "korean": "호텔·콘도업",
+          "english": "hotel and condo business",
+          "nepali": "होटल तथा कन्डो व्यवसाय",
+          "page": 277
+        },
+        {
+          "korean": "음식서비스업",
+          "english": "food service",
+          "nepali": "खाना सेवा उद्योग",
+          "page": 277
+        },
+        {
+          "korean": "업종",
+          "english": "industry type",
+          "nepali": "उद्योगको प्रकार",
+          "page": 277
+        },
+        {
+          "korean": "가산점",
+          "english": "extra point",
+          "nepali": "थप अङ्क",
+          "page": 277
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-는/(으)ㄴ 줄 알았다, 몰랐다",
+      "title_ne": "-रहेछ भन्ने ठानेको थिएँ / थाहा थिएन",
+      "items": [
+        {
+          "korean": "-는/(으)ㄴ 줄 알았다, 몰랐다",
+          "english": "‘-는/(으)ㄴ 줄 알았다’ is used when you realize that you had perceived a situation differently from reality. ‘-는/(으)ㄴ 줄 몰랐다’ is used when you realize that you had not recognized a certain situation.",
+          "nepali": "‘-는/(으)ㄴ 줄 알았다’ कुनै अवस्था वास्तविकताभन्दा फरक बुझेको रहेछु भनेर थाहा पाउँदा प्रयोग हुन्छ। ‘-는/(으)ㄴ 줄 몰랐다’ कुनै अवस्था थाहा पाएको रहेनछु भनेर थाहा पाउँदा प्रयोग हुन्छ।",
+          "page": 278
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "안녕하세요? 저, 한국에서 일하고 싶어서 왔는데요.",
+          "english": "Hello, I'm here because I want to work in Korea.",
+          "nepali": "नमस्ते, म कोरियामा काम गर्न चाहेर आएको हुँ।",
+          "page": 279
+        },
+        {
+          "korean": "그래요? 이쪽으로 앉으세요. 무슨 업종에서 일하고 싶으세요? 제조업, 농업, 어업, 건설업 여러 업종이 있어요.",
+          "english": "Really? Please take a seat. In which industry do you want to work? There are several industries like manufacturing, agriculture, fishery, and construction.",
+          "nepali": "हो र? बस्नुहोस्। कुन उद्योगमा काम गर्न चाहनुहुन्छ? उत्पादन, कृषि, माछापालन, निर्माणजस्ता धेरै उद्योग छन्।",
+          "page": 279
+        },
+        {
+          "korean": "어, 건설업이 있는 줄 몰랐어요. 건설업을 신청해도 돼요?",
+          "english": "Oh, I didn't know the construction was included. Can I apply for that?",
+          "nepali": "ओहो, निर्माण उद्योग पनि छ भन्ने थाहा थिएन। त्यसका लागि आवेदन दिन सक्छु?",
+          "page": 279
+        },
+        {
+          "korean": "그럼요. 혹시 비슷한 일을 해 본 적이 있어요?",
+          "english": "Of course. Do you by chance have similar work experience?",
+          "nepali": "अवश्य। के तपाईंसँग यस्तै कामको अनुभव छ?",
+          "page": 279
+        },
+        {
+          "korean": "네, 예전에 건물을 짓는 일을 해 본 적이 있어서 잘할 수 있을 것 같아요.",
+          "english": "Yes, I worked in constructing buildings before, so I think I'll do well.",
+          "nepali": "छ, पहिले भवन निर्माणको काम गरेको छु, त्यसैले राम्रो गर्न सक्छु जस्तो लाग्छ।",
+          "page": 279
+        },
+        {
+          "korean": "잘됐네요. 같은 업종에서 일해 본 경험이 있으면 가산점을 받을 수 있어요.",
+          "english": "That's great. You can get extra points if you have experience in the same industry.",
+          "nepali": "राम्रो भयो। उही उद्योगमा अनुभव भए थप अङ्क पाउन सकिन्छ।",
+          "page": 279
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "고용허가제 취업 절차",
+      "title_ne": "रोजगार अनुमति प्रणालीबाट रोजगार पाउने प्रक्रिया",
+      "items": [
+        {
+          "korean": "1차 평가",
+          "english": "1st round test",
+          "nepali": "पहिलो चरणको परीक्षा",
+          "page": 280
+        },
+        {
+          "korean": "한국어능력시험(EPS-TOPIK)",
+          "english": "Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK)",
+          "nepali": "रोजगार अनुमति प्रणाली - कोरियाली भाषा दक्षता परीक्षा (EPS-TOPIK)",
+          "page": 280
+        },
+        {
+          "korean": "한국어능력시험(EPS-TOPIK)을 봅니다.",
+          "english": "Job seekers take the Employment Permit System - Test of Proficiency in Korean (EPS-TOPIK)",
+          "nepali": "रोजगार खोज्नेहरूले रोजगार अनुमति प्रणाली - कोरियाली भाषा दक्षता परीक्षा (EPS-TOPIK) दिन्छन्।",
+          "page": 280
+        },
+        {
+          "korean": "2차 평가",
+          "english": "2nd round test",
+          "nepali": "दोस्रो चरणको परीक्षा",
+          "page": 280
+        },
+        {
+          "korean": "기능 시험",
+          "english": "skills test",
+          "nepali": "सीप परीक्षा",
+          "page": 280
+        },
+        {
+          "korean": "기초 기능과 체력 및 면접 평가를 받습니다.",
+          "english": "Evaluations are received for basic skills and physical ability, and an interview is conducted.",
+          "nepali": "आधारभूत सीप र शारीरिक क्षमताको मूल्याङ्कन हुन्छ र अन्तर्वार्ता लिइन्छ।",
+          "page": 280
+        },
+        {
+          "korean": "구직자 명부 작성 및 송부",
+          "english": "request and forwarding of job seekers roster",
+          "nepali": "रोजगार खोज्नेहरूको सूची माग र पठाउने",
+          "page": 280
+        },
+        {
+          "korean": "합격한 사람들의 구직자 명부를 작성해서 한국에 보냅니다.",
+          "english": "Roster of job seekers who passed is requested and sent to Korea.",
+          "nepali": "उत्तीर्ण रोजगार खोज्नेहरूको सूची माग गरी कोरिया पठाइन्छ।",
+          "page": 280
+        },
+        {
+          "korean": "표준근로계약 체결",
+          "english": "signing of a standard labor contract",
+          "nepali": "मानक श्रम सम्झौतामा हस्ताक्षर",
+          "page": 280
+        },
+        {
+          "korean": "한국에서 일할 회사와 근로 계약을 합니다.",
+          "english": "A labor contract is signed with a company in Korea.",
+          "nepali": "कोरियाको कम्पनीसँग श्रम सम्झौता गरिन्छ।",
+          "page": 280
+        },
+        {
+          "korean": "사전 취업 교육",
+          "english": "pre-employment training",
+          "nepali": "रोजगारपूर्व तालिम",
+          "page": 280
+        },
+        {
+          "korean": "한국에 가기 전 한국어와 한국문화, 법률, 산업안전 등에 대해 교육을 받습니다.",
+          "english": "Before going to Korea, workers receive training on Korean language, Korean culture, law, and industry safety.",
+          "nepali": "कोरिया जानुअघि कामदारहरूले कोरियाली भाषा, कोरियाली संस्कृति, कानुन र उद्योग सुरक्षाबारे तालिम पाउँछन्।",
+          "page": 280
+        },
+        {
+          "korean": "입국 및 취업 교육",
+          "english": "arrival and employment training",
+          "nepali": "आगमन तथा रोजगार तालिम",
+          "page": 280
+        },
+        {
+          "korean": "한국에 입국한 다음 직장 문화, 관계 법령 등에 관한 교육을 받습니다.",
+          "english": "After arriving in Korea, workers receive training on workplace culture, relevant laws, etc.",
+          "nepali": "कोरिया पुगेपछि कामदारहरूले कार्यस्थल संस्कृति, सम्बन्धित कानुन आदिबारे तालिम पाउँछन्।",
+          "page": 280
+        },
+        {
+          "korean": "사업장 배치",
+          "english": "job placement",
+          "nepali": "कार्यस्थलमा नियुक्ति",
+          "page": 280
+        },
+        {
+          "korean": "계약한 회사에 배치되어 일을 시작합니다.",
+          "english": "Workers are assigned to a company and start working.",
+          "nepali": "कामदारहरू कम्पनीमा नियुक्त भएर काम सुरु गर्छन्।",
+          "page": 280
+        },
+        {
+          "korean": "비자",
+          "english": "visa",
+          "nepali": "भिसा",
+          "page": 280
+        },
+        {
+          "korean": "신입 사원",
+          "english": "new employee",
+          "nepali": "नयाँ कर्मचारी",
+          "page": 280
+        },
+        {
+          "korean": "공지",
+          "english": "notice",
+          "nepali": "सूचना",
+          "page": 280
+        },
+        {
+          "korean": "훨씬",
+          "english": "much (more)",
+          "nepali": "धेरै (बढी)",
+          "page": 280
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-게 되다",
+      "title_ne": "हुन पुग्नु",
+      "items": [
+        {
+          "korean": "-게 되다",
+          "english": "‘-게 되다’ is usually attached to a verb and indicates that a situation or state changes due to external factors, resulting in a certain outcome.",
+          "nepali": "‘-게 되다’ प्रायः क्रियामा जोडिन्छ र बाह्य कारणले अवस्था वा स्थिति परिवर्तन भएर कुनै परिणाम आएको जनाउँछ।",
+          "page": 281
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "선생님, 저 시험에 합격해서 한국에 일하러 가게 되었어요.",
+          "english": "I passed the test and I'm going to work in Korea.",
+          "nepali": "म परीक्षा उत्तीर्ण भएर कोरियामा काम गर्न जान लागेको छु।",
+          "page": 282
+        },
+        {
+          "korean": "정말 축하해요. 그런데 어디에서 일하게 되었어요?",
+          "english": "Congratulations. But where will you be working?",
+          "nepali": "बधाई छ। तर कहाँ काम गर्नुहुन्छ?",
+          "page": 282
+        },
+        {
+          "korean": "어제 부산에 있는 조선소하고 근로계약을 했어요.",
+          "english": "Yesterday I signed a contract with a shipyard in Busan.",
+          "nepali": "हिजो बुसानको जहाज कारखानासँग सम्झौता गरेँ।",
+          "page": 282
+        },
+        {
+          "korean": "한국에 가기 전에 비자도 신청하고 교육도 받아야 해서 정말 바쁘겠네요.",
+          "english": "You must be really busy since you need to apply for a visa and receive training before going to Korea.",
+          "nepali": "कोरिया जानुअघि भिसाका लागि आवेदन दिनुपर्ने र तालिम लिनुपर्ने भएकाले धेरै व्यस्त हुनुहुन्छ होला।",
+          "page": 282
+        },
+        {
+          "korean": "네, 한국 생활이 너무 기대돼요. 한국에서 살면 한국어도 더 잘하게 되겠죠?",
+          "english": "Yes, I'm really excited for Korean life. While living in Korea I'm sure my Korean will get better, right?",
+          "nepali": "हो, कोरियाली जीवनका लागि धेरै उत्साहित छु। कोरियामा बस्दा मेरो कोरियाली भाषा राम्रो हुन्छ, होइन?",
+          "page": 282
+        },
+        {
+          "korean": "그럼요. 지금보다 훨씬 잘하게 될 거예요.",
+          "english": "Of course. Your Korean will get much better than now.",
+          "nepali": "अवश्य। तपाईंको कोरियाली भाषा अहिलेभन्दा धेरै राम्रो हुन्छ।",
+          "page": 282
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "큰일 날 뻔했네요.",
+          "english": "That was a close call.",
+          "nepali": "झण्डै ठूलो दुर्घटना भयो।",
+          "page": 282
+        },
+        {
+          "korean": "출근할 때 버스 안에서 넘어졌어요.",
+          "english": "I fell down on the bus on my way to work.",
+          "nepali": "काममा जाँदा बसमा लडेँ।",
+          "page": 282
+        },
+        {
+          "korean": "큰일 날 뻔했네요. 괜찮아요?",
+          "english": "That was a close call. Are you okay?",
+          "nepali": "झण्डै ठूलो दुर्घटना भयो। तपाईं ठीक हुनुहुन्छ?",
+          "page": 282
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "고용허가제",
+      "title_ne": "रोजगार अनुमति प्रणाली (EPS)",
+      "items": [
+        {
+          "korean": "고용허가제란 인력을 구하지 못한 한국 기업이 일정한 요건을 갖춘 외국인 근로자를 합법적으로 고용할 수 있도록 허가해 주는 제도를 말합니다. 2004년 8월부터 시행하고 있으며 한국의 고용노동부와 한국산업인력공단이 담당하고 있습니다.",
+          "english": "The Employment Permit System refers to a system that allows Korean companies that are unable to find domestic labor to legally hire foreign workers who meet certain requirements. It has been in effect since August 2004 and is managed by the Ministry of Employment and Labor and the Human Resources Development Service of Korea.",
+          "nepali": "रोजगार अनुमति प्रणाली भनेको घरेलु श्रमिक नपाउने कोरियाली कम्पनीहरूले निश्चित सर्त पूरा गर्ने विदेशी कामदारलाई कानुनी रूपमा काममा लगाउन पाउने प्रणाली हो। यो अगस्ट 2004 देखि लागू छ र रोजगार तथा श्रम मन्त्रालय र कोरिया मानव संसाधन विकास सेवाले व्यवस्थापन गर्छन्।",
+          "page": 283
+        },
+        {
+          "korean": "외국인 근로자는 최초 입국 후 3년간 일을 할 수 있는데, 취업 기간이 끝난 후에 고용주가 재고용을 원하면 1년 10개월 동안 더 일할 수 있습니다. 그 후에도 재입국 특례 고용 허가를 받게 되면 다시 4년 10개월까지 더 일할 수 있어 최장 9년 8개월 동안 한국에서 일하는 것이 가능합니다.",
+          "english": "Foreign workers can initially work for a period of three years. If the employer wishes to rehire them after the end of that employment period, they can do so for an additional 1 year and 10 months. After that, if they receive a special re-entry employment permit they can work for an additional 4 years and 10 months, allowing them to work in Korea for up to 9 years and 8 months.",
+          "nepali": "विदेशी कामदारहरू सुरुमा तीन वर्ष काम गर्न सक्छन्। रोजगार अवधि सकिएपछि रोजगारदाताले फेरि काममा लगाउन चाहे थप १ वर्ष १० महिना काम गर्न सक्छन्। त्यसपछि विशेष पुनःप्रवेश रोजगार अनुमति पाए थप ४ वर्ष १० महिना काम गर्न सक्छन्, जसले कोरियामा बढीमा ९ वर्ष ८ महिना काम गर्न सकिन्छ।",
+          "page": 283
+        },
+        {
+          "korean": "외국인 근로자는 ‘표준근로계약서’에 따라 근로계약을 체결하며, 각종 보험에 가입하는 것이 의무화되어 있어 임금 체불이나 상해 등의 피해로부터 보호받을 수 있습니다. 또한 근로기준법 등 한국의 국내법에서 정한 기본적인 권리를 한국인과 동등하게 보장받습니다.",
+          "english": "Foreign workers sign an employment contract in accordance with the Standard Labor Contract and are required to join various insurance programs which protect them from issues such as delay in wage payments or injuries. Additionally, they are guaranteed the same basic rights as Korean workers stipulated in domestic laws like the Labor Standards Act.",
+          "nepali": "विदेशी कामदारहरूले मानक श्रम सम्झौता अनुसार रोजगार सम्झौता गर्छन् र तलब ढिलो हुने वा चोटपटकजस्ता समस्याबाट जोगाउने विभिन्न बीमा कार्यक्रममा सहभागी हुनुपर्छ। साथै श्रम मापदण्ड ऐनजस्ता घरेलु कानुनमा तोकिएका कोरियाली कामदारसरह आधारभूत अधिकार उनीहरूलाई पनि सुनिश्चित हुन्छ।",
+          "page": 283
+        },
+        {
+          "korean": "취업 기간 중 정당한 사유로 근로계약을 해지하였거나 사업장의 휴업, 폐업 등 정상적인 근로관계를 지속하기 곤란한 경우에는 사업장 변경도 가능합니다. 다만, 같은 업종과 같은 지역 내에서만 변경할 수 있습니다. 최초 3년간은 3회, 재고용 기간 중에는 2회의 사업장 변경이 가능하나 반드시 근로계약 종료 후 1개월 이내에 관할 고용복지플러스센터에 사업장 변경 신청을 해야 합니다. 그리고 사업장 변경 신청을 하고 3개월 이내에 법무부 출입국·외국인 사무소로부터 「출입국관리법」에 따른 근무처 변경 허가를 받아야 한다는 점도 잊어서는 안 됩니다.",
+          "english": "If the labor contract is terminated for valid reasons during the employment period, or if it becomes difficult to maintain a normal working relationship due to closure or suspension of the workplace, foreign workers are able to change their workplace. However, the change is restricted to the same industry and region. Workers can change workplaces up to three times during the initial three-year period and twice during the reemployment period. The application for workplace change must be submitted to the local Employment Welfare Plus Center within one month of the contract termination. Additionally, it is important to note that workers must receive permission for a change in workplace from the Ministry of Justice's Immigration Office within three months of application in accordance with the Immigration Act.",
+          "nepali": "रोजगार अवधिमा उचित कारणले श्रम सम्झौता समाप्त भएमा, वा कार्यस्थल बन्द वा स्थगित भएर सामान्य श्रम सम्बन्ध कायम राख्न गाह्रो भएमा, विदेशी कामदारहरूले कार्यस्थल परिवर्तन गर्न सक्छन्। तर परिवर्तन उही उद्योग र क्षेत्रमा सीमित हुन्छ। कामदारहरूले सुरुको तीन वर्षमा बढीमा तीन पटक र पुनःरोजगार अवधिमा दुई पटक कार्यस्थल परिवर्तन गर्न सक्छन्। कार्यस्थल परिवर्तनको आवेदन सम्झौता समाप्त भएको एक महिनाभित्र स्थानीय रोजगार कल्याण प्लस केन्द्रमा बुझाउनुपर्छ। साथै आवेदन गरेको तीन महिनाभित्र अध्यागमन ऐन अनुसार न्याय मन्त्रालयको अध्यागमन कार्यालयबाट कार्यस्थल परिवर्तनको अनुमति लिनुपर्छ भन्ने कुरा पनि महत्त्वपूर्ण छ।",
+          "page": 283
+        }
+      ]
+    }
+  ]
+}

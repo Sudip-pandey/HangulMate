@@ -1,0 +1,563 @@
+{
+  "chapter": 56,
+  "title_ko": "산업 재해 및 응급 처치",
+  "title_ne": "औद्योगिक दुर्घटना र प्राथमिक उपचार",
+  "title_en": "Industrial Accidents and First Aid",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "사고 상황별 초기 대응 요령에 대해 말할 수 있다.",
+          "english": "Can talk about how to respond to different types of accidents.",
+          "nepali": "विभिन्न प्रकारका दुर्घटनामा कसरी प्रतिक्रिया दिने भन्ने कुरा गर्न सकिन्छ।",
+          "page": 266
+        },
+        {
+          "korean": "응급 상황 대처 방법에 대해 말할 수 있다.",
+          "english": "Can talk about how to respond to emergency situations.",
+          "nepali": "आपत्कालीन अवस्थामा कसरी प्रतिक्रिया दिने भन्ने कुरा गर्न सकिन्छ।",
+          "page": 266
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "소방 장비 표지",
+      "title_ne": "आगो सुरक्षा उपकरणका सङ्केत",
+      "items": [
+        {
+          "korean": "소화기",
+          "english": "fire extinguisher",
+          "nepali": "आगो निभाउने यन्त्र",
+          "page": 267
+        },
+        {
+          "korean": "소방 호스릴 (소화전)",
+          "english": "fire hose station (fire hydrant)",
+          "nepali": "आगोको पाइप केन्द्र (फायर हाइड्रन्ट)",
+          "page": 267
+        },
+        {
+          "korean": "소방 사다리",
+          "english": "fire ladder",
+          "nepali": "आगोको भऱ्याङ",
+          "page": 267
+        },
+        {
+          "korean": "소방장비",
+          "english": "firefighting equipment",
+          "nepali": "आगो निभाउने उपकरण",
+          "page": 267
+        },
+        {
+          "korean": "화재 경보기",
+          "english": "fire alarm",
+          "nepali": "आगोको घण्टी",
+          "page": 267
+        },
+        {
+          "korean": "화재 비상 전화",
+          "english": "fire emergency phone",
+          "nepali": "आगो आपत्कालीन फोन",
+          "page": 267
+        },
+        {
+          "korean": "방화문",
+          "english": "fire door",
+          "nepali": "आगो रोक्ने ढोका",
+          "page": 267
+        },
+        {
+          "korean": "감전",
+          "english": "electric shock",
+          "nepali": "बिजुलीको झट्का",
+          "page": 267
+        },
+        {
+          "korean": "전원 차단",
+          "english": "cut off power",
+          "nepali": "बिजुली काट्नुहोस्",
+          "page": 267
+        },
+        {
+          "korean": "기계 재해",
+          "english": "machinery accident",
+          "nepali": "मेसिन दुर्घटना",
+          "page": 267
+        },
+        {
+          "korean": "기계 정지",
+          "english": "stop machinery",
+          "nepali": "मेसिन रोक्नुहोस्",
+          "page": 267
+        },
+        {
+          "korean": "질식",
+          "english": "suffocation",
+          "nepali": "दम घुट्नु",
+          "page": 267
+        },
+        {
+          "korean": "작업 중지, 대피",
+          "english": "stop work, evacuate",
+          "nepali": "काम रोक्नुहोस्, बाहिर निस्कनुहोस्",
+          "page": 267
+        },
+        {
+          "korean": "유해 물질 유출",
+          "english": "hazardous material spill",
+          "nepali": "हानिकारक पदार्थ पोखिनु",
+          "page": 267
+        },
+        {
+          "korean": "밸브 차단, 대피, 호흡기 및 피부 보호",
+          "english": "cut off valve, evacuate, protect respiratory system and skin",
+          "nepali": "भल्भ बन्द गर्नुहोस्, बाहिर निस्कनुहोस्, श्वासप्रश्वास प्रणाली र छाला जोगाउनुहोस्",
+          "page": 267
+        },
+        {
+          "korean": "화재",
+          "english": "fire",
+          "nepali": "आगो",
+          "page": 267
+        },
+        {
+          "korean": "초기 진화 및 대피",
+          "english": "try to extinguish and evacuate",
+          "nepali": "निभाउने प्रयास गर्नुहोस् र बाहिर निस्कनुहोस्",
+          "page": 267
+        },
+        {
+          "korean": "무너짐",
+          "english": "collapse",
+          "nepali": "भत्कनु",
+          "page": 267
+        },
+        {
+          "korean": "인화성·산화성 물질 유출",
+          "english": "flammable and oxidizing material spill",
+          "nepali": "ज्वलनशील र अक्सिडाइजिङ पदार्थ पोखिनु",
+          "page": 267
+        },
+        {
+          "korean": "점화원 제거, 화기 사용 금지",
+          "english": "remove ignition sources, prohibit use of open flames",
+          "nepali": "आगो लाग्ने स्रोत हटाउनुहोस्, खुला आगो प्रयोग निषेध गर्नुहोस्",
+          "page": 267
+        },
+        {
+          "korean": "삐다",
+          "english": "to sprain",
+          "nepali": "मर्कनु",
+          "page": 267
+        },
+        {
+          "korean": "베이다",
+          "english": "to get cut",
+          "nepali": "काटिनु",
+          "page": 267
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)ㄹ 뻔하다",
+      "title_ne": "झण्डै हुनु",
+      "items": [
+        {
+          "korean": "-(으)ㄹ 뻔하다",
+          "english": "‘-(으)ㄹ 뻔하다’ is attached to a verb to indicate that although an action did not actually happen, the possibility of its happening was very high.",
+          "nepali": "‘-(으)ㄹ 뻔하다’ क्रियामा जोडिन्छ र कुनै काम वास्तवमा नभए पनि हुने सम्भावना धेरै थियो भन्ने जनाउँछ।",
+          "page": 268
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "마두 씨, 무슨 일 있어요? 얼굴이 안 좋아 보여요.",
+          "english": "Madhu, is something wrong? You don't look well",
+          "nepali": "मधु, केही भयो? तपाईं ठीक देखिनुहुन्न।",
+          "page": 269
+        },
+        {
+          "korean": "친구한테 전화가 왔는데 공장에서 일하다가 불을 낼 뻔했대요. 용접하다가 불꽃이 주변에 있던 상자에 튀었대요.",
+          "english": "I got a call from my friend and he said while he was working at the factory he almost started a fire. A spark flew off while welding and hit a box nearby.",
+          "nepali": "साथीको फोन आयो, कारखानामा काम गर्दा झण्डै आगो लागेको रहेछ। वेल्डिङ गर्दा झिल्का उडेर नजिकको बाकसमा परेछ।",
+          "page": 269
+        },
+        {
+          "korean": "친구는 괜찮아요? 많이 놀랐겠어요. 불은 바로 껐대요?",
+          "english": "Is your friend okay? They must have been very scared. Did they manage to put out the fire right away?",
+          "nepali": "तपाईंको साथी ठीक छ? धेरै डराएको हुनुपर्छ। आगो तुरुन्तै निभाउन सक्यो?",
+          "page": 269
+        },
+        {
+          "korean": "다행히 옆에 있던 동료가 소화기로 진화했대요.",
+          "english": "Fortunately, a colleague was nearby and put it out with a fire extinguisher.",
+          "nepali": "धन्न, नजिकै सहकर्मी थियो र आगो निभाउने यन्त्रले निभायो।",
+          "page": 269
+        },
+        {
+          "korean": "정말 큰일 날 뻔했네요. 마두 씨도 용접할 때 조심하세요. 작업을 시작하기 전에 주변에 불이 쉽게 붙을 것 같은 물건이 없는지 확인하는 거 잊지 마세요.",
+          "english": "That was a close call. Madhu, you be careful when welding, too. Before starting work, don't forget to check if there are any objects around that could catch fire easily.",
+          "nepali": "झण्डै ठूलो दुर्घटना भएको रहेछ। मधु, तपाईं पनि वेल्डिङ गर्दा सावधान हुनुहोस्। काम सुरु गर्नुअघि वरिपरि सजिलै आगो लाग्ने वस्तु छ कि छैन हेर्न नबिर्सनुहोस्।",
+          "page": 269
+        },
+        {
+          "korean": "네, 항상 조심할게요.",
+          "english": "Yes, I'll always be careful.",
+          "nepali": "हुन्छ, म सधैं सावधान हुन्छु।",
+          "page": 269
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "응급 상황 대처 요령",
+      "title_ne": "आपत्कालीन प्रतिक्रिया निर्देशन",
+      "items": [
+        {
+          "korean": "관리감독자, 상급자에게 보고하기",
+          "english": "report to the supervisor or superior",
+          "nepali": "सुपरभाइजर वा माथिल्लो अधिकारीलाई रिपोर्ट गर्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "소방서(119), 경찰서(112)에 신고하기",
+          "english": "report to the fire department (119) or police (112)",
+          "nepali": "दमकल (119) वा प्रहरी (112) लाई रिपोर्ट गर्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "사고 발생",
+          "english": "accident occurs",
+          "nepali": "दुर्घटना हुन्छ",
+          "page": 270
+        },
+        {
+          "korean": "작업 중지 및 긴급 대피",
+          "english": "stop work and urgently evacuate",
+          "nepali": "काम रोकेर तुरुन्त बाहिर निस्कनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "신고 및 응급조치",
+          "english": "report and take emergency measures",
+          "nepali": "रिपोर्ट गरी आपत्कालीन उपाय अपनाउनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "현장 보존",
+          "english": "preserve the site",
+          "nepali": "घटनास्थल जोगाउनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "사고 원인 조사가 끝날 때까지 현장 보존하기",
+          "english": "preserve the site until the investigation of the accident's cause is finished",
+          "nepali": "दुर्घटनाको कारणको अनुसन्धान सकिँदासम्म घटनास्थल जोगाउनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "화재가 났을 때",
+          "english": "In case of fire",
+          "nepali": "आगो लागेमा",
+          "page": 270
+        },
+        {
+          "korean": "“불이야!” 하고 외치기",
+          "english": "shout “fire!\"",
+          "nepali": "“आगो!” भनेर कराउनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "화재 경보기 누르기",
+          "english": "press the fire alarm",
+          "nepali": "आगोको घण्टी थिच्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "소화기로 진화하기",
+          "english": "put out the fire with a fire extinguisher",
+          "nepali": "आगो निभाउने यन्त्रले आगो निभाउनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "진화가 어려우면 대피하기",
+          "english": "if it's difficult to put out, evacuate",
+          "nepali": "निभाउन गाह्रो भए बाहिर निस्कनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "소방서(119)에 신고하기",
+          "english": "report to the fire department (119)",
+          "nepali": "दमकल (119) लाई रिपोर्ट गर्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "응급 상황이 생겼을 때",
+          "english": "When an emergency occurs",
+          "nepali": "आपत्कालीन अवस्था आएमा",
+          "page": 270
+        },
+        {
+          "korean": "상태 파악하기",
+          "english": "assess the situation",
+          "nepali": "अवस्था बुझ्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "도움 요청하기",
+          "english": "call for help",
+          "nepali": "मद्दत माग्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "응급 처치하기",
+          "english": "administer first aid",
+          "nepali": "प्राथमिक उपचार गर्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "소방서(119) 신고 방법",
+          "english": "How to report to the fire department (119)",
+          "nepali": "दमकल (119) लाई रिपोर्ट गर्ने तरिका",
+          "page": 270
+        },
+        {
+          "korean": "응급 상황에 대해 설명하기",
+          "english": "explain the emergency",
+          "nepali": "आपत्कालीन अवस्था बताउनुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "사건이 발생한 주소 말하기",
+          "english": "say the address where the accident occurred",
+          "nepali": "दुर्घटना भएको ठेगाना भन्नुहोस्",
+          "page": 270
+        },
+        {
+          "korean": "신고 후 다른 사람과 통화하지 않기",
+          "english": "after reporting, don't phone other people",
+          "nepali": "रिपोर्ट गरेपछि अरूलाई फोन नगर्नुहोस्",
+          "page": 270
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-자마자",
+      "title_ne": "-बित्तिकै",
+      "items": [
+        {
+          "korean": "-자마자",
+          "english": "‘-자마자’ is attached to a verb to indicate that after the completion of the first action, the following action immediately occurs.",
+          "nepali": "‘-자마자’ क्रियामा जोडिन्छ र पहिलो काम सकिनेबित्तिकै दोस्रो काम तुरुन्त हुन्छ भन्ने जनाउँछ।",
+          "page": 271
+        },
+        {
+          "korean": "-는 대로",
+          "english": "‘-는 대로’ cannot be used when the second action coincidentally follows the first, but ‘-자마자’ can.",
+          "nepali": "दोस्रो काम संयोगले पहिलो कामपछि हुँदा ‘-는 대로’ प्रयोग गर्न सकिँदैन, तर ‘-자마자’ सकिन्छ।",
+          "page": 271
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "여러분, 일하다가 혹시 사고가 발생할 뻔한 적이 있습니까? 사고가 발생하면 어떻게 해야 할까요?",
+          "english": "Has anyone ever almost had an accident occur while working? What should we do when an accident occurs?",
+          "nepali": "काम गर्दा कसैको झण्डै दुर्घटना भएको छ? दुर्घटना हुँदा के गर्नुपर्छ?",
+          "page": 272
+        },
+        {
+          "korean": "사고가 발생하자마자 바로 작업을 중지하고, 관리자나 작업반장에게 보고해야 합니다.",
+          "english": "As soon as an accident occurs, we should stop work immediately and report it to the supervisor or team leader.",
+          "nepali": "दुर्घटना हुनेबित्तिकै काम तुरुन्त रोकेर सुपरभाइजर वा टोली नेतलाई रिपोर्ट गर्नुपर्छ।",
+          "page": 272
+        },
+        {
+          "korean": "만약 화재가 발생하면 빨리 119에 신고하고 다른 사람들에게도 알려야 합니다. 그리고 소화기로 불을 꺼야 합니다.",
+          "english": "If a fire breaks out, we should quickly report to 119 and inform others as well. Then, use a fire extinguisher to put out the fire.",
+          "nepali": "आगो लागेमा छिटो 119 मा रिपोर्ट गरेर अरूलाई पनि जानकारी दिनुपर्छ। त्यसपछि आगो निभाउने यन्त्रले आगो निभाउनुपर्छ।",
+          "page": 272
+        },
+        {
+          "korean": "다친 사람이 있으면 응급 처치를 해야 합니다.",
+          "english": "We should administer first aid if someone gets injured.",
+          "nepali": "कोही घाइते भए प्राथमिक उपचार गर्नुपर्छ।",
+          "page": 272
+        },
+        {
+          "korean": "그리고 중요한 것이 하나 더 있습니다. 사고 원인을 조사해야 하니까 사고 현장을 정리하지 말고 그대로 두어야 합니다.",
+          "english": "And there's one more important thing. Since the cause of the accident needs to be investigated, you shouldn't clean up the site of the accident and instead leave it as it is.",
+          "nepali": "अर्को महत्त्वपूर्ण कुरा छ। दुर्घटनाको कारण अनुसन्धान गर्नुपर्ने भएकाले घटनास्थल सफा नगरी जस्ताको तस्तै छोड्नुपर्छ।",
+          "page": 272
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "일손이 부족해요.",
+          "english": "We're understaffed.",
+          "nepali": "कर्मचारी पुगेका छैनन्।",
+          "page": 272
+        },
+        {
+          "korean": "요즘은 주문이 많네요. 바쁘지요?",
+          "english": "There are a lot of orders lately. It's busy, isn't it?",
+          "nepali": "अचेल धेरै अर्डर छन्। व्यस्त छ, होइन?",
+          "page": 272
+        },
+        {
+          "korean": "네, 일손이 부족해요.",
+          "english": "Yes, we're understaffed.",
+          "nepali": "हो, कर्मचारी पुगेका छैनन्।",
+          "page": 272
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "비상 상황 표지",
+      "title_ne": "आपत्कालीन अवस्थाका सङ्केत",
+      "items": [
+        {
+          "korean": "응급처치",
+          "english": "first aid",
+          "nepali": "प्राथमिक उपचार",
+          "page": 273
+        },
+        {
+          "korean": "응급 상황 시 취하는 임시 의료 조치",
+          "english": "temporary medical measures taken in an emergency",
+          "nepali": "आपत्कालमा गरिने अस्थायी चिकित्सा उपाय",
+          "page": 273
+        },
+        {
+          "korean": "비상 전화",
+          "english": "emergency telephone",
+          "nepali": "आपत्कालीन टेलिफोन",
+          "page": 273
+        },
+        {
+          "korean": "응급 상황에서 사용할 수 있도록 마련된 전화",
+          "english": "telephone for emergency use",
+          "nepali": "आपत्कालीन प्रयोगका लागि टेलिफोन",
+          "page": 273
+        },
+        {
+          "korean": "자동 심장 박동기",
+          "english": "automated external defibrillator",
+          "nepali": "स्वचालित बाह्य डिफिब्रिलेटर",
+          "page": 273
+        },
+        {
+          "korean": "심장의 정상적인 리듬을 유지하기 위해 사용되는 의료 기기",
+          "english": "medical device to maintain normal heart rhythm",
+          "nepali": "मुटुको सामान्य धड्कन कायम राख्ने चिकित्सा उपकरण",
+          "page": 273
+        },
+        {
+          "korean": "들것",
+          "english": "stretcher",
+          "nepali": "स्ट्रेचर",
+          "page": 273
+        },
+        {
+          "korean": "환자를 옮길 때 사용하는 기구",
+          "english": "equipment used to move a patient",
+          "nepali": "बिरामी सार्न प्रयोग हुने उपकरण",
+          "page": 273
+        },
+        {
+          "korean": "음료수",
+          "english": "drinking water",
+          "nepali": "खाने पानी",
+          "page": 273
+        },
+        {
+          "korean": "마실 수 있는 물",
+          "english": "water that is drinkable",
+          "nepali": "पिउन मिल्ने पानी",
+          "page": 273
+        },
+        {
+          "korean": "구급 가방",
+          "english": "medical grab bag",
+          "nepali": "प्राथमिक उपचार झोला",
+          "page": 273
+        },
+        {
+          "korean": "응급 처치에 필요한 물품이 들어 있는 가방",
+          "english": "kit containing first aid supplies",
+          "nepali": "प्राथमिक उपचार सामग्री भएको किट",
+          "page": 273
+        },
+        {
+          "korean": "산소 호흡기",
+          "english": "oxygen resuscitator",
+          "nepali": "अक्सिजन दिने उपकरण",
+          "page": 273
+        },
+        {
+          "korean": "숨을 쉴 수 있도록 산소를 공급하는 장치",
+          "english": "device that supplies air so one can breathe",
+          "nepali": "सास फेर्न हावा दिने उपकरण",
+          "page": 273
+        },
+        {
+          "korean": "비상 탈출용 호흡기",
+          "english": "emergency escape breathing device",
+          "nepali": "आपत्कालीन उम्कने श्वास उपकरण",
+          "page": 273
+        },
+        {
+          "korean": "갑작스러운 비상 상황에서 벗어날 때 사용하는 호흡 장치",
+          "english": "breathing device used in the escape of a sudden emergency",
+          "nepali": "अचानक आपत्कालबाट उम्कन प्रयोग हुने श्वास उपकरण",
+          "page": 273
+        },
+        {
+          "korean": "구명 부이",
+          "english": "lifebuoy",
+          "nepali": "लाइफबोय",
+          "page": 273
+        },
+        {
+          "korean": "물에 빠진 사람을 구하기 위해 사용되는 도구",
+          "english": "device used to save a person stuck in water",
+          "nepali": "पानीमा फसेको मानिस बचाउन प्रयोग हुने उपकरण",
+          "page": 273
+        },
+        {
+          "korean": "구명 조끼",
+          "english": "lifejacket",
+          "nepali": "लाइफ ज्याकेट",
+          "page": 273
+        },
+        {
+          "korean": "물에 빠졌을 때 생명을 지키기 위해 입는 조끼",
+          "english": "vest worn to save one's life when stuck in water",
+          "nepali": "पानीमा फस्दा ज्यान बचाउन लगाइने ज्याकेट",
+          "page": 273
+        }
+      ]
+    }
+  ]
+}

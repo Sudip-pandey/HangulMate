@@ -1,0 +1,419 @@
+{
+ "chapter": 40,
+ "title_ko": "플라스틱 고무 성형",
+ "title_ne": "प्लास्टिक र रबर मोल्डिङ",
+ "title_en": "Plastic and Rubber Molding",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "혼합과 측정에 필요한 표현을 사용할 수 있다.",
+     "english": "Can use expressions needed for mixing and measuring.",
+     "nepali": "मिसाउने र नाप्नेमा चाहिने अभिव्यक्ति प्रयोग गर्न सकिन्छ।",
+     "page": 106
+    },
+    {
+     "korean": "불량 발생에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about the occurrence of defects.",
+     "nepali": "त्रुटि उत्पत्तिबारे सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 106
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "혼합 및 측정 관련 어휘",
+   "title_ne": "मिसाउने तथा नाप्नेसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "혼합하다",
+     "english": "to mix",
+     "nepali": "मिसाउनु",
+     "page": 107
+    },
+    {
+     "korean": "원재료",
+     "english": "raw material",
+     "nepali": "कच्चा पदार्थ",
+     "page": 107
+    },
+    {
+     "korean": "첨가제",
+     "english": "additive",
+     "nepali": "थप पदार्थ",
+     "page": 107
+    },
+    {
+     "korean": "혼합기",
+     "english": "mixer",
+     "nepali": "मिसाउने मेसिन",
+     "page": 107
+    },
+    {
+     "korean": "측정하다",
+     "english": "to measure",
+     "nepali": "नाप्नु",
+     "page": 107
+    },
+    {
+     "korean": "가로",
+     "english": "width",
+     "nepali": "चौडाइ (तेर्सो)",
+     "page": 107
+    },
+    {
+     "korean": "세로",
+     "english": "vertical length",
+     "nepali": "ठाडो लम्बाइ",
+     "page": 107
+    },
+    {
+     "korean": "접시 저울",
+     "english": "pan scale",
+     "nepali": "थाल तराजु",
+     "page": 107
+    },
+    {
+     "korean": "전자 저울",
+     "english": "electronic scale",
+     "nepali": "विद्युतीय तराजु",
+     "page": 107
+    },
+    {
+     "korean": "무게를 재다, 중량을 측정하다",
+     "english": "to weigh, to measure weight",
+     "nepali": "तौल नाप्नु",
+     "page": 107
+    },
+    {
+     "korean": "자",
+     "english": "ruler",
+     "nepali": "रुलर",
+     "page": 107
+    },
+    {
+     "korean": "줄자",
+     "english": "tape measure",
+     "nepali": "नाप्ने टेप",
+     "page": 107
+    },
+    {
+     "korean": "버니어 캘리퍼스",
+     "english": "vernier calipers",
+     "nepali": "भर्नियर क्यालिपर्स",
+     "page": 107
+    },
+    {
+     "korean": "길이를 측정하다",
+     "english": "to measure length",
+     "nepali": "लम्बाइ नाप्नु",
+     "page": 107
+    },
+    {
+     "korean": "비율",
+     "english": "ratio",
+     "nepali": "अनुपात",
+     "page": 107
+    },
+    {
+     "korean": "투입하다",
+     "english": "to insert",
+     "nepali": "हाल्नु",
+     "page": 107
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-는 대신에",
+   "title_ne": "-는 대신에",
+   "items": [
+    {
+     "korean": "-는 대신에",
+     "english": "‘-는 대신에’ is attached to a verb to indicate doing the following action instead of the preceding action.",
+     "nepali": "‘-는 대신에’ क्रियामा जोडिएर अगाडिको कार्य नगरी पछाडिको कार्यले बदलेर गर्ने जनाउँछ।",
+     "page": 108
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 1",
+   "title_ne": "संवाद १",
+   "items": [
+    {
+     "korean": "마두 씨, 혼합기에 넣을 원재료의 중량 쟀어요?",
+     "english": "Madhu, have you weighed the raw materials for the mixer?",
+     "nepali": "मधु, मिसाउने मेसिनमा हाल्ने कच्चा पदार्थको तौल नाप्नुभयो?",
+     "page": 109
+    },
+    {
+     "korean": "지금 측정하려고 해요.",
+     "english": "I'm about to measure it now.",
+     "nepali": "अहिले नाप्न लागेको छु।",
+     "page": 109
+    },
+    {
+     "korean": "중량이 정확해야 되니까 접시 저울로 재는 대신에 전자 저울로 측정하세요.",
+     "english": "Since the weight needs to be accurate, use the electronic scale instead of the pan scale to measure it.",
+     "nepali": "तौल ठीक हुनुपर्ने भएकाले थाल तराजुले नाप्ने सट्टा विद्युतीय तराजुले नाप्नुहोस्।",
+     "page": 109
+    },
+    {
+     "korean": "네, 원재료 중량을 재고 나서 첨가제 비율을 확인하면 되지요?",
+     "english": "Yes, after I weigh the raw materials, should I check the additive ratio?",
+     "nepali": "हो, कच्चा पदार्थको तौल नापेपछि थप पदार्थको अनुपात पुष्टि गरे हुन्छ?",
+     "page": 109
+    },
+    {
+     "korean": "맞아요. 그런데 혼합기 청소도 중요해요. 혼합기가 깨끗하지 않으면 원하는 색이 나오지 않아요.",
+     "english": "That's right. But it's also important to clean the mixer. If the mixer isn't clean, the desired color won't come out.",
+     "nepali": "हो। तर मिसाउने मेसिनको सफाइ पनि महत्त्वपूर्ण छ। मिसाउने मेसिन सफा नभए चाहेको रङ आउँदैन।",
+     "page": 109
+    },
+    {
+     "korean": "그럼 혼합기 청소 먼저 할게요.",
+     "english": "I'll clean the mixer first then.",
+     "nepali": "त्यसो भए मिसाउने मेसिनको सफाइ पहिले गर्छु।",
+     "page": 109
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "제품 불량 관련 어휘",
+   "title_ne": "उत्पादन त्रुटिसम्बन्धी शब्दावली",
+   "items": [
+    {
+     "korean": "검사하다",
+     "english": "to inspect",
+     "nepali": "जाँच गर्नु",
+     "page": 110
+    },
+    {
+     "korean": "불량품이 나오다",
+     "english": "to come out as a defective product",
+     "nepali": "त्रुटिपूर्ण उत्पादन निस्कनु",
+     "page": 110
+    },
+    {
+     "korean": "휘다",
+     "english": "to bend, to be bent",
+     "nepali": "बाङ्गिनु",
+     "page": 110
+    },
+    {
+     "korean": "성형이 덜 되다",
+     "english": "to have incomplete molding",
+     "nepali": "आकार पूरा नबन्नु",
+     "page": 110
+    },
+    {
+     "korean": "깨지다",
+     "english": "to break",
+     "nepali": "भाँचिनु",
+     "page": 110
+    },
+    {
+     "korean": "검은 점이 생기다",
+     "english": "to have black spots appear",
+     "nepali": "कालो दाग देखिनु",
+     "page": 110
+    },
+    {
+     "korean": "검은 줄이 생기다",
+     "english": "to have black lines appear",
+     "nepali": "कालो रेखा देखिनु",
+     "page": 110
+    },
+    {
+     "korean": "작동을 중지하다",
+     "english": "to stop the operation",
+     "nepali": "सञ्चालन रोक्नु",
+     "page": 110
+    },
+    {
+     "korean": "살펴보다",
+     "english": "to take a look",
+     "nepali": "हेर्नु (जाँच्नु)",
+     "page": 110
+    },
+    {
+     "korean": "압력",
+     "english": "pressure",
+     "nepali": "चाप",
+     "page": 110
+    },
+    {
+     "korean": "압력을 낮추다",
+     "english": "to lower the pressure",
+     "nepali": "चाप घटाउनु",
+     "page": 110
+    },
+    {
+     "korean": "압력을 높이다",
+     "english": "to raise the pressure",
+     "nepali": "चाप बढाउनु",
+     "page": 110
+    },
+    {
+     "korean": "온도를 조절하다",
+     "english": "to adjust the temperature",
+     "nepali": "तापक्रम मिलाउनु",
+     "page": 110
+    },
+    {
+     "korean": "온도를 낮추다",
+     "english": "to lower the temperature",
+     "nepali": "तापक्रम घटाउनु",
+     "page": 110
+    },
+    {
+     "korean": "온도를 높이다",
+     "english": "to raise the temperature",
+     "nepali": "तापक्रम बढाउनु",
+     "page": 110
+    },
+    {
+     "korean": "제품",
+     "english": "product",
+     "nepali": "उत्पादन",
+     "page": 110
+    },
+    {
+     "korean": "이상이 있다",
+     "english": "to have an issue",
+     "nepali": "समस्या हुनु",
+     "page": 110
+    },
+    {
+     "korean": "표면",
+     "english": "surface",
+     "nepali": "सतह",
+     "page": 110
+    },
+    {
+     "korean": "원인",
+     "english": "cause",
+     "nepali": "कारण",
+     "page": 110
+    },
+    {
+     "korean": "조치를 취하다",
+     "english": "to take action",
+     "nepali": "उपाय अपनाउनु",
+     "page": 110
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-나/(으)ㄴ가 보다",
+   "title_ne": "-나/(으)ㄴ가 보다",
+   "items": [
+    {
+     "korean": "-나/(으)ㄴ가 보다",
+     "english": "‘-나/(으)ㄴ가 보다’ is attached to a verb or adjective to express speculation based on a certain fact or situation.",
+     "nepali": "‘-나/(으)ㄴ가 보다’ क्रिया वा विशेषणमा जोडिएर कुनै तथ्य वा परिस्थितिका आधारमा अनुमान गर्दा प्रयोग हुन्छ।",
+     "page": 111
+    }
+   ]
+  },
+  {
+   "type": "conversation",
+   "title_ko": "대화 2",
+   "title_ne": "संवाद २",
+   "items": [
+    {
+     "korean": "반장님, 불량품이 나왔어요. 어떻게 할까요?",
+     "english": "Banjangnim, a defective product came out. What should we do?",
+     "nepali": "बान्जाङनिम, त्रुटिपूर्ण उत्पादन निस्कियो। के गर्ने?",
+     "page": 112
+    },
+    {
+     "korean": "일단 기계 작동을 중지하세요.",
+     "english": "First, stop the machine.",
+     "nepali": "पहिले मेसिन सञ्चालन रोक्नुहोस्।",
+     "page": 112
+    },
+    {
+     "korean": "네, 알겠습니다. 왜 이런 불량이 발생하지요?",
+     "english": "Yes, understood. Why did this defect occur?",
+     "nepali": "हो, बुझेँ। किन यस्तो त्रुटि उत्पन्न हुन्छ?",
+     "page": 112
+    },
+    {
+     "korean": "압력이 높은가 봐요. 물건을 만들 때 압력이 너무 높으면 이렇게 깨져요.",
+     "english": "It seems the pressure is too high. When the pressure is too high during production, breaks like this occur.",
+     "nepali": "चाप धेरै भएको जस्तो छ। वस्तु बनाउँदा चाप धेरै भए यसरी भाँचिन्छ।",
+     "page": 112
+    },
+    {
+     "korean": "그럼 압력을 낮출까요?",
+     "english": "Should we lower the pressure then?",
+     "nepali": "त्यसो भए चाप घटाउने?",
+     "page": 112
+    },
+    {
+     "korean": "네. 그리고 다른 원인이 있을 수도 있으니까 기계를 잘 살펴봅시다.",
+     "english": "Yes. And since there might be another cause too, let's take a careful look at the machine.",
+     "nepali": "हो। अनि अर्को कारण पनि हुन सक्ने भएकाले मेसिनलाई राम्रोसँग हेरौं।",
+     "page": 112
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "아무 데나 두세요.",
+   "title_ne": "जहाँ राखे पनि हुन्छ।",
+   "items": [
+    {
+     "korean": "아무 데나 두세요.",
+     "english": "Put it anywhere.",
+     "nepali": "जहाँ राखे पनि हुन्छ।",
+     "page": 112
+    },
+    {
+     "korean": "이거 어디다가 둘까요?",
+     "english": "Where should I put this?",
+     "nepali": "यो कहाँ राख्ने?",
+     "page": 112
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "친환경 에너지",
+   "title_ne": "वातावरणमैत्री ऊर्जा",
+   "items": [
+    {
+     "korean": "친환경 에너지는 환경에 미치는 영향을 최소화하여 환경을 보호하는 데 도움을 주는 에너지로, 자연에서 얻을 수 있는 자원을 이용하여 지속 가능한 방식으로 생산합니다. 세계 각국은 석유, 석탄, 가스 등의 화석 연료의 사용으로 인한 환경 파괴와 기후 변화에 대응하기 위하여 친환경 에너지 개발에 힘쓰고 있습니다.",
+     "english": "Eco-friendly energy refers to energy that minimizes environmental impact and helps protect the environment by using natural resources that are produced in a sustainable manner. Countries around the world are focusing on the development of eco-friendly energy to address environmental degradation and climate change caused by the use of fossil fuels such as oil, coal, and gas.",
+     "nepali": "वातावरणमैत्री ऊर्जा भनेको वातावरणमा पर्ने प्रभाव न्यून गरेर वातावरण जोगाउन मद्दत गर्ने ऊर्जाका रूपमा, प्रकृतिबाट पाइने स्रोत प्रयोग गरी दिगो तरिकाले उत्पादन गरिन्छ। विश्वका देशहरू तेल, कोइला, ग्यासजस्ता जीवाश्म इन्धनको प्रयोगले हुने वातावरण विनाश र जलवायु परिवर्तनको सामना गर्न वातावरणमैत्री ऊर्जा विकासमा जोड दिइरहेका छन्।",
+     "page": 113
+    },
+    {
+     "korean": "친환경 에너지는 초기 설치 비용이 높아 경제적으로 부담이 될 수 있지만, 운영 비용이 낮고 무제한으로 사용할 수 있다는 장점이 있습니다. 또한 화석 연료의 고갈을 막고 온실가스를 줄여 급격한 기후 변화에 따른 재난에 대비할 수 있게 해 줍니다.",
+     "english": "Eco-friendly energy can be economically burdensome due to high initial installation costs, but it has the advantage of having low operating costs and the ability to be used indefinitely. Additionally, it helps prevent the depletion of fossil fuels and reduces greenhouse gases, which then helps in preparing for disasters caused by rapid climate change.",
+     "nepali": "वातावरणमैत्री ऊर्जा सुरुको जडान खर्च धेरै भएर आर्थिक रूपमा बोझ हुन सक्छ, तर सञ्चालन खर्च कम र असीमित रूपमा प्रयोग गर्न सकिने फाइदा छ। साथै जीवाश्म इन्धनको सकिने अवस्था रोक्ने र हरितगृह ग्यास घटाएर तीव्र जलवायु परिवर्तनअनुसारको विपद्को तयारी गर्न सकिने बनाइदिन्छ।",
+     "page": 113
+    },
+    {
+     "korean": "친환경 에너지에는 태양의 빛을 활용하는 태양광 에너지, 바람의 운동 에너지를 활용하는 풍력 에너지, 물의 흐름을 활용하는 수력 에너지, 바다의 조류나 파도 등을 이용하는 해양 에너지, 지구 내부의 열을 이용하는 지열 에너지 등이 있습니다.",
+     "english": "There are many types of eco-friendly energy. Solar energy utilizes sunlight, wind energy harnesses the kinetic energy of wind, hydropower uses the flow of water, marine energy makes use of ocean currents and waves, and geothermal energy exploits the heat from within the Earth.",
+     "nepali": "वातावरणमैत्री ऊर्जाका धेरै प्रकार छन्। सूर्यको प्रकाश प्रयोग गर्ने सौर्य ऊर्जा, हावाको गति ऊर्जा प्रयोग गर्ने वायु ऊर्जा, पानीको बहाव प्रयोग गर्ने जल ऊर्जा, समुद्रको धारा वा छाल आदि प्रयोग गर्ने समुद्री ऊर्जा, पृथ्वीभित्रको ताप प्रयोग गर्ने भू-तापीय ऊर्जा आदि छन्।",
+     "page": 113
+    },
+    {
+     "korean": "전 세계는 재생에너지 개발과 같은 저탄소 정책으로 지구 온난화의 주범인 탄소의 배출을 줄이기 위해 노력하고 있습니다. 이에 부응하여 기업들도 ESG 경영을 통하여, 탄소 배출이나 자원 사용 등에서 기업이 환경에 미치는 부정적 영향을 최소화하고 있습니다.",
+     "english": "The world is working to reduce carbon emissions, the primary cause of global warming, through low-carbon policies such as the development of renewable energy. In response, companies are minimizing their negative environmental impact by focusing on Environmental, Social, and Governance (ESG) management, which addresses issues like carbon emissions and resource use.",
+     "nepali": "सम्पूर्ण विश्व नवीकरणीय ऊर्जा विकासजस्ता न्यून-कार्बन नीतिमार्फत पृथ्वीको तापक्रम वृद्धिको मुख्य कारण कार्बन उत्सर्जन घटाउन प्रयास गरिरहेको छ। यसअनुसार कम्पनीहरूले पनि ESG व्यवस्थापनमार्फत कार्बन उत्सर्जन वा स्रोत प्रयोग आदिमा कम्पनीले वातावरणमा पार्ने नकारात्मक प्रभाव न्यून गरिरहेका छन्।",
+     "page": 113
+    }
+   ]
+  }
+ ]
+}

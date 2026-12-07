@@ -1,0 +1,464 @@
+{
+ "chapter": 54,
+ "title_ko": "산업 안전 및 보건 수칙",
+ "title_ne": "औद्योगिक सुरक्षा र स्वास्थ्य नियम",
+ "title_en": "Industrial Safety and Health Regulations",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "안전 및 보건 수칙에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about safety and health preservation regulations.",
+     "nepali": "सुरक्षा र स्वास्थ्य संरक्षण नियमबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 246
+    },
+    {
+     "korean": "산업 재해 예방을 위한 준수 사항을 말할 수 있다.",
+     "english": "Can talk about terms of compliance for preventing industrial accidents.",
+     "nepali": "औद्योगिक दुर्घटना रोक्न पालना गर्नुपर्ने सर्तबारे कुरा गर्न सकिन्छ।",
+     "page": 246
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "안전 및 보건 수칙 / 산업 재해 예방을 위한 준수 사항",
+   "title_ne": "सुरक्षा र स्वास्थ्य नियम / दुर्घटना रोकथाम सर्त",
+   "items": [
+    {
+     "korean": "흡연이나 음식을 섭취하지 않다",
+     "english": "to not smoke or eat",
+     "nepali": "धूम्रपान नगर्नु वा नखानु",
+     "page": 247
+    },
+    {
+     "korean": "환기 장치를 켜다",
+     "english": "to turn on the ventilation system",
+     "nepali": "भेन्टिलेसन प्रणाली खोल्नु",
+     "page": 247
+    },
+    {
+     "korean": "개인 보호구를 착용하다",
+     "english": "to wear personal protective equipment",
+     "nepali": "व्यक्तिगत सुरक्षा उपकरण लगाउनु",
+     "page": 247
+    },
+    {
+     "korean": "출입 금지 장소에 들어가지 않다",
+     "english": "to not enter restricted areas",
+     "nepali": "प्रतिबन्धित क्षेत्रमा प्रवेश नगर्नु",
+     "page": 247
+    },
+    {
+     "korean": "작업 후 샤워하다",
+     "english": "to shower after work",
+     "nepali": "कामपछि नुहाउनु",
+     "page": 247
+    },
+    {
+     "korean": "화학물질",
+     "english": "chemical substances",
+     "nepali": "रासायनिक पदार्थ",
+     "page": 247
+    },
+    {
+     "korean": "석면",
+     "english": "asbestos",
+     "nepali": "एस्बेस्टोस",
+     "page": 247
+    },
+    {
+     "korean": "밀폐 공간",
+     "english": "confined spaces",
+     "nepali": "बन्द साँघुरा ठाउँ",
+     "page": 247
+    },
+    {
+     "korean": "소음",
+     "english": "noise",
+     "nepali": "हल्ला",
+     "page": 247
+    },
+    {
+     "korean": "귀마개를 착용하다",
+     "english": "to wear earplugs",
+     "nepali": "कान टाल्ने लगाउनु",
+     "page": 247
+    },
+    {
+     "korean": "산소 부족 시 작업을 중단하고 대피하다",
+     "english": "to stop work and evacuate in the case of insufficient oxygen",
+     "nepali": "अक्सिजन अपुग हुँदा काम रोकेर बाहिर निस्कनु",
+     "page": 247
+    },
+    {
+     "korean": "수칙을 지키다",
+     "english": "to follow the rules",
+     "nepali": "नियम पालना गर्नु",
+     "page": 247
+    },
+    {
+     "korean": "수칙을 어기다",
+     "english": "to break the rules",
+     "nepali": "नियम तोड्नु",
+     "page": 247
+    },
+    {
+     "korean": "정비, 수리, 교체 작업",
+     "english": "maintenance, repairs, and replacements",
+     "nepali": "मर्मतसम्भार, मर्मत र प्रतिस्थापन",
+     "page": 250
+    },
+    {
+     "korean": "끼일 수 있는 곳",
+     "english": "places where hands or feet could be trapped",
+     "nepali": "हात वा खुट्टा च्यापिन सक्ने ठाउँ",
+     "page": 250
+    },
+    {
+     "korean": "안전보건교육 실시",
+     "english": "implementation of safety and health prevention education",
+     "nepali": "सुरक्षा र स्वास्थ्य रोकथाम शिक्षा सञ्चालन",
+     "page": 250
+    },
+    {
+     "korean": "방호덮개 설치",
+     "english": "installation of protective covers",
+     "nepali": "सुरक्षा आवरण जडान",
+     "page": 250
+    },
+    {
+     "korean": "점검, 수리 중 전원 차단",
+     "english": "power cut-off during inspection or repair",
+     "nepali": "निरीक्षण वा मर्मतका बेला बिजुली काट्ने",
+     "page": 250
+    },
+    {
+     "korean": "안전장치 해체 금지",
+     "english": "dismantling of safety devices prohibited",
+     "nepali": "सुरक्षा उपकरण खोल्न निषेध",
+     "page": 250
+    },
+    {
+     "korean": "스위치 잠금장치 설치",
+     "english": "installation of switch locking device",
+     "nepali": "स्विच लक गर्ने उपकरण जडान",
+     "page": 250
+    },
+    {
+     "korean": "동작 중인 기계에 접근 금지",
+     "english": "approaching running machinery prohibited",
+     "nepali": "चलिरहेको मेसिन नजिक जान निषेध",
+     "page": 250
+    },
+    {
+     "korean": "안전보건표지판 설치 등 작업 수칙 준수",
+     "english": "adherence to work regulations such as the installation of safety sign",
+     "nepali": "सुरक्षा चिह्न जडानजस्ता कार्य नियमको पालना",
+     "page": 250
+    },
+    {
+     "korean": "떨어질 수 있는 곳",
+     "english": "places one could fall",
+     "nepali": "लड्न सक्ने ठाउँ",
+     "page": 250
+    },
+    {
+     "korean": "개인 보호구 착용",
+     "english": "wearing personal protective equipment",
+     "nepali": "व्यक्तिगत सुरक्षा उपकरण लगाउने",
+     "page": 250
+    },
+    {
+     "korean": "작업 발판, 안전 난간 설치",
+     "english": "installation of work platforms, safety rails",
+     "nepali": "कार्य मञ्च, सुरक्षा रेलिङ जडान",
+     "page": 250
+    },
+    {
+     "korean": "안전모: 추락, 물체 낙하 위험 작업",
+     "english": "safety helmet: for work with risk of fall or falling objects",
+     "nepali": "सुरक्षा हेल्मेट: लड्ने वा वस्तु खस्ने जोखिम भएको कामका लागि",
+     "page": 250
+    },
+    {
+     "korean": "개구부 방호덮개 설치",
+     "english": "installation of protective covers on openings",
+     "nepali": "खुला ठाउँमा सुरक्षा आवरण जडान",
+     "page": 250
+    },
+    {
+     "korean": "안전대: 추락 위험이 있는 작업",
+     "english": "safety harness: for work with fall hazards",
+     "nepali": "सुरक्षा हार्नेस: लड्ने जोखिम भएको कामका लागि",
+     "page": 250
+    },
+    {
+     "korean": "안전대 착용",
+     "english": "safety harness use",
+     "nepali": "सुरक्षा हार्नेस प्रयोग",
+     "page": 250
+    },
+    {
+     "korean": "안전화: 물체 낙하, 끼임 위험 작업",
+     "english": "safety shoes: for work with risk of falling objects or trapping hazards",
+     "nepali": "सुरक्षा जुत्ता: वस्तु खस्ने वा च्यापिने जोखिम भएको कामका लागि",
+     "page": 250
+    },
+    {
+     "korean": "사고를 막다",
+     "english": "to prevent accidents",
+     "nepali": "दुर्घटना रोक्नु",
+     "page": 250
+    },
+    {
+     "korean": "사고를 줄이다",
+     "english": "to reduce accidents",
+     "nepali": "दुर्घटना घटाउनु",
+     "page": 250
+    },
+    {
+     "korean": "조작하다",
+     "english": "to operate",
+     "nepali": "सञ्चालन गर्नु",
+     "page": 250
+    },
+    {
+     "korean": "반드시",
+     "english": "absolutely",
+     "nepali": "अवश्य",
+     "page": 250
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-도록 하다, -기 위해",
+   "title_ne": "-도록 하다, -기 위해",
+   "items": [
+    {
+     "korean": "‘-도록 하다’는 동사에 붙어 다른 사람에게 어떤 일을 하게 함을 나타낸다.",
+     "english": "‘-도록 하다’ is attached to verbs to indicate making another person do something.",
+     "nepali": "‘-도록 하다’ क्रियामा जोडिन्छ र अर्को व्यक्तिलाई केही गर्न लगाएको जनाउँछ।",
+     "page": 248
+    },
+    {
+     "korean": "시킴을 당하는 사람이 드러나지 않으면 사동의 의미가 없어진다.",
+     "english": "If the person being directed isn't specified, the causative meaning disappears.",
+     "nepali": "निर्देश पाउने व्यक्ति उल्लेख नभए प्रेरणार्थक अर्थ हराउँछ।",
+     "page": 248
+    },
+    {
+     "korean": "부정적인 내용을 서술할 때에는 ‘-지 않도록 하다’를 사용한다.",
+     "english": "To state negative contents, it takes the form ‘-지 않도록 하다’.",
+     "nepali": "नकारात्मक कुरा भन्दा यसले ‘-지 않도록 하다’ रूप लिन्छ।",
+     "page": 248
+    },
+    {
+     "korean": "‘-기 위해’는 동사에 붙어 앞의 내용이 뒤의 내용의 목적임을 나타낸다.",
+     "english": "‘-기 위해’ is attached to verbs to indicate that the preceding content is the purpose of the following content.",
+     "nepali": "‘-기 위해’ क्रियामा जोडिन्छ र अघिल्लो कुरा पछिल्लो कुराको उद्देश्य भएको जनाउँछ।",
+     "page": 251
+    },
+    {
+     "korean": "명사와 함께 사용할 때는 ‘명사+을/를 위해’로 사용한다.",
+     "english": "When used with nouns it takes the form ‘noun+을/를 위해’.",
+     "nepali": "नामसँग प्रयोग हुँदा यसले ‘नाम+을/를 위해’ रूप लिन्छ।",
+     "page": 251
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화",
+   "title_ne": "संवाद",
+   "items": [
+    {
+     "korean": "마두 씨, 오늘은 화학물질을 혼합하는 작업을 할 거예요. 개인 보호구는 다 착용했지요?",
+     "english": "Madhu, today you'll be mixing chemicals. Have you put on all your protective gear?",
+     "nepali": "मधु, आज तपाईं रसायन मिसाउने काम गर्नुहुन्छ। सबै सुरक्षा उपकरण लगाउनुभयो?",
+     "page": 249
+    },
+    {
+     "korean": "네, 모두 착용했습니다.",
+     "english": "Yes, I've put it all on.",
+     "nepali": "हो, सबै लगाएँ।",
+     "page": 249
+    },
+    {
+     "korean": "잘했어요. 작업을 시작하기 전에 먼저 환기 장치를 켜도록 하세요.",
+     "english": "Good. Before you start, turn on the ventilator first.",
+     "nepali": "राम्रो। सुरु गर्नुअघि पहिले भेन्टिलेटर खोल्नुहोस्।",
+     "page": 249
+    },
+    {
+     "korean": "네, 알겠습니다.",
+     "english": "Yes, got it.",
+     "nepali": "हुन्छ, बुझेँ।",
+     "page": 249
+    },
+    {
+     "korean": "여기는 화학물질이 많으니까 절대 담배를 피우면 안 돼요. 음식도 먹으면 안 되고요.",
+     "english": "There are a lot of chemicals here, so never smoke. Also don't eat anything.",
+     "nepali": "यहाँ धेरै रसायन छन्, त्यसैले कहिल्यै धूम्रपान नगर्नुहोस्। केही पनि नखानुहोस्।",
+     "page": 249
+    },
+    {
+     "korean": "네, 주의하도록 하겠습니다.",
+     "english": "Yes, I'll be careful.",
+     "nepali": "हुन्छ, सावधान हुन्छु।",
+     "page": 249
+    },
+    {
+     "korean": "오늘은 사고 예방을 위한 안전보건교육을 실시하겠습니다. 작업 중 사고가 나는 것을 막기 위해서는 반드시 작업안전보건 수칙을 준수해야 합니다. 먼저 손이나 발이 끼일 수 있는 곳에는 덮개를 설치해야 합니다. 그리고 동작 중인 기계에는 가까이 접근하지 않아야 합니다. 떨어질 위험이 있는 장소에는 안전 난간을 설치해야 합니다. 그리고 작업자는 반드시 안전대를 착용해야 합니다. 우리 모두 작업안전보건 수칙을 준수하여 사고를 예방하도록 합시다.",
+     "english": "Today, we will be conducting safety and health preservation training for preventing accidents. To prevent accidents during work, it is essential to follow safety and health preservation regulations. First, install covers in places where hands or feet might get trapped. Also, you should not approach machinery that is in operation. Safety rails must be installed in areas where there is a risk of falling. Additionally, workers must wear safety harnesses. Let's all follow the safety and health preservation regulations to prevent accidents.",
+     "nepali": "आज हामी दुर्घटना रोक्न सुरक्षा र स्वास्थ्य संरक्षण तालिम सञ्चालन गर्छौँ। कामका बेला दुर्घटना रोक्न सुरक्षा र स्वास्थ्य संरक्षण नियम पालना गर्नु अत्यावश्यक छ। पहिले हात वा खुट्टा च्यापिन सक्ने ठाउँमा आवरण जडान गर्नुहोस्। चलिरहेको मेसिन नजिक पनि नजानुहोस्। लड्ने जोखिम भएको ठाउँमा सुरक्षा रेलिङ जडान गर्नुपर्छ। साथै कामदारले सुरक्षा हार्नेस लगाउनुपर्छ। दुर्घटना रोक्न हामी सबैले सुरक्षा र स्वास्थ्य संरक्षण नियम पालना गरौँ।",
+     "page": 252
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "대피로 표지",
+   "title_ne": "उद्धार मार्ग चिह्न",
+   "items": [
+    {
+     "korean": "비상구(좌측)",
+     "english": "emergency exit (left)",
+     "nepali": "आपत्कालीन निकास (बायाँ)",
+     "page": 253
+    },
+    {
+     "korean": "비상구(우측)",
+     "english": "emergency exit (right)",
+     "nepali": "आपत्कालीन निकास (दायाँ)",
+     "page": 253
+    },
+    {
+     "korean": "사고가 났을 때 밖으로 나갈 수 있는 문",
+     "english": "door used to exit in the case of an accident",
+     "nepali": "दुर्घटनामा बाहिर निस्कन प्रयोग हुने ढोका",
+     "page": 253
+    },
+    {
+     "korean": "탈출 사다리가 있는 비상 창문",
+     "english": "emergency window with escape ladder",
+     "nepali": "उम्कने भर्‍याङ भएको आपत्कालीन झ्याल",
+     "page": 253
+    },
+    {
+     "korean": "구조 창문",
+     "english": "rescue window",
+     "nepali": "उद्धार झ्याल",
+     "page": 253
+    },
+    {
+     "korean": "구조대가 안에 있는 사람을 구하기 위해 들어갈 수 있는 창문",
+     "english": "a window designed for rescue teams to access people inside",
+     "nepali": "उद्धार टोली भित्रका मानिससम्म पुग्न बनाइएको झ्याल",
+     "page": 253
+    },
+    {
+     "korean": "시계 반대 방향으로 돌리면 열림",
+     "english": "turn counterclockwise to open",
+     "nepali": "खोल्न घडीको विपरीत दिशामा घुमाउनुहोस्",
+     "page": 253
+    },
+    {
+     "korean": "시계 방향으로 돌리면 열림",
+     "english": "turn clockwise to open",
+     "nepali": "खोल्न घडीको दिशामा घुमाउनुहोस्",
+     "page": 253
+    },
+    {
+     "korean": "왼쪽으로 밀어서 여는 문",
+     "english": "door that opens by pushing on the left side",
+     "nepali": "बायाँतिर धकेलेर खुल्ने ढोका",
+     "page": 253
+    },
+    {
+     "korean": "오른쪽으로 밀어서 여는 문",
+     "english": "door that opens by pushing on the right side",
+     "nepali": "दायाँतिर धकेलेर खुल्ने ढोका",
+     "page": 253
+    },
+    {
+     "korean": "왼쪽으로 당겨서 여는 문",
+     "english": "door that opens by pulling on the left side",
+     "nepali": "बायाँतिर तानेर खुल्ने ढोका",
+     "page": 253
+    },
+    {
+     "korean": "오른쪽으로 당겨서 여는 문",
+     "english": "door that opens by pulling on the right side",
+     "nepali": "दायाँतिर तानेर खुल्ने ढोका",
+     "page": 253
+    },
+    {
+     "korean": "오른쪽으로 밀어서 열리는 문",
+     "english": "door that opens by sliding to the right",
+     "nepali": "दायाँतिर सारेर खुल्ने ढोका",
+     "page": 253
+    },
+    {
+     "korean": "왼쪽으로 밀어서 열리는 문",
+     "english": "door that opens by sliding to the left",
+     "nepali": "बायाँतिर सारेर खुल्ने ढोका",
+     "page": 253
+    },
+    {
+     "korean": "비상시 창문을 깨고 탈출하기 위한 망치",
+     "english": "hammer used for breaking windows to escape",
+     "nepali": "उम्कन झ्याल फुटाउन प्रयोग हुने हथौडा",
+     "page": 253
+    },
+    {
+     "korean": "비상용 망치",
+     "english": "emergency hammer",
+     "nepali": "आपत्कालीन हथौडा",
+     "page": 253
+    },
+    {
+     "korean": "탈출 사다리",
+     "english": "escape ladder",
+     "nepali": "उम्कने भर्‍याङ",
+     "page": 253
+    },
+    {
+     "korean": "비상시에 밖으로 나가는 사다리",
+     "english": "ladder used to exit in emergencies",
+     "nepali": "आपत्कालमा बाहिर निस्कन प्रयोग हुने भर्‍याङ",
+     "page": 253
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "손이 빨라요.",
+     "english": "(Someone) is a fast worker.",
+     "nepali": "(कोही) छिटो काम गर्ने व्यक्ति हो।",
+     "page": 252
+    },
+    {
+     "korean": "포장 작업이 급한데 누가 좋을까요?",
+     "english": "The packing work is urgent. Who would be good for it?",
+     "nepali": "प्याकिङ काम जरुरी छ। त्यसका लागि को ठीक हुन्छ?",
+     "page": 252
+    },
+    {
+     "korean": "민수 씨가 손이 빨라요.",
+     "english": "Minsu is a fast worker.",
+     "nepali": "मिन्सु छिटो काम गर्ने व्यक्ति हुन्।",
+     "page": 252
+    }
+   ]
+  }
+ ]
+}

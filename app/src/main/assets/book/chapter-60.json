@@ -1,0 +1,479 @@
+{
+  "chapter": 60,
+  "title_ko": "근로자 보험",
+  "title_ne": "रोजगार बीमा",
+  "title_en": "Employment Insurance",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "가입한 보험의 보험금에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about the insurance benefits of an insurance policy one has signed up for.",
+          "nepali": "आफूले लिएको बीमा योजनाको बीमा लाभबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 306
+        },
+        {
+          "korean": "외국인 근로자 관련 보험에 대해 묻고 대답할 수 있다.",
+          "english": "Can ask and answer questions about insurance for foreign workers.",
+          "nepali": "विदेशी कामदारका लागि बीमाबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+          "page": 306
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "보험 및 보험금 관련 어휘",
+      "title_ne": "बीमा तथा बीमा लाभसम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "보험에 가입하다",
+          "english": "to sign up for insurance",
+          "nepali": "बीमामा सहभागी हुनु",
+          "page": 307
+        },
+        {
+          "korean": "보험료를 내다/납입하다",
+          "english": "to pay insurance premiums",
+          "nepali": "बीमा प्रिमियम तिर्नु",
+          "page": 307
+        },
+        {
+          "korean": "보험금을 청구하다",
+          "english": "to claim insurance benefits",
+          "nepali": "बीमा लाभ दाबी गर्नु",
+          "page": 307
+        },
+        {
+          "korean": "지급 심사를 받다",
+          "english": "to go through review",
+          "nepali": "भुक्तानी समीक्षा हुनु",
+          "page": 307
+        },
+        {
+          "korean": "보험금을 받다/타다",
+          "english": "to receive/collect insurance benefits",
+          "nepali": "बीमा लाभ पाउनु/लिनु",
+          "page": 307
+        },
+        {
+          "korean": "휴업 급여",
+          "english": "temporary layoff benefits",
+          "nepali": "अस्थायी बन्द लाभ",
+          "page": 307
+        },
+        {
+          "korean": "장해 보상금",
+          "english": "disability compensation",
+          "nepali": "अपाङ्गता क्षतिपूर्ति",
+          "page": 307
+        },
+        {
+          "korean": "국민연금",
+          "english": "National Pension",
+          "nepali": "राष्ट्रिय पेन्सन",
+          "page": 307
+        },
+        {
+          "korean": "건강보험",
+          "english": "Health Insurance",
+          "nepali": "स्वास्थ्य बीमा",
+          "page": 307
+        },
+        {
+          "korean": "고용보험",
+          "english": "Employment Insurance",
+          "nepali": "रोजगार बीमा",
+          "page": 307
+        },
+        {
+          "korean": "산재보험",
+          "english": "Industrial Accident Compensation Insurance",
+          "nepali": "औद्योगिक दुर्घटना क्षतिपूर्ति बीमा",
+          "page": 307
+        },
+        {
+          "korean": "4대 사회보험",
+          "english": "Four Major Social Insurances",
+          "nepali": "चार प्रमुख सामाजिक बीमा",
+          "page": 307
+        },
+        {
+          "korean": "입증",
+          "english": "proof",
+          "nepali": "प्रमाण",
+          "page": 307
+        },
+        {
+          "korean": "의료비",
+          "english": "medical expenses",
+          "nepali": "चिकित्सा खर्च",
+          "page": 307
+        },
+        {
+          "korean": "누구나",
+          "english": "anyone",
+          "nepali": "जोकोही",
+          "page": 307
+        },
+        {
+          "korean": "혜택",
+          "english": "benefit",
+          "nepali": "लाभ",
+          "page": 307
+        },
+        {
+          "korean": "병원비",
+          "english": "medical bills",
+          "nepali": "अस्पताल खर्च",
+          "page": 307
+        },
+        {
+          "korean": "사업주",
+          "english": "employer",
+          "nepali": "रोजगारदाता",
+          "page": 307
+        },
+        {
+          "korean": "체하다",
+          "english": "to feel indigestion",
+          "nepali": "अपच हुनु",
+          "page": 307
+        },
+        {
+          "korean": "입원하다",
+          "english": "to be hospitalized",
+          "nepali": "अस्पताल भर्ना हुनु",
+          "page": 307
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-는 바람에",
+      "title_ne": "-एको कारणले",
+      "items": [
+        {
+          "korean": "-는 바람에",
+          "english": "‘-는 바람에’ is attached to verbs and indicates that the content of the first clause is the reason or cause of an unexpected or negative outcome.",
+          "nepali": "‘-는 바람에’ क्रियामा जोडिन्छ र पहिलो वाक्यांशको विषय अप्रत्याशित वा नकारात्मक परिणामको कारण हो भन्ने जनाउँछ।",
+          "page": 308
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "진수 씨, 고용허가제로 한국에 온 외국인 근로자도 산재보험금을 받을 수 있어요?",
+          "english": "Jinsu, can foreign workers who came to Korea through the Employment Permit System also receive industrial accident compensation insurance benefits?",
+          "nepali": "जिन्सु, रोजगार अनुमति प्रणालीबाट कोरिया आएका विदेशी कामदारहरूले पनि औद्योगिक दुर्घटना क्षतिपूर्ति बीमा लाभ पाउन सक्छन्?",
+          "page": 309
+        },
+        {
+          "korean": "산재보험은 고용주가 반드시 가입해야 되니까 누구나 보험금을 받을 수 있어요. 무슨 일이 있어요?",
+          "english": "Since employers must sign up for industrial accident compensation insurance, anyone is able to receive insurance benefits. Is something wrong?",
+          "nepali": "रोजगारदाताले औद्योगिक दुर्घटना क्षतिपूर्ति बीमामा अनिवार्य सहभागी हुनुपर्ने भएकाले जोकोहीले बीमा लाभ पाउन सक्छ। केही भयो?",
+          "page": 309
+        },
+        {
+          "korean": "친구가 작업을 하다가 다리를 다치는 바람에 입원을 했거든요. 그런데 병원비가 많이 나올까 봐 걱정하고 있어요.",
+          "english": "A friend injured his leg while working and was hospitalized as a result. But he's worried the hospital expenses will be too high.",
+          "nepali": "साथीले काम गर्दा खुट्टामा चोट लागेर अस्पताल भर्ना भएको छ। तर अस्पताल खर्च धेरै होला भनेर चिन्ता गरेको छ।",
+          "page": 309
+        },
+        {
+          "korean": "일을 하다가 다쳤으면 산재보험금을 받을 수 있어요. 그리고 직장인이면 건강보험에 가입이 되어 있을 테니까 의료비 혜택도 받을 수 있고요.",
+          "english": "If he was injured while working, he can receive industrial accident compensation insurance benefits. And if he's an employee, he should be signed up for health insurance, so he can also receive medical benefits.",
+          "nepali": "काम गर्दा चोट लागेको भए औद्योगिक दुर्घटना क्षतिपूर्ति बीमा लाभ पाउन सक्छ। कर्मचारी भए स्वास्थ्य बीमामा सहभागी भएको हुनुपर्छ, त्यसैले चिकित्सा लाभ पनि पाउन सक्छ।",
+          "page": 309
+        },
+        {
+          "korean": "그래요? 친구한테 보험 혜택을 받을 수 있다고 빨리 알려 줘야겠어요.",
+          "english": "Really? I have to quickly let my friend know that he can receive insurance benefits.",
+          "nepali": "हो र? साथीलाई बीमा लाभ पाउन सक्छ भनेर छिटो जानकारी दिनुपर्छ।",
+          "page": 309
+        },
+        {
+          "korean": "네. 마두 씨도 작업할 때 조심하세요.",
+          "english": "Yes. You, too, should be careful while working, Madhu.",
+          "nepali": "हो। मधु, तपाईं पनि काम गर्दा सावधान हुनुहोस्।",
+          "page": 309
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "외국인 근로자 전용 보험 관련 어휘",
+      "title_ne": "विदेशी कामदारका लागि मात्र बीमासम्बन्धी शब्दावली",
+      "items": [
+        {
+          "korean": "질병",
+          "english": "illness",
+          "nepali": "रोग",
+          "page": 310
+        },
+        {
+          "korean": "상해",
+          "english": "injury",
+          "nepali": "चोट",
+          "page": 310
+        },
+        {
+          "korean": "장애",
+          "english": "disability",
+          "nepali": "अपाङ्गता",
+          "page": 310
+        },
+        {
+          "korean": "사망",
+          "english": "death",
+          "nepali": "मृत्यु",
+          "page": 310
+        },
+        {
+          "korean": "재해",
+          "english": "disaster",
+          "nepali": "विपत्ति",
+          "page": 310
+        },
+        {
+          "korean": "체불 임금",
+          "english": "unpaid wages",
+          "nepali": "नपाएको तलब",
+          "page": 310
+        },
+        {
+          "korean": "퇴직금",
+          "english": "severance pay",
+          "nepali": "अवकाश भत्ता",
+          "page": 310
+        },
+        {
+          "korean": "벌금",
+          "english": "fine",
+          "nepali": "जरिवाना",
+          "page": 310
+        },
+        {
+          "korean": "출국만기보험",
+          "english": "Departure Guarantee Insurance",
+          "nepali": "प्रस्थान ग्यारेन्टी बीमा",
+          "page": 310
+        },
+        {
+          "korean": "귀국비용보험",
+          "english": "Return Cost Insurance",
+          "nepali": "फिर्ती खर्च बीमा",
+          "page": 310
+        },
+        {
+          "korean": "임금체불보증보험",
+          "english": "Pay Guarantee Insurance",
+          "nepali": "तलब ग्यारेन्टी बीमा",
+          "page": 310
+        },
+        {
+          "korean": "상해보험",
+          "english": "Personal Injury Insurance",
+          "nepali": "व्यक्तिगत चोट बीमा",
+          "page": 310
+        },
+        {
+          "korean": "외국인 근로자 전용 보험",
+          "english": "Insurance Exclusive to Foreign Workers",
+          "nepali": "विदेशी कामदारका लागि मात्र बीमा",
+          "page": 310
+        },
+        {
+          "korean": "일시금",
+          "english": "lump sum",
+          "nepali": "एकमुष्ट रकम",
+          "page": 310
+        },
+        {
+          "korean": "진단서",
+          "english": "medical certificate",
+          "nepali": "चिकित्सा प्रमाणपत्र",
+          "page": 310
+        },
+        {
+          "korean": "보험 약정",
+          "english": "insurance contract",
+          "nepali": "बीमा सम्झौता",
+          "page": 310
+        },
+        {
+          "korean": "부담없다",
+          "english": "to be burden-free",
+          "nepali": "भारमुक्त हुनु",
+          "page": 310
+        },
+        {
+          "korean": "체결하다",
+          "english": "to conclude",
+          "nepali": "सम्झौता गर्नु",
+          "page": 310
+        },
+        {
+          "korean": "사고 입증 서류",
+          "english": "accident proof document",
+          "nepali": "दुर्घटना प्रमाण कागजात",
+          "page": 310
+        },
+        {
+          "korean": "출국예정사실 확인서",
+          "english": "certificate of expected departure",
+          "nepali": "अपेक्षित प्रस्थान प्रमाणपत्र",
+          "page": 310
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)려면",
+      "title_ne": "-न चाहेमा",
+      "items": [
+        {
+          "korean": "-(으)려면",
+          "english": "‘-(으)려면’ is attached to verbs and indicates that if one wants to perform the action in the first clause or if one hopes for the situation in the first clause to come true, the action in the second clause is necessary.",
+          "nepali": "‘-(으)려면’ क्रियामा जोडिन्छ र पहिलो वाक्यांशको काम गर्न चाहे वा पहिलो वाक्यांशको अवस्था पूरा होस् भन्ने आशा गरे दोस्रो वाक्यांशको काम आवश्यक हुन्छ भन्ने जनाउँछ।",
+          "page": 311
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "E-9 비자로 한국에 온 근로자인데 출국만기보험에 가입하고 싶어요.",
+          "english": "I am a worker who came to Korea on an E-9 visa, and I want to sign up for the Departure Guarantee Insurance.",
+          "nepali": "म E-9 भिसामा कोरिया आएको कामदार हुँ र प्रस्थान ग्यारेन्टी बीमामा सहभागी हुन चाहन्छु।",
+          "page": 312
+        },
+        {
+          "korean": "그러세요? 그런데 출국만기보험은 사업주가 근로자를 위해 가입하는 보험이에요. 외국인 근로자는 귀국비용보험과 상해보험에 가입하시면 돼요.",
+          "english": "Is that so? But Departure Guarantee Insurance is insurance that the employer signs up for on behalf of the worker. Foreign workers should sign up for the Return Cost Insurance and Personal Injury Insurance.",
+          "nepali": "हो र? तर प्रस्थान ग्यारेन्टी बीमा रोजगारदाताले कामदारका लागि लिने बीमा हो। विदेशी कामदारहरूले फिर्ती खर्च बीमा र व्यक्तिगत चोट बीमामा सहभागी हुनुपर्छ।",
+          "page": 312
+        },
+        {
+          "korean": "상해보험은 아는데 귀국비용보험은 처음 들어요. 어떤 보험이에요?",
+          "english": "I know about Personal Injury Insurance, but this is the first time I'm hearing about Return Cost Insurance. What kind of insurance is it?",
+          "nepali": "व्यक्तिगत चोट बीमाबारे थाहा छ, तर फिर्ती खर्च बीमाबारे पहिलो पटक सुन्दै छु। यो कस्तो बीमा हो?",
+          "page": 312
+        },
+        {
+          "korean": "귀국에 필요한 비용을 준비하기 위한 보험이에요. 근로계약이 끝나고 부담없이 고향에 돌아가려면 반드시 가입해야 돼요.",
+          "english": "It's insurance to prepare for the costs needed to return home. If you want to return to your hometown after your work contract finishes without any burden, you must sign up for it.",
+          "nepali": "घर फर्कन आवश्यक खर्च तयार गर्नका लागि बीमा हो। काम सम्झौता सकिएपछि भारमुक्त भएर आफ्नो गाउँ फर्कन चाहनुहुन्छ भने यसमा अनिवार्य सहभागी हुनुपर्छ।",
+          "page": 312
+        },
+        {
+          "korean": "네, 알겠습니다. 그런데 보험금은 얼마예요?",
+          "english": "Okay, I see. But how much is the insurance premium?",
+          "nepali": "हुन्छ, बुझेँ। तर बीमा प्रिमियम कति हो?",
+          "page": 312
+        },
+        {
+          "korean": "국가별로 내야 하는 금액이 다른데 일시금으로 내거나 3회 이내로 나누어 내시면 돼요.",
+          "english": "The amount you need to pay varies depending on the country, but you can pay it in a lump sum or in up to three installments.",
+          "nepali": "तिर्नुपर्ने रकम देश अनुसार फरक हुन्छ, तर एकमुष्ट वा बढीमा तीन किस्तामा तिर्न सकिन्छ।",
+          "page": 312
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "얼굴이 좋아 보여요.",
+          "english": "You look pleased.",
+          "nepali": "तपाईं खुसी देखिनुहुन्छ।",
+          "page": 312
+        },
+        {
+          "korean": "얼굴이 좋아 보여요. 좋은 일 있어요?",
+          "english": "You look pleased. Is there something good going on?",
+          "nepali": "तपाईं खुसी देखिनुहुन्छ। केही राम्रो भएको छ?",
+          "page": 312
+        },
+        {
+          "korean": "네, 다음 휴가 때 가족들이 한국에 오기로 했어요.",
+          "english": "Yes, my family is coming to Korea during the next holiday.",
+          "nepali": "हो, अर्को बिदामा मेरो परिवार कोरिया आउँदै छ।",
+          "page": 312
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "외국인 근로자 관련 보험",
+      "title_ne": "विदेशी कामदारसम्बन्धी बीमा",
+      "items": [
+        {
+          "korean": "고용허가제(Employment Permit System)로 입국한 외국인 근로자는 한국의 모든 근로자가 가입하는 4대 사회보험과 외국인 근로자 전용 보험에 가입해야 합니다.",
+          "english": "Foreign workers who enter Korea under the Employment Permit System must be enrolled in Korea's Four Major Social Insurances, as well as Insurance Exclusive to Foreign Workers.",
+          "nepali": "रोजगार अनुमति प्रणाली अन्तर्गत कोरिया प्रवेश गर्ने विदेशी कामदारहरू कोरियाका चार प्रमुख सामाजिक बीमाका साथै विदेशी कामदारका लागि मात्र बीमामा सहभागी हुनुपर्छ।",
+          "page": 313
+        },
+        {
+          "korean": "국민연금",
+          "english": "National Pension — guaranteed minimum income by the state when one grows old or one's income has decreased or is no longer available (purchaser: employer, foreign worker)",
+          "nepali": "राष्ट्रिय पेन्सन — बुढेसकालमा वा आम्दानी घटे वा नभए राज्यद्वारा न्यूनतम आम्दानीको ग्यारेन्टी (किन्ने: रोजगारदाता, विदेशी कामदार)",
+          "page": 313
+        },
+        {
+          "korean": "건강보험",
+          "english": "Health Insurance — medical expenses support for illnesses or injuries (purchaser: employer, foreign worker)",
+          "nepali": "स्वास्थ्य बीमा — रोग वा चोटका लागि चिकित्सा खर्च सहयोग (किन्ने: रोजगारदाता, विदेशी कामदार)",
+          "page": 313
+        },
+        {
+          "korean": "고용보험",
+          "english": "Employment Insurance — support for maintaining living expenses when income is temporarily unavailable due to unemployment or other reasons (purchaser: employer, foreign worker)",
+          "nepali": "रोजगार बीमा — बेरोजगारी वा अन्य कारणले आम्दानी अस्थायी रूपमा नभए जीवन खर्च कायम राख्न सहयोग (किन्ने: रोजगारदाता, विदेशी कामदार)",
+          "page": 313
+        },
+        {
+          "korean": "산재보험",
+          "english": "Industrial Accident Compensation Insurance — guaranteed compensation by the state for the livelihood of workers and their families affected by injuries or illnesses that occur due to an industrial accident while working (purchaser: employer)",
+          "nepali": "औद्योगिक दुर्घटना क्षतिपूर्ति बीमा — काम गर्दा औद्योगिक दुर्घटनाका कारण चोट वा रोग लागेका कामदार र उनीहरूका परिवारको जीविकाका लागि राज्यद्वारा क्षतिपूर्तिको ग्यारेन्टी (किन्ने: रोजगारदाता)",
+          "page": 313
+        },
+        {
+          "korean": "출국만기보험",
+          "english": "Departure Guarantee Insurance — payment of severance pay for foreign workers (purchaser: employer)",
+          "nepali": "प्रस्थान ग्यारेन्टी बीमा — विदेशी कामदारका लागि अवकाश भत्ता भुक्तानी (किन्ने: रोजगारदाता)",
+          "page": 313
+        },
+        {
+          "korean": "임금체불보증보험",
+          "english": "Pay Guarantee Insurance — guarantee of unpaid wages for foreign workers that are owed by their company (purchaser: employer)",
+          "nepali": "तलब ग्यारेन्टी बीमा — कम्पनीले दिनुपर्ने विदेशी कामदारको नपाएको तलबको ग्यारेन्टी (किन्ने: रोजगारदाता)",
+          "page": 313
+        },
+        {
+          "korean": "귀국비용보험",
+          "english": "Return Cost Insurance — coverage of the costs necessary for repatriation of foreign workers upon return to their home country (purchaser: foreign worker)",
+          "nepali": "फिर्ती खर्च बीमा — विदेशी कामदार आफ्नो देश फर्कँदा आवश्यक खर्चको व्यवस्था (किन्ने: विदेशी कामदार)",
+          "page": 313
+        },
+        {
+          "korean": "상해보험",
+          "english": "Personal Injury Insurance — compensation for damages such as injuries, illnesses, or death incurred by foreign workers due to non-work-related accidents (purchaser: foreign worker)",
+          "nepali": "व्यक्तिगत चोट बीमा — कामसँग सम्बन्ध नभएका दुर्घटनाका कारण विदेशी कामदारलाई भएको चोट, रोग वा मृत्युजस्ता क्षतिको क्षतिपूर्ति (किन्ने: विदेशी कामदार)",
+          "page": 313
+        }
+      ]
+    }
+  ]
+}

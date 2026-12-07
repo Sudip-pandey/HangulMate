@@ -1,0 +1,593 @@
+{
+  "chapter": 45,
+  "title_ko": "농작물 재배",
+  "title_ne": "बाली खेती",
+  "title_en": "Crop Cultivation",
+  "sections": [
+    {
+      "type": "opener",
+      "title_ko": "학습 목표",
+      "title_ne": "सिकाइ उद्देश्य",
+      "items": [
+        {
+          "korean": "농작물 재배에 필요한 어휘와 표현을 사용할 수 있다.",
+          "english": "Can use the vocabulary and expressions needed for farm work.",
+          "nepali": "खेती कामका लागि आवश्यक शब्दावली र अभिव्यक्ति प्रयोग गर्न सकिन्छ।",
+          "page": 156
+        },
+        {
+          "korean": "작업 중 금지 사항에 대해 말할 수 있다.",
+          "english": "Can talk about prohibited actions during work.",
+          "nepali": "कामका क्रममा निषेधित कार्यबारे कुरा गर्न सकिन्छ।",
+          "page": 156
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "전작 관련 어휘",
+      "title_ne": "खेतबाली",
+      "items": [
+        {
+          "korean": "논",
+          "english": "paddy",
+          "nepali": "धानखेत",
+          "page": 157
+        },
+        {
+          "korean": "밭",
+          "english": "field",
+          "nepali": "खेत",
+          "page": 157
+        },
+        {
+          "korean": "비닐하우스",
+          "english": "greenhouse",
+          "nepali": "ग्रीनहाउस",
+          "page": 157
+        },
+        {
+          "korean": "지주대",
+          "english": "support post",
+          "nepali": "आधार खम्बा",
+          "page": 157
+        },
+        {
+          "korean": "울타리망을 설치하다/치다",
+          "english": "to set up/erect a net fence",
+          "nepali": "जाली बार लगाउनु",
+          "page": 157
+        },
+        {
+          "korean": "씨앗을 뿌리다",
+          "english": "to sow seeds",
+          "nepali": "बीउ छर्नु",
+          "page": 157
+        },
+        {
+          "korean": "모종을 심다",
+          "english": "to plant seedlings",
+          "nepali": "बेर्ना रोप्नु",
+          "page": 157
+        },
+        {
+          "korean": "모판",
+          "english": "seedbed",
+          "nepali": "बेर्ना क्यारी",
+          "page": 157
+        },
+        {
+          "korean": "모내기를 하다",
+          "english": "to plant rice seedlings",
+          "nepali": "धान रोप्नु",
+          "page": 157
+        },
+        {
+          "korean": "파종 상자/육모 상자",
+          "english": "sowing tray/seedling tray",
+          "nepali": "बीउ/बेर्ना ट्रे",
+          "page": 157
+        },
+        {
+          "korean": "비료",
+          "english": "fertilizer",
+          "nepali": "मल",
+          "page": 157
+        },
+        {
+          "korean": "거름을 주다",
+          "english": "to apply fertilizer",
+          "nepali": "मल हाल्नु",
+          "page": 157
+        },
+        {
+          "korean": "삽",
+          "english": "shovel",
+          "nepali": "बेल्चा",
+          "page": 157
+        },
+        {
+          "korean": "호미",
+          "english": "hoe",
+          "nepali": "कोदालो",
+          "page": 157
+        },
+        {
+          "korean": "곡괭이",
+          "english": "pickaxe",
+          "nepali": "गैंती",
+          "page": 157
+        },
+        {
+          "korean": "호스로 물을 대다",
+          "english": "to water with a hose",
+          "nepali": "होसले पानी हाल्नु",
+          "page": 157
+        },
+        {
+          "korean": "경운기",
+          "english": "rotary tiller",
+          "nepali": "रोटरी टिलर",
+          "page": 157
+        },
+        {
+          "korean": "농작물",
+          "english": "crop",
+          "nepali": "बाली",
+          "page": 157
+        },
+        {
+          "korean": "따다",
+          "english": "to pick",
+          "nepali": "टिप्नु",
+          "page": 157
+        },
+        {
+          "korean": "뽑다",
+          "english": "to pull out",
+          "nepali": "उखेल्नु",
+          "page": 157
+        },
+        {
+          "korean": "캐다",
+          "english": "to dig",
+          "nepali": "खन्नु",
+          "page": 157
+        },
+        {
+          "korean": "고추",
+          "english": "pepper",
+          "nepali": "खुर्सानी",
+          "page": 157
+        },
+        {
+          "korean": "오이",
+          "english": "cucumber",
+          "nepali": "काँक्रो",
+          "page": 157
+        },
+        {
+          "korean": "호박",
+          "english": "pumpkin",
+          "nepali": "फर्सी",
+          "page": 157
+        },
+        {
+          "korean": "배추",
+          "english": "cabbage",
+          "nepali": "बन्दागोभी",
+          "page": 157
+        },
+        {
+          "korean": "무",
+          "english": "radish",
+          "nepali": "मुला",
+          "page": 157
+        },
+        {
+          "korean": "고구마",
+          "english": "sweet potato",
+          "nepali": "सखरखण्ड",
+          "page": 157
+        },
+        {
+          "korean": "감자",
+          "english": "potato",
+          "nepali": "आलु",
+          "page": 157
+        },
+        {
+          "korean": "낫",
+          "english": "sickle",
+          "nepali": "हँसिया",
+          "page": 157
+        },
+        {
+          "korean": "고라니",
+          "english": "water deer",
+          "nepali": "पानी मृग",
+          "page": 157
+        },
+        {
+          "korean": "잎사귀",
+          "english": "leaf",
+          "nepali": "पात",
+          "page": 157
+        },
+        {
+          "korean": "나뭇가지",
+          "english": "tree branch",
+          "nepali": "रूखको हाँगा",
+          "page": 157
+        },
+        {
+          "korean": "트랙터",
+          "english": "tractor",
+          "nepali": "ट्र्याक्टर",
+          "page": 157
+        },
+        {
+          "korean": "케이블타이",
+          "english": "cable tie",
+          "nepali": "केबल टाई",
+          "page": 157
+        },
+        {
+          "korean": "파이다",
+          "english": "to be dug",
+          "nepali": "खन्नु",
+          "page": 157
+        },
+        {
+          "korean": "따 먹다",
+          "english": "to pick and eat",
+          "nepali": "टिपेर खानु",
+          "page": 157
+        },
+        {
+          "korean": "벼를 베다",
+          "english": "to cut rice stalks",
+          "nepali": "धान काट्नु",
+          "page": 157
+        },
+        {
+          "korean": "넘어지다",
+          "english": "to fall over",
+          "nepali": "ढल्नु",
+          "page": 157
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-(으)ㄹ까 하다",
+      "title_ne": "-(으)ㄹ까 하다",
+      "items": [
+        {
+          "korean": "‘-(으)ㄹ까 하다’는 동사에 붙어 확실하게 정하지는 않았지만 할 의지가 있음을 나타낸다. 주어는 1인칭이 된다.",
+          "english": "‘-(으)ㄹ까 하다’ attaches to a verb to express that an intention to do something has not yet been decided for certain.",
+          "nepali": "‘-(으)ㄹ까 하다’ क्रियामा जोडिन्छ र केही गर्ने मनसाय अझै निश्चित रूपमा तय नभएको जनाउँछ।",
+          "page": 158
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 1",
+      "title_ne": "संवाद १",
+      "items": [
+        {
+          "korean": "사장님, 밭이 엉망이에요. 땅도 파이고 나뭇가지들도 다 부러졌어요.",
+          "english": "Sajangnim, the field is a mess. The ground is dug up and the tree branches are all broken.",
+          "nepali": "साहुज्यू, खेत अस्तव्यस्त छ। जमिन खनिएको छ र रूखका हाँगाहरू सबै भाँचिएका छन्।",
+          "page": 159
+        },
+        {
+          "korean": "이런, 밤에 고라니가 내려와서 열매와 잎사귀를 따 먹은 것 같네요.",
+          "english": "Oh no, it seems like the water deer came down at night and ate the fruits and leaves.",
+          "nepali": "ए, राति पानी मृग आएर फलफूल र पात खाए जस्तो छ।",
+          "page": 159
+        },
+        {
+          "korean": "여기 보니까 울타리망 밑으로 들어온 것 같아요.",
+          "english": "It looks like they got in under the net fence here.",
+          "nepali": "यहाँ जाली बारमुनिबाट छिरे जस्तो छ।",
+          "page": 159
+        },
+        {
+          "korean": "그러네요. 울타리망을 튼튼한 것으로 다시 쳐야겠어요. 창고에 울타리망이 있는데 좀 갖다주세요.",
+          "english": "Right, we should put up a sturdier net fence. There is one in the warehouse, could you go get it please?",
+          "nepali": "ठिक हो, अझ बलियो जाली बार लगाउनुपर्छ। गोदाममा छ, गएर ल्याइदिनुहुन्छ?",
+          "page": 159
+        },
+        {
+          "korean": "네. 여기 지주대도 넘어져서 다시 박아야겠어요.",
+          "english": "Sure. Also, the support posts have fallen over, so we'll have to put them back in place.",
+          "nepali": "हुन्छ। आधार खम्बाहरू पनि ढलेका छन्, त्यसैले फेरि ठाउँमा राख्नुपर्छ।",
+          "page": 159
+        },
+        {
+          "korean": "그럼 망치하고 케이블타이도 같이 가져오세요.",
+          "english": "Then bring the hammer and cable ties as well.",
+          "nepali": "त्यसो भए हथौडा र केबल टाई पनि ल्याउनुहोस्।",
+          "page": 159
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title_ko": "과수 재배 관련 어휘",
+      "title_ne": "फलफूल खेती",
+      "items": [
+        {
+          "korean": "과수원",
+          "english": "orchard",
+          "nepali": "फलफूल बगैँचा",
+          "page": 160
+        },
+        {
+          "korean": "봉지를 씌우다",
+          "english": "to cover with a bag",
+          "nepali": "झोलाले छोप्नु",
+          "page": 160
+        },
+        {
+          "korean": "마스크를 쓰다",
+          "english": "to wear a mask",
+          "nepali": "मास्क लगाउनु",
+          "page": 160
+        },
+        {
+          "korean": "장갑을 끼다",
+          "english": "to wear gloves",
+          "nepali": "पन्जा लगाउनु",
+          "page": 160
+        },
+        {
+          "korean": "수확하다",
+          "english": "to harvest",
+          "nepali": "बाली भित्र्याउनु",
+          "page": 160
+        },
+        {
+          "korean": "사다리",
+          "english": "ladder",
+          "nepali": "भर्‍याङ",
+          "page": 160
+        },
+        {
+          "korean": "농약을 뿌리다",
+          "english": "to spray pesticides",
+          "nepali": "विषादी छर्कनु",
+          "page": 160
+        },
+        {
+          "korean": "예초기",
+          "english": "weed cutter",
+          "nepali": "झार काट्ने मेसिन",
+          "page": 160
+        },
+        {
+          "korean": "잡초를 제거하다",
+          "english": "to remove weeds",
+          "nepali": "झार हटाउनु",
+          "page": 160
+        },
+        {
+          "korean": "나르다",
+          "english": "to carry",
+          "nepali": "बोक्नु",
+          "page": 160
+        },
+        {
+          "korean": "모으다",
+          "english": "to gather",
+          "nepali": "जम्मा गर्नु",
+          "page": 160
+        },
+        {
+          "korean": "상자에 담다",
+          "english": "to put into a box",
+          "nepali": "बाकसमा हाल्नु",
+          "page": 160
+        },
+        {
+          "korean": "트럭에 싣다",
+          "english": "to load onto a truck",
+          "nepali": "ट्रकमा लाद्नु",
+          "page": 160
+        },
+        {
+          "korean": "과일",
+          "english": "fruit",
+          "nepali": "फलफूल",
+          "page": 160
+        },
+        {
+          "korean": "복숭아",
+          "english": "peach",
+          "nepali": "आरु",
+          "page": 160
+        },
+        {
+          "korean": "참외",
+          "english": "oriental melon",
+          "nepali": "पूर्वीय खरबुजा",
+          "page": 160
+        },
+        {
+          "korean": "배",
+          "english": "pear",
+          "nepali": "नासपाती",
+          "page": 160
+        },
+        {
+          "korean": "감",
+          "english": "persimmon",
+          "nepali": "हलुवाबेद",
+          "page": 160
+        },
+        {
+          "korean": "귤",
+          "english": "tangerine",
+          "nepali": "सुन्तला",
+          "page": 160
+        },
+        {
+          "korean": "블루베리",
+          "english": "blueberry",
+          "nepali": "ब्लुबेरी",
+          "page": 160
+        },
+        {
+          "korean": "포도",
+          "english": "grape",
+          "nepali": "अङ्गुर",
+          "page": 160
+        },
+        {
+          "korean": "살짝",
+          "english": "lightly",
+          "nepali": "हल्का रूपमा",
+          "page": 160
+        },
+        {
+          "korean": "익다",
+          "english": "to ripen",
+          "nepali": "पाक्नु",
+          "page": 160
+        },
+        {
+          "korean": "붉다",
+          "english": "to be red",
+          "nepali": "रातो हुनु",
+          "page": 160
+        },
+        {
+          "korean": "변하다",
+          "english": "to change",
+          "nepali": "बदलिनु",
+          "page": 160
+        },
+        {
+          "korean": "손자국이 남다",
+          "english": "to have handprints",
+          "nepali": "हातको छाप रहनु",
+          "page": 160
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title_ko": "-지 말고",
+      "title_ne": "-지 말고",
+      "items": [
+        {
+          "korean": "‘-지 말고’는 동사에 붙어 앞 절의 행위 대신에 뒤 절의 행위를 해야 함을 나타낸다.",
+          "english": "‘-지 말고’ is attached to a verb to indicate that the action in the following clause should be done instead of the action in the preceding clause.",
+          "nepali": "‘-지 말고’ क्रियामा जोडिन्छ र अगाडिको कार्यको सट्टा पछिको कार्य गर्नुपर्छ भन्ने जनाउँछ।",
+          "page": 161
+        }
+      ]
+    },
+    {
+      "type": "dialogue",
+      "title_ko": "대화 2",
+      "title_ne": "संवाद २",
+      "items": [
+        {
+          "korean": "주말에 비가 온다고 하니까 오늘은 복숭아부터 땁시다.",
+          "english": "Let's pick the peaches today since it's supposed to rain on the weekend.",
+          "nepali": "सप्ताहन्तमा पानी पर्ने भएकाले आज आरु टिपौँ।",
+          "page": 162
+        },
+        {
+          "korean": "복숭아를 처음 따 보는데 어떻게 하면 돼요?",
+          "english": "This is my first time picking peaches, how do I do it?",
+          "nepali": "मैले पहिलो पटक आरु टिपेको हुँ, कसरी गर्ने?",
+          "page": 162
+        },
+        {
+          "korean": "먼저 복숭아 나뭇가지를 위로 올리세요. 그리고 초록색 복숭아는 따지 말고 붉은 복숭아만 따면 돼요.",
+          "english": "First, lift the peach branch upward. Don't pick the green peaches, just pick the red ones.",
+          "nepali": "पहिले आरुको हाँगा माथि उठाउनुहोस्। हरियो आरु नटिप्नुहोस्, रातो मात्र टिप्नुहोस्।",
+          "page": 162
+        },
+        {
+          "korean": "그런데 복숭아를 손으로 따요?",
+          "english": "Oh, peaches are picked by hand?",
+          "nepali": "ए, आरु हातले टिपिन्छ?",
+          "page": 162
+        },
+        {
+          "korean": "네. 익은 복숭아는 옆으로 살짝 돌리면 쉽게 딸 수 있어요. 복숭아에 털이 있으니까 장갑을 벗지 말고 꼭 끼고 따세요.",
+          "english": "Yes. You can easily pick ripe peaches by gently turning them sideways. Since peaches have fuzz, don't take your gloves off, keep them on and pick the peaches.",
+          "nepali": "हो। पाकेको आरु बिस्तारै छेउतिर घुमाएर सजिलै टिप्न सकिन्छ। आरुमा भुवा हुने भएकाले पन्जा नखोल्नुहोस्, लगाएरै आरु टिप्नुहोस्।",
+          "page": 162
+        },
+        {
+          "korean": "이렇게 따면 돼요?",
+          "english": "Is this the right way to pick them?",
+          "nepali": "यसरी टिप्ने हो?",
+          "page": 162
+        },
+        {
+          "korean": "맞아요. 그런데 복숭아를 손으로 세게 누르면 손자국이 남고 검은색으로 변하니까 조심해야 돼요.",
+          "english": "That's right. But if you press the peaches too hard with your hand, it will leave handprints and turn black, so be careful.",
+          "nepali": "ठिक हो। तर हातले आरु धेरै कडा थिचियो भने हातको छाप रहन्छ र कालो हुन्छ, त्यसैले सावधान हुनुहोस्।",
+          "page": 162
+        }
+      ]
+    },
+    {
+      "type": "useful_expression",
+      "title_ko": "유용한 표현",
+      "title_ne": "उपयोगी अभिव्यक्ति",
+      "items": [
+        {
+          "korean": "죽을 뻔했어요.",
+          "english": "I almost died.",
+          "nepali": "म झन्डै मरेँ।",
+          "page": 162
+        },
+        {
+          "korean": "이 많은 상자를 혼자 다 옮겼어요?",
+          "english": "Did you move all these boxes by yourself?",
+          "nepali": "यी सबै बाकस एक्लै सार्नुभयो?",
+          "page": 162
+        },
+        {
+          "korean": "네, 힘들어서 죽을 뻔했어요.",
+          "english": "Yes, it was so hard, I almost died.",
+          "nepali": "हो, धेरै गाह्रो भयो, म झन्डै मरेँ।",
+          "page": 162
+        }
+      ]
+    },
+    {
+      "type": "culture",
+      "title_ko": "스마트팜",
+      "title_ne": "स्मार्ट फार्म",
+      "items": [
+        {
+          "korean": "스마트팜은 농업에 정보통신기술(ICT)을 접목하여 농작물을 효율적으로 관리하는 농업 시스템입니다. 스마트팜은 농작물의 생산성을 향상시키고 노동력을 절감하게 해 주며 친환경 농업을 실현하는 데 도움을 줍니다. 스마트팜은 딸기, 수박 등의 과일류부터 상추, 청경채 등의 채소류와 바질, 로즈마리 등의 허브류에 이르기까지 다양한 농작물을 재배하는 데 활용되고 있으며 미래 농업의 중요한 요소로 더욱 주목받고 있습니다.",
+          "english": "Smart farms leverage Information and Communication Technology (ICT) to efficiently manage crops. They enhance productivity, reduce labor requirements, and promote eco-friendly farming practices. From strawberries, watermelons, and other fruits to vegetables like lettuce and bokchoy, and even herbs like basil and rosemary, smart farms are used to grow a wide range of crops. They are increasingly recognized as a key component of future agriculture.",
+          "nepali": "स्मार्ट फार्मले बाली कुशलतापूर्वक व्यवस्थापन गर्न सूचना तथा सञ्चार प्रविधि (ICT) प्रयोग गर्छ। यसले उत्पादकत्व बढाउँछ, श्रम आवश्यकता घटाउँछ र वातावरणमैत्री खेती अभ्यासलाई बढावा दिन्छ। स्ट्रबेरी, तरबुजा र अन्य फलफूलदेखि सलाद र बोकचोयजस्ता तरकारी, यहाँसम्म कि तुलसी र रोजमेरीजस्ता जडीबुटीसम्म, स्मार्ट फार्म विभिन्न बाली उब्जाउन प्रयोग गरिन्छ। यसलाई भविष्यको कृषिको मुख्य अङ्गका रूपमा झन् मान्यता दिइँदै छ।",
+          "page": 163
+        },
+        {
+          "korean": "스마트팜은 농작물의 성장 환경을 관리하기 위하여 센서와 네트워크 기술을 활용하고, 성장 조건을 최적화하기 위하여 빅데이터와 인공지능 기술을 활용합니다. 이와 같은 스마트팜 기술은 농작물의 수확량과 품질을 향상시키고 자원을 효율적으로 관리할 수 있도록 해 줍니다.",
+          "english": "Smart farms use sensors and network technology to manage crop growth environments and leverage big data and artificial intelligence to optimize growing conditions. These technologies improve crop yields and quality, and allow for efficient resource management.",
+          "nepali": "स्मार्ट फार्मले बाली वृद्धि वातावरण व्यवस्थापन गर्न सेन्सर र नेटवर्क प्रविधि प्रयोग गर्छ र वृद्धि अवस्था अनुकूल बनाउन बिग डेटा र कृत्रिम बुद्धिमत्ता प्रयोग गर्छ। यी प्रविधिले बाली उत्पादन र गुणस्तर सुधार गर्छन् र स्रोतको कुशल व्यवस्थापन गर्न दिन्छन्।",
+          "page": 163
+        },
+        {
+          "korean": "한국은 스마트팜 분야에서 빠르게 성장하고 있는 국가 중 하나입니다. 한국 정부는 스마트팜을 미래 농업의 핵심 분야로 인식하고, 다양한 정책으로 스마트팜의 보급과 발전을 지원하고 있습니다. 그 결과 스마트팜 기술이 빠르게 보급되고 있으며, 스마트팜 농업의 시장 규모도 2021년 이후 연평균 약 15% 정도의 성장률을 보일 정도로 크게 확대되었습니다.",
+          "english": "South Korea has been rapidly advancing in the smart farming sector. The government recognizes smart farming as a key area for future agriculture and supports its expansion and development through various policies. As a result, smart farming technology is spreading quickly, and the market for smart farming has seen significant growth, with an annual growth rate of about 15% since 2021.",
+          "nepali": "दक्षिण कोरिया स्मार्ट खेती क्षेत्रमा छिटो अगाडि बढिरहेको छ। सरकारले स्मार्ट खेतीलाई भविष्यको कृषिको मुख्य क्षेत्रका रूपमा मान्यता दिन्छ र विभिन्न नीतिमार्फत यसको विस्तार र विकासलाई समर्थन गर्छ। फलस्वरूप, स्मार्ट खेती प्रविधि छिटो फैलिरहेको छ, र स्मार्ट खेतीको बजारमा सन् २०२१ देखि वार्षिक करिब १५% वृद्धिदरसहित उल्लेखनीय वृद्धि भएको छ।",
+          "page": 163
+        }
+      ]
+    }
+  ]
+}

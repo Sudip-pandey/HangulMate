@@ -1,0 +1,620 @@
+{
+ "chapter": 55,
+ "title_ko": "산업 안전 및 위생 장비",
+ "title_ne": "औद्योगिक सुरक्षा र स्वच्छता उपकरण",
+ "title_en": "Industrial Safety and Hygiene Equipment",
+ "sections": [
+  {
+   "type": "opener",
+   "title_ko": "학습 목표",
+   "title_ne": "सिकाइ उद्देश्य",
+   "items": [
+    {
+     "korean": "보호구의 종류와 기능을 말할 수 있다.",
+     "english": "Can explain the types and functions of protective gear.",
+     "nepali": "सुरक्षा उपकरणका प्रकार र कार्य व्याख्या गर्न सकिन्छ।",
+     "page": 256
+    },
+    {
+     "korean": "작업에 필요한 보호 장비에 대해 묻고 대답할 수 있다.",
+     "english": "Can ask and answer questions about protective equipment needed for work.",
+     "nepali": "कामका लागि चाहिने सुरक्षा उपकरणबारे प्रश्न सोध्न र जवाफ दिन सकिन्छ।",
+     "page": 256
+    }
+   ]
+  },
+  {
+   "type": "vocabulary",
+   "title_ko": "안전 장비 / 안전·위생 장비",
+   "title_ne": "सुरक्षा उपकरण / सुरक्षा·स्वच्छता उपकरण",
+   "items": [
+    {
+     "korean": "공통 안전 장비",
+     "english": "general safety equipment",
+     "nepali": "सामान्य सुरक्षा उपकरण",
+     "page": 257
+    },
+    {
+     "korean": "안전모",
+     "english": "safety helmet",
+     "nepali": "सुरक्षा हेल्मेट",
+     "page": 257
+    },
+    {
+     "korean": "안전장갑",
+     "english": "safety gloves",
+     "nepali": "सुरक्षा पन्जा",
+     "page": 257
+    },
+    {
+     "korean": "작업복",
+     "english": "work clothes",
+     "nepali": "कामका लुगा",
+     "page": 257
+    },
+    {
+     "korean": "안전화",
+     "english": "safety shoes",
+     "nepali": "सुरक्षा जुत्ता",
+     "page": 257
+    },
+    {
+     "korean": "안전대",
+     "english": "safety harness",
+     "nepali": "सुरक्षा हार्नेस",
+     "page": 257
+    },
+    {
+     "korean": "특화 안전 장비",
+     "english": "specialized safety equipment",
+     "nepali": "विशेष सुरक्षा उपकरण",
+     "page": 257
+    },
+    {
+     "korean": "농약 방제복",
+     "english": "pesticide protection suit",
+     "nepali": "विषादी सुरक्षा पोसाक",
+     "page": 257
+    },
+    {
+     "korean": "축산 작업복",
+     "english": "livestock work clothes",
+     "nepali": "पशुपालन कामका लुगा",
+     "page": 257
+    },
+    {
+     "korean": "안면 보호구",
+     "english": "face protection equipment",
+     "nepali": "अनुहार सुरक्षा उपकरण",
+     "page": 257
+    },
+    {
+     "korean": "용접면",
+     "english": "welding face shield",
+     "nepali": "वेल्डिङ अनुहार ढाल",
+     "page": 257
+    },
+    {
+     "korean": "보안경",
+     "english": "safety goggles",
+     "nepali": "सुरक्षा चस्मा",
+     "page": 257
+    },
+    {
+     "korean": "방진 마스크",
+     "english": "dust mask",
+     "nepali": "धुलो मास्क",
+     "page": 257
+    },
+    {
+     "korean": "방독 마스크",
+     "english": "gas mask",
+     "nepali": "ग्यास मास्क",
+     "page": 257
+    },
+    {
+     "korean": "송기 마스크",
+     "english": "air supply mask",
+     "nepali": "हावा आपूर्ति मास्क",
+     "page": 257
+    },
+    {
+     "korean": "귀마개",
+     "english": "earplugs",
+     "nepali": "कान टाल्ने",
+     "page": 257
+    },
+    {
+     "korean": "귀덮개",
+     "english": "earmuffs",
+     "nepali": "कान ढाक्ने",
+     "page": 257
+    },
+    {
+     "korean": "진행하다",
+     "english": "to proceed",
+     "nepali": "अगाडि बढ्नु",
+     "page": 257
+    },
+    {
+     "korean": "무릎보호대",
+     "english": "knee pad",
+     "nepali": "घुँडा प्याड",
+     "page": 260
+    },
+    {
+     "korean": "구명조끼",
+     "english": "life jacket",
+     "nepali": "लाइफ ज्याकेट",
+     "page": 260
+    },
+    {
+     "korean": "오븐 장갑",
+     "english": "oven mitts",
+     "nepali": "ओभन पन्जा",
+     "page": 260
+    },
+    {
+     "korean": "절단방지 장갑",
+     "english": "cut-resistant gloves",
+     "nepali": "काट्न प्रतिरोधी पन्जा",
+     "page": 260
+    },
+    {
+     "korean": "방수 앞치마",
+     "english": "waterproof apron",
+     "nepali": "पानी नछिर्ने एप्रोन",
+     "page": 260
+    },
+    {
+     "korean": "LED 램프",
+     "english": "LED lamp",
+     "nepali": "LED बत्ती",
+     "page": 260
+    },
+    {
+     "korean": "절연용 보호구",
+     "english": "insulating protective gear",
+     "nepali": "विद्युत्-रोधी सुरक्षा उपकरण",
+     "page": 260
+    },
+    {
+     "korean": "전기가 몸으로 흐르는 것을 막아 주는 장비",
+     "english": "equipment that prevents electricity from flowing through the body",
+     "nepali": "शरीरमा बिजुली बग्न रोक्ने उपकरण",
+     "page": 260
+    },
+    {
+     "korean": "절연 안전모",
+     "english": "insulating helmet",
+     "nepali": "विद्युत्-रोधी हेल्मेट",
+     "page": 260
+    },
+    {
+     "korean": "절연 장화",
+     "english": "insulating boots",
+     "nepali": "विद्युत्-रोधी बुट",
+     "page": 260
+    },
+    {
+     "korean": "절연 장갑",
+     "english": "insulating gloves",
+     "nepali": "विद्युत्-रोधी पन्जा",
+     "page": 260
+    },
+    {
+     "korean": "방열 보호구",
+     "english": "heat-resistant protective equipment",
+     "nepali": "ताप-प्रतिरोधी सुरक्षा उपकरण",
+     "page": 260
+    },
+    {
+     "korean": "뜨거운 열로부터 몸을 보호하는 장비",
+     "english": "equipment that protects the body from extreme heat",
+     "nepali": "अत्यधिक तापबाट शरीर जोगाउने उपकरण",
+     "page": 260
+    },
+    {
+     "korean": "위생 보호구",
+     "english": "hygiene protective equipment",
+     "nepali": "स्वच्छता सुरक्षा उपकरण",
+     "page": 260
+    },
+    {
+     "korean": "나쁜 물질이 몸에 닿지 않고 작업물이 깨끗하게 유지되도록 하는 장비",
+     "english": "equipment that prevents contaminants from touching the worker's body and keeps the work materials clean",
+     "nepali": "फोहोर कामदारको शरीरमा छुन रोक्ने र कार्य सामग्री सफा राख्ने उपकरण",
+     "page": 260
+    },
+    {
+     "korean": "방열두건",
+     "english": "heat-resistant hood",
+     "nepali": "ताप-प्रतिरोधी हुड",
+     "page": 260
+    },
+    {
+     "korean": "방열자켓",
+     "english": "heat-resistant jacket",
+     "nepali": "ताप-प्रतिरोधी ज्याकेट",
+     "page": 260
+    },
+    {
+     "korean": "방열바지",
+     "english": "heat-resistant pants",
+     "nepali": "ताप-प्रतिरोधी प्यान्ट",
+     "page": 260
+    },
+    {
+     "korean": "방열장갑",
+     "english": "heat-resistant gloves",
+     "nepali": "ताप-प्रतिरोधी पन्जा",
+     "page": 260
+    },
+    {
+     "korean": "방열장화",
+     "english": "heat-resistant boots",
+     "nepali": "ताप-प्रतिरोधी बुट",
+     "page": 260
+    },
+    {
+     "korean": "위생복",
+     "english": "sanitary clothing",
+     "nepali": "स्वच्छता लुगा",
+     "page": 260
+    },
+    {
+     "korean": "위생장갑",
+     "english": "sanitary gloves",
+     "nepali": "स्वच्छता पन्जा",
+     "page": 260
+    },
+    {
+     "korean": "위생장화",
+     "english": "sanitary boots",
+     "nepali": "स्वच्छता बुट",
+     "page": 260
+    },
+    {
+     "korean": "위생모",
+     "english": "sanitary hat",
+     "nepali": "स्वच्छता टोपी",
+     "page": 260
+    },
+    {
+     "korean": "위생마스크",
+     "english": "sanitary mask",
+     "nepali": "स्वच्छता मास्क",
+     "page": 260
+    },
+    {
+     "korean": "열처리 작업",
+     "english": "heat treatment",
+     "nepali": "ताप उपचार",
+     "page": 260
+    },
+    {
+     "korean": "화상을 입다",
+     "english": "to get burned",
+     "nepali": "पोल्नु",
+     "page": 260
+    },
+    {
+     "korean": "평소",
+     "english": "usual",
+     "nepali": "सामान्य",
+     "page": 260
+    }
+   ]
+  },
+  {
+   "type": "grammar",
+   "title_ko": "-는/(으)ㄴ 대로, -(으)ㄹ 테니까",
+   "title_ne": "-는/(으)ㄴ 대로, -(으)ㄹ 테니까",
+   "items": [
+    {
+     "korean": "‘-는/(으)ㄴ 대로’는 동사, 형용사에 붙어 ‘어떤 행위나 상태와 동일하게’의 의미를 나타낸다.",
+     "english": "The expression ‘-는/(으)ㄴ 대로’ is attached to verbs and adjectives to convey the meaning of ‘in the same manner as’ or ‘just as it is’.",
+     "nepali": "‘-는/(으)ㄴ 대로’ अभिव्यक्ति क्रिया र विशेषणमा जोडिन्छ र ‘उस्तै गरी’ वा ‘जस्ताको तस्तै’ भन्ने अर्थ दिन्छ।",
+     "page": 258
+    },
+    {
+     "korean": "명사와 함께 사용할 때는 ‘명사+대로’로 사용한다.",
+     "english": "When used with nouns it takes the form ‘noun+대로’.",
+     "nepali": "नामसँग प्रयोग हुँदा यसले ‘नाम+대로’ रूप लिन्छ।",
+     "page": 258
+    },
+    {
+     "korean": "‘-(으)ㄹ 테니까’는 동사에 붙어 말하는 사람의 의지를 나타내면서 듣는 사람에게 뒤의 내용을 요청할 때 사용한다. 주어는 1인칭이 된다.",
+     "english": "‘-(으)ㄹ 테니까’ is used to express the speaker's intention while requesting or instructing the listener to do something in the following sentence. The subject must be in the first person.",
+     "nepali": "‘-(으)ㄹ 테니까’ वक्ताको मनसाय व्यक्त गर्दै पछिको वाक्यमा श्रोतालाई केही गर्न अनुरोध वा निर्देशन दिँदा प्रयोग हुन्छ। कर्ता प्रथम पुरुष हुनुपर्छ।",
+     "page": 261
+    },
+    {
+     "korean": "‘-(으)ㄹ 테니까’는 동사, 형용사에 붙어 말하는 사람의 추측을 나타내면서 듣는 사람에게 뒤의 내용을 요청할 때 사용한다. 주어는 3인칭이 된다.",
+     "english": "‘-(으)ㄹ 테니까’ is also used to express the speaker's assumption while requesting or instructing the listener to do something in the following sentence. The subject must be in the 3rd person.",
+     "nepali": "‘-(으)ㄹ 테니까’ वक्ताको अनुमान व्यक्त गर्दै पछिको वाक्यमा श्रोतालाई केही गर्न अनुरोध वा निर्देशन दिँदा पनि प्रयोग हुन्छ। कर्ता तृतीय पुरुष हुनुपर्छ।",
+     "page": 261
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title_ko": "대화",
+   "title_ne": "संवाद",
+   "items": [
+    {
+     "korean": "어제 안전 교육 시간에 배운 대로 필요한 보호구를 정확히 착용해야 돼요. 오늘 용접 작업을 할 때 필요한 보호구가 뭐지요?",
+     "english": "You must wear the required protective gear exactly as you learned in the safety training yesterday. What protective gear is needed for welding work today?",
+     "nepali": "हिजो सुरक्षा तालिममा सिकेजस्तै आवश्यक सुरक्षा उपकरण लगाउनुपर्छ। आज वेल्डिङ कामका लागि कुन सुरक्षा उपकरण चाहिन्छ?",
+     "page": 259
+    },
+    {
+     "korean": "용접 작업을 할 때는 용접면과 안전장갑을 착용해야 돼요.",
+     "english": "For welding we need a welding face shield and safety gloves.",
+     "nepali": "वेल्डिङका लागि वेल्डिङ अनुहार ढाल र सुरक्षा पन्जा चाहिन्छ।",
+     "page": 259
+    },
+    {
+     "korean": "맞아요. 그리고 호흡용 보호구도 꼭 착용하세요.",
+     "english": "That's right. And don't forget to wear respiratory protection equipment as well.",
+     "nepali": "ठीक हो। श्वासप्रश्वास सुरक्षा उपकरण पनि लगाउन नबिर्सनुहोस्।",
+     "page": 259
+    },
+    {
+     "korean": "네, 알겠습니다.",
+     "english": "Got it. I will.",
+     "nepali": "बुझेँ। लगाउँछु।",
+     "page": 259
+    },
+    {
+     "korean": "작업 전에 항상 보호구를 확인하세요. 안전 교육을 받은 대로만 하면 사고를 예방할 수 있어요.",
+     "english": "Always check your protective gear before work. If you follow what you learned in the safety training, you can prevent accidents.",
+     "nepali": "कामअघि सधैँ सुरक्षा उपकरण जाँच्नुहोस्। सुरक्षा तालिममा सिकेको पालना गरे दुर्घटना रोक्न सकिन्छ।",
+     "page": 259
+    },
+    {
+     "korean": "오늘은 열처리 작업이 있습니다. 모두 방열복을 착용하세요. 이번 작업은 온도가 평소보다 높으니까 더 조심해야 돼요.",
+     "english": "Today we are doing heat treatment work. Everyone, please wear heat-resistant protective gear. This time the temperature will be higher than usual, so be extra careful.",
+     "nepali": "आज हामी ताप उपचार काम गर्दै छौँ। सबैले ताप-प्रतिरोधी सुरक्षा उपकरण लगाउनुहोस्। यस पटक तापक्रम सामान्यभन्दा बढी हुन्छ, त्यसैले बढी सावधान हुनुहोस्।",
+     "page": 262
+    },
+    {
+     "korean": "네, 알겠습니다. 방열장갑과 방열장화도 착용해야 되지요?",
+     "english": "Yes, understood. Should we also wear heat-resistant gloves and boots?",
+     "nepali": "हुन्छ, बुझेँ। ताप-प्रतिरोधी पन्जा र बुट पनि लगाउनुपर्छ?",
+     "page": 262
+    },
+    {
+     "korean": "물론이죠. 방열 보호구를 모두 착용하는 것이 아주 중요해요. 모두 착용하고 준비되면 알려 주세요.",
+     "english": "Of course. It's very important to wear all heat-resistant protective gear. Let me know when you're all ready after putting them on.",
+     "nepali": "अवश्य। सबै ताप-प्रतिरोधी सुरक्षा उपकरण लगाउनु धेरै महत्त्वपूर्ण छ। लगाएर तयार भएपछि मलाई भन्नुहोस्।",
+     "page": 262
+    },
+    {
+     "korean": "네, 그런데 방열두건은 없는데 방열두건은 안 써도 돼요?",
+     "english": "Okay. But I don't have a heat-resistant hood. Do I not need to wear one?",
+     "nepali": "हुन्छ। तर मसँग ताप-प्रतिरोधी हुड छैन। लगाउनु पर्दैन?",
+     "page": 262
+    },
+    {
+     "korean": "얼굴이나 목 부분에 화상을 입을 수도 있으니까 써야 돼요. 방열두건을 가지고 올 테니까 잠시만 기다리세요.",
+     "english": "You must wear one since you could get burned on your face or neck. I'll go get you a heat-resistant hood, so please wait a moment.",
+     "nepali": "अनुहार वा घाँटी पोल्न सक्ने भएकाले लगाउनै पर्छ। म ताप-प्रतिरोधी हुड ल्याइदिन्छु, एकछिन पर्खनुहोस्।",
+     "page": 262
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title_ko": "지시 표지(강제행동 표지)",
+   "title_ne": "निर्देश चिह्न (अनिवार्य कार्य चिह्न)",
+   "items": [
+    {
+     "korean": "일반 지시 표지",
+     "english": "general mandatory action signs",
+     "nepali": "सामान्य अनिवार्य कार्य चिह्न",
+     "page": 263
+    },
+    {
+     "korean": "필요한 행동을 나타내는 표지",
+     "english": "signs used to indicate a required action",
+     "nepali": "आवश्यक कार्य जनाउन प्रयोग हुने चिह्न",
+     "page": 263
+    },
+    {
+     "korean": "사용 설명서를 참고하시오",
+     "english": "Refer to the user manual/booklet",
+     "nepali": "प्रयोगकर्ता पुस्तिका हेर्नुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "귀마개를 착용하시오",
+     "english": "Wear earplugs (hearing protection)",
+     "nepali": "कान टाल्ने लगाउनुहोस् (श्रवण सुरक्षा)",
+     "page": 263
+    },
+    {
+     "korean": "보안경을 착용하시오",
+     "english": "Wear safety goggles (eye protection)",
+     "nepali": "सुरक्षा चस्मा लगाउनुहोस् (आँखा सुरक्षा)",
+     "page": 263
+    },
+    {
+     "korean": "플러그를 뽑으시오",
+     "english": "Unplug the electrical plug from the outlet",
+     "nepali": "सकेटबाट बिजुलीको प्लग निकाल्नुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "콘센트에서 플러그를 뽑으세요.",
+     "english": "Unplug the electrical plug from the outlet.",
+     "nepali": "सकेटबाट बिजुलीको प्लग निकाल्नुहोस्।",
+     "page": 263
+    },
+    {
+     "korean": "차광 보안경을 착용하시오",
+     "english": "Wear opaque protective goggles",
+     "nepali": "अपारदर्शी सुरक्षा चस्मा लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "차광 보안경이나 안경을 착용하세요.",
+     "english": "Wear opaque goggles or glasses.",
+     "nepali": "अपारदर्शी चस्मा लगाउनुहोस्।",
+     "page": 263
+    },
+    {
+     "korean": "안전화를 착용하시오",
+     "english": "Wear safety shoes",
+     "nepali": "सुरक्षा जुत्ता लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "보호장갑을 착용하시오",
+     "english": "Wear protective gloves",
+     "nepali": "सुरक्षा पन्जा लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "보호복을 착용하시오",
+     "english": "Wear protective clothing",
+     "nepali": "सुरक्षा लुगा लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "손을 씻으시오",
+     "english": "Wash hands",
+     "nepali": "हात धुनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "난간을 사용하시오",
+     "english": "Use the handrail",
+     "nepali": "रेलिङ समात्नुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "안면 보호구를 착용하시오",
+     "english": "Wear face protection",
+     "nepali": "अनुहार सुरक्षा लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "마스크를 착용하시오",
+     "english": "Wear face mask",
+     "nepali": "अनुहार मास्क लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "안전대를 착용하시오",
+     "english": "Wear safety harness",
+     "nepali": "सुरक्षा हार्नेस लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "고시인성 의복을 착용하시오",
+     "english": "Wear high-visibility clothing (reflective vest)",
+     "nepali": "उच्च देखिने लुगा लगाउनुहोस् (परावर्तक ज्याकेट)",
+     "page": 263
+    },
+    {
+     "korean": "멀리서도 볼 수 있는 반사 조끼를 착용하세요.",
+     "english": "Wear a reflective vest that can be seen from a distance.",
+     "nepali": "टाढाबाट देखिने परावर्तक ज्याकेट लगाउनुहोस्।",
+     "page": 263
+    },
+    {
+     "korean": "머리 보호구를 착용하시오",
+     "english": "Wear head protection",
+     "nepali": "टाउको सुरक्षा लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "호흡 보호구를 착용하시오",
+     "english": "Wear respiratory protection",
+     "nepali": "श्वासप्रश्वास सुरक्षा लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "용접 마스크를 착용하시오",
+     "english": "Wear welding mask",
+     "nepali": "वेल्डिङ मास्क लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "안전벨트를 착용하시오",
+     "english": "Wear safety belt",
+     "nepali": "सुरक्षा पेटी लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "이 통로를 사용하시오",
+     "english": "Use this passage",
+     "nepali": "यो बाटो प्रयोग गर्नुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "이 길로 가세요.",
+     "english": "Take this route.",
+     "nepali": "यो मार्ग लिनुहोस्।",
+     "page": 263
+    },
+    {
+     "korean": "보호 앞치마를 착용하시오",
+     "english": "Wear protective apron",
+     "nepali": "सुरक्षा एप्रोन लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "잠그시오",
+     "english": "Lock it",
+     "nepali": "ताल्चा लगाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "경적을 울리시오",
+     "english": "Sound horn",
+     "nepali": "हर्न बजाउनुहोस्",
+     "page": 263
+    },
+    {
+     "korean": "주의를 끌거나 신호하기 위해 경고음을 사용하세요.",
+     "english": "Use a warning sound to bring attention to or signal something.",
+     "nepali": "ध्यान तान्न वा सङ्केत गर्न चेतावनी आवाज प्रयोग गर्नुहोस्।",
+     "page": 263
+    },
+    {
+     "korean": "쓰레기통을 사용하시오",
+     "english": "Use trash can",
+     "nepali": "फोहोर बाकस प्रयोग गर्नुहोस्",
+     "page": 263
+    }
+   ]
+  },
+  {
+   "type": "useful_expression",
+   "title_ko": "유용한 표현",
+   "title_ne": "उपयोगी अभिव्यक्ति",
+   "items": [
+    {
+     "korean": "바람 좀 쐬고 올게요.",
+     "english": "I'm going to get some fresh air.",
+     "nepali": "ताजा हावा खान जाँदै छु।",
+     "page": 262
+    },
+    {
+     "korean": "어디 가요?",
+     "english": "Where are you going?",
+     "nepali": "कहाँ जाँदै हुनुहुन्छ?",
+     "page": 262
+    },
+    {
+     "korean": "바람 좀 쐬고 올게요. 머리가 아파서요.",
+     "english": "I'm going to get some fresh air because I have a headache.",
+     "nepali": "टाउको दुखेकाले ताजा हावा खान जाँदै छु।",
+     "page": 262
+    }
+   ]
+  }
+ ]
+}
