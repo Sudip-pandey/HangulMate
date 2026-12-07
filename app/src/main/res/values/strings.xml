@@ -4,6 +4,7 @@
 
     <string name="tab_home">Home</string>
     <string name="tab_dictionary">Dictionary</string>
+    <string name="tab_book">Book</string>
     <string name="tab_camera">Camera</string>
     <string name="tab_practice">Practice</string>
     <string name="tab_profile">Profile</string>

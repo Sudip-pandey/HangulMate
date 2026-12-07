@@ -6,6 +6,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.MenuBook
@@ -60,6 +61,7 @@ private fun HangulMateScaffold() {
     val tabs = listOf(
         BottomTab(Screen.Home, Icons.Filled.Home, R.string.tab_home),
         BottomTab(Screen.Dictionary, Icons.Filled.MenuBook, R.string.tab_dictionary),
+        BottomTab(Screen.Book, Icons.Filled.AutoStories, R.string.tab_book),
         BottomTab(Screen.Camera, Icons.Filled.CameraAlt, R.string.tab_camera),
         BottomTab(Screen.Practice, Icons.Filled.School, R.string.tab_practice),
         BottomTab(Screen.Profile, Icons.Filled.Person, R.string.tab_profile),

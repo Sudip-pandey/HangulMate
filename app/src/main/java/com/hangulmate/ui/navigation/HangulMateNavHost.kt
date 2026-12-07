@@ -7,6 +7,8 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
+import com.hangulmate.ui.book.BookListScreen
+import com.hangulmate.ui.book.BookReaderScreen
 import com.hangulmate.ui.camera.CameraScreen
 import com.hangulmate.ui.collections.CollectionsScreen
 import com.hangulmate.ui.dictionary.AddWordScreen
@@ -108,6 +110,23 @@ fun HangulMateNavHost(
                 onWordClick = { targetWordId ->
                     navController.navigate(Screen.WordDetail.createRoute(targetWordId))
                 },
+            )
+        }
+        composable(Screen.Book.route) {
+            BookListScreen(
+                onChapterClick = { chapter ->
+                    navController.navigate(Screen.BookChapter.createRoute(chapter))
+                },
+            )
+        }
+        composable(
+            route = Screen.BookChapter.route,
+            arguments = listOf(navArgument("chapter") { type = NavType.IntType }),
+        ) { backStackEntry ->
+            val chapter = backStackEntry.arguments?.getInt("chapter") ?: 0
+            BookReaderScreen(
+                chapter = chapter,
+                onBack = { navController.popBackStack() },
             )
         }
         composable(Screen.Camera.route) {

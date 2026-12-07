@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- किताब खण्ड (नेपाली अनुवादसहित EPS-TOPIK पाठ्यपुस्तकका अध्याय) -->
+    <string name="book_title">EPS-TOPIK किताब</string>
+    <string name="book_search_hint">अध्याय नम्बर वा शीर्षक खोज्नुहोस्…</string>
+    <string name="book_clear_search">खोज हटाउनुहोस्</string>
+    <string name="book_1_title">पुस्तक १ (अध्याय १–३०)</string>
+    <string name="book_2_title">पुस्तक २ (अध्याय ३१–६०)</string>
+    <string name="book_chapter_label">अध्याय %1$d</string>
+    <string name="book_coming_soon">छिट्टै आउँदैछ</string>
+    <string name="book_available_count">६० मध्ये %1$d अध्याय तयार छन्</string>
+    <string name="book_no_results">खोजसँग मिल्ने अध्याय भेटिएन।</string>
+    <string name="book_loading">अध्याय लोड हुँदैछ…</string>
+    <string name="book_not_available">यो अध्याय अझै उपलब्ध छैन। थपिएपछि यहाँ देखिनेछ।</string>
+</resources>

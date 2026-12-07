@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Book section (EPS-TOPIK textbook chapters with Nepali translation). -->
+    <string name="book_title">EPS-TOPIK Book</string>
+    <string name="book_search_hint">Search chapter number or title…</string>
+    <string name="book_clear_search">Clear search</string>
+    <string name="book_1_title">Book 1 (Chapters 1–30)</string>
+    <string name="book_2_title">Book 2 (Chapters 31–60)</string>
+    <string name="book_chapter_label">Chapter %1$d</string>
+    <string name="book_coming_soon">Coming soon</string>
+    <string name="book_available_count">%1$d of 60 chapters ready</string>
+    <string name="book_no_results">No chapters match your search.</string>
+    <string name="book_loading">Loading chapter…</string>
+    <string name="book_not_available">This chapter is not available yet. It will appear here once it is added.</string>
+</resources>
