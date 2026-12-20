@@ -83,10 +83,24 @@ class SeedImporter(
      * Returns the resulting state (Success, or Failed with the reason).
      */
     suspend fun importIfNeeded(): SeedState {
+        // Guarded: if the pre-check itself throws (e.g. database
+        // cannot open), state must become Failed — otherwise it stays
+        // Idle forever and Home shows "preparing" with no way out.
+        val alreadyImported = try {
+            prefs.isImported() &&
+                database.vocabularyDao().getTotalCountOnce() > 0
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Throwable) {
+            Log.e(TAG, "Seed import pre-check failed", e)
+            val failure = SeedState.Failed("Seed import failed: ${e.message}")
+            _state.value = failure
+            return failure
+        }
         if (prefs.isImported()) {
             val already = _state.value
             if (already is SeedState.Success) return already
-            if (database.vocabularyDao().getTotalCountOnce() > 0) {
+            if (alreadyImported) {
                 val report = SeedImportReport(
                     wordsImported = 0, wordsSkipped = 0, translationsInserted = 0,
                     examplesInserted = 0, relationsResolved = 0, relationsSkipped = 0,
@@ -166,7 +180,14 @@ class SeedImporter(
             // already exist (e.g. the 236 v1 rows on the v1 -> v2 upgrade)
             // are refreshed with the seed-v2 columns instead: a plain
             // UPDATE, so no FK cascade fires and user data survives.
-            val inserted = vocabDao.insertAll(parsed.words)
+            // Fresh install: no existing rows, so per-word deletes in
+            // steps 3-4 are no-ops — skip ~24k queries on first launch.
+            val freshInstall = vocabDao.getTotalCountOnce() == 0
+            // Chunked inserts bound binder/statement memory on
+            // low-RAM phones (single 12k-row insert peaked hard).
+            val inserted = parsed.words.chunked(500).flatMap { chunk ->
+                vocabDao.insertAll(chunk)
+            }
             val wordsImported = inserted.count { it != -1L }
             val wordsSkipped = parsed.words.size - wordsImported
             var wordsUpdated = 0
@@ -201,14 +222,14 @@ class SeedImporter(
                 allTranslations += VocabularyTranslationEntity(
                     vocabId = word.id, language = "en", meaning = word.english
                 )
-                exampleDao.deleteForVocab(word.id)
+                if (!freshInstall) exampleDao.deleteForVocab(word.id)
                 allExamples += VocabularyExampleEntity(
                     vocabId = word.id,
                     ko = word.exampleKo, ne = word.exampleNe, en = word.exampleEn
                 )
             }
-            if (allTranslations.isNotEmpty()) translationDao.insertAll(allTranslations)
-            if (allExamples.isNotEmpty()) exampleDao.insertAll(allExamples)
+            allTranslations.chunked(1000).forEach { translationDao.insertAll(it) }
+            allExamples.chunked(1000).forEach { exampleDao.insertAll(it) }
             val translations = allTranslations.size
             val examples = allExamples.size
 
@@ -218,7 +239,7 @@ class SeedImporter(
             var resolved = 0
             var skippedRelations = 0
             for ((sourceId, rawRelations) in parsed.relationsBySource) {
-                relationDao.deleteForSource(sourceId)
+                if (!freshInstall) relationDao.deleteForSource(sourceId)
                 val rows = mutableListOf<VocabularyRelationEntity>()
                 for (raw in rawRelations) {
                     val targetId = koreanToId[raw.targetKorean]

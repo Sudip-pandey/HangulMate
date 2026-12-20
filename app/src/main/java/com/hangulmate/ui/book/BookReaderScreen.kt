@@ -345,8 +345,22 @@ private fun decodePage(
     } else {
         context.assets.open(path)
     }
-    input.use { BitmapFactory.decodeStream(it)?.asImageBitmap() }
-} catch (e: Exception) {
+    // Cap decoded size (bundled pages are 1075x1521; guard against
+    // larger future packs holding many full-res bitmaps in the list).
+    val bytes = input.use { it.readBytes() }
+    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeByteArray(bytes, 0, bytes.size, bounds)
+    var sample = 1
+    while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= 1600) {
+        sample *= 2
+    }
+    BitmapFactory.decodeByteArray(
+        bytes, 0, bytes.size,
+        BitmapFactory.Options().apply { inSampleSize = sample },
+    )?.asImageBitmap()
+} catch (e: Throwable) {
+    // Throwable, not Exception: an OutOfMemoryError decoding a page
+    // on a low-RAM phone must show the placeholder, not crash.
     null
 }
 

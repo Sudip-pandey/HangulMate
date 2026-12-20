@@ -28,6 +28,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import javax.inject.Qualifier
 import javax.inject.Singleton
@@ -61,7 +62,16 @@ class SeedOnFirstLaunch @javax.inject.Inject constructor(
     val state: StateFlow<SeedState> = seedImporter.state
 
     init {
-        scope.launch { seedImporter.importIfNeeded() }
+        scope.launch {
+            // Let the first frame (Home + preparing/loading UI) draw
+            // before the heavy first-launch seed import competes for
+            // CPU/memory. On some phones (Oppo A92 report: white
+            // screen then back to launcher) starting the 10 MB seed
+            // parse during Application.onCreate starved/killed the
+            // process before any content appeared.
+            delay(700)
+            seedImporter.importIfNeeded()
+        }
     }
 }
 
@@ -74,7 +84,7 @@ object DatabaseModule {
     @ApplicationScope
     fun provideApplicationScope(): CoroutineScope =
         CoroutineScope(
-            SupervisorJob() + Dispatchers.Default +
+            SupervisorJob() + Dispatchers.IO +
                 CoroutineExceptionHandler { _, throwable ->
                     // Background work (seed import) must never surface as
                     // an uncaught exception: failures are already reported

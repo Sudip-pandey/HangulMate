@@ -11,7 +11,9 @@ import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import java.io.IOException
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.map
 
 private val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(
@@ -88,38 +90,46 @@ class SettingsRepositoryImpl(
 
     private val dataStore: DataStore<Preferences> = context.applicationContext.settingsDataStore
 
+    // A corrupted DataStore file must never crash startup (theme is
+    // collected in MainActivity before the first frame): fall back to
+    // defaults instead of propagating IOException into composition.
+    private val safeData: Flow<Preferences> = dataStore.data.catch { e ->
+        if (e is IOException) emit(androidx.datastore.preferences.core.emptyPreferences())
+        else throw e
+    }
+
     override val dailyGoal: Flow<Int> =
-        dataStore.data.map { it[Keys.DAILY_GOAL] ?: Defaults.DAILY_GOAL }
+        safeData.map { it[Keys.DAILY_GOAL] ?: Defaults.DAILY_GOAL }
 
     override val interfaceLanguage: Flow<String> =
-        dataStore.data.map { it[Keys.INTERFACE_LANGUAGE] ?: Defaults.INTERFACE_LANGUAGE }
+        safeData.map { it[Keys.INTERFACE_LANGUAGE] ?: Defaults.INTERFACE_LANGUAGE }
 
     override val themeMode: Flow<String> =
-        dataStore.data.map { it[Keys.THEME_MODE] ?: Defaults.THEME_MODE }
+        safeData.map { it[Keys.THEME_MODE] ?: Defaults.THEME_MODE }
 
     override val ttsRate: Flow<Float> =
-        dataStore.data.map { it[Keys.TTS_RATE] ?: Defaults.TTS_RATE }
+        safeData.map { it[Keys.TTS_RATE] ?: Defaults.TTS_RATE }
 
     override val ttsPitch: Flow<Float> =
-        dataStore.data.map { it[Keys.TTS_PITCH] ?: Defaults.TTS_PITCH }
+        safeData.map { it[Keys.TTS_PITCH] ?: Defaults.TTS_PITCH }
 
     override val remindersEnabled: Flow<Boolean> =
-        dataStore.data.map { it[Keys.REMINDERS_ENABLED] ?: Defaults.REMINDERS_ENABLED }
+        safeData.map { it[Keys.REMINDERS_ENABLED] ?: Defaults.REMINDERS_ENABLED }
 
     override val reminderHour: Flow<Int> =
-        dataStore.data.map { it[Keys.REMINDER_HOUR] ?: Defaults.REMINDER_HOUR }
+        safeData.map { it[Keys.REMINDER_HOUR] ?: Defaults.REMINDER_HOUR }
 
     override val onboardingCompleted: Flow<Boolean> =
-        dataStore.data.map { it[Keys.ONBOARDING_COMPLETED] ?: Defaults.ONBOARDING_COMPLETED }
+        safeData.map { it[Keys.ONBOARDING_COMPLETED] ?: Defaults.ONBOARDING_COMPLETED }
 
     override val todayShownWordDay: Flow<Long> =
-        dataStore.data.map { it[Keys.TODAY_SHOWN_WORD_DAY] ?: Defaults.TODAY_SHOWN_WORD_DAY }
+        safeData.map { it[Keys.TODAY_SHOWN_WORD_DAY] ?: Defaults.TODAY_SHOWN_WORD_DAY }
 
     override val todayShownWordIds: Flow<Set<String>> =
-        dataStore.data.map { it[Keys.TODAY_SHOWN_WORD_IDS] ?: Defaults.TODAY_SHOWN_WORD_IDS }
+        safeData.map { it[Keys.TODAY_SHOWN_WORD_IDS] ?: Defaults.TODAY_SHOWN_WORD_IDS }
 
     override val shownNewWordIdsBeforeToday: Flow<Set<String>> =
-        dataStore.data.map {
+        safeData.map {
             it[Keys.SHOWN_NEW_WORD_IDS_BEFORE_TODAY] ?: Defaults.SHOWN_NEW_WORD_IDS_BEFORE_TODAY
         }
 

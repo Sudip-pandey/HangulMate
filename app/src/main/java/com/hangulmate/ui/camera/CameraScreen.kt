@@ -12,6 +12,7 @@ import android.graphics.Rect
 import android.graphics.YuvImage
 import android.net.Uri
 import android.provider.Settings
+import android.util.Size
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.camera.core.Camera
@@ -168,9 +169,14 @@ fun CameraScreen(
     // CameraX use cases (kept across recompositions; bound once permission exists).
     val previewView = remember { PreviewView(context) }
     val preview = remember { Preview.Builder().build() }
+    @Suppress("DEPRECATION") // setTargetResolution below
     val imageCapture = remember {
         ImageCapture.Builder()
             .setCaptureMode(ImageCapture.CAPTURE_MODE_MINIMIZE_LATENCY)
+            // Cap capture size: full-sensor photos on high-MP phones
+            // (e.g. 48 MP) decode to >150 MB bitmaps and OOM the app.
+            // OCR/classification need at most ~1600 px (ViewModel cap).
+            .setTargetResolution(Size(1920, 1440))
             .build()
     }
     var camera by remember { mutableStateOf<Camera?>(null) }
@@ -191,6 +197,7 @@ fun CameraScreen(
                         preview,
                         imageCapture,
                     )
+                    cameraError = false
                 } catch (_: Exception) {
                     cameraError = true
                 }
@@ -208,7 +215,10 @@ fun CameraScreen(
             ContextCompat.getMainExecutor(context),
             object : ImageCapture.OnImageCapturedCallback() {
                 override fun onCaptureSuccess(image: ImageProxy) {
-                    val bitmap = image.toBitmap()
+                    // Guarded + always closed: a decode failure/OOM on
+                    // the main executor must become "capture failed",
+                    // never a crash, and the frame must be released.
+                    val bitmap = runCatching { image.toBitmap() }.getOrNull()
                     image.close()
                     if (bitmap != null) {
                         viewModel.onPhotoCaptured(bitmap)
@@ -1271,34 +1281,58 @@ private fun WordCardBody(
 // ---------------------------------------------------------------------------
 
 /**
- * Converts a YUV_420_888 [ImageProxy] frame into an upright [Bitmap].
+ * Converts a captured [ImageProxy] frame into an upright [Bitmap].
  * Returns null when the frame cannot be decoded.
+ *
+ * ImageCapture's default output format is JPEG (no setOutputFormat
+ * call on the builder), so the in-memory frame normally arrives as a
+ * single JPEG plane — NOT YUV_420_888. Reading planes[1]/[2] on such
+ * a frame throws, which previously made every capture fail. YUV is
+ * still handled in case the output format is ever changed.
  */
 private fun ImageProxy.toBitmap(): Bitmap? {
     val image = this.image ?: return null
-    val yuvImage = runCatching {
-        val yBuffer = image.planes[0].buffer
-        val uBuffer = image.planes[1].buffer
-        val vBuffer = image.planes[2].buffer
-        val ySize = yBuffer.remaining()
-        val uSize = uBuffer.remaining()
-        val vSize = vBuffer.remaining()
-        val nv21 = ByteArray(ySize + uSize + vSize)
-        yBuffer.get(nv21, 0, ySize)
-        vBuffer.get(nv21, ySize, vSize)
-        uBuffer.get(nv21, ySize + vSize, uSize)
-        YuvImage(nv21, ImageFormat.NV21, image.width, image.height, null)
-    }.getOrNull() ?: return null
-    val output = ByteArrayOutputStream()
-    if (!yuvImage.compressToJpeg(Rect(0, 0, image.width, image.height), 90, output)) {
-        return null
+    val bytes: ByteArray = if (image.format == ImageFormat.JPEG) {
+        runCatching {
+            val buffer = image.planes[0].buffer
+            ByteArray(buffer.remaining()).also { buffer.get(it) }
+        }.getOrNull() ?: return null
+    } else {
+        val yuvImage = runCatching {
+            val yBuffer = image.planes[0].buffer
+            val uBuffer = image.planes[1].buffer
+            val vBuffer = image.planes[2].buffer
+            val ySize = yBuffer.remaining()
+            val uSize = uBuffer.remaining()
+            val vSize = vBuffer.remaining()
+            val nv21 = ByteArray(ySize + uSize + vSize)
+            yBuffer.get(nv21, 0, ySize)
+            vBuffer.get(nv21, ySize, vSize)
+            uBuffer.get(nv21, ySize + vSize, uSize)
+            YuvImage(nv21, ImageFormat.NV21, image.width, image.height, null)
+        }.getOrNull() ?: return null
+        val output = ByteArrayOutputStream()
+        if (!yuvImage.compressToJpeg(Rect(0, 0, image.width, image.height), 90, output)) {
+            return null
+        }
+        output.toByteArray()
     }
-    val bytes = output.toByteArray()
-    val decoded = BitmapFactory.decodeByteArray(bytes, 0, bytes.size) ?: return null
+    // Downsample while decoding (never materialise a full-res bitmap):
+    // longest side capped at 1600 px, matching the ViewModel cap.
+    val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeByteArray(bytes, 0, bytes.size, bounds)
+    var sample = 1
+    while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= 1600) {
+        sample *= 2
+    }
+    val decoded = BitmapFactory.decodeByteArray(
+        bytes, 0, bytes.size,
+        BitmapFactory.Options().apply { inSampleSize = sample },
+    ) ?: return null
     val rotation = imageInfo.rotationDegrees
     if (rotation == 0) return decoded
     val matrix = Matrix().apply { postRotate(rotation.toFloat()) }
-    return Bitmap.createBitmap(
+    val rotated = Bitmap.createBitmap(
         decoded,
         0,
         0,
@@ -1307,4 +1341,6 @@ private fun ImageProxy.toBitmap(): Bitmap? {
         matrix,
         true,
     )
+    if (rotated !== decoded) decoded.recycle()
+    return rotated
 }

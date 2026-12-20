@@ -561,8 +561,8 @@ class CameraViewModel @Inject constructor(
             val scale = MAX_GEMINI_SIDE_PX.toFloat() / maxSide
             Bitmap.createScaledBitmap(
                 bitmap,
-                (bitmap.width * scale).toInt(),
-                (bitmap.height * scale).toInt(),
+                (bitmap.width * scale).toInt().coerceAtLeast(1),
+                (bitmap.height * scale).toInt().coerceAtLeast(1),
                 true,
             )
         }
@@ -633,13 +633,40 @@ class CameraViewModel @Inject constructor(
     }
 
     private fun decodeUriBitmap(uri: Uri): Bitmap? = runCatching {
+        // Downsample DURING decode: gallery photos can be 48-108 MP;
+        // decoding full-res first and scaling after peaks at hundreds
+        // of MB and OOMs on many phones.
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
             val source = ImageDecoder.createSource(context.contentResolver, uri)
-            ImageDecoder.decodeBitmap(source)
+            ImageDecoder.decodeBitmap(source) { decoder, info, _ ->
+                // Software bitmap required: the default allocator may
+                // return a HARDWARE bitmap, which ML Kit OCR and
+                // JPEG compress (Gemini upload) cannot read pixels from.
+                decoder.setAllocator(ImageDecoder.ALLOCATOR_SOFTWARE)
+                val longest = maxOf(info.size.width, info.size.height)
+                if (longest > MAX_PHOTO_SIDE_PX) {
+                    val scale = MAX_PHOTO_SIDE_PX.toFloat() / longest
+                    decoder.setTargetSize(
+                        (info.size.width * scale).toInt().coerceAtLeast(1),
+                        (info.size.height * scale).toInt().coerceAtLeast(1),
+                    )
+                }
+            }
         } else {
+            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            context.contentResolver.openInputStream(uri)?.use { stream ->
+                BitmapFactory.decodeStream(stream, null, bounds)
+            }
+            var sample = 1
+            while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= MAX_PHOTO_SIDE_PX) {
+                sample *= 2
+            }
             @Suppress("DEPRECATION")
             context.contentResolver.openInputStream(uri)?.use { stream ->
-                BitmapFactory.decodeStream(stream)
+                BitmapFactory.decodeStream(
+                    stream, null,
+                    BitmapFactory.Options().apply { inSampleSize = sample },
+                )
             }
         }
     }.getOrNull()?.let { scaleDownIfNeeded(it) }
@@ -649,10 +676,13 @@ class CameraViewModel @Inject constructor(
         val maxSide = maxOf(bitmap.width, bitmap.height)
         if (maxSide <= MAX_PHOTO_SIDE_PX) return bitmap
         val scale = MAX_PHOTO_SIDE_PX.toFloat() / maxSide
+        // coerceAtLeast(1): an extreme-aspect photo (panorama strip)
+        // would otherwise scale the short side to 0 and
+        // createScaledBitmap throws IllegalArgumentException.
         return Bitmap.createScaledBitmap(
             bitmap,
-            (bitmap.width * scale).toInt(),
-            (bitmap.height * scale).toInt(),
+            (bitmap.width * scale).toInt().coerceAtLeast(1),
+            (bitmap.height * scale).toInt().coerceAtLeast(1),
             true,
         )
     }

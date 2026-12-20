@@ -23,9 +23,18 @@ import kotlinx.coroutines.suspendCancellableCoroutine
  */
 class OcrService {
 
-    private val recognizer = TextRecognition.getClient(
-        KoreanTextRecognizerOptions.Builder().build(),
-    )
+    // Lazy + guarded: ML Kit client creation can fail on devices
+    // without a working Play-services/ML runtime; that must surface
+    // as OCR unavailable (manual entry fallback), never a crash.
+    private val recognizerDelegate = lazy {
+        runCatching {
+            TextRecognition.getClient(
+                KoreanTextRecognizerOptions.Builder().build(),
+            )
+        }.onFailure { Log.e(TAG, "ML Kit recognizer init failed", it) }
+            .getOrNull()
+    }
+    private val recognizer by recognizerDelegate
 
     /**
      * Reads Korean text from [bitmap]. Returns the full text plus blocks
@@ -35,8 +44,17 @@ class OcrService {
      */
     suspend fun recognize(bitmap: Bitmap): OcrResult =
         suspendCancellableCoroutine { continuation ->
+            val active = recognizer
+            if (active == null) {
+                continuation.resumeWithException(
+                    IllegalStateException(
+                        "Text recognizer unavailable on this device",
+                    ),
+                )
+                return@suspendCancellableCoroutine
+            }
             val image = InputImage.fromBitmap(bitmap, 0)
-            recognizer.process(image)
+            active.process(image)
                 .addOnSuccessListener { text ->
                     val blocks = text.textBlocks.map { block ->
                         OcrBlock(
@@ -93,7 +111,12 @@ class OcrService {
     }
 
     fun close() {
-        recognizer.close()
+        // Only close if the recognizer was actually created: touching
+        // the lazy delegate here would initialise ML Kit just to
+        // close it (e.g. ViewModel cleared before any warm-up ran).
+        if (recognizerDelegate.isInitialized()) {
+            runCatching { recognizer?.close() }
+        }
     }
 
     companion object {

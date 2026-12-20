@@ -21,3 +21,16 @@
 
 # CameraX (lifecycle-bound camera code).
 -keep class androidx.camera.** { *; }
+
+# Startup safety: R8 minifies the debug APK Byte installs. Keep the
+# whole app data/DI/speech/ml/work surface — small app, and a stripped
+# startup class = white screen then back to launcher on some phones.
+-keep class com.hangulmate.data.** { *; }
+-keep class com.hangulmate.di.** { *; }
+-keep class com.hangulmate.speech.** { *; }
+-keep class com.hangulmate.ml.** { *; }
+-keep class com.hangulmate.work.** { *; }
+-keep class com.hangulmate.HangulMateApp { *; }
+-keep class com.hangulmate.MainActivity { *; }
+-keep enum com.hangulmate.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod

@@ -38,14 +38,31 @@ class TtsManager(context: Context) {
     private val appContext: Context = context.applicationContext
 
     private val _state = MutableStateFlow<TtsState>(TtsState.Checking)
-    val state: StateFlow<TtsState> = _state.asStateFlow()
+
+    /**
+     * Reading state starts the engine lazily (Practice/Camera screens),
+     * so Application startup never pays TTS engine creation before the
+     * first frame. Construction of this manager is side-effect free.
+     */
+    val state: StateFlow<TtsState>
+        get() {
+            ensureEngine()
+            return _state.asStateFlow()
+        }
 
     private var tts: TextToSpeech? = null
+    private var engineStarted: Boolean = false
     private var rate: Float = 1.0f
     private var pitch: Float = 1.0f
 
-    init {
-        tts = TextToSpeech(appContext) { status ->
+    @Synchronized
+    private fun ensureEngine() {
+        if (engineStarted) return
+        engineStarted = true
+        // Guarded: a broken/absent TTS engine on some OEM builds must
+        // degrade to TtsState.Error, never crash the app.
+        runCatching {
+            tts = TextToSpeech(appContext) { status ->
             if (status != TextToSpeech.SUCCESS) {
                 _state.value = TtsState.Error("TextToSpeech initialisation failed (status=$status)")
                 return@TextToSpeech
@@ -60,8 +77,11 @@ class TtsManager(context: Context) {
                 -> TtsState.Ready
                 else -> TtsState.MissingVoice
             }
-            tts?.setSpeechRate(rate)
-            tts?.setPitch(pitch)
+                tts?.setSpeechRate(rate)
+                tts?.setPitch(pitch)
+            }
+        }.onFailure { e ->
+            _state.value = TtsState.Error("TextToSpeech unavailable: ${e.message}")
         }
     }
 
@@ -70,28 +90,37 @@ class TtsManager(context: Context) {
 
     /** Speak Korean [text]. No-op unless the voice is ready. */
     fun speak(text: String) {
+        ensureEngine()
         if (_state.value != TtsState.Ready) return
-        tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "hangulmate-${System.currentTimeMillis()}")
+        runCatching {
+            tts?.speak(text, TextToSpeech.QUEUE_FLUSH, null, "hangulmate-${System.currentTimeMillis()}")
+        }
     }
 
     fun stop() {
-        tts?.stop()
+        runCatching { tts?.stop() }
     }
 
     fun setRate(rate: Float) {
         this.rate = rate.coerceIn(0.5f, 2.0f)
-        tts?.setSpeechRate(this.rate)
+        runCatching { tts?.setSpeechRate(this.rate) }
     }
 
     fun setPitch(pitch: Float) {
         this.pitch = pitch.coerceIn(0.5f, 2.0f)
-        tts?.setPitch(this.pitch)
+        runCatching { tts?.setPitch(this.pitch) }
     }
 
     /** Release the engine. Call from the owning component's teardown if used outside the singleton. */
+    @Synchronized
     fun release() {
-        tts?.stop()
-        tts?.shutdown()
+        runCatching { tts?.stop() }
+        runCatching { tts?.shutdown() }
         tts = null
+        engineStarted = false
+        // Back to Checking: otherwise state stays Ready and the next
+        // speak() would talk to a fresh, not-yet-initialised engine
+        // while isKoreanAvailable() wrongly reports true.
+        _state.value = TtsState.Checking
     }
 }
