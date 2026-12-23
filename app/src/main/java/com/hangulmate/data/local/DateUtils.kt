@@ -19,10 +19,13 @@ object DateUtils {
 
     /** Epoch day for [epochMillis] (defaults to now), in the device time zone. */
     fun epochDay(epochMillis: Long = System.currentTimeMillis()): Long =
-        LocalDate.ofInstant(
-            Instant.ofEpochMilli(epochMillis),
-            ZoneId.systemDefault(),
-        ).toEpochDay()
+        // NOTE: LocalDate.ofInstant() is API 34+ only and crashed startup
+        // (NoSuchMethodError in HomeViewModel init) on Android 11 devices
+        // like the Oppo A92. atZone().toLocalDate() is API 26+ and equal.
+        Instant.ofEpochMilli(epochMillis)
+            .atZone(ZoneId.systemDefault())
+            .toLocalDate()
+            .toEpochDay()
 
     /** Epoch millis at the start (00:00, device time zone) of [epochDay]. */
     fun startOfDayMillis(epochDay: Long): Long =

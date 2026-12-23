@@ -4,7 +4,12 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.CameraAlt
@@ -20,6 +25,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavDestination.Companion.hierarchy
@@ -42,7 +48,24 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        val crashReport = CrashReporter.read(this)
         setContent {
+            if (crashReport != null) {
+                // Previous launch crashed: show the exact stack trace
+                // instead of dying on a white screen again.
+                Column(
+                    modifier = Modifier.fillMaxSize().padding(16.dp)
+                        .verticalScroll(rememberScrollState()),
+                ) {
+                    Text("HangulMate crash report — screenshot this and send it")
+                    Text(crashReport)
+                    Button(onClick = {
+                        CrashReporter.clear(this@MainActivity)
+                        recreate()
+                    }) { Text("Clear and restart app") }
+                }
+                return@setContent
+            }
             val themeMode by settingsRepository.themeMode
                 .collectAsStateWithLifecycle(initialValue = "system")
             HangulMateTheme(themeMode = themeMode) {

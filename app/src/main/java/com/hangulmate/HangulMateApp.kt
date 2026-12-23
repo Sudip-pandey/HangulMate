@@ -1,6 +1,7 @@
 package com.hangulmate
 
 import android.app.Application
+import android.content.Context
 import com.hangulmate.data.preferences.SettingsRepository
 import com.hangulmate.di.SeedOnFirstLaunch
 import com.hangulmate.speech.TtsManager
@@ -28,6 +29,13 @@ class HangulMateApp : Application() {
      * TTS settings). Cancelled never — the process owns it.
      */
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+
+    override fun attachBaseContext(base: Context) {
+        super.attachBaseContext(base)
+        // Before Hilt injection / any startup work, so even an early
+        // startup crash leaves a readable stack trace for next launch.
+        CrashReporter.install(this)
+    }
 
     override fun onCreate() {
         super.onCreate()
