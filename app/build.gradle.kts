@@ -88,7 +88,13 @@ android {
     // The fixtures are tiny (2-3 words); Robolectric + Room in one
     // worker JVM is what eats the heap. 2 GB is safe on a 7 GB runner.
     tasks.withType<org.gradle.api.tasks.testing.Test>().configureEach {
-        maxHeapSize = "2048m"
+        // 109 tests + Robolectric 4.15 native runtime OOM'd at 2 GB
+        // (2026-12-23 CI: GeminiOnlineTest OutOfMemoryError, next test
+        // cascaded). 4 GB heap + fresh JVM every 25 tests keeps the
+        // worker bounded on a 7 GB runner.
+        maxHeapSize = "4096m"
+        forkEvery = 25
+        maxParallelForks = 1
     }
 
     // Room schema export is enabled in HangulMateDatabase (exportSchema = true).
