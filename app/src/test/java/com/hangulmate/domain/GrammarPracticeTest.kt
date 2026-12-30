@@ -81,6 +81,26 @@ class GrammarPracticeTest {
     }
 
     @Test
+    fun everyChapter_listeningSetHasAudio() {
+        val points = realPoints()
+        val exampleSentences = points.flatMap { it.examples }
+            .map { it.ko }.toSet()
+        for (chapter in 1..60) {
+            val questions = GrammarPracticeGenerator
+                .listeningQuestionsForChapter(chapter, points)
+            assertEquals("chapter $chapter listening", 10, questions.size)
+            for (question in questions) {
+                assertTrue(question.audioText != null)
+                assertTrue(
+                    "audio not an exact seed sentence: ${question.audioText}",
+                    question.audioText in exampleSentences,
+                )
+                assertEquals(4, question.options.toSet().size)
+            }
+        }
+    }
+
+    @Test
     fun retrySeed_stillValid() {
         val points = realPoints()
         val point = points.first()

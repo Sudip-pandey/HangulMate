@@ -64,4 +64,14 @@
     <string name="grammar_chapter_practice_title">Chapter-wise practice</string>
     <string name="grammar_chapter_practice_subtitle">Chapters 1-60 · 10 questions per chapter</string>
     <string name="grammar_chapter_practice_chapter">Chapter %1$d</string>
+
+    <string name="grammar_listen_play">▶ Listen</string>
+    <string name="grammar_listen_slow">Slow</string>
+    <string name="grammar_listen_normal">Normal</string>
+    <string name="grammar_listen_fast">Fast</string>
+    <string name="grammar_listen_transcript">Sentence: %1$s</string>
+    <string name="grammar_mode_grammar">Grammar</string>
+    <string name="grammar_mode_listening">Listening</string>
+    <string name="grammar_practice_type_listening">Listening</string>
+    <string name="grammar_practice_type_dictation">Dictation</string>
 </resources>

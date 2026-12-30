@@ -10,14 +10,18 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material3.Button
 import androidx.compose.material3.Card
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.Modifier
@@ -92,7 +96,7 @@ fun GrammarDetailScreen(
                 if (point == null) {
                     EmptyState(message = stringResource(R.string.grammar_not_found))
                 } else {
-                    GrammarDetailContent(point = point, allPoints = allPoints)
+                    GrammarDetailContent(point = point, allPoints = allPoints, onSpeak = viewModel::speak)
                 }
             }
         }
@@ -100,7 +104,11 @@ fun GrammarDetailScreen(
 }
 
 @Composable
-private fun GrammarDetailContent(point: GrammarPoint, allPoints: List<GrammarPoint>) {
+private fun GrammarDetailContent(
+    point: GrammarPoint,
+    allPoints: List<GrammarPoint>,
+    onSpeak: (String, Float) -> Unit,
+) {
     // Form + structure
     Text(
         text = point.form,
@@ -217,12 +225,35 @@ private fun GrammarDetailContent(point: GrammarPoint, allPoints: List<GrammarPoi
         }
     }
 
-    // Examples
+    // Examples — tap to listen (repeat by tapping again), speed chips.
     if (point.examples.isNotEmpty()) {
         SectionHeader(title = stringResource(R.string.grammar_examples_title))
+        var speechRate by remember(point.id) { mutableFloatStateOf(1.0f) }
+        Row(horizontalArrangement = Arrangement.spacedBy(Spacing.sm)) {
+            listOf(0.7f, 1.0f, 1.3f).forEach { rate ->
+                FilterChip(
+                    selected = speechRate == rate,
+                    onClick = { speechRate = rate },
+                    label = {
+                        Text(
+                            stringResource(
+                                when (rate) {
+                                    0.7f -> R.string.grammar_listen_slow
+                                    1.3f -> R.string.grammar_listen_fast
+                                    else -> R.string.grammar_listen_normal
+                                },
+                            ),
+                        )
+                    },
+                )
+            }
+        }
         Column(verticalArrangement = Arrangement.spacedBy(Spacing.md)) {
             point.examples.forEach { example ->
-                ExampleCard(example = example)
+                ExampleCard(
+                    example = example,
+                    onListen = { onSpeak(example.ko, speechRate) },
+                )
             }
         }
     }
@@ -245,7 +276,11 @@ private fun GrammarDetailContent(point: GrammarPoint, allPoints: List<GrammarPoi
     val questions = remember(point.id, seed, allPoints) {
         GrammarPracticeGenerator.questionsForPoint(point, allPoints, seed)
     }
-    GrammarPracticeSection(questions = questions, onRetry = retry)
+    GrammarPracticeSection(
+        questions = questions,
+        onRetry = retry,
+        onSpeak = { text -> onSpeak(text, 1.0f) },
+    )
 }
 
 @Composable
@@ -291,7 +326,7 @@ private fun MeaningBlock(label: String, text: String) {
 }
 
 @Composable
-private fun ExampleCard(example: GrammarExample) {
+private fun ExampleCard(example: GrammarExample, onListen: () -> Unit) {
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(
             modifier = Modifier.padding(Spacing.lg),
@@ -313,6 +348,9 @@ private fun ExampleCard(example: GrammarExample) {
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+            }
+            Button(onClick = onListen) {
+                Text(stringResource(R.string.grammar_listen_play))
             }
             Text(
                 text = stringResource(

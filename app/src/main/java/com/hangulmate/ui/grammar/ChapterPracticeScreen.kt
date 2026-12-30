@@ -14,6 +14,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material3.Card
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -21,6 +22,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -48,6 +50,7 @@ fun ChapterPracticeScreen(
 ) {
     val loadState by viewModel.loadState.collectAsStateWithLifecycle()
     var selectedChapter by remember { mutableIntStateOf(0) }
+    var listeningMode by remember { mutableStateOf(false) }
     val (seed, retry) = rememberPracticeSeed(selectedChapter)
 
     Column(modifier = Modifier.fillMaxSize().padding(Spacing.lg)) {
@@ -96,12 +99,26 @@ fun ChapterPracticeScreen(
                     val chapterPoints = state.points.filter {
                         it.book in 1..2 && it.unit == selectedChapter
                     }
-                    val questions = remember(selectedChapter, seed, state.points) {
-                        GrammarPracticeGenerator.questionsForChapter(
-                            chapter = selectedChapter,
-                            allPoints = state.points,
-                            seed = seed,
-                        )
+                    val questions = remember(
+                        selectedChapter,
+                        seed,
+                        state.points,
+                        listeningMode,
+                    ) {
+                        if (listeningMode) {
+                            GrammarPracticeGenerator
+                                .listeningQuestionsForChapter(
+                                    chapter = selectedChapter,
+                                    allPoints = state.points,
+                                    seed = seed,
+                                )
+                        } else {
+                            GrammarPracticeGenerator.questionsForChapter(
+                                chapter = selectedChapter,
+                                allPoints = state.points,
+                                seed = seed,
+                            )
+                        }
                     }
                     Column(
                         modifier = Modifier
@@ -109,6 +126,33 @@ fun ChapterPracticeScreen(
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(Spacing.md),
                     ) {
+                        Row(
+                            horizontalArrangement =
+                                Arrangement.spacedBy(Spacing.sm),
+                        ) {
+                            FilterChip(
+                                selected = !listeningMode,
+                                onClick = { listeningMode = false },
+                                label = {
+                                    Text(
+                                        stringResource(
+                                            R.string.grammar_mode_grammar,
+                                        ),
+                                    )
+                                },
+                            )
+                            FilterChip(
+                                selected = listeningMode,
+                                onClick = { listeningMode = true },
+                                label = {
+                                    Text(
+                                        stringResource(
+                                            R.string.grammar_mode_listening,
+                                        ),
+                                    )
+                                },
+                            )
+                        }
                         chapterPoints.forEach { point ->
                             Text(
                                 text = "${point.form} — ${point.glossNe}",
@@ -119,6 +163,7 @@ fun ChapterPracticeScreen(
                         GrammarPracticeSection(
                             questions = questions,
                             onRetry = retry,
+                            onSpeak = { text -> viewModel.speak(text) },
                         )
                     }
                 }

@@ -6,6 +6,8 @@ import com.hangulmate.domain.grammar.GrammarSearch
 import com.hangulmate.domain.model.GrammarPoint
 import com.hangulmate.domain.repository.GrammarLoadState
 import com.hangulmate.domain.repository.GrammarRepository
+import com.hangulmate.speech.TtsManager
+import com.hangulmate.speech.TtsState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -27,7 +29,16 @@ import javax.inject.Inject
 @HiltViewModel
 class GrammarViewModel @Inject constructor(
     private val grammarRepository: GrammarRepository,
+    private val ttsManager: TtsManager,
 ) : ViewModel() {
+
+    val ttsState: StateFlow<TtsState> = ttsManager.state
+
+    /** Speak an exact seed example sentence; rate 0.7 slow / 1.0 / 1.3. */
+    fun speak(text: String, rate: Float = 1.0f) {
+        ttsManager.setRate(rate)
+        ttsManager.speak(text)
+    }
 
     val loadState: StateFlow<GrammarLoadState> = grammarRepository.state
 

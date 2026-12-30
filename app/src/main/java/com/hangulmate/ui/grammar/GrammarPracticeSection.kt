@@ -35,6 +35,7 @@ import com.hangulmate.ui.theme.Spacing
 fun GrammarPracticeSection(
     questions: List<GrammarQuestion>,
     onRetry: () -> Unit,
+    onSpeak: (String) -> Unit = {},
 ) {
     val answers = remember(questions) { mutableStateMapOf<Int, Int>() }
     val answered = answers.size
@@ -79,6 +80,7 @@ fun GrammarPracticeSection(
                 question = question,
                 chosen = answers[index],
                 onChoose = { option -> answers[index] = option },
+                onSpeak = onSpeak,
             )
         }
     }
@@ -90,6 +92,7 @@ private fun QuestionCard(
     question: GrammarQuestion,
     chosen: Int?,
     onChoose: (Int) -> Unit,
+    onSpeak: (String) -> Unit,
 ) {
     Card(modifier = Modifier.fillMaxWidth()) {
         Column(
@@ -116,6 +119,11 @@ private fun QuestionCard(
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
+            }
+            if (question.audioText != null) {
+                Button(onClick = { onSpeak(question.audioText) }) {
+                    Text(stringResource(R.string.grammar_listen_play))
+                }
             }
             question.options.forEachIndexed { optionIndex, option ->
                 val isCorrect = optionIndex == question.correctIndex
@@ -171,6 +179,16 @@ private fun QuestionCard(
                         fontWeight = FontWeight.SemiBold,
                     )
                 }
+                if (question.audioText != null) {
+                    Text(
+                        text = stringResource(
+                            R.string.grammar_listen_transcript,
+                            question.audioText,
+                        ),
+                        style = MaterialTheme.typography.bodyLarge,
+                        fontWeight = FontWeight.SemiBold,
+                    )
+                }
                 Text(
                     text = question.explanationNe,
                     style = MaterialTheme.typography.bodyLarge,
@@ -191,6 +209,10 @@ private fun typeLabelRes(type: GrammarQuestionType): Int = when (type) {
         R.string.grammar_practice_type_sentence
     GrammarQuestionType.STRUCTURE -> R.string.grammar_practice_type_structure
     GrammarQuestionType.KEY_POINT -> R.string.grammar_practice_type_keypoint
+    GrammarQuestionType.LISTENING_MEANING ->
+        R.string.grammar_practice_type_listening
+    GrammarQuestionType.LISTENING_DICTATION ->
+        R.string.grammar_practice_type_dictation
 }
 
 /** Seed state holder so retry reshuffles the generated set. */

@@ -12,6 +12,8 @@ enum class GrammarQuestionType {
     CORRECT_SENTENCE,
     STRUCTURE,
     KEY_POINT,
+    LISTENING_MEANING,
+    LISTENING_DICTATION,
 }
 
 /**
@@ -27,6 +29,8 @@ data class GrammarQuestion(
     val options: List<String>,
     val correctIndex: Int,
     val explanationNe: String,
+    /** Exact seed example sentence to speak with Korean TTS, if listening. */
+    val audioText: String? = null,
 )
 
 /**
@@ -87,7 +91,9 @@ object GrammarPracticeGenerator {
 
         val builders: List<() -> GrammarQuestion?> = listOf(
             { meaningQuestion(point, pool, rng) },
+            { listeningMeaningQuestion(point, pool, rng, exampleIndex = 0) },
             { fillBlankQuestion(point, pool, rng) },
+            { listeningDictationQuestion(point, pool, rng) },
             { exampleMeaningQuestion(point, pool, rng, exampleIndex = 0) },
             { correctSentenceQuestion(point, pool, rng) },
             { translateQuestion(point, pool, rng, exampleIndex = 1) },
@@ -127,6 +133,50 @@ object GrammarPracticeGenerator {
         val perPoint = chapterPoints.map { point ->
             questionsForPoint(point, allPoints, seed)
                 .take(QUESTIONS_PER_CHAPTER_POINT)
+        }
+        val interleaved = mutableListOf<GrammarQuestion>()
+        val maxSize = perPoint.maxOf { it.size }
+        for (index in 0 until maxSize) {
+            for (list in perPoint) {
+                if (index < list.size) interleaved.add(list[index])
+            }
+        }
+        return interleaved
+    }
+
+    /** Chapter listening set: hear the sentence, choose meaning/form. */
+    fun listeningQuestionsForChapter(
+        chapter: Int,
+        allPoints: List<GrammarPoint>,
+        seed: Int = 0,
+    ): List<GrammarQuestion> {
+        val chapterPoints = allPoints
+            .filter { it.book in 1..2 && it.unit == chapter }
+            .sortedBy { it.id }
+        if (chapterPoints.isEmpty()) return emptyList()
+        val perPoint = chapterPoints.map { point ->
+            val rng = Random(point.id.hashCode() * 17 + seed)
+            val pool = allPoints.filter { it.id != point.id }.shuffled(rng)
+            val questions = mutableListOf<GrammarQuestion>()
+            listeningDictationQuestion(point, pool, rng)?.let { questions.add(it) }
+            for (index in 0..2) {
+                listeningMeaningQuestion(point, pool, rng, index)
+                    ?.let { questions.add(it) }
+            }
+            var variant = 1
+            while (questions.size < QUESTIONS_PER_CHAPTER_POINT &&
+                variant <= 3
+            ) {
+                listeningMeaningQuestion(
+                    point,
+                    pool,
+                    rng,
+                    variant - 1,
+                    variant = variant,
+                )?.let { questions.add(it) }
+                variant += 1
+            }
+            questions.take(QUESTIONS_PER_CHAPTER_POINT)
         }
         val interleaved = mutableListOf<GrammarQuestion>()
         val maxSize = perPoint.maxOf { it.size }
@@ -312,6 +362,64 @@ object GrammarPracticeGenerator {
         )
     }
 
+    private fun listeningMeaningQuestion(
+        point: GrammarPoint,
+        pool: List<GrammarPoint>,
+        rng: Random,
+        exampleIndex: Int,
+        variant: Int = 0,
+    ): GrammarQuestion? {
+        val example = point.examples.getOrNull(exampleIndex) ?: return null
+        val correct = example.ne.trim()
+        if (correct.isEmpty()) return null
+        val rotatedPool = if (variant == 0) pool else pool.drop(40) + pool.take(40)
+        val distractors = pickDistractors(rotatedPool, correct) { other ->
+            other.examples.firstOrNull()?.ne?.trim().orEmpty()
+        } ?: return null
+        return question(
+            point = point,
+            type = GrammarQuestionType.LISTENING_MEANING,
+            prompt = "सुन्नुहोस् र सही अर्थ छान्नुहोस्।",
+            promptSub = "",
+            correct = correct,
+            distractors = distractors,
+            explanationNe = "वाक्य: ${example.ko} अर्थ: $correct " +
+                explanation(point),
+            rng = rng,
+            audioText = example.ko,
+        )
+    }
+
+    private fun listeningDictationQuestion(
+        point: GrammarPoint,
+        pool: List<GrammarPoint>,
+        rng: Random,
+    ): GrammarQuestion? {
+        val cores = coreForms(point.form)
+        if (cores.isEmpty()) return null
+        for (example in point.examples) {
+            val core = cores.firstOrNull { example.ko.contains(it) } ?: continue
+            val blanked = example.ko.replaceFirst(core, "______")
+            val distractors = pickDistractors(pool, core) { other ->
+                coreForms(other.form).firstOrNull().orEmpty()
+            }?.filter { !example.ko.contains(it) } ?: continue
+            if (distractors.size < 3) continue
+            return question(
+                point = point,
+                type = GrammarQuestionType.LISTENING_DICTATION,
+                prompt = blanked,
+                promptSub = "सुनेर खाली ठाउँमा आउने रूप छान्नुहोस्।",
+                correct = core,
+                distractors = distractors,
+                explanationNe = "पूरा वाक्य: ${example.ko} " +
+                    explanation(point),
+                rng = rng,
+                audioText = example.ko,
+            )
+        }
+        return null
+    }
+
     // ---- Helpers ------------------------------------------------------
 
     private fun explanation(point: GrammarPoint): String {
@@ -386,6 +494,7 @@ object GrammarPracticeGenerator {
         distractors: List<String>,
         explanationNe: String,
         rng: Random,
+        audioText: String? = null,
     ): GrammarQuestion {
         val options = (distractors + correct).shuffled(rng)
         return GrammarQuestion(
@@ -396,6 +505,7 @@ object GrammarPracticeGenerator {
             options = options,
             correctIndex = options.indexOf(correct),
             explanationNe = explanationNe,
+            audioText = audioText,
         )
     }
 }
