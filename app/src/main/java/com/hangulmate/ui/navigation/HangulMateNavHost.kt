@@ -14,6 +14,7 @@ import com.hangulmate.ui.collections.CollectionsScreen
 import com.hangulmate.ui.dictionary.AddWordScreen
 import com.hangulmate.ui.dictionary.DictionaryScreen
 import com.hangulmate.ui.dictionary.WordDetailScreen
+import com.hangulmate.ui.grammar.ChapterPracticeScreen
 import com.hangulmate.ui.grammar.GrammarDetailScreen
 import com.hangulmate.ui.grammar.GrammarListScreen
 import com.hangulmate.ui.home.HomeScreen
@@ -49,6 +50,14 @@ fun HangulMateNavHost(
                 onPointClick = { pointId ->
                     navController.navigate(Screen.GrammarDetail.createRoute(pointId))
                 },
+                onChapterPracticeClick = {
+                    navController.navigate(Screen.GrammarChapterPractice.route)
+                },
+            )
+        }
+        composable(Screen.GrammarChapterPractice.route) {
+            ChapterPracticeScreen(
+                onBack = { navController.popBackStack() },
             )
         }
         composable(

@@ -17,6 +17,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.Modifier
@@ -24,6 +25,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.hangulmate.R
+import com.hangulmate.domain.grammar.GrammarPracticeGenerator
 import com.hangulmate.domain.model.ExampleSource
 import com.hangulmate.domain.model.GrammarExample
 import com.hangulmate.domain.model.GrammarKeyPoint
@@ -85,11 +87,12 @@ fun GrammarDetailScreen(
                 EmptyState(message = stringResource(R.string.grammar_failed))
             }
             is GrammarLoadState.Ready -> {
+                val allPoints = (loadState as GrammarLoadState.Ready).points
                 val point = viewModel.getPoint(pointId)
                 if (point == null) {
                     EmptyState(message = stringResource(R.string.grammar_not_found))
                 } else {
-                    GrammarDetailContent(point = point)
+                    GrammarDetailContent(point = point, allPoints = allPoints)
                 }
             }
         }
@@ -97,7 +100,7 @@ fun GrammarDetailScreen(
 }
 
 @Composable
-private fun GrammarDetailContent(point: GrammarPoint) {
+private fun GrammarDetailContent(point: GrammarPoint, allPoints: List<GrammarPoint>) {
     // Form + structure
     Text(
         text = point.form,
@@ -235,6 +238,14 @@ private fun GrammarDetailContent(point: GrammarPoint) {
             )
         }
     }
+
+    // Practice questions for this exact grammar point, at the end.
+    SectionHeader(title = stringResource(R.string.grammar_practice_title))
+    val (seed, retry) = rememberPracticeSeed(point.id)
+    val questions = remember(point.id, seed, allPoints) {
+        GrammarPracticeGenerator.questionsForPoint(point, allPoints, seed)
+    }
+    GrammarPracticeSection(questions = questions, onRetry = retry)
 }
 
 @Composable

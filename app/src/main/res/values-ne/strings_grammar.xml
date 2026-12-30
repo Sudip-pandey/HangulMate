@@ -2,7 +2,7 @@
 <resources>
     <!-- व्याकरण खण्ड (दुवै पुस्तकका EPS-TOPIK व्याकरण बुँदा) -->
     <string name="grammar_title">व्याकरण</string>
-    <string name="grammar_search_hint">रूप वा अर्थ खोज्नुहोस्…</string>
+    <string name="grammar_search_hint">रूप, अर्थ वा अध्याय खोज्नुहोस्…</string>
     <string name="grammar_clear_search">खोज हटाउनुहोस्</string>
     <string name="grammar_filter_all">सबै</string>
     <string name="grammar_filter_book_1">पुस्तक १</string>
@@ -45,4 +45,23 @@
     <string name="grammar_example_authored">लेखिएको उदाहरण</string>
     <string name="grammar_mistakes_title">सामान्य गल्तीहरू</string>
     <string name="grammar_source_page">पुस्तक %1$d · एकाइ %2$d · पृ. %3$d</string>
+
+    <string name="grammar_practice_title">अभ्यास प्रश्नहरू</string>
+    <string name="grammar_practice_score">अङ्क: %1$d सही · %2$d/%3$d उत्तर दिइयो</string>
+    <string name="grammar_practice_retry">फेरि प्रयास</string>
+    <string name="grammar_practice_done">सकियो! %2$d मध्ये %1$d सही भयो।</string>
+    <string name="grammar_practice_question_label">प्रश्न %1$d · %2$s</string>
+    <string name="grammar_practice_correct">सही!</string>
+    <string name="grammar_practice_wrong">गलत भयो।</string>
+    <string name="grammar_practice_correct_answer">सही उत्तर: %1$s</string>
+    <string name="grammar_practice_type_meaning">अर्थ</string>
+    <string name="grammar_practice_type_example">वाक्यको अर्थ</string>
+    <string name="grammar_practice_type_translate">अनुवाद</string>
+    <string name="grammar_practice_type_fill">खाली ठाउँ</string>
+    <string name="grammar_practice_type_sentence">वाक्य छान्नुहोस्</string>
+    <string name="grammar_practice_type_structure">संरचना</string>
+    <string name="grammar_practice_type_keypoint">मुख्य सर्त</string>
+    <string name="grammar_chapter_practice_title">अध्याय अनुसार अभ्यास</string>
+    <string name="grammar_chapter_practice_subtitle">अध्याय १-६० · प्रति अध्याय १० प्रश्न</string>
+    <string name="grammar_chapter_practice_chapter">अध्याय %1$d</string>
 </resources>

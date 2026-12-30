@@ -38,6 +38,8 @@ sealed class Screen(val route: String) {
 
     data object Grammar : Screen("grammar")
 
+    data object GrammarChapterPractice : Screen("grammar_chapter_practice")
+
     data object Book : Screen("book")
 
     data object BookChapter : Screen("book_chapter/{chapter}") {

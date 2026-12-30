@@ -14,8 +14,8 @@ android {
         applicationId = "com.hangulmate"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
-        versionName = "0.1.2"
+        versionCode = 3
+        versionName = "0.1.3"
 
         // Size: ship ARM only. x86/x86_64 native libs (ML Kit OCR pipeline,
         // TFLite JNI) are emulator-only weight — every real phone is ARM,

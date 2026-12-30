@@ -2,7 +2,7 @@
 <resources>
     <!-- Grammar section (EPS-TOPIK grammar points from both textbooks). -->
     <string name="grammar_title">Grammar</string>
-    <string name="grammar_search_hint">Search form or meaning…</string>
+    <string name="grammar_search_hint">Search form, meaning or chapter…</string>
     <string name="grammar_clear_search">Clear search</string>
     <string name="grammar_filter_all">All</string>
     <string name="grammar_filter_book_1">Book 1</string>
@@ -45,4 +45,23 @@
     <string name="grammar_example_authored">Authored example</string>
     <string name="grammar_mistakes_title">Common mistakes</string>
     <string name="grammar_source_page">Book %1$d · Unit %2$d · p. %3$d</string>
+
+    <string name="grammar_practice_title">Practice questions</string>
+    <string name="grammar_practice_score">Score: %1$d correct · %2$d/%3$d answered</string>
+    <string name="grammar_practice_retry">Retry</string>
+    <string name="grammar_practice_done">Done! You got %1$d of %2$d correct.</string>
+    <string name="grammar_practice_question_label">Question %1$d · %2$s</string>
+    <string name="grammar_practice_correct">Correct!</string>
+    <string name="grammar_practice_wrong">Wrong.</string>
+    <string name="grammar_practice_correct_answer">Correct answer: %1$s</string>
+    <string name="grammar_practice_type_meaning">Meaning</string>
+    <string name="grammar_practice_type_example">Sentence meaning</string>
+    <string name="grammar_practice_type_translate">Translate</string>
+    <string name="grammar_practice_type_fill">Fill in the blank</string>
+    <string name="grammar_practice_type_sentence">Choose the sentence</string>
+    <string name="grammar_practice_type_structure">Structure</string>
+    <string name="grammar_practice_type_keypoint">Key condition</string>
+    <string name="grammar_chapter_practice_title">Chapter-wise practice</string>
+    <string name="grammar_chapter_practice_subtitle">Chapters 1-60 · 10 questions per chapter</string>
+    <string name="grammar_chapter_practice_chapter">Chapter %1$d</string>
 </resources>

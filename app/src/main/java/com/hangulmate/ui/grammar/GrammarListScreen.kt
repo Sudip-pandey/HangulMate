@@ -52,6 +52,7 @@ import com.hangulmate.ui.theme.Spacing
 fun GrammarListScreen(
     onBack: () -> Unit,
     onPointClick: (String) -> Unit,
+    onChapterPracticeClick: () -> Unit = {},
     viewModel: GrammarViewModel = hiltViewModel(),
 ) {
     val loadState by viewModel.loadState.collectAsStateWithLifecycle()
@@ -132,6 +133,34 @@ fun GrammarListScreen(
                     onClick = { viewModel.setBookFilter(3) },
                     label = { Text(stringResource(R.string.grammar_filter_extra)) },
                 )
+            }
+        }
+
+        item {
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable { onChapterPracticeClick() },
+            ) {
+                Column(
+                    modifier = Modifier.padding(Spacing.lg),
+                    verticalArrangement = Arrangement.spacedBy(Spacing.xs),
+                ) {
+                    Text(
+                        text = stringResource(
+                            R.string.grammar_chapter_practice_title,
+                        ),
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold,
+                    )
+                    Text(
+                        text = stringResource(
+                            R.string.grammar_chapter_practice_subtitle,
+                        ),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
             }
         }
 

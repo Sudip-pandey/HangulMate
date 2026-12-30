@@ -2,6 +2,7 @@ package com.hangulmate.ui.grammar
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.hangulmate.domain.grammar.GrammarSearch
 import com.hangulmate.domain.model.GrammarPoint
 import com.hangulmate.domain.repository.GrammarLoadState
 import com.hangulmate.domain.repository.GrammarRepository
@@ -48,14 +49,7 @@ class GrammarViewModel @Inject constructor(
         if (trimmed.isEmpty()) {
             byBook
         } else {
-            byBook.filter { point ->
-                point.form.contains(trimmed, ignoreCase = true) ||
-                    point.glossNe.contains(trimmed, ignoreCase = true) ||
-                    point.meaningNe.contains(trimmed, ignoreCase = true) ||
-                    point.meaningEn.contains(trimmed, ignoreCase = true) ||
-                    point.unitTitle.contains(trimmed, ignoreCase = true) ||
-                    point.unitTitleEn.contains(trimmed, ignoreCase = true)
-            }
+            byBook.filter { point -> GrammarSearch.matches(point, trimmed) }
         }
     }.stateIn(
         viewModelScope,
@@ -80,4 +74,17 @@ class GrammarViewModel @Inject constructor(
     }
 
     fun getPoint(id: String): GrammarPoint? = grammarRepository.getById(id)
+
+    /** Chapters 1-60 with their unit titles, for chapter-wise practice. */
+    fun chapters(points: List<GrammarPoint>): List<Pair<Int, String>> =
+        points.filter { it.book in 1..2 }
+            .groupBy { it.unit }
+            .toSortedMap()
+            .map { (unit, unitPoints) ->
+                val first = unitPoints.first()
+                val title = listOf(first.unitTitle, first.unitTitleEn)
+                    .filter { it.isNotBlank() }
+                    .joinToString(" · ")
+                unit to title
+            }
 }
