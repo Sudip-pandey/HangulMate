@@ -17,6 +17,7 @@ enum class GrammarQuestionType {
     VOCAB_MEANING,
     VOCAB_KOREAN,
     LISTENING_WORD,
+    PICTURE,
 }
 
 /**
@@ -34,6 +35,8 @@ data class GrammarQuestion(
     val explanationNe: String,
     /** Exact seed example sentence to speak with Korean TTS, if listening. */
     val audioText: String? = null,
+    /** Bundled asset image path for picture questions, if any. */
+    val imageAsset: String? = null,
 )
 
 /**

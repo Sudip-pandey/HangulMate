@@ -80,4 +80,5 @@
     <string name="grammar_chapter_search_hint">Search chapter number or title</string>
     <string name="grammar_chapter_next">Next chapter</string>
     <string name="grammar_chapter_mix_desc">Vocabulary + grammar + listening of this chapter</string>
+    <string name="grammar_practice_type_picture">Picture</string>
 </resources>

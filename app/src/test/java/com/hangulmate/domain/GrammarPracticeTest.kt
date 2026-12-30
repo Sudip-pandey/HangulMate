@@ -151,6 +151,10 @@ class GrammarPracticeTest {
                 GrammarQuestionType.VOCAB_MEANING in types,
             )
             assertTrue(
+                "chapter $chapter missing picture: $types",
+                GrammarQuestionType.PICTURE in types,
+            )
+            assertTrue(
                 "chapter $chapter missing listening: $types",
                 questions.any { it.audioText != null },
             )

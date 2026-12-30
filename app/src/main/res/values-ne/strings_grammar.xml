@@ -80,4 +80,5 @@
     <string name="grammar_chapter_search_hint">अध्याय नम्बर वा शीर्षक खोज्नुहोस्</string>
     <string name="grammar_chapter_next">अर्को अध्याय</string>
     <string name="grammar_chapter_mix_desc">यस अध्यायको शब्द + व्याकरण + सुन्ने अभ्यास</string>
+    <string name="grammar_practice_type_picture">तस्विर</string>
 </resources>

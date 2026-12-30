@@ -33,15 +33,38 @@ object ChapterPracticeGenerator {
         val chapterPoints = allPoints
             .filter { it.book in 1..2 && it.unit == chapter }
             .sortedBy { it.id }
+        // Prioritise fill-in-the-blank + correct-sentence + meaning so
+        // every chapter set mixes question types, not one kind only.
+        val typePriority = listOf(
+            GrammarQuestionType.FILL_BLANK,
+            GrammarQuestionType.CORRECT_SENTENCE,
+            GrammarQuestionType.MEANING,
+            GrammarQuestionType.EXAMPLE_MEANING,
+            GrammarQuestionType.TRANSLATE_TO_KOREAN,
+            GrammarQuestionType.STRUCTURE,
+            GrammarQuestionType.KEY_POINT,
+        )
         val grammarQuestions = chapterPoints.flatMap { point ->
             GrammarPracticeGenerator.questionsForPoint(point, allPoints, seed)
                 .filter { it.audioText == null }
+                .sortedBy { q ->
+                    typePriority.indexOf(q.type).let {
+                        if (it < 0) typePriority.size else it
+                    }
+                }
                 .take(3)
         }
+        val pictureQuestion = pictureQuestion(chapter, words, rng)
         val listeningQuestions = GrammarPracticeGenerator
             .listeningQuestionsForChapter(chapter, allPoints, seed)
             .take(2)
-        val mixed = (vocabQuestions + grammarQuestions + listeningQuestions)
+        val vocabPart = if (pictureQuestion != null) {
+            vocabQuestions.take(3)
+        } else {
+            vocabQuestions
+        }
+        val mixed = (vocabPart + listOfNotNull(pictureQuestion) +
+            grammarQuestions + listeningQuestions)
             .distinctBy { it.prompt + "|" + it.promptSub }
         // If vocabulary failed to load, top up with chapter grammar so
         // the set still reaches 10+ questions.
@@ -129,6 +152,53 @@ object ChapterPracticeGenerator {
             audioText = audioText,
         )
     }
+
+    /**
+     * Real-photo picture question: photo bundled in assets/picture/
+     * (downloaded at build time from Wikimedia/Wikipedia lead images,
+     * compressed JPG, works offline — never hotlinked). Shows the
+     * photo, user chooses the Korean word. One curated concrete noun
+     * per chapter, all 60 chapters covered.
+     */
+    private fun pictureQuestion(
+        chapter: Int,
+        words: List<BookItem>,
+        rng: Random,
+    ): GrammarQuestion? {
+        val korean = PICTURE_WORDS[chapter] ?: return null
+        val nepali = words.firstOrNull { it.korean.contains(korean) }
+            ?.nepali.orEmpty()
+        val seen = mutableSetOf(normalize(korean))
+        val distractors = mutableListOf<String>()
+        for (other in words.shuffled(rng)) {
+            if (distractors.size >= 3) break
+            val candidate = other.korean.trim()
+            if (candidate.isEmpty() || candidate.contains('/')) continue
+            if (candidate.length > 12) continue
+            if (!seen.add(normalize(candidate))) continue
+            distractors.add(candidate)
+        }
+        if (distractors.size < 3) return null
+        val options = (distractors + korean).shuffled(rng)
+        return GrammarQuestion(
+            pointId = "chapter-$chapter-picture",
+            type = GrammarQuestionType.PICTURE,
+            prompt = "तस्विरमा देखिएको कुरालाई कोरियालीमा के भनिन्छ?",
+            promptSub = "",
+            options = options,
+            correctIndex = options.indexOf(korean),
+            explanationNe = if (nepali.isNotEmpty()) {
+                "तस्विरको शब्द ‘$korean’ हो, अर्थ ‘$nepali’। " +
+                    "यो अध्याय $chapter को शब्द हो।"
+            } else {
+                "तस्विरको शब्द ‘$korean’ हो। यो अध्याय $chapter को शब्द हो।"
+            },
+            imageAsset = "picture/chapter-" +
+                chapter.toString().padStart(2, '0') + ".jpg.b64",
+        )
+    }
+
+    private val PICTURE_WORDS: Map<Int, String> = mapOf(1 to "한국", 2 to "연필", 3 to "침대", 4 to "밥", 5 to "날짜", 6 to "시간", 7 to "눈", 8 to "집", 9 to "비빔밥", 10 to "과일", 11 to "종이", 12 to "버스", 13 to "축구", 14 to "의자", 15 to "운동화", 16 to "아파트", 17 to "호텔", 18 to "기타", 19 to "레몬", 20 to "스마트폰", 21 to "약", 22 to "마스크", 23 to "우표", 24 to "은행", 25 to "컴퓨터", 26 to "한옥", 27 to "국기", 28 to "한복", 29 to "도서관", 30 to "경기장", 31 to "넥타이", 32 to "계단", 33 to "동료", 34 to "표정", 35 to "작업대", 36 to "파렛트", 37 to "스위치", 38 to "스패너", 39 to "망치", 40 to "자", 41 to "원사", 42 to "대패", 43 to "시멘트", 44 to "호스", 45 to "삽", 46 to "소", 47 to "그물", 48 to "프로펠러", 49 to "광부", 50 to "나무", 51 to "수건", 52 to "통조림", 53 to "경고표지", 54 to "귀마개", 55 to "안전모", 56 to "소화기", 57 to "제조업", 58 to "임금", 59 to "여권", 60 to "병원")
 
     private fun normalize(text: String): String =
         text.lowercase().filter { it.isLetterOrDigit() }

@@ -1,10 +1,13 @@
 package com.hangulmate.ui.grammar
 
+import android.graphics.BitmapFactory
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -18,6 +21,10 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import com.hangulmate.R
@@ -120,6 +127,33 @@ private fun QuestionCard(
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
+            if (question.imageAsset != null) {
+                val context = LocalContext.current
+                val bitmap = remember(question.imageAsset) {
+                    runCatching {
+                        // Photos are bundled as base64 text assets
+                        // (picture/chapter-NN.jpg.b64) and decoded here.
+                        val text = context.assets
+                            .open(question.imageAsset)
+                            .bufferedReader().readText()
+                        val bytes = android.util.Base64.decode(
+                            text,
+                            android.util.Base64.DEFAULT,
+                        )
+                        BitmapFactory.decodeByteArray(bytes, 0, bytes.size)
+                    }.getOrNull()
+                }
+                if (bitmap != null) {
+                    Image(
+                        bitmap = bitmap.asImageBitmap(),
+                        contentDescription = null,
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(320.dp),
+                    )
+                }
+            }
             if (question.audioText != null) {
                 Button(onClick = { onSpeak(question.audioText) }) {
                     Text(stringResource(R.string.grammar_listen_play))
@@ -179,7 +213,34 @@ private fun QuestionCard(
                         fontWeight = FontWeight.SemiBold,
                     )
                 }
-                if (question.audioText != null) {
+                if (question.imageAsset != null) {
+                val context = LocalContext.current
+                val bitmap = remember(question.imageAsset) {
+                    runCatching {
+                        // Photos are bundled as base64 text assets
+                        // (picture/chapter-NN.jpg.b64) and decoded here.
+                        val text = context.assets
+                            .open(question.imageAsset)
+                            .bufferedReader().readText()
+                        val bytes = android.util.Base64.decode(
+                            text,
+                            android.util.Base64.DEFAULT,
+                        )
+                        BitmapFactory.decodeByteArray(bytes, 0, bytes.size)
+                    }.getOrNull()
+                }
+                if (bitmap != null) {
+                    Image(
+                        bitmap = bitmap.asImageBitmap(),
+                        contentDescription = null,
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(320.dp),
+                    )
+                }
+            }
+            if (question.audioText != null) {
                     Text(
                         text = stringResource(
                             R.string.grammar_listen_transcript,
@@ -219,6 +280,8 @@ private fun typeLabelRes(type: GrammarQuestionType): Int = when (type) {
         R.string.grammar_practice_type_vocab_korean
     GrammarQuestionType.LISTENING_WORD ->
         R.string.grammar_practice_type_listening
+    GrammarQuestionType.PICTURE ->
+        R.string.grammar_practice_type_picture
 }
 
 /** Seed state holder so retry reshuffles the generated set. */

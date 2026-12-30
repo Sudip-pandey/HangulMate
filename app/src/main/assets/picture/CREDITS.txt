@@ -1,0 +1,61 @@
+Picture question photos: downloaded at build time from Wikipedia/Wikimedia Commons lead images (openly licensed), compressed to 640px JPG, bundled for offline use. Source article / file per chapter:
+chapter-01.jpg  한국  article=South Korea  file=Flag_of_South_Korea.svg
+chapter-02.jpg  연필  article=Pencil  file=Pencils_hb.jpg
+chapter-03.jpg  침대  article=Bed  file=2008-04-12_Freilichtmuseum_Detmold_(11).jpg
+chapter-04.jpg  밥  article=Cooked rice  file=Meshi_001.jpg
+chapter-05.jpg  날짜  article=Calendar  file=Calendar_(part_of_a_set)_MET_DP-13486-011.jpg
+chapter-06.jpg  시간  article=Clock  file=Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg
+chapter-07.jpg  눈  article=Snow  file=CargoNet_Di_12_Euro_4000_Lønsdal_-_Bolna.jpg
+chapter-08.jpg  집  article=House  file=Katsura_Imperial_Villa_in_Spring.jpg
+chapter-09.jpg  비빔밥  article=Bibimbap  file=Dolsot-bibimbap.jpg
+chapter-10.jpg  과일  article=Fruit  file=Fruit_Platter-_Seasonal_Fruits.jpg
+chapter-11.jpg  종이  article=Paper  file=Various_products_made_from_paper.JPG
+chapter-12.jpg  버스  article=Bus  file=LTZ1328-19-20241030-160332.jpg
+chapter-13.jpg  축구  article=Association football  file=Football_in_Bloomington,_Indiana,_1995.jpg
+chapter-14.jpg  의자  article=Chair  file=Set_of_fourteen_side_chairs_MET_DP110780.jpg
+chapter-15.jpg  운동화  article=Sneakers  file=Air_Jordan_1_Banned.jpg
+chapter-16.jpg  아파트  article=Apartment  file=2019.07.10_metro_California-housing_Blog-post_related.webp
+chapter-17.jpg  호텔  article=Hotel  file=Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg
+chapter-18.jpg  기타  article=Guitar  file=GuitareClassique5.png
+chapter-19.jpg  레몬  article=Lemon  file=P1030323.JPG
+chapter-20.jpg  스마트폰  article=Smartphone  file=Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg
+chapter-21.jpg  약  article=Medication  file=12-08-18-tilidin-retard.jpg
+chapter-22.jpg  마스크  article=Surgical mask  file=Surgical_face_mask.jpg
+chapter-23.jpg  우표  article=Postage stamp  file=Nicaragua1_1913.jpg
+chapter-24.jpg  은행  article=Bank  file=London.bankofengland.arp.jpg
+chapter-25.jpg  컴퓨터  article=Computer  file=ENIAC-changing_a_tube_(cropped).jpg
+chapter-26.jpg  한옥  article=Hanok  file=20151003최광모RX10DSC03016.JPG
+chapter-27.jpg  국기  article=Flag of South Korea  file=Flag_of_South_Korea.svg
+chapter-28.jpg  한복  article=Hanbok  file=Korea_Spring_of_Insadong_23_(13326968084).jpg
+chapter-29.jpg  도서관  article=Library  file=SanDiegoCityCollegeLearningResource_-_bookshelf.jpg
+chapter-30.jpg  경기장  article=Stadium  file=Narendra_Modi_Stadium_view_from_the_gallery.jpg
+chapter-31.jpg  넥타이  article=Necktie  file=Memphis_tie_1A.JPG
+chapter-32.jpg  계단  article=Stairs  file=At_Victoria_and_Albert_Museum_2025_018.jpg
+chapter-33.jpg  동료  article=Handshake  file=Hermandad_-_friendship.jpg
+chapter-34.jpg  표정  article=Emotion  file=Sixteen_faces_expressing_the_human_passions._Wellcome_L0068375_(cropped).jpg
+chapter-35.jpg  작업대  article=Workbench  file=Carpenter's_workbench.jpg
+chapter-36.jpg  파렛트  article=Pallet  file=Wooden_pallet_with_glove.jpg
+chapter-37.jpg  스위치  article=Light switch  file=Opened_light_switch.JPG
+chapter-38.jpg  스패너  article=Wrench  file=Gedore_No._7_combination_wrenches_6–19_mm.jpg
+chapter-39.jpg  망치  article=Hammer  file=Magnum_25116_claw_hammer_(cropped,_dust_removed).jpg
+chapter-40.jpg  자  article=Ruler  file=Diverse·Maßstäbe,15.365.jpg
+chapter-41.jpg  원사  article=Yarn  file=Yarn_at_Folklife_-_Stierch.jpg
+chapter-42.jpg  대패  article=Plane (tool)  file=JackPlane3.jpg
+chapter-43.jpg  시멘트  article=Cement  file=USMC-110806-M-IX060-148.jpg
+chapter-44.jpg  호스  article=Hose  file=Druckschlauch_Schmutzwasserkreiselpumpe.jpg
+chapter-45.jpg  삽  article=Shovel  file=Skovl.jpg
+chapter-46.jpg  소  article=Cattle  file=Cow_(Fleckvieh_breed)_Oeschinensee_Slaunger_2009-07-07.jpg
+chapter-47.jpg  그물  article=Fishing net  file=A_fishing_net_in_Brandon_Creek_-_geograph.org.uk_-_921094.jpg
+chapter-48.jpg  프로펠러  article=Propeller  file=Ship-propeller_2000.jpg
+chapter-49.jpg  광부  article=Coal mining  file=Coal_mine_Wyoming.jpg
+chapter-50.jpg  나무  article=Tree  file=Usamljeni_jasen_-_panoramio_(cropped).jpg
+chapter-51.jpg  수건  article=Towel  file=Zusammengelegte_Handtücher.jpg
+chapter-52.jpg  통조림  article=Canning  file=FMIB_34482_Making_Salmon_Cans.jpeg
+chapter-53.jpg  경고표지  article=Hazard symbol  file=GHS-pictogram-skull.svg
+chapter-54.jpg  귀마개  article=Earplug  file=Types_of_Earplugs.jpg
+chapter-55.jpg  안전모  article=Hard hat  file=Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-04.jpg
+chapter-56.jpg  소화기  article=Fire extinguisher  file=Wheeled_fire_extinguisher.jpg
+chapter-57.jpg  제조업  article=Factory  file=Wolfsburg_VW-Werk.jpg
+chapter-58.jpg  임금  article=Money  file=Euro_coins_and_banknotes_(cropped).jpg
+chapter-59.jpg  여권  article=Passport  file=Passports-assorted.jpg
+chapter-60.jpg  병원  article=Hospital  file=Hospital-de-Bellvitge.jpg
