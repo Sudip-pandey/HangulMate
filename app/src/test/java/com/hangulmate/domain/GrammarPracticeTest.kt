@@ -1,7 +1,10 @@
 package com.hangulmate.domain
 
 import com.hangulmate.data.repository.GrammarJsonParser
+import com.hangulmate.domain.grammar.ChapterPracticeGenerator
 import com.hangulmate.domain.grammar.GrammarPracticeGenerator
+import com.hangulmate.domain.grammar.GrammarQuestionType
+import com.hangulmate.domain.model.BookItem
 import com.hangulmate.domain.grammar.GrammarSearch
 import com.hangulmate.domain.model.GrammarPoint
 import org.junit.Assert.assertEquals
@@ -125,5 +128,40 @@ class GrammarPracticeTest {
             GrammarSearch.matches(it, first.glossNe.take(4))
         }
         assertTrue(byGloss.any { it.id == first.id })
+    }
+
+    @Test
+    fun everyChapter_mixedSetHasVocabGrammarListening() {
+        val points = realPoints()
+        // Synthetic chapter vocabulary shaped like bundled book items;
+        // real per-chapter word counts are audited from assets.
+        val vocabulary = (1..24).map { i ->
+            BookItem(korean = "단어$i", nepali = "शब्द $i")
+        }
+        for (chapter in 1..60) {
+            val questions = ChapterPracticeGenerator.questionsForChapter(
+                chapter = chapter,
+                vocabulary = vocabulary,
+                allPoints = points,
+            )
+            assertEquals("chapter $chapter size", 12, questions.size)
+            val types = questions.map { it.type }.toSet()
+            assertTrue(
+                "chapter $chapter missing vocab: $types",
+                GrammarQuestionType.VOCAB_MEANING in types,
+            )
+            assertTrue(
+                "chapter $chapter missing listening: $types",
+                questions.any { it.audioText != null },
+            )
+            for (question in questions) {
+                assertEquals(4, question.options.size)
+                assertEquals(4, question.options.toSet().size)
+                assertTrue(question.correctIndex in 0..3)
+                assertTrue(
+                    question.explanationNe.any { it in 'ऀ'..'ॿ' },
+                )
+            }
+        }
     }
 }

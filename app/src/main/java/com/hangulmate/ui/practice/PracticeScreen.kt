@@ -40,6 +40,7 @@ import com.hangulmate.domain.practice.QuizGenerator
 import com.hangulmate.domain.practice.QuizType
 import com.hangulmate.speech.TtsState
 import com.hangulmate.ui.eps.EpsTopicsScreen
+import com.hangulmate.ui.grammar.ChapterPracticeScreen
 import com.hangulmate.ui.theme.Spacing
 
 /** Sub-screens of the Practice tab; the top-level NavHost is untouched. */
@@ -50,6 +51,7 @@ private enum class PracticeDestination {
     REVISION,
     EPS_TOPICS,
     HISTORY,
+    CHAPTER_PRACTICE,
 }
 
 /**
@@ -84,6 +86,9 @@ fun PracticeScreen() {
             },
             onOpenEpsTopics = { destination = PracticeDestination.EPS_TOPICS },
             onOpenQuizHistory = { destination = PracticeDestination.HISTORY },
+            onOpenChapterPractice = {
+                destination = PracticeDestination.CHAPTER_PRACTICE
+            },
         )
 
         PracticeDestination.QUIZ -> QuizScreen(
@@ -118,6 +123,10 @@ fun PracticeScreen() {
         PracticeDestination.HISTORY -> QuizHistoryScreen(
             onBack = { destination = PracticeDestination.HUB },
         )
+
+        PracticeDestination.CHAPTER_PRACTICE -> ChapterPracticeScreen(
+            onBack = { destination = PracticeDestination.HUB },
+        )
     }
 }
 
@@ -128,6 +137,7 @@ private fun PracticeHub(
     onOpenRevision: () -> Unit,
     onOpenEpsTopics: () -> Unit,
     onOpenQuizHistory: () -> Unit,
+    onOpenChapterPractice: () -> Unit,
 ) {
     val revisionState by viewModel.revisionState.collectAsStateWithLifecycle()
     val totalCount by viewModel.totalCount.collectAsStateWithLifecycle()
@@ -153,6 +163,44 @@ private fun PracticeHub(
                 text = stringResource(R.string.practice_empty_state),
                 style = MaterialTheme.typography.bodyMedium,
             )
+        }
+
+        // Chapter-wise practice (prominent, first) --------------------
+        Card(modifier = Modifier.fillMaxWidth()) {
+            Column(
+                modifier = Modifier.padding(Spacing.lg),
+                verticalArrangement = Arrangement.spacedBy(Spacing.sm),
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Icon(
+                        imageVector = Icons.Filled.MenuBook,
+                        contentDescription = null,
+                    )
+                    Text(
+                        text = stringResource(
+                            R.string.grammar_chapter_practice_title,
+                        ),
+                        style = MaterialTheme.typography.titleLarge,
+                        modifier = Modifier.padding(start = Spacing.sm),
+                    )
+                }
+                Text(
+                    text = stringResource(
+                        R.string.grammar_chapter_practice_subtitle,
+                    ),
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+                Button(
+                    onClick = onOpenChapterPractice,
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text(
+                        stringResource(
+                            R.string.grammar_chapter_practice_title,
+                        ),
+                    )
+                }
+            }
         }
 
         // Today's revision -------------------------------------------

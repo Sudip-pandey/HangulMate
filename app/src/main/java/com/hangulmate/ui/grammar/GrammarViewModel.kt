@@ -3,7 +3,9 @@ package com.hangulmate.ui.grammar
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.hangulmate.domain.grammar.GrammarSearch
+import com.hangulmate.domain.model.BookItem
 import com.hangulmate.domain.model.GrammarPoint
+import com.hangulmate.domain.repository.BookRepository
 import com.hangulmate.domain.repository.GrammarLoadState
 import com.hangulmate.domain.repository.GrammarRepository
 import com.hangulmate.speech.TtsManager
@@ -29,6 +31,7 @@ import javax.inject.Inject
 @HiltViewModel
 class GrammarViewModel @Inject constructor(
     private val grammarRepository: GrammarRepository,
+    private val bookRepository: BookRepository,
     private val ttsManager: TtsManager,
 ) : ViewModel() {
 
@@ -85,6 +88,21 @@ class GrammarViewModel @Inject constructor(
     }
 
     fun getPoint(id: String): GrammarPoint? = grammarRepository.getById(id)
+
+    /** Vocabulary words of the selected chapter, for chapter practice. */
+    private val _chapterVocabulary = MutableStateFlow<List<BookItem>>(emptyList())
+    val chapterVocabulary: StateFlow<List<BookItem>> =
+        _chapterVocabulary.asStateFlow()
+
+    fun loadChapterVocabulary(chapter: Int) {
+        viewModelScope.launch {
+            val content = bookRepository.loadChapter(chapter)
+            _chapterVocabulary.value = content?.sections
+                ?.filter { it.type == "vocabulary" }
+                ?.flatMap { it.items }
+                .orEmpty()
+        }
+    }
 
     /** Chapters 1-60 with their unit titles, for chapter-wise practice. */
     fun chapters(points: List<GrammarPoint>): List<Pair<Int, String>> =

@@ -62,7 +62,7 @@
     <string name="grammar_practice_type_structure">Structure</string>
     <string name="grammar_practice_type_keypoint">Key condition</string>
     <string name="grammar_chapter_practice_title">Chapter-wise practice</string>
-    <string name="grammar_chapter_practice_subtitle">Chapters 1-60 · 10 questions per chapter</string>
+    <string name="grammar_chapter_practice_subtitle">Chapters 1-60 · 12 questions per chapter</string>
     <string name="grammar_chapter_practice_chapter">Chapter %1$d</string>
 
     <string name="grammar_listen_play">▶ Listen</string>
@@ -74,4 +74,10 @@
     <string name="grammar_mode_listening">Listening</string>
     <string name="grammar_practice_type_listening">Listening</string>
     <string name="grammar_practice_type_dictation">Dictation</string>
+    <string name="grammar_practice_type_vocab">Vocabulary</string>
+    <string name="grammar_practice_type_vocab_korean">Korean word</string>
+    <string name="grammar_mode_mixed">Mixed</string>
+    <string name="grammar_chapter_search_hint">Search chapter number or title</string>
+    <string name="grammar_chapter_next">Next chapter</string>
+    <string name="grammar_chapter_mix_desc">Vocabulary + grammar + listening of this chapter</string>
 </resources>

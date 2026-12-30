@@ -14,6 +14,9 @@ enum class GrammarQuestionType {
     KEY_POINT,
     LISTENING_MEANING,
     LISTENING_DICTATION,
+    VOCAB_MEANING,
+    VOCAB_KOREAN,
+    LISTENING_WORD,
 }
 
 /**

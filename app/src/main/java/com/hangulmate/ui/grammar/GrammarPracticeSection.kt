@@ -213,6 +213,12 @@ private fun typeLabelRes(type: GrammarQuestionType): Int = when (type) {
         R.string.grammar_practice_type_listening
     GrammarQuestionType.LISTENING_DICTATION ->
         R.string.grammar_practice_type_dictation
+    GrammarQuestionType.VOCAB_MEANING ->
+        R.string.grammar_practice_type_vocab
+    GrammarQuestionType.VOCAB_KOREAN ->
+        R.string.grammar_practice_type_vocab_korean
+    GrammarQuestionType.LISTENING_WORD ->
+        R.string.grammar_practice_type_listening
 }
 
 /** Seed state holder so retry reshuffles the generated set. */

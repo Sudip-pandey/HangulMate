@@ -62,7 +62,7 @@
     <string name="grammar_practice_type_structure">संरचना</string>
     <string name="grammar_practice_type_keypoint">मुख्य सर्त</string>
     <string name="grammar_chapter_practice_title">अध्याय अनुसार अभ्यास</string>
-    <string name="grammar_chapter_practice_subtitle">अध्याय १-६० · प्रति अध्याय १० प्रश्न</string>
+    <string name="grammar_chapter_practice_subtitle">अध्याय १-६० · प्रति अध्याय १२ प्रश्न</string>
     <string name="grammar_chapter_practice_chapter">अध्याय %1$d</string>
 
     <string name="grammar_listen_play">▶ सुन्नुहोस्</string>
@@ -74,4 +74,10 @@
     <string name="grammar_mode_listening">सुन्ने अभ्यास</string>
     <string name="grammar_practice_type_listening">सुन्ने</string>
     <string name="grammar_practice_type_dictation">सुनेर भर्ने</string>
+    <string name="grammar_practice_type_vocab">शब्द</string>
+    <string name="grammar_practice_type_vocab_korean">कोरियाली शब्द</string>
+    <string name="grammar_mode_mixed">मिश्रित</string>
+    <string name="grammar_chapter_search_hint">अध्याय नम्बर वा शीर्षक खोज्नुहोस्</string>
+    <string name="grammar_chapter_next">अर्को अध्याय</string>
+    <string name="grammar_chapter_mix_desc">यस अध्यायको शब्द + व्याकरण + सुन्ने अभ्यास</string>
 </resources>
