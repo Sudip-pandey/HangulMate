@@ -66,12 +66,19 @@ object ChapterPracticeGenerator {
         val mixed = (vocabPart + listOfNotNull(pictureQuestion) +
             grammarQuestions + listeningQuestions)
             .distinctBy { it.prompt + "|" + it.promptSub }
-        // If vocabulary failed to load, top up with chapter grammar so
-        // the set still reaches 10+ questions.
-        if (mixed.size >= 10) return mixed.take(QUESTIONS_PER_CHAPTER)
-        val topUp = GrammarPracticeGenerator
-            .questionsForChapter(chapter, allPoints, seed)
-            .filter { q -> mixed.none { it.prompt == q.prompt } }
+        // Top up with chapter grammar whenever deduplication or a
+        // short vocabulary list leaves the set below 12 questions.
+        if (mixed.size >= QUESTIONS_PER_CHAPTER) {
+            return mixed.take(QUESTIONS_PER_CHAPTER)
+        }
+        val seenPrompts = mixed
+            .map { it.prompt + "|" + it.promptSub }.toMutableSet()
+        val topUp = (vocabQuestions +
+            GrammarPracticeGenerator
+                .questionsForChapter(chapter, allPoints, seed) +
+            GrammarPracticeGenerator
+                .listeningQuestionsForChapter(chapter, allPoints, seed))
+            .filter { q -> seenPrompts.add(q.prompt + "|" + q.promptSub) }
         return (mixed + topUp).take(QUESTIONS_PER_CHAPTER)
     }
 
